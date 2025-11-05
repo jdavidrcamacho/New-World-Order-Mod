@@ -29,7 +29,7 @@
 ###2019518	GRE	The Royal residence burns !
 ###2019519	GRE	The Thessaloniki government
 ###2019520	GRE	The Entente asks again for demobilization
-###2019521	GRE	"Les Vêpres Grecques"
+###2019521	GRE	"Les VÃªpres Grecques"
 ###2019522	GRE	Last warning from the Entente
 ###2019524	GRE	Military defeat
 ###2019525	GRE	The Treaty of Athens (CP)
@@ -47,7 +47,7 @@ event = {
 
 	date = { day = 0 month = july year = 1914 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT1914_2019500_ACTIONA" # All right, then
@@ -199,7 +199,7 @@ event = {
 
 	date = { day = 0 month = april year = 1915 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT1914_2019506_ACTIONA" # God save him !
@@ -222,7 +222,7 @@ event = {
 
 	date = { day = 0 month = august year = 1915 }
 	offset = 13
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "ACTION_NAME_HURRAH" # Hurrah !
@@ -250,7 +250,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action_a = {
 		name = "EVT1914_2019508_ACTIONA" # Metaxas is right, we cant' afford a war
@@ -315,7 +315,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1915 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action_a = {
 		name = "EVT1914_2019509_ACTIONA" # Propose the plan
@@ -348,7 +348,7 @@ event = {
 	
 	date = { day = 0 month = june year = 1915 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2019510_ACTIONA" # Venizelos triumphes !
@@ -376,7 +376,7 @@ event = {
 
 	date = { day = 0 month = january year = 1914 }
 	offset = 2
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
    
 	action_a = {
 		name = "EVT1914_2019511_ACTIONA" # Mobilize and prepare for war
@@ -473,14 +473,14 @@ event = {
 
    date = { day = 0 month = january year = 1914 }
    offset = 7
-   deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		name = "EVT1914_2019514_ACTIONA" # Call elections !
 		ai_chance = 100
 		command = { type = dissent value = 1 }
 		command = { type = clrflag which = venizelos_incabinet }
-		command = { type = headofgovernment which = 90199 } # Spyrídon Lámpros
+		command = { type = headofgovernment which = 90199 } # SpyrÃ­don LÃ¡mpros
 		command = { type = trigger which = 2002516 } #FRA Venizelos leaves government
 	}
 	action_b = {
@@ -508,7 +508,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		name = "EVT1914_2019515_ACTIONA" # Protest
@@ -544,7 +544,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action_a = {
 		name = "EVT1914_2019517_ACTIONA" # Grant
@@ -586,7 +586,7 @@ event = {
 	trigger = {
 		random = 25
 		event = 2019518	# The Royal residence burns !
-		headofgovernment = 90199  # Spyrídon Lámpros
+		headofgovernment = 90199  # SpyrÃ­don LÃ¡mpros
 	}
 	
 	name = "EVT1914_2019519_NAME"
@@ -596,7 +596,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	
 	action = {
@@ -637,7 +637,7 @@ event = {
 	}
 }
 event = {
-	id = 2019521	# "Les Vêpres Grecques"
+	id = 2019521	# "Les VÃªpres Grecques"
 	random = no
 	country = GRE
 
@@ -652,7 +652,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action_a = {
 		name = "EVT1914_2019521_ACTIONA" # Welcome the French with artillery fire !
@@ -726,7 +726,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1915 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2019524_ACTIONA" # We have been defeated
@@ -773,7 +773,7 @@ event = {
 
 	date = { day = 0 month = january year = 1915 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2019525_ACTIONA" # Greece lives its Darkest hour...
@@ -831,7 +831,7 @@ event = {
 
 	date = { day = 0 month = january year = 1915 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2019526_ACTIONA" # Greece lives its Darkest hour...

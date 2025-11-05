@@ -74,7 +74,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1947 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = 3700a
@@ -156,7 +156,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 15 # Check for trigger conditions every 15 days
-	deathdate = { day = 29 month = june year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 	action = {
 		name = "80002a"
 		ai_chance = 0
@@ -303,7 +303,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 15 # Check for trigger conditions every 15 days
-	deathdate = { day = 29 month = june year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 	action = {
 		name = "80002a"
 		ai_chance = 0
@@ -534,7 +534,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 8 # Check for trigger conditions every 8 days
-	deathdate = { day = 29 month = june year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 	action_a = {
 		name = "80002a"
 		ai_chance = 0
@@ -653,7 +653,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 15 # Check for trigger conditions every 15 days
-	deathdate = { day = 29 month = june year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 	action = {
 		trigger = { flag = Lend_Lease_to_UK2 }
 		name = ACTION_NAME_OK
@@ -754,7 +754,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 15 # Check for trigger conditions every 15 days
-	deathdate = { day = 29 month = june year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		trigger = { flag = Lend_Lease_to_CHI2 }
@@ -845,7 +845,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 15 # Check for trigger conditions every 15 days
-	deathdate = { day = 29 month = june year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 	action = {
 		trigger = { flag = Lend_Lease_to_SOV2 }
 		name = ACTION_NAME_OK
@@ -921,7 +921,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 15 # Check for trigger conditions every 15 days
-	deathdate = { day = 29 month = june year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 	action_a = {
 		name = "evt_80026a"
 		command = { type = dissent value = 5 }
@@ -947,7 +947,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 15 # Check for trigger conditions every 15 days
-	deathdate = { day = 29 month = june year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 	action_a = {
 		name = "ACTION_NAME_GREAT"
 		command = { type = dissent value = -5 }
@@ -972,7 +972,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 8 # Check for trigger conditions every 15 days
-	deathdate = { day = 29 month = june year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 	action_a = {
 		name = ACTION_NAME_OK
 		command = { }
@@ -1012,7 +1012,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 15 # Check for trigger conditions every 15 days
-	deathdate = { day = 29 month = june year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 	action = {
 		name = 80002b
 		command = { type = construct which = ic where = 1924 value = -5 }	# Dallas - Texas - Southcentral US
@@ -1067,7 +1067,7 @@ event = {
 
 	date = { day = 0 month = january year = 1940 }
 	offset = 15
-	deathdate = { day = 29 month = june year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = ACTION_NAME_OK
@@ -1120,7 +1120,7 @@ event = {
 
 	date = { day = 0 month = january year = 1940 }
 	offset = 1#15
-	deathdate = { day = 29 month = june year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action_a = {
 		name = ACTION_NAME_OK

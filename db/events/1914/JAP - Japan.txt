@@ -37,7 +37,7 @@ event = {
 	
 	date = { day = 28 month = june year = 1914 }
 	offset = 20
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2011500_ACTIONA" # Send ultimatum
@@ -220,7 +220,7 @@ event = {
 	
 	date = { day = 24 month = april year = 1914 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		ai_chance = 100
@@ -317,7 +317,7 @@ event = {
 
 	date = { day = 0 month = january year = 1917 }
 	offset = 121
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		ai_chance = 100

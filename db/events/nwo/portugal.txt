@@ -13,7 +13,7 @@ event = {
 
 	date = { day = 0 month = january year = 1944 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1950 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -46,7 +46,7 @@ event = {
 
 	date = { day = 0 month = january year = 1951 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1957 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -70,7 +70,7 @@ event = {
 
 	date = { day = 0 month = january year = 1958 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1967 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -93,7 +93,7 @@ event = {
 
 	date = { day = 0 month = january year = 1968 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1973 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -115,7 +115,7 @@ event = {
 
 	date = { day = 0 month = january year = 1974 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1974 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8011705_A
@@ -150,7 +150,7 @@ event = {
 
 	date = { day = 0 month = january year = 1975 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1975 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -174,7 +174,7 @@ event = {
 
 	date = { day = 0 month = january year = 1976 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1978 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_RIGHT
@@ -182,7 +182,7 @@ event = {
 		command = { type = dissent value = -3 }
 		command = { type = set_domestic which = democratic value = 6 }
 		command = { type = set_domestic which = political_left value = 4 }
-		command = { type = headofstate which = 20207 } # António Ramalho Eanes
+		command = { type = headofstate which = 20207 } # AntÃ³nio Ramalho Eanes
 		command = { type = headofgovernment which = 20206 } # Mario Soares
 	}
 	action = {
@@ -216,7 +216,7 @@ event = {
 
 	date = { day = 0 month = january year = 1979 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1979 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -240,7 +240,7 @@ event = {
 
 	date = { day = 0 month = january year = 1980 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1980 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_RIGHT
@@ -248,7 +248,7 @@ event = {
 		command = { type = dissent value = -3 }
 		command = { type = set_domestic which = democratic value = 7 }
 		command = { type = set_domestic which = political_left value = 4 }
-		command = { type = headofstate which = 20207 } # António Ramalho Eanes
+		command = { type = headofstate which = 20207 } # AntÃ³nio Ramalho Eanes
 		command = { type = headofgovernment which = 20211 } # Francisco Sa Carneiro
 	}
 	action = {
@@ -282,7 +282,7 @@ event = {
 
 	date = { day = 0 month = january year = 1981 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1982 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -306,7 +306,7 @@ event = {
 
 	date = { day = 0 month = january year = 1983 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1985 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -332,7 +332,7 @@ event = {
 
 	date = { day = 0 month = january year = 1986 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1990 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_RIGHT
@@ -374,7 +374,7 @@ event = {
 
 	date = { day = 0 month = january year = 1991 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_RIGHT
@@ -420,7 +420,7 @@ event = {
 
 	date = { day = 0 month = january year = 1959 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8011714_A #"Hang on this piece of land!"

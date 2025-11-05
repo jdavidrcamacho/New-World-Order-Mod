@@ -21,7 +21,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		command = { type = ai which = "switch/YUG_Axis.ai" }

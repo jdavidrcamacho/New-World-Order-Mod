@@ -22,7 +22,7 @@ event = {
 
 	date = { day = 1 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = "AI_EVENT"
 	style = 0
@@ -49,7 +49,7 @@ event = {
 
 	date = { day = 1 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = "AI_EVENT"
 	style = 0
@@ -78,7 +78,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/CYN_Japan.ai" }

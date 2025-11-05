@@ -45,7 +45,7 @@ event = {
 		
     date = { day = 0 month = january year = 1939 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# Apply for unconditional surrender
 	action = { 
@@ -87,7 +87,7 @@ event = {
 		
     date = { day = 0 month = january year = 1939 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# "The fascist beast is dead"
 	action = {
@@ -124,7 +124,7 @@ event = {
 		
     date = { day = 0 month = january year = 1939 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8360002_A
@@ -215,7 +215,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1939 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT_8360020_A
@@ -241,7 +241,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1939 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = OK
@@ -268,7 +268,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1939 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT_8360101_A
@@ -335,7 +335,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1939 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	
 	action = {
@@ -403,7 +403,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1939 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8360203_A
@@ -431,7 +431,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1939 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT_8360301_A
@@ -552,7 +552,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1939 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT_8360400_A
@@ -703,7 +703,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1939 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = OK

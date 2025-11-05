@@ -177,7 +177,7 @@ event = {
 
 	date = { day = 0 month = may year = 1935 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1935 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = { 
 		name = ACTION_NAME_DAMN
@@ -303,7 +303,7 @@ event = {
 
 	date = { day = 0 month = june year = 1935 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1935 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = { 
 		name = ACTION_NAME_DAMN

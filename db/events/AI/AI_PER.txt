@@ -26,7 +26,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/Minor_Gear_Up.ai" }

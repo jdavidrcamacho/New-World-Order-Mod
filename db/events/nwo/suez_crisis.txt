@@ -23,7 +23,7 @@ event = {
 
 	date = { day = 0 month = may year = 1956 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# Huge Aswan Dam funded with help from USSR and with plans to nationalize Suez Canal
 	action = {
@@ -73,7 +73,7 @@ event = {
 
 	date = { day = 0 month = september year = 1956 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# Covertly prepare Israel for the conflict
 	action = {
@@ -221,7 +221,7 @@ event = {
 
 	date = { day = 0 month = november year = 1956 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8500305_A
@@ -254,7 +254,7 @@ event = {
 
 	date = { day = 06 month = november year = 1956 }
 	offset = 7
-	deathdate = { day = 29 month = november year = 1956 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	# Urge them to quit
 	action = {
@@ -299,7 +299,7 @@ event = {
 
 	date = { day = 20 month = november year = 1956 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1956 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	# Send an ultimatum and support Egypt
 	action = {
@@ -480,7 +480,7 @@ event = {
 
 	date = { day = 0 month = december year = 1956 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# Cease fire
 	action = {
@@ -521,7 +521,7 @@ event = {
 
 	date = { day = 0 month = november year = 1956 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8500321_A

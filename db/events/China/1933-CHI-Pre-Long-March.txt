@@ -53,7 +53,7 @@ event = {
 
 	date = { day = 0 month = january year = 1930 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = ACTION_NAME_DAMN
@@ -174,7 +174,7 @@ event = {
 
 	date = { day = 0 month = january year = 1930 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = ACTION_NAME_OK
@@ -305,7 +305,7 @@ event = {
 
 	date = { day = 0 month = january year = 1931 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = ACTION_NAME_WAR
@@ -408,7 +408,7 @@ event = {
 
 	date = { day = 0 month = january year = 1931 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		trigger = {
@@ -676,7 +676,7 @@ event = {
 
 	date = { day = 0 month = january year = 1931 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		command = { type = supplies value = -500 }

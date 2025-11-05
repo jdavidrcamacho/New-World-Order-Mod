@@ -136,7 +136,7 @@ event = {
 
     date = { day = 0 month = january year = 1936 }
     offset = 30
-	deathdate = { day = 29 month = august year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_1330120020_ACTION1
@@ -196,7 +196,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1936 }
 	offset = 10 
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT_1330030000_ACTION1
@@ -362,7 +362,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1936 }
 	offset = 10 
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT_1330120023_ACTION1
@@ -404,7 +404,7 @@ event = {
 
 	date = { day = 0 month = january year = 1931 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_1330120024_ACTION1
@@ -447,7 +447,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1933 }
 	offset = 60 
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT_1330120025_ACTION1
@@ -482,7 +482,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1936 }
 	offset = 30 
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = ACTION_NAME_EXCELLENT
@@ -518,7 +518,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1936 }
 	offset = 30 
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		trigger = {
@@ -567,7 +567,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1933 }
 	offset = 30 
-	deathdate = { day = 29 month = september year = 1963 } 
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT_1330120028_ACTION1
@@ -624,7 +624,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1933 }
 	offset = 30 
-	deathdate = { day = 29 month = september year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		trigger = {
@@ -727,7 +727,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1933 }
 	offset = 30 
-	deathdate = { day = 29 month = september year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		trigger = { exists = GER }
@@ -803,7 +803,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1933 }
 	offset = 90 
-	deathdate = { day = 29 month = september year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = ACTION_NAME_GREAT
@@ -860,7 +860,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1933 }
 	offset = 60 
-	deathdate = { day = 29 month = september year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT_1330120029_ACTION1

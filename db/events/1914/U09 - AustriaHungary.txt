@@ -93,7 +93,7 @@ event = {
 
     date = { day = 17 month = july year = 1914 }
     offset = 4
-    deathdate = { day = 29 month = december year = 1914 }
+deathdate = { day = 29 month = december year = 1999 }
 
     action_a = {
 		ai_chance = 100
@@ -151,7 +151,7 @@ event = {
 	
 	date = { day = 28 month = june year = 1914 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1914 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2192502_ACTIONA" # Declare War
@@ -214,7 +214,7 @@ event = {
 	
 	date = { day = 28 month = june year = 1914 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT1914_2192503_ACTIONA # Offer only Trento (historical)
@@ -335,7 +335,7 @@ event = {
 	
 	date = { day = 29 month = june year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT1914_2192506_ACTIONA" # Save what we can
@@ -463,7 +463,7 @@ event = {
 	
 	date = { day = 29 month = june year = 1914 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2192507_ACTIONA" # Damn..
@@ -489,7 +489,7 @@ event = {
 	
 	date = { day = 29 month = june year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2192508_ACTIONA" # The Empire Crumbles
@@ -515,7 +515,7 @@ event = {
 	
 	date = { day = 29 month = june year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2192509_ACTIONA" # The Empire Crumbles
@@ -555,7 +555,7 @@ event = {
 	
 	date = { day = 29 month = june year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2192510_ACTIONA" # The Empire Crumbles
@@ -599,7 +599,7 @@ event = {
 	
 	date = { day = 29 month = june year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2192532_ACTIONA" # The Empire Crumbles
@@ -624,7 +624,7 @@ event = {
 	
 	date = { day = 29 month = june year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2192511_ACTIONA" # The Empire Crumbles
@@ -649,7 +649,7 @@ event = {
 	
 	date = { day = 29 month = june year = 1914 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2192512_ACTIONA" # The Empire Crumbles
@@ -702,7 +702,7 @@ event = {
 	
 	date = { day = 29 month = june year = 1914 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2192513_ACTIONA" # We have been defeated
@@ -802,7 +802,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN" # Damn !
@@ -829,7 +829,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN" # Damn !
@@ -856,7 +856,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN" # Damn !
@@ -883,7 +883,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN" # Damn !
@@ -907,7 +907,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN" # Damn !
@@ -934,7 +934,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN" # Damn !
@@ -979,7 +979,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action_a = {
 		name = "EVT1914_2192524_ACTIONA" # Threat Russia
@@ -1009,7 +1009,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action_a = {
 		name = "EVT1914_2192525_ACTIONA" # Threat Russia
@@ -1091,7 +1091,7 @@ event = {
 	
 	date = { day = 28 month = june year = 1914 }
 	offset = 7
-	deathdate = { day = 29 month = june year = 1916 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2192528_ACTIONA" # Declare war
@@ -1142,7 +1142,7 @@ event = {
 	
 	date = { day = 0 month = february year = 1915 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1915 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2192529_ACTIONA" # Propose treaty !
@@ -1194,7 +1194,7 @@ event = {
 		command = { type = headofgovernment which = 120140 } #Karel Kramar
 		command = { type = foreignminister which = 120135 } #Eduard Benes
 		command = { type = armamentminister which = 120149 } #Alois Rasin
-		command = { type = ministerofsecurity which = 120152 } #Antonín Svehla
+		command = { type = ministerofsecurity which = 120152 } #AntonÃ­n Svehla
 		command = { type = chiefofstaff which = 120134 } #M.R.Stefanik
 		command = { type = chiefofarmy which = 120133 } #M.R.Stefanik
 		command = { type = set_relation which = FRA value = 200 }
@@ -1246,7 +1246,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_GREAT" 
@@ -1351,7 +1351,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		trigger = { NOT = { government = communist } }
@@ -1425,7 +1425,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 46
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		trigger = { NOT = { government = communist } }

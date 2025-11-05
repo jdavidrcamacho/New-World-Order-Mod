@@ -25,7 +25,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1936 }
     offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	# We will fight to the end
 	action = {
@@ -188,7 +188,7 @@ event = {
 	
     date = { day = 0 month = january year = 1939 }
    	offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8370010_A

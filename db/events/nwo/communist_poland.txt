@@ -13,7 +13,7 @@ event = {
 
 	date = { day = 0 month = january year = 1944 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1944 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -47,7 +47,7 @@ event = {
 
 	date = { day = 0 month = january year = 1945 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1945 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -73,7 +73,7 @@ event = {
 
 	date = { day = 0 month = january year = 1946 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1946 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -99,7 +99,7 @@ event = {
 
 	date = { day = 0 month = january year = 1947 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1948 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -128,7 +128,7 @@ event = {
 
 	date = { day = 0 month = january year = 1949 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1949 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -153,7 +153,7 @@ event = {
 
 	date = { day = 0 month = january year = 1950 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1950 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -181,7 +181,7 @@ event = {
 
 	date = { day = 0 month = january year = 1951 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1951 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -207,7 +207,7 @@ event = {
 
 	date = { day = 0 month = january year = 1952 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1952 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -236,7 +236,7 @@ event = {
 
 	date = { day = 0 month = january year = 1953 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1953 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -261,7 +261,7 @@ event = {
 
 	date = { day = 0 month = january year = 1954 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1954 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -287,7 +287,7 @@ event = {
 
 	date = { day = 0 month = january year = 1955 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1955 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -311,7 +311,7 @@ event = {
 
 	date = { day = 0 month = january year = 1956 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1956 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -341,7 +341,7 @@ event = {
 
 	date = { day = 0 month = january year = 1957 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1959 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -368,7 +368,7 @@ event = {
 
 	date = { day = 0 month = january year = 1960 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1962 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -392,7 +392,7 @@ event = {
 
 	date = { day = 0 month = january year = 1963 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1969 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -416,7 +416,7 @@ event = {
 
 	date = { day = 0 month = january year = 1970 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1979 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8023216_A
@@ -442,7 +442,7 @@ event = {
 
 	date = { day = 0 month = january year = 1980 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1980 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8023217_A
@@ -451,7 +451,7 @@ event = {
 		command = { type = set_domestic which = democratic value = 2 }
 		command = { type = set_domestic which = political_left value = 6 }
 		command = { type = domestic which = freedom value = 3 }
-		command = { type = headofstate which = 975190 } # Stanis³aw Kania
+		command = { type = headofstate which = 975190 } # StanisÂ³aw Kania
 		command = { type = headofgovernment which = 975191 } # Edward Babiuch
 		command = { type = setflag which = lower_soviet_bloc_coherence }
 	}
@@ -507,7 +507,7 @@ event = {
 
 	date = { day = 0 month = january year = 1985 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1987 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -531,12 +531,12 @@ event = {
 
 	date = { day = 0 month = january year = 1988 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1988 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
 		ai_chance = 100
-		command = { type = headofgovernment which = 975193 } # Mieczys³aw Rakowski
+		command = { type = headofgovernment which = 975193 } # MieczysÂ³aw Rakowski
 	}
 }
 
@@ -555,14 +555,14 @@ event = {
 
 	date = { day = 0 month = january year = 1989 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
 		ai_chance = 100
 		command = { type = set_domestic which = democratic value = 3 }
 		command = { type = set_domestic which = political_left value = 7 }
-		command = { type = headofstate which = 975194 } # Mieczys³aw Rakowski
+		command = { type = headofstate which = 975194 } # MieczysÂ³aw Rakowski
 	}
 }
 
@@ -581,7 +581,7 @@ event = {
 
 	date = { day = 21 month = july year = 1944 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1945 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8023226_A #"PKWN is the true Polish government"
@@ -616,7 +616,7 @@ event = {
 
 	date = { day = 29 month = june year = 1946 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1947 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8023227_A #"Three Times Yes!"
@@ -649,7 +649,7 @@ event = {
 
 	date = { day = 0 month = january year = 1947 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1950 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8023228_A
@@ -673,7 +673,7 @@ event = {
 
 	date = { day = 21 month = december year = 1948 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1949 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8023229_A
@@ -697,7 +697,7 @@ event = {
 
 	date = { day = 21 month = december year = 1948 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1949 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8023230_A
@@ -722,7 +722,7 @@ event = {
 
 	date = { day = 0 month = january year = 1950 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 1955 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8023231_A
@@ -737,7 +737,7 @@ event = {
 	country = U32
 
 	name = EVT_8023232_NAME #"Poznan protests"
-	desc = EVT_8023232_DESC #"The Poznañ 1956 protests were the first of several massive protests of the Polish people against the communist government. Demonstrations by workers demanding better conditions began on June 28, 1956, at Poznañ's Cegielski Factories and were met with violent repression. The death toll was placed between 57 and 78 people. Hundreds of people sustained injuries."
+	desc = EVT_8023232_DESC #"The PoznaÃ± 1956 protests were the first of several massive protests of the Polish people against the communist government. Demonstrations by workers demanding better conditions began on June 28, 1956, at PoznaÃ±'s Cegielski Factories and were met with violent repression. The death toll was placed between 57 and 78 people. Hundreds of people sustained injuries."
 	picture = nwo\poznan_protests
 	style = 1
 
@@ -748,7 +748,7 @@ event = {
 
 	date = { day = 28 month = june year = 1956 }
 	offset = 1
-	deathdate = { day = 29 month = july year = 1956 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8023232_A
@@ -762,7 +762,7 @@ event = {
 	country = U32
 
 	name = EVT_8023233_NAME #"Polish thaw"
-	desc = EVT_8023233_DESC #"Polish October, or Polish thaw, marked a change in the Polish internal political scene in the second half of 1956. The international situation, particularly the deaths of Joseph Stalin, and of Polish communist leader Boleslaw Bierut, weakened the hardliners' Stalinist faction in Poland. Protests by workers in Poznañ highlighted the people’s dissatisfaction. The events set in motion resulted in the reformers' faction, led by Wladyslaw Gomulka, taking power."
+	desc = EVT_8023233_DESC #"Polish October, or Polish thaw, marked a change in the Polish internal political scene in the second half of 1956. The international situation, particularly the deaths of Joseph Stalin, and of Polish communist leader Boleslaw Bierut, weakened the hardliners' Stalinist faction in Poland. Protests by workers in PoznaÃ± highlighted the peopleÂ’s dissatisfaction. The events set in motion resulted in the reformers' faction, led by Wladyslaw Gomulka, taking power."
 	picture = nwo\polish_thaw
 	style = 1
 
@@ -773,7 +773,7 @@ event = {
 
 	date = { day = 0 month = october year = 1956 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1957 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8023233_A
@@ -810,7 +810,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1939 }
     offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8023234_A 
@@ -865,7 +865,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1946 }
     offset = 360
-	deathdate = { day = 29 month = december year = 1955 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8023235_A 
@@ -891,7 +891,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1978 }
     offset = 360
-	deathdate = { day = 29 month = december year = 1978 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8023236_A 
@@ -919,7 +919,7 @@ event = {
 
 	date = { day = 0 month = november year = 1981 }
 	offset = 14
-	deathdate = { day = 29 month = november year = 1981 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8023237_A
@@ -954,7 +954,7 @@ event = {
 
 	date = { day = 0 month = december year = 1981 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1981 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT_8023238_A
@@ -1077,7 +1077,7 @@ event = {
 
 	date = { day = 0 month = february year = 1989 }
 	offset = 30
-	deathdate = { day = 29 month = february year = 1989 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT_8023243_A
@@ -1111,7 +1111,7 @@ event = {
 
 	date = { day = 4 month = june year = 1989 }
 	offset = 1
-	deathdate = { day = 29 month = june year = 1989 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT_8023244_A
@@ -1152,7 +1152,7 @@ event = {
 
 	date = { day = 0 month = january year = 1990 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT_8023245_A

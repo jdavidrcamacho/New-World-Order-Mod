@@ -47,7 +47,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = january year = 1940 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/SOV_Finland_Release.ai" }
@@ -77,7 +77,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = january year = 1940 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/SOV_Finland.ai" }
@@ -126,7 +126,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1933 }
 	offset = 12
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/SOV_Germany.ai" }
@@ -155,7 +155,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1933}
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/SOV_Germany.ai" }
@@ -195,7 +195,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1933}
 	offset = 12
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		command = { type = ai which = "switch/SOV_Japan.ai" }
@@ -224,7 +224,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1936 } #not before SOV-ETR war!
 	offset = 12
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/SOV_GER_atwar.ai" }
@@ -257,7 +257,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1933 }
 	offset = 12
-	deathdate = { day = 29 month = december year = 1940 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/SOV_Fin_Demands.ai" }
@@ -288,7 +288,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/SOV_Winter.ai" }
@@ -316,7 +316,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/SOV_Germany_Second_Year.ai" }
@@ -349,7 +349,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/SOV_Winter.ai" }
@@ -375,7 +375,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/SOV_Bitter_Peace.ai" }
@@ -418,7 +418,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_setflag which = SOVInvadeGER }
@@ -466,7 +466,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_setflag which = SOVDefensePrepareGER }
@@ -517,7 +517,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_clrflag which = SOVDefensePrepareGER }
@@ -570,7 +570,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_setflag which = SOVBuildStandard }
@@ -622,7 +622,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_clrflag which = SOVBuildStandard }
@@ -657,7 +657,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_clrflag which = SOVBuildStandard }
@@ -707,7 +707,7 @@ event = {
 	
 	date = { day = 0 month = march year = 1940 }
 	offset = 40
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_setflag which = SOVInvadeBaltic }
@@ -746,7 +746,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1933}
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai_prepare_war which = POL }
@@ -799,7 +799,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai_prepare_war which = GER }
@@ -830,7 +830,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_setflag which = SOVUpgrading }
@@ -854,7 +854,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_clrflag which = SOVUpgrading }
@@ -883,7 +883,7 @@ event = { #  (Lithuania)
 	
 	date = { day = 1 month = march year = 1940 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1942 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/SOV_Air_Ground.ai" }
@@ -909,7 +909,7 @@ event = { #  (Latvia)
 	
 	date = { day = 1 month = march year = 1940 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1942 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/SOV_Air_Ground.ai" }
@@ -935,7 +935,7 @@ event = { #  (Estonia)
 	
 	date = { day = 1 month = march year = 1940 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1942 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/SOV_Air_Ground.ai" }
@@ -986,7 +986,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/SOV_Ger_FIN_Attack.ai" }
@@ -1040,7 +1040,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/SOV_Ger_FIN_Defend.ai" }
@@ -1080,7 +1080,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/SOV_GER_Handicap.ai" }
@@ -1113,7 +1113,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 2
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/SOV_GER_Handicap_Remove.ai" }
@@ -1150,7 +1150,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 2
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = { 
 		command = { type = capital which = 680 }
@@ -1186,7 +1186,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = { 
 		command = { type = capital which = 664 }
@@ -1223,7 +1223,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = { 
 		command = { type = capital which = 572 }
@@ -1269,7 +1269,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1933 }
 	offset = 12
-	deathdate = { day = 29 month = december year = 1939 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = end_non_aggression which = SOV where = GER }
@@ -1296,7 +1296,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1964 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_setflag which = SOV_DOW }
@@ -1320,7 +1320,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1964 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_clrflag which = SOV_DOW }
@@ -1354,7 +1354,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1933 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/SOV_Baltic_off.ai" } #resets Sov AI intell spending 
@@ -1543,7 +1543,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1935 }
 	offset = 45
-	deathdate = { day = 29 month = december year = 1941 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_setflag which = SOVInvadeBalticDDR }
@@ -1574,7 +1574,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1933 }
 	offset = 16
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/SOV_BalticDDR_off.ai" } #resets Sov AI intell spending 

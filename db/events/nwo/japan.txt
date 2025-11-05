@@ -13,7 +13,7 @@ event = {
 
 	date = { day = 0 month = january year = 1945 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -53,7 +53,7 @@ event = {
 
 	date = { day = 0 month = january year = 1945 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1945 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -93,7 +93,7 @@ event = {
 
 	date = { day = 0 month = january year = 1946 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1946 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_RIGHT
@@ -153,7 +153,7 @@ event = {
 
 	date = { day = 0 month = january year = 1947 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1947 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_RIGHT
@@ -213,7 +213,7 @@ event = {
 
 	date = { day = 0 month = january year = 1948 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1948 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_LEFT
@@ -273,7 +273,7 @@ event = {
 
 	date = { day = 0 month = january year = 1949 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1951 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_RIGHT
@@ -325,7 +325,7 @@ event = {
 
 	date = { day = 0 month = january year = 1952 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1952 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_RIGHT
@@ -377,7 +377,7 @@ event = {
 
 	date = { day = 0 month = january year = 1953 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1953 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_RIGHT
@@ -429,7 +429,7 @@ event = {
 
 	date = { day = 0 month = january year = 1954 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1955 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_RIGHT
@@ -487,7 +487,7 @@ event = {
 
 	date = { day = 0 month = january year = 1956 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1956 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -520,7 +520,7 @@ event = {
 
 	date = { day = 0 month = january year = 1957 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1959 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_RIGHT
@@ -578,7 +578,7 @@ event = {
 
 	date = { day = 0 month = january year = 1960 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1962 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_RIGHT
@@ -636,7 +636,7 @@ event = {
 
 	date = { day = 0 month = january year = 1963 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_RIGHT
@@ -694,7 +694,7 @@ event = {
 
 	date = { day = 0 month = january year = 1964 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1968 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_RIGHT
@@ -746,7 +746,7 @@ event = {
 
 	date = { day = 0 month = january year = 1969 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1971 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_RIGHT
@@ -798,7 +798,7 @@ event = {
 
 	date = { day = 0 month = january year = 1972 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1973 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_RIGHT
@@ -850,7 +850,7 @@ event = {
 
 	date = { day = 0 month = january year = 1974 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1975 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -874,7 +874,7 @@ event = {
 
 	date = { day = 0 month = january year = 1976 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1978 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_RIGHT
@@ -926,7 +926,7 @@ event = {
 
 	date = { day = 0 month = january year = 1979 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1979 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_RIGHT
@@ -978,7 +978,7 @@ event = {
 
 	date = { day = 0 month = january year = 1980 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1982 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_RIGHT
@@ -1030,7 +1030,7 @@ event = {
 
 	date = { day = 0 month = january year = 1983 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1986 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_RIGHT
@@ -1070,7 +1070,7 @@ event = {
 
 	date = { day = 0 month = january year = 1987 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1988 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_RIGHT
@@ -1106,7 +1106,7 @@ event = {
 
 	date = { day = 0 month = january year = 1989 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_DEATH
@@ -1136,7 +1136,7 @@ event = {
 
 	date = { day = 0 month = january year = 1989 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_RIGHT
@@ -1178,7 +1178,7 @@ event = {
 
 	date = { day = 3 month = may year = 1947 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8007825_A
@@ -1217,7 +1217,7 @@ event = {
     
 	date = { day = 28 month = april year = 1952 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8007826_A
@@ -1253,7 +1253,7 @@ event = {
 
 	date = { day = 0 month = january year = 1960 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8007827_A
@@ -1294,7 +1294,7 @@ event = {
 
 	date = { day = 0 month = january year = 1972 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8007828_A
@@ -1344,7 +1344,7 @@ event = {
 
 	date = { day = 0 month = january year = 1970 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1971 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_HAPPYBIRTHDAY"

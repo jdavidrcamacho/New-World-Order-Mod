@@ -16,7 +16,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1941 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -44,7 +44,7 @@ event = {
 
 	date = { day = 0 month = january year = 1942 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1947 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -72,7 +72,7 @@ event = {
 
 	date = { day = 0 month = january year = 1948 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1948 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -100,7 +100,7 @@ event = {
 
 	date = { day = 0 month = january year = 1949 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1956 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -128,7 +128,7 @@ event = {
 
 	date = { day = 0 month = january year = 1957 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1959 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -166,7 +166,7 @@ event = {
 
 	date = { day = 0 month = january year = 1960 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1965 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -204,7 +204,7 @@ event = {
 
 	date = { day = 0 month = january year = 1966 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1968 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -234,7 +234,7 @@ event = {
 
 	date = { day = 0 month = january year = 1969 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1969 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -264,7 +264,7 @@ event = {
 
 	date = { day = 0 month = january year = 1970 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1971 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -291,7 +291,7 @@ event = {
 
 	date = { day = 0 month = january year = 1972 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1977 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -321,7 +321,7 @@ event = {
 
 	date = { day = 0 month = january year = 1978 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1978 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -349,7 +349,7 @@ event = {
 
 	date = { day = 0 month = january year = 1979 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1979 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -377,7 +377,7 @@ event = {
 
 	date = { day = 0 month = january year = 1980 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1981 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -407,7 +407,7 @@ event = {
 
 	date = { day = 0 month = january year = 1982 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK

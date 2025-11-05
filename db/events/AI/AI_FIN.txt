@@ -26,7 +26,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_setflag which = FINHomeland }
@@ -54,7 +54,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_clrflag which = FINHomeland }
@@ -91,7 +91,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = alliance which = GER when = 1 }
@@ -124,7 +124,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = { 
 		command = { type = ai which = "switch/Neutrality_Change.ai" }

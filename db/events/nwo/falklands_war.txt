@@ -18,7 +18,7 @@ event = {
 
 	date = { day = 20 month = march year = 1982 }
 	offset = 14
-	deathdate = { day = 00 month = april year = 1982 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8234000_A # Move on to capture the islands!
@@ -54,7 +54,7 @@ event = {
 
 	date = { day = 0 month = april year = 1982 }
 	offset = 7
-	deathdate = { day = 04 month = april year = 1982 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8234001_A # Assemble a task force
@@ -96,7 +96,7 @@ event = {
 
 	date = { day = 04 month = april year = 1982 }
 	offset = 7
-	deathdate = { day = 21 month = april year = 1982 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8234002_A # British airforce performs competently
@@ -155,7 +155,7 @@ event = {
 
 	date = { day = 0 month = may year = 1982 }
 	offset = 7
-	deathdate = { day = 7 month = may year = 1982 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8234005_A # We sink Belgrano but lose Sheffield
@@ -236,7 +236,7 @@ event = {
 
 	date = { day = 07 month = may year = 1982 }
 	offset = 7
-	deathdate = { day = 25 month = may year = 1982 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8234009_A # We drop SAS troops but they are unable to act
@@ -326,7 +326,7 @@ event = {
 
 	date = { day = 21 month = may year = 1982 }
 	offset = 7
-	deathdate = { day = 28 month = may year = 1982 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8234020_A
@@ -510,7 +510,7 @@ event = {
 
 	date = { day = 0 month = june year = 1982 }
 	offset = 30
-	deathdate = { day = 29 month = june year = 1982 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8234021_A
@@ -547,7 +547,7 @@ event = {
 	
 	date = { day = 0 month = june year = 1982 }
 	offset = 30
-	deathdate = { day = 29 month = june year = 1982 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8234022_A

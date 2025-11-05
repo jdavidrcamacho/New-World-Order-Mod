@@ -35,7 +35,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = may year = 1948 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/FRA_Poland.ai" }
@@ -61,7 +61,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = may year = 1948 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/FRA_Germany.ai" }
@@ -87,7 +87,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = may year = 1948 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/FRA_Free.ai" }
@@ -115,7 +115,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/FRA_GER_Atwar.ai" }
@@ -156,7 +156,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/FRA_Offensive.ai" }
@@ -181,7 +181,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/EXP_ALIvsSOV.ai" }
@@ -220,7 +220,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_setflag which = FRASpanishFront }
@@ -259,7 +259,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_clrflag which = FRASpanishFront }
@@ -304,7 +304,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_setflag which = FRABuildStandard }
@@ -346,7 +346,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_clrflag which = FRABuildStandard }
@@ -389,7 +389,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_setflag which = FRAHomeland }
@@ -428,7 +428,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_clrflag which = FRAHomeland }

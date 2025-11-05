@@ -19,7 +19,7 @@ event = {
 	
 	date = { day = 29 month = 5 year = 1914 }
 	offset = 1 # Check for trigger conditions day
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = { #
 		command = { type = setflag which = AUS_1914 }

@@ -107,7 +107,7 @@ event = {
 
 	date = { day = 5 month = 5 year = 1918 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1923 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		trigger = {
@@ -263,7 +263,7 @@ event = {
 
 	date = { day = 5 month = 5 year = 1915 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = ACTION_NAME_VICTORY
@@ -361,7 +361,7 @@ event = {
 
 	date = { day = 5 month = 5 year = 1915 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = ACTION_NAME_VICTORY

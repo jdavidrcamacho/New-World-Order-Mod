@@ -26,7 +26,7 @@ event = {
 
 	date = { day = 4 month = june year = 1961 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	# "Send an ultimatum to demilitarize Berlin"
 	action = {
@@ -67,7 +67,7 @@ event = {
 
 	date = { day = 25 month = july year = 1961 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	# "We shall not surrender"
 	action = {
@@ -128,7 +128,7 @@ event = {
 
 	date = { day = 03 month = august year = 1961 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	# "Build the wall!"
 	action = {
@@ -173,7 +173,7 @@ event = {
 
 	date = { day = 22 month = october year = 1961 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	# "Try to access it anyway"
 	action = {
@@ -217,7 +217,7 @@ event = {
 
 	date = { day = 27 month = october year = 1961 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	# "Send the tanks to the border! (Possible WW3)"
 	action = {
@@ -274,7 +274,7 @@ event = {
 
 	date = { day = 27 month = october year = 1961 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	# "Do not retreat but propose peaceful resolution"
 	action = {
@@ -336,7 +336,7 @@ event = {
 
 	date = { day = 27 month = october year = 1961 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	# "Accept peaceful resolution"
 	action = {
@@ -382,7 +382,7 @@ event = {
 
 	date = { day = 0 month = november year = 1961 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT_8500708_A

@@ -13,7 +13,7 @@ event = {
 
 	date = { day = 0 month = january year = 1948 }
 	offset = 90
-	deathdate = { day = 29 month = march year = 1948 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_ELECTIONS_RIGHT"
@@ -65,7 +65,7 @@ event = {
 
 	date = { day = 0 month = april year = 1948 }
 	offset = 90
-	deathdate = { day = 29 month = june year = 1948 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8003402_A"
@@ -111,7 +111,7 @@ event = {
 
 	date = { day = 0 month = september year = 1948 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1952 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8003403_A"
@@ -145,7 +145,7 @@ event = {
 
 	date = { day = 0 month = january year = 1953 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1957 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_ELECTIONS_LEFT"
@@ -187,7 +187,7 @@ event = {
 
 	date = { day = 0 month = january year = 1958 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1961 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_ELECTIONS_RIGHT"
@@ -229,7 +229,7 @@ event = {
 
 	date = { day = 0 month = january year = 1962 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1965 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_ELECTIONS_LEFT"
@@ -271,7 +271,7 @@ event = {
 
 	date = { day = 0 month = january year = 1966 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1969 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_RIGHT
@@ -279,7 +279,7 @@ event = {
 		command = { type = dissent value = -12 }
 		command = { type = set_domestic which = democratic value = 8 }
 		command = { type = set_domestic which = political_left value = 2 }
-		command = { type = headofstate which = 310211 } # JosÈ Joaquin Trejos
+		command = { type = headofstate which = 310211 } # Jos√© Joaquin Trejos
 		command = { type = headofgovernment which = 310212 } # Jorge Vega Rodriguez
 	}
 	action = {
@@ -288,7 +288,7 @@ event = {
 		command = { type = dissent value = -4 }
 		command = { type = set_domestic which = democratic value = 8 }
 		command = { type = set_domestic which = political_left value = 7 }
-		command = { type = headofstate which = 310209 } # Daniel Oduber QuirÛs
+		command = { type = headofstate which = 310209 } # Daniel Oduber Quir√≥s
 		command = { type = headofgovernment which = 310210 } # Raul Blanco Cervantes
 	}
 	action = {
@@ -313,7 +313,7 @@ event = {
 
 	date = { day = 0 month = january year = 1970 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1973 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_LEFT
@@ -321,7 +321,7 @@ event = {
 		command = { type = dissent value = -12 }
 		command = { type = set_domestic which = democratic value = 8 }
 		command = { type = set_domestic which = political_left value = 7 }
-		command = { type = headofstate which = 310200 } # JosÈ Figueres Ferrer
+		command = { type = headofstate which = 310200 } # Jos√© Figueres Ferrer
 		command = { type = headofgovernment which = 310022 } # Manuel Aguilar Bonilla
 	}
 	action = {
@@ -330,7 +330,7 @@ event = {
 		command = { type = dissent value = -4 }
 		command = { type = set_domestic which = democratic value = 8 }
 		command = { type = set_domestic which = political_left value = 2 }
-		command = { type = headofstate which = 310206 } # Mario Echandi JimÈnez
+		command = { type = headofstate which = 310206 } # Mario Echandi Jim√©nez
 		command = { type = headofgovernment which = 310213 } # Virgilio Calvo Sanchez
 	}
 	action = {
@@ -355,7 +355,7 @@ event = {
 
 	date = { day = 0 month = january year = 1974 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1977 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_RIGHT
@@ -364,7 +364,7 @@ event = {
 		command = { type = set_domestic which = democratic value = 8 }
 		command = { type = set_domestic which = political_left value = 2 }
 		command = { type = headofstate which = 310215 } # Fernando Trejos Escalante
-		command = { type = headofgovernment which = 310216 } # Jorge Gonz·les MartÈn
+		command = { type = headofgovernment which = 310216 } # Jorge Gonz√°les Mart√©n
 	}
 	action = {
 		name = EVT_ELECTIONS_LEFT
@@ -372,7 +372,7 @@ event = {
 		command = { type = dissent value = -4 }
 		command = { type = set_domestic which = democratic value = 8 }
 		command = { type = set_domestic which = political_left value = 7 }
-		command = { type = headofstate which = 310209 } # Daniel Oduber QuirÛs
+		command = { type = headofstate which = 310209 } # Daniel Oduber Quir√≥s
 		command = { type = headofgovernment which = 310214 } # Carlos Manuel Castillo
 	}
 	action = {
@@ -397,7 +397,7 @@ event = {
 
 	date = { day = 0 month = january year = 1978 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1981 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_RIGHT
@@ -415,7 +415,7 @@ event = {
 		command = { type = set_domestic which = democratic value = 8 }
 		command = { type = set_domestic which = political_left value = 7 }
 		command = { type = headofstate which = 310228 } # Luis Alberto Monge
-		command = { type = headofgovernment which = 310217 } # Rodrigo GutiÈrrez Saenz
+		command = { type = headofgovernment which = 310217 } # Rodrigo Guti√©rrez Saenz
 	}
 	action = {
 		name = EVT_ELECTIONS_NOCHANGE
@@ -439,7 +439,7 @@ event = {
 
 	date = { day = 0 month = january year = 1982 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1985 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_LEFT
@@ -456,8 +456,8 @@ event = {
 		command = { type = dissent value = -4 }
 		command = { type = set_domestic which = democratic value = 8 }
 		command = { type = set_domestic which = political_left value = 2 }
-		command = { type = headofstate which = 310221 } # Rafael CalderÛn Fournier
-		command = { type = headofgovernment which = 310208 } # Mario Echandi JimÈnez
+		command = { type = headofstate which = 310221 } # Rafael Calder√≥n Fournier
+		command = { type = headofgovernment which = 310208 } # Mario Echandi Jim√©nez
 	}
 	action = {
 		name = EVT_ELECTIONS_NOCHANGE
@@ -481,7 +481,7 @@ event = {
 
 	date = { day = 0 month = january year = 1986 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1989 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_LEFT
@@ -489,7 +489,7 @@ event = {
 		command = { type = dissent value = -12 }
 		command = { type = set_domestic which = democratic value = 8 }
 		command = { type = set_domestic which = political_left value = 7 }
-		command = { type = headofstate which = 310222 } # ”scar Arias
+		command = { type = headofstate which = 310222 } # √ìscar Arias
 		command = { type = headofgovernment which = 310223 } # Jorge Manuel Dengo
 	}
 	action = {
@@ -498,7 +498,7 @@ event = {
 		command = { type = dissent value = -4 }
 		command = { type = set_domestic which = democratic value = 8 }
 		command = { type = set_domestic which = political_left value = 2 }
-		command = { type = headofstate which = 310221 } # Rafael CalderÛn Fournier
+		command = { type = headofstate which = 310221 } # Rafael Calder√≥n Fournier
 		command = { type = headofgovernment which = 310224 } # Alejandro Madrigal Benavides
 	}
 	action = {
@@ -523,7 +523,7 @@ event = {
 
 	date = { day = 0 month = january year = 1990 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_RIGHT
@@ -531,7 +531,7 @@ event = {
 		command = { type = dissent value = -12 }
 		command = { type = set_domestic which = democratic value = 8 }
 		command = { type = set_domestic which = political_left value = 2 }
-		command = { type = headofstate which = 310221 } # Rafael CalderÛn Fournier
+		command = { type = headofstate which = 310221 } # Rafael Calder√≥n Fournier
 		command = { type = headofgovernment which = 310227 } # German Serrano Pinto
 	}
 	action = {
@@ -568,7 +568,7 @@ event = {
 
 	date = { day = 0 month = january year = 1949 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1955 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8003414_A"

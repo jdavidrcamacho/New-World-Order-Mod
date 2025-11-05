@@ -57,7 +57,7 @@ event = { # Soviet Union cedes Manchuria (SOV)
 
 	date = { day = 0 month = january year = 1940 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8200000_A" #"OK"
@@ -158,7 +158,7 @@ event = { # Soviet Union cedes Manchuria (SOV)
 
 	date = { day = 0 month = january year = 1940 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8200001_A" #"OK"
@@ -252,7 +252,7 @@ event = { # Mongolia cedes Manchuria (SOV)
 
 	date = { day = 0 month = january year = 1940 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8200002_A" #"OK"
@@ -350,7 +350,7 @@ event = { # Mongolia cedes Manchuria
 
 	date = { day = 0 month = january year = 1940 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8200003_A" #"OK"
@@ -473,7 +473,7 @@ event = {
 
 	date = { day = 0 month = january year = 1940 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8200006_A" #"Limited support"
@@ -664,7 +664,7 @@ event = { # contrib. by nomonhan
 
 	date = { day = 0 month = january year = 1945 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1946 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8200010_A" # Propose cease-fire
@@ -704,7 +704,7 @@ event = { # Temp. ceasefire - contrib. by nomonhan
 
 	date = { day = 0 month = january year = 1946 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1946 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8200011_A" # Agree
@@ -744,7 +744,7 @@ event = { # contrib. by nomonhan
 
 	date = { day = 0 month = january year = 1946 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1946 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8200011_A" # Agree
@@ -786,7 +786,7 @@ event = { # contrib. by nomonhan
 
 	date = { day = 0 month = january year = 1946 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1946 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8200013_A"
@@ -876,7 +876,7 @@ event = { # NAP ends - contrib. by nomonhan
 
 	date = { day = 0 month = january year = 1946 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8200014_A"
@@ -914,7 +914,7 @@ event = { # Marshall Mission
 
 	date = { day = 0 month = january year = 1946 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1947 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8200020_A" # Engage in peace talks
@@ -958,7 +958,7 @@ event = { # Unity government talks - CHI reaction
 
 	date = { day = 0 month = july year = 1946 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1947 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8200021_A" # No way
@@ -999,7 +999,7 @@ event = { # Unity government talks - CHC reaction
 
 	date = { day = 0 month = july year = 1946 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1947 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8200022_A" # No way
@@ -1129,7 +1129,7 @@ event = { # Unity government talks succeed
 
 	date = { day = 0 month = september year = 1946 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1947 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8200023_A" # Welcome our brothers
@@ -1174,7 +1174,7 @@ event = { # Nationalists try to absorb CHC
 
 	date = { day = 0 month = september year = 1946 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1947 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8200024_A" # Press them to disband militias
@@ -1213,7 +1213,7 @@ event = { # CHC decides whether to cave in, under pressure to disband militias
 
 	date = { day = 0 month = september year = 1946 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1948 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		# Under pressure to disband militias
@@ -1273,7 +1273,7 @@ event = { # CHC decides whether to cave in, under no pressure to disband militia
 
 	date = { day = 0 month = september year = 1946 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1948 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		# Under NO pressure to disband militias
@@ -1319,7 +1319,7 @@ event = { # Unified China!!
 
 	date = { day = 0 month = september year = 1946 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1949 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8200026_A" # Rejoice
@@ -1372,7 +1372,7 @@ event = {
 
 	date = { day = 0 month = january year = 1944 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "OK"
@@ -1429,7 +1429,7 @@ event = {
 
 	date = { day = 0 month = january year = 1946 }
 	offset = 40
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8200030_A" #"It is time for war!"
@@ -1493,7 +1493,7 @@ event = { # Communist China initiates the civil war, they do not have Manchuria
 
 	date = { day = 0 month = january year = 1946 }
 	offset = 40
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8200030_A" #"It is time for war!"
@@ -1556,7 +1556,7 @@ event = { # Communist China initiates the civil war, they have Manchuria
 
 	date = { day = 0 month = january year = 1946 }
 	offset = 40
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8200030_A" #"It is time for war!"
@@ -1602,7 +1602,7 @@ event = {
 
 	date = { day = 0 month = january year = 1945 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 1949 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8200033_A" # We get a big share
@@ -1681,7 +1681,7 @@ event = {
 
 	date = { day = 0 month = january year = 1945 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 1949 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8200034_A" # We get a big share
@@ -1766,7 +1766,7 @@ event = {
 
 	date = { day = 0 month = january year = 1945 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1949 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8200035_A" # Try to delay it
@@ -1802,7 +1802,7 @@ event = {
 
 	date = { day = 0 month = january year = 1945 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1949 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8200036_A" # OK, agree
@@ -1836,7 +1836,7 @@ event = {
 
 	date = { day = 0 month = january year = 1945 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1949 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8200037_A" # OK, agree
@@ -1870,7 +1870,7 @@ event = {
 
 	date = { day = 0 month = january year = 1945 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1949 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8200038_B" # Japan should be out of China at once!
@@ -1934,7 +1934,7 @@ event = {
 
 	date = { day = 0 month = january year = 1948 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1949 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8200040_A" #"To arms, comrades!"
@@ -1969,7 +1969,7 @@ event = {
 
 	date = { day = 0 month = january year = 1948 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8200040_A" #"Victory at last!"
@@ -2007,7 +2007,7 @@ event = {
 
 	date = { day = 0 month = january year = 1945 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1949 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8200042_A" #"To arms!"
@@ -2041,7 +2041,7 @@ event = {
 
 	date = { day = 0 month = january year = 1947 }
 	offset = 180
-	deathdate = { day = 29 month = june year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8200043_A" # Corruption runs rampant
@@ -2096,7 +2096,7 @@ event = {
 
 	date = { day = 0 month = january year = 1945 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1947 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8200044_A" # Provide considerable support
@@ -2287,7 +2287,7 @@ event = {
 
 	date = { day = 0 month = january year = 1945 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1949 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8200050_A" #"Join the fight"
@@ -2350,7 +2350,7 @@ event = {
 
 	date = { day = 0 month = january year = 1945 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1949 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8200050_A" #"Join the fight"
@@ -2413,7 +2413,7 @@ event = {
 
 	date = { day = 0 month = january year = 1945 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1949 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8200050_A" #"Join the fight"
@@ -2476,7 +2476,7 @@ event = {
 
 	date = { day = 0 month = january year = 1945 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1949 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8200050_A" #"Join the fight"
@@ -2539,7 +2539,7 @@ event = {
 
 	date = { day = 0 month = january year = 1945 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1949 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8200050_A" #"Join the fight"
@@ -2602,7 +2602,7 @@ event = {
 
 	date = { day = 0 month = january year = 1945 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1949 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8200050_A" #"Join the fight"
@@ -2665,7 +2665,7 @@ event = {
 
 	date = { day = 0 month = january year = 1945 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1949 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8200050_A" #"Join the fight"
@@ -2728,7 +2728,7 @@ event = {
 
 	date = { day = 0 month = january year = 1945 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1949 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8200050_A" #"Join the fight"
@@ -2769,7 +2769,7 @@ event = { # Nationalist China has won
 
 	date = { day = 0 month = january year = 1945 }
 	offset = 14
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8200100_A" #"Rejoice"
@@ -2814,7 +2814,7 @@ event = { # Nationalist China accepts defeat, escapes to Taiwan
 
 	date = { day = 0 month = january year = 1942 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8200101_A" #"Fall back to Taiwan"
@@ -2964,7 +2964,7 @@ event = { # Nationalist China accepts defeat, has nowhere to escape
 
 	date = { day = 0 month = january year = 1942 }
 	offset = 12
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8200102_A" #"Surrender (Game Over)"
@@ -3199,7 +3199,7 @@ event = {
 
 	date = { day = 0 month = january year = 1945 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8200110_A" #"Rejoice"
@@ -3259,7 +3259,7 @@ event = {
 
 	date = { day = 0 month = january year = 1945 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8200111_A" #"Rejoice"
@@ -3294,7 +3294,7 @@ event = {
 
 	date = { day = 0 month = january year = 1945 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8200130_A" #Let them return to homes
@@ -3330,7 +3330,7 @@ event = {
 
 	date = { day = 0 month = january year = 1945 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8200131_A" #Let them return to homes
@@ -3370,7 +3370,7 @@ event = {
 
 	date = { day = 0 month = january year = 1945 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8200140_A
@@ -3426,7 +3426,7 @@ event = {
 
 	date = { day = 0 month = january year = 1945 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		command = { type = event which = 8200151 where = CHI when = 900 }
@@ -3928,7 +3928,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1945 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8200160_A
@@ -4000,7 +4000,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1945 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8200161_A

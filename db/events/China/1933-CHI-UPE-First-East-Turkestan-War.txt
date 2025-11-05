@@ -49,7 +49,7 @@ event = {
 
 	date = { day = 0 month = january year = 1933 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1934 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		command = { type = ai which = "switch/ferocity_yes.ai" }
@@ -92,7 +92,7 @@ event = {
 
 	date = { day = 0 month = 6 year = 1933 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1935 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		ai_chance = 100
@@ -295,7 +295,7 @@ event = {
 
 	date = { day = 0 month = 6 year = 1933 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1936 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	name = EVT_2181004_NAME
 	desc = EVT_2181004_DESC
@@ -1575,7 +1575,7 @@ event = {
 
 	date = { day = 0 month = 6 year = 1933 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1937 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = ACTION_NAME_WAR

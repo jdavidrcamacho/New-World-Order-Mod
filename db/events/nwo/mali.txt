@@ -16,7 +16,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1936 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -44,7 +44,7 @@ event = {
 
 	date = { day = 0 month = january year = 1937 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1937 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -72,7 +72,7 @@ event = {
 
 	date = { day = 0 month = january year = 1938 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1941 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -100,7 +100,7 @@ event = {
 
 	date = { day = 0 month = january year = 1942 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1945 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -128,7 +128,7 @@ event = {
 
 	date = { day = 0 month = january year = 1946 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1951 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -156,7 +156,7 @@ event = {
 
 	date = { day = 0 month = january year = 1952 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1952 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -184,7 +184,7 @@ event = {
 
 	date = { day = 0 month = january year = 1953 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1953 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -212,7 +212,7 @@ event = {
 
 	date = { day = 0 month = january year = 1954 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1955 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -240,7 +240,7 @@ event = {
 
 	date = { day = 0 month = january year = 1956 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1957 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -268,7 +268,7 @@ event = {
 
 	date = { day = 0 month = january year = 1958 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1958 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -296,7 +296,7 @@ event = {
 
 	date = { day = 0 month = january year = 1959 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1967 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8009211_A
@@ -334,15 +334,15 @@ event = {
 
 	date = { day = 0 month = january year = 1968 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1968 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8009212_A
 		ai_chance = 100
 		command = { type = set_domestic which = democratic value = 4 }
 		command = { type = set_domestic which = political_left value = 4 }
-		command = { type = headofstate which = 695126 } # Moussa Traoré
-		command = { type = headofgovernment which = 695122 } # Yoro Diakité
+		command = { type = headofstate which = 695126 } # Moussa TraorÃ©
+		command = { type = headofgovernment which = 695122 } # Yoro DiakitÃ©
 	}
 }
 
@@ -364,12 +364,12 @@ event = {
 
 	date = { day = 0 month = january year = 1969 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1985 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
 		ai_chance = 100
-		command = { type = headofgovernment which = 695127 } # Moussa Traoré
+		command = { type = headofgovernment which = 695127 } # Moussa TraorÃ©
 	}
 }
 
@@ -391,12 +391,12 @@ event = {
 
 	date = { day = 0 month = january year = 1986 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1990 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
 		ai_chance = 100
-		command = { type = headofgovernment which = 695123 } # Mamadou Dembelé
+		command = { type = headofgovernment which = 695123 } # Mamadou DembelÃ©
 	}
 }
 
@@ -411,14 +411,14 @@ event = {
 
 	date = { day = 0 month = january year = 1991 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8009215_A
 		ai_chance = 100
 		command = { type = set_domestic which = democratic value = 5 }
 		command = { type = set_domestic which = political_left value = 4 }
-		command = { type = headofstate which = 695124 } # Amadou Toumani Touré
+		command = { type = headofstate which = 695124 } # Amadou Toumani TourÃ©
 		command = { type = headofgovernment which = 695125 } # Soumana Sacko
 	}
 }
@@ -441,7 +441,7 @@ event = {
 
 	date = { day = 0 month = january year = 1960 }
 	offset = 150
-	deathdate = { day = 29 month = december year = 1961 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8009216_A
@@ -480,7 +480,7 @@ event = {
 
 	date = { day = 0 month = january year = 1959 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8009217_A

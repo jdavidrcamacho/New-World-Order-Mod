@@ -53,7 +53,7 @@ event = {
 	
 	date = { day = 5 month = july year = 1914 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1990 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = ACTION_NAME_DAMN
@@ -97,7 +97,7 @@ event = {
 	
 	date = { day = 5 month = july year = 1914 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1990 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT1914_133011002_ACTIONA
@@ -400,7 +400,7 @@ event = {
 
 	date = { day = 0 month = 1 year = 1914 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1926 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = ACTIONNAME3302A #"Accept Peace Proposal"
@@ -491,7 +491,7 @@ event = {
 	
 	date = { day = 0 month = 11 year = 1914 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1915 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT1914_133011015_ACTIONA #"Make 21 Demands"
@@ -598,7 +598,7 @@ event = {
 
 	date = { day = 0 month = january year = 1915 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1915 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 	    ai_chance = 5
@@ -629,7 +629,7 @@ event = {
 	
 	date = { day = 0 month = june year = 1914 }
 	offset = 1
-	deathdate = { day = 29 month = october year = 1914 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT1914_133011800_ACTIONA #"It is a dark time for democracy"
@@ -655,7 +655,7 @@ event = {
 	
 	date = { day = 0 month = july year = 1914 }
 	offset = 1
-	deathdate = { day = 3 month = july year = 1914 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = ACTION_NAME_DAMN
@@ -690,7 +690,7 @@ event = {
 	
 	date = { day = 0 month = july year = 1914 }
 	offset = 1
-	deathdate = { day = 29 month = july year = 1914 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = ACTION_NAME_DAMN
@@ -722,7 +722,7 @@ event = {
 	
 	date = { day = 0 month = july year = 1914 }
 	offset = 1
-	deathdate = { day = 29 month = july year = 1914 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT1914_133011803_ACTIONA #"Curse the western influences."

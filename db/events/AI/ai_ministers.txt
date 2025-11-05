@@ -5652,7 +5652,7 @@ event = {
  
         date = { day = 1 month = january year = 1933 }
         offset = 60
-        deathdate = { day = 1 month = january year = 1980 }
+deathdate = { day = 29 month = december year = 1999 }
  
 	action_a = {
 		command = { type = headofgovernment which = 660015 }
@@ -10268,7 +10268,7 @@ event = {
         date = { day = 1 month = october year = 1919 }
 
 	action_a = {
-		command = { type = headofgovernment which = 720066 } #Düztaban Ali Riza
+		command = { type = headofgovernment which = 720066 } #DÃ¼ztaban Ali Riza
 		command = { type = dissent value = -1 }
 		}
 }
@@ -15335,7 +15335,7 @@ event = {
  
         date = { day = 1 month = march year = 1940 }
         offset = 3
-        deathdate = { day = 1 month = march year = 1942 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = headofgovernment which = 100013 }
@@ -15495,7 +15495,7 @@ event = {
 
 	date = { day = 26 month = november year = 1937 }
 	action_a = {
-		command = { type = armamentminister which = 58 } # Hermann Göring
+		command = { type = armamentminister which = 58 } # Hermann GÃ¶ring
 		command = { type = dissent value = -1 }		
 		}
 	}
@@ -15668,7 +15668,7 @@ event = {
 
 ##### HUNGARY
 
-### László Bárdossy into office
+### LÃ¡szlÃ³ BÃ¡rdossy into office
 
 event = {
 	id = 3022022
@@ -15691,7 +15691,7 @@ event = {
 		}
 	}
 
-### Béla Imrédy de Omoravia into office
+### BÃ©la ImrÃ©dy de Omoravia into office
 
 event = {
 	id = 3022023
@@ -15714,7 +15714,7 @@ event = {
 		}
 	}
 
-### László Bárdossy into office
+### LÃ¡szlÃ³ BÃ¡rdossy into office
 
 event = {
 	id = 3022024
@@ -15830,7 +15830,7 @@ event = {
 		}
 	}
 
-### Väin A. Tanner into office
+### VÃ¤in A. Tanner into office
 
 event = {
 	id = 3030017
@@ -15925,7 +15925,7 @@ event = {
 		
 	date = { day = 11 month = october year = 1936 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1936 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = headofstate which = 105001 }
@@ -15933,7 +15933,7 @@ event = {
 		command = { type = foreignminister which = 105003 }
 		command = { type = armamentminister which = 105004 }
 		command = { type = ministerofsecurity which = 105005 }
-		command = { type = ministerofintelligence which = 105082 } #Rezsö Andorka
+		command = { type = ministerofintelligence which = 105082 } #RezsÃ¶ Andorka
 		command = { type = chiefofstaff which = 105007 }
 		command = { type = chiefofarmy which = 105008 }
 		command = { type = chiefofnavy which = 105009 }
@@ -15959,12 +15959,12 @@ event = {
 	
 	date = { day = 13 month = may year = 1938 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1938 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = headofstate which = 105001 }
-		command = { type = headofgovernment which = 105023 } #Béla Imrédy
-		command = { type = foreignminister which = 105037 } #Béla Imrédy
+		command = { type = headofgovernment which = 105023 } #BÃ©la ImrÃ©dy
+		command = { type = foreignminister which = 105037 } #BÃ©la ImrÃ©dy
 		command = { type = armamentminister which = 105052 }
 		command = { type = ministerofsecurity which = 105067 } #Ferenc Keresztes-Fischer
 		command = { type = ministerofintelligence which = 105082 }
@@ -15993,7 +15993,7 @@ event = {
 	
 	date = { day = 15 month = february year = 1939 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1939 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = headofstate which = 105001 }
@@ -16031,7 +16031,7 @@ event = {
 	
 	date = { day = 2 month = april year = 1941 }
 	offset = 15 
-	deathdate = { day = 29 month = april year = 1941 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = headofstate which = 105001 }
@@ -16065,7 +16065,7 @@ event = {
 		
 	date = { day = 6 month = march year = 1942 }
 	offset = 15
-	deathdate = { day = 29 month = march year = 1942 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = headofstate which = 105001 }
@@ -16102,13 +16102,13 @@ event = {
 	
 	date = { day = 21 month = march year = 1944 }
 	offset = 15
-	deathdate = { day = 29 month = april year = 1944 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = headofstate which = 105001 }
 		command = { type = headofgovernment which = 105020 }
 		command = { type = foreignminister which = 105035 }
-		command = { type = armamentminister which = 105052 } #Lajos Reményi-Schneller
+		command = { type = armamentminister which = 105052 } #Lajos RemÃ©nyi-Schneller
 		command = { type = ministerofsecurity which = 105063 }
 		command = { type = ministerofintelligence which = 105081 }
 		command = { type = chiefofstaff which = 105099 }
@@ -16138,7 +16138,7 @@ event = {
 
 	date = { day = 13 month = january year = 1933 }
 	offset = 15
-	deathdate = { day = 29 month = february year = 1933 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = headofstate which = 110001 }
@@ -16163,7 +16163,7 @@ event = {
 
 	date = { day = 13 month = november year = 1933 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1933 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = headofstate which = 110001 }
@@ -16190,7 +16190,7 @@ event = {
 
 	date = { day = 3 month = january year = 1934 }
 	offset = 15
-	deathdate = { day = 29 month = january year = 1934 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {		
 		command = { type = set_domestic which = democratic value = 6 }
@@ -16224,7 +16224,7 @@ event = {
 
 	date = { day = 0 month = december year = 1937 }
 	offset = 15
-	deathdate = { day = 29 month = january year = 1938 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = set_domestic which = democratic value = 6 }
@@ -16253,7 +16253,7 @@ event = {
 
 	date = { day = 20 month = september year = 1939 }
 	offset = 1
-	deathdate = { day = 29 month = october year = 1939 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = set_domestic which = democratic value = 5 }
@@ -16283,7 +16283,7 @@ event = {
 
 	date = { day = 27 month = september year = 1939 }
 	offset = 15
-	deathdate = { day = 29 month = october year = 1939 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = set_domestic which = democratic value = 5 }
@@ -16314,7 +16314,7 @@ event = {
 
 	date = { day = 3 month = july year = 1940 }
 	offset = 15
-	deathdate = { day = 29 month = july year = 1940 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = set_domestic which = democratic value = 5 }
@@ -16352,7 +16352,7 @@ event = {
 	
 	date = { day = 29 month = august year = 1939 }
 	offset = 15
-	deathdate = { day = 29 month = september year = 1939 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = headofstate which = 50001 }
@@ -16386,7 +16386,7 @@ event = {
 		
 	date = { day = 15 month = january year = 1940 }
 	offset = 15
-	deathdate = { day = 29 month = february year = 1940 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = headofstate which = 50001 }
@@ -16422,7 +16422,7 @@ event = {
 	
 	date = { day = 22 month = november year = 1935 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1935 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = headofstate which = 95001 }
@@ -16454,7 +16454,7 @@ event = {
 	
 	date = { day = 15 month = february year = 1940 }
 	offset = 15
-	deathdate = { day = 29 month = february year = 1940 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = headofstate which = 95001 }
@@ -16491,7 +16491,7 @@ event = {
 	
 	date = { day = 13 month = september year = 1943 }
 	offset = 15
-	deathdate = { day = 29 month = september year = 1943 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = headofstate which = 95011 }
@@ -16528,7 +16528,7 @@ event = {
 	
 	date = { day = 29 month = may year = 1944 }
 	offset = 15
-	deathdate = { day = 29 month = june year = 1944 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = headofstate which = 95011 }
@@ -16565,7 +16565,7 @@ event = {
 	
 	date = { day = 1 month = september year = 1944 }
 	offset = 15
-	deathdate = { day = 29 month = september year = 1944 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = set_domestic which = democratic value = 6 }		# Sets government to 
@@ -16604,7 +16604,7 @@ event = {
 	
 	date = { day = 8 month = september year = 1944 }
 	offset = 15
-	deathdate = { day = 29 month = september year = 1944 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = headofstate which = 95017 }
@@ -16639,7 +16639,7 @@ event = {
 	
 	date = { day = 24 month = february year = 1941 }
 	offset = 15
-	deathdate = { day = 29 month = april year = 1941 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = headofstate which = 5188 }
@@ -16677,7 +16677,7 @@ event = {
 	
 	date = { day = 15 month = january year = 1941 }
 	offset = 15
-	deathdate = { day = 29 month = february year = 1941 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		#command = { type = sleepminister which = 90028 }
@@ -16714,7 +16714,7 @@ event = {
 
 	date = { day = 15 month = april year = 1941 }
 	offset = 15
-	deathdate = { day = 29 month = may year = 1941 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		ai_chance = 100 
@@ -16753,7 +16753,7 @@ event = {
 
 	date = { day = 15 month = january year = 1939 }
 	offset = 15
-	deathdate = { day = 29 month = february year = 1939 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = headofstate which = 45011 }
@@ -16786,7 +16786,7 @@ event = {
 
 	date = { day = 0 month = july year = 1942 }
 	offset = 15
-	deathdate = { day = 29 month = july year = 1942 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = headofstate which = 45011 }
@@ -16823,7 +16823,7 @@ event = {
 
 	date = { day = 0 month = september year = 1944 }
 	offset = 15
-	deathdate = { day = 29 month = september year = 1944 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		command = { type = set_domestic which = democratic value = 1 }
@@ -16859,7 +16859,7 @@ event = {
 
 	date = { day = 0 month = july year = 1932 }
 	offset = 15
-	deathdate = { day = 29 month = july year = 1932 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		command = { type = headofstate which = 100001 }
@@ -16883,7 +16883,7 @@ event = {
 
 	date = { day = 15 month = january year = 1934 }
 	offset = 15
-	deathdate = { day = 29 month = february year = 1934 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		command = { type = headofstate which = 100001 }
@@ -16907,7 +16907,7 @@ event = {
 
 	date = { day = 15 month = december year = 1934 }
 	offset = 15
-	deathdate = { day = 29 month = january year = 1935 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		command = { type = headofstate which = 100001 }
@@ -16931,7 +16931,7 @@ event = {
 
 	date = { day = 15 month = june year = 1935 }
 	offset = 15
-	deathdate = { day = 29 month = july year = 1935 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		command = { type = headofstate which = 100001 }
@@ -17215,7 +17215,7 @@ event = {
 		
 	date = { day = 15 month = july year = 1940 }
 	offset = 15
-	deathdate = { day = 29 month = august year = 1940 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = headofstate which = 50001 }
@@ -17247,7 +17247,7 @@ event = {
 		
 	date = { day = 15 month = december year = 1940 }
 	offset = 15
-	deathdate = { day = 29 month = january year = 1941 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ministerofsecurity which = 50099 }
@@ -17269,7 +17269,7 @@ event = {
 		
 	date = { day = 15 month = july year = 1941 }
 	offset = 15
-	deathdate = { day = 29 month = august year = 1941 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = headofstate which = 50001 }
@@ -17301,7 +17301,7 @@ event = {
 		
 	date = { day = 15 month = september year = 1942 }
 	offset = 15
-	deathdate = { day = 29 month = october year = 1942 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = foreignminister which = 50049 }
@@ -17323,7 +17323,7 @@ event = {
 		
 	date = { day = 15 month = april year = 1943 }
 	offset = 15
-	deathdate = { day = 29 month = may year = 1943 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = foreignminister which = 50050 }
@@ -17350,7 +17350,7 @@ event = {
 		
 	date = { day = 15 month = april year = 1945 }
 	offset = 15
-	deathdate = { day = 29 month = may year = 1945 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = headofgovernment which = 50017 }
@@ -17377,7 +17377,7 @@ event = {
 		
 	date = { day = 15 month = february year = 1942 }
 	offset = 15
-	deathdate = { day = 29 month = march year = 1942 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ministerofsecurity which = 50093 }
@@ -17399,7 +17399,7 @@ event = {
 		
 	date = { day = 15 month = january year = 1941 }
 	offset = 15
-	deathdate = { day = 29 month = february year = 1941 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = foreignminister which = 110033 }
@@ -17421,7 +17421,7 @@ event = {
 		
 	date = { day = 15 month = june year = 1941 }
 	offset = 15
-	deathdate = { day = 29 month = july year = 1941 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = foreignminister which = 110043 }
@@ -17443,7 +17443,7 @@ event = {
         
     date = { day = 15 month = july year = 1940 }
     offset = 15
-    deathdate = { day = 29 month = august year = 1940 }
+deathdate = { day = 29 month = december year = 1999 }
 
     action_a = {
 		command = { type = headofstate which = 50001 }
@@ -17475,7 +17475,7 @@ event = {
 	
 	date = { day = 0 month = february year = 1937 }
 	offset = 15
-	deathdate = { day = 29 month = march year = 1937 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ministerofsecurity which = 105065 }
@@ -17497,7 +17497,7 @@ event = {
 	
 	date = { day = 0 month = april year = 1937 }
 	offset = 15
-	deathdate = { day = 29 month = may year = 1937 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ministerofsecurity which = 105073 }
@@ -17519,7 +17519,7 @@ event = {
 	
 	date = { day = 0 month = march year = 1938 }
 	offset = 15
-	deathdate = { day = 29 month = april year = 1938 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = armamentminister which = 105052 }
@@ -17541,7 +17541,7 @@ event = {
 	
 	date = { day = 15 month = november year = 1938 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1938 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = foreignminister which = 105037 }
@@ -17563,7 +17563,7 @@ event = {
 	
 	date = { day = 0 month = december year = 1938 }
 	offset = 15
-	deathdate = { day = 29 month = january year = 1939 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = foreignminister which = 105038 }
@@ -17585,7 +17585,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1941 }
 	offset = 15
-	deathdate = { day = 29 month = february year = 1941 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = foreignminister which = 105134 }
@@ -17607,7 +17607,7 @@ event = {
 	
 	date = { day = 0 month = august year = 1944 }
 	offset = 15
-	deathdate = { day = 29 month = august year = 1944 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ministerofsecurity which = 105074 }
@@ -17649,7 +17649,7 @@ event = {
 
 	date = { day = 0 month = october year = 1934 }
 	offset = 15
-	deathdate = { day = 29 month = november year = 1934 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {		
 		command = { type = set_domestic which = democratic value = 6 }
@@ -17678,7 +17678,7 @@ event = {
 	
 	date = { day = 15 month = august year = 1936 }
 	offset = 15
-	deathdate = { day = 29 month = september year = 1936 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ministerofsecurity which = 110205 }
@@ -17700,7 +17700,7 @@ event = {
 	
 	date = { day = 15 month = august year = 1936 }
 	offset = 15
-	deathdate = { day = 29 month = september year = 1936 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = armamentminister which = 110209 }
@@ -17722,7 +17722,7 @@ event = {
 	
 	date = { day = 15 month = february year = 1937 }
 	offset = 15
-	deathdate = { day = 29 month = march year = 1937 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ministerofsecurity which = 110206 }
@@ -17744,7 +17744,7 @@ event = {
 	
 	date = { day = 0 month = february year = 1935 }
 	offset = 15
-	deathdate = { day = 29 month = march year = 1935 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = armamentminister which = 110204 }
@@ -17766,7 +17766,7 @@ event = {
 	
 	date = { day = 0 month = february year = 1935 }
 	offset = 15
-	deathdate = { day = 29 month = march year = 1935 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = armamentminister which = 110204 }
@@ -17788,7 +17788,7 @@ event = {
 
 	date = { day = 0 month = november year = 1937 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1937 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {		
 		command = { type = foreignminister which = 110208 }
@@ -17812,7 +17812,7 @@ event = {
 
 	date = { day = 0 month = march year = 1938 }
 	offset = 15
-	deathdate = { day = 29 month = april year = 1938 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {		
 		command = { type = foreignminister which = 110036 }
@@ -17834,7 +17834,7 @@ event = {
 
 	date = { day = 0 month = december year = 1938 }
 	offset = 15
-	deathdate = { day = 29 month = january year = 1939 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {		
 		command = { type = foreignminister which = 110037 }
@@ -17856,7 +17856,7 @@ event = {
 
 	date = { day = 0 month = february year = 1939 }
 	offset = 15
-	deathdate = { day = 29 month = march year = 1939 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {		
 		command = { type = armamentminister which = 110211 }
@@ -17878,7 +17878,7 @@ event = {
 
 	date = { day = 0 month = may year = 1940 }
 	offset = 15
-	deathdate = { day = 29 month = june year = 1940 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {		
 		command = { type = foreignminister which = 110038 }
@@ -17901,7 +17901,7 @@ event = {
 
 	date = { day = 15 month = june year = 1940 }
 	offset = 15
-	deathdate = { day = 29 month = june year = 1940 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {		
 		command = { type = foreignminister which = 110039 }
@@ -17923,7 +17923,7 @@ event = {
 		
 	date = { day = 15 month = january year = 1941 }
 	offset = 15
-	deathdate = { day = 29 month = february year = 1941 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ministerofsecurity which = 110215 }
@@ -17945,7 +17945,7 @@ event = {
 		
 	date = { day = 15 month = september year = 1942 }
 	offset = 15
-	deathdate = { day = 29 month = october year = 1942 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = armamentminister which = 110216 }
@@ -18043,7 +18043,7 @@ event = {
 	
 	date = { day = 0 month = may year = 1934 }
 	offset = 15
-	deathdate = { day = 29 month = june year = 1934 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = headofgovernment which = 95028 }
@@ -18068,7 +18068,7 @@ event = {
 	
 	date = { day = 15 month = january year = 1935 }
 	offset = 15
-	deathdate = { day = 29 month = february year = 1935 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = headofgovernment which = 95247 }
@@ -18093,7 +18093,7 @@ event = {
 	
 	date = { day = 15 month = april year = 1935 }
 	offset = 15
-	deathdate = { day = 29 month = may year = 1935 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = headofgovernment which = 95251 }
@@ -18138,7 +18138,7 @@ event = {
 	
 	date = { day = 0 month = july year = 1936 }
 	offset = 15
-	deathdate = { day = 29 month = august year = 1936 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ministerofsecurity which = 95060 }
@@ -18160,7 +18160,7 @@ event = {
 	
 	date = { day = 15 month = january year = 1938 }
 	offset = 15
-	deathdate = { day = 29 month = february year = 1938 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ministerofsecurity which = 95061 }
@@ -18182,7 +18182,7 @@ event = {
 	
 	date = { day = 0 month = november year = 1938 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1938 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = armamentminister which = 95046 }
@@ -18225,7 +18225,7 @@ event = {
 	
 	date = { day = 8 month = september year = 1943 }
 	offset = 15
-	deathdate = { day = 29 month = september year = 1943 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = headofgovernment which = 95022 }
@@ -18250,7 +18250,7 @@ event = {
 	
 	date = { day = 0 month = october year = 1943 }
 	offset = 15
-	deathdate = { day = 29 month = november year = 1943 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = foreignminister which = 95033 }
@@ -18272,7 +18272,7 @@ event = {
 	
 	date = { day = 0 month = june year = 1944 }
 	offset = 15
-	deathdate = { day = 29 month = june year = 1944 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = foreignminister which = 95035 }
@@ -18294,7 +18294,7 @@ event = {
 	
 	date = { day = 0 month = june year = 1937 }
 	offset = 15
-	deathdate = { day = 29 month = july year = 1937 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = headofgovernment which = 50014 }
@@ -18319,7 +18319,7 @@ event = {
 	
 	date = { day = 0 month = may year = 1938 }
 	offset = 15
-	deathdate = { day = 29 month = june year = 1938 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = foreignminister which = 50040 }
@@ -18341,7 +18341,7 @@ event = {
 	
 	date = { day = 15 month = october year = 1938 }
 	offset = 15
-	deathdate = { day = 29 month = november year = 1938 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = foreignminister which = 50042 }
@@ -18363,7 +18363,7 @@ event = {
 	
 	date = { day = 0 month = december year = 1938 }
 	offset = 15
-	deathdate = { day = 29 month = january year = 1939 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ministerofsecurity which = 50087 }
@@ -18385,7 +18385,7 @@ event = {
 	
 	date = { day = 15 month = may year = 1938 }
 	offset = 15
-	deathdate = { day = 29 month = june year = 1938 }
+deathdate = { day = 29 month = december year = 1999 }
 	}
 }
 
@@ -18424,12 +18424,12 @@ event = {
 
 	date = { day = 25 month = august year = 1914 }
 	offset = 15
-	deathdate = { day = 29 month = september year = 1914 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = "AI_EVENT"
 
 	action_a = {
-		command = { type = foreignminister which = 5273 } #Théophile Delcassé
+		command = { type = foreignminister which = 5273 } #ThÃ©ophile DelcassÃ©
 		command = { type = armamentminister which = 5317 } #Alexandre Ribot
 	}
 }
@@ -18447,7 +18447,7 @@ event = {
 
 	date = { day = 30 month = july year = 1915 }
 	offset = 15
-	deathdate = { day = 29 month = august year = 1915 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = "AI_EVENT"
 
@@ -18469,7 +18469,7 @@ event = {
 
 	date = { day = 12 month = december year = 1916 }
 	offset = 15
-	deathdate = { day = 29 month = january year = 1917 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = "AI_EVENT"
 
@@ -18494,7 +18494,7 @@ event = {
 
 	date = { day = 20 month = march year = 1917 }
 	offset = 15
-	deathdate = { day = 29 month = april year = 1917 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = "AI_EVENT"
 
@@ -18518,12 +18518,12 @@ event = {
 
 	date = { day = 1 month = april year = 1917 }
 	offset = 15
-	deathdate = { day = 29 month = may year = 1917 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = "AI_EVENT"
 
 	action_a = { 
-		command = { type = chiefofarmy which = 5239 } #Philippe Pétain
+		command = { type = chiefofarmy which = 5239 } #Philippe PÃ©tain
 	}
 }
 
@@ -18540,7 +18540,7 @@ event = {
 
 	date = { day = 17 month = january year = 1938 }
 	offset = 15
-	deathdate = { day = 29 month = february year = 1938 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = "AI_EVENT"
 
@@ -18562,7 +18562,7 @@ event = {
 
 	date = { day = 0 month = september year = 1939 }
 	offset = 15
-	deathdate = { day = 29 month = october year = 1939 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = "AI_EVENT"
 
@@ -18586,7 +18586,7 @@ event = {
 
 	date = { day = 23 month = october year = 1914 }
 	offset = 15
-	deathdate = { day = 29 month = november year = 1914 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = "AI_EVENT"
 
@@ -18609,7 +18609,7 @@ event = {
 
 	date = { day = 19 month = december year = 1914 }
 	offset = 15
-	deathdate = { day = 29 month = january year = 1915 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = "AI_EVENT"
 
@@ -18630,7 +18630,7 @@ event = {
 
 	date = { day = 22 month = december year = 1915 }
 	offset = 15
-	deathdate = { day = 29 month = january year = 1916 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = "AI_EVENT"
 
@@ -18651,7 +18651,7 @@ event = {
 
 	date = { day = 11 month = january year = 1916 }
 	offset = 15
-	deathdate = { day = 29 month = february year = 1916 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = "AI_EVENT"
 
@@ -18672,7 +18672,7 @@ event = {
 
 	date = { day = 9 month = january year = 1918 }
 	offset = 15
-	deathdate = { day = 29 month = february year = 1918 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = "AI_EVENT"
 
@@ -18696,7 +18696,7 @@ event = {
 
 	date = { day = 21 month = may year = 1933 }
 	offset = 15
-	deathdate = { day = 29 month = june year = 1933 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = "AI_EVENT"
 
@@ -18718,7 +18718,7 @@ event = {
 
 	date = { day = 14 month = may year = 1936 }
 	offset = 15
-	deathdate = { day = 29 month = june year = 1936 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = chiefofstaff which = 10090 } #Cyril Deverell
@@ -18739,7 +18739,7 @@ event = {
 
 	date = { day = 20 month = february year = 1938 }
 	offset = 15
-	deathdate = { day = 29 month = march year = 1938 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = foreignminister which = 10022 } #Lord Halifax
@@ -18759,7 +18759,7 @@ event = {
 
 	date = { day = 6 month = september year = 1938 }
 	offset = 15
-	deathdate = { day = 29 month = october year = 1938 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = "AI_EVENT"
 
@@ -18781,7 +18781,7 @@ event = {
 
 	date = { day = 11 month = june year = 1939 }
 	offset = 15
-	deathdate = { day = 29 month = july year = 1939 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = "AI_EVENT"
 
@@ -18804,7 +18804,7 @@ event = {
 
 	date = { day = 3 month = september year = 1939 }
 	offset = 15
-	deathdate = { day = 29 month = november year = 1939 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = "AI_EVENT"
 
@@ -18829,7 +18829,7 @@ event = {
 
 	date = { day = 3 month = november year = 1939 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1939 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = "AI_EVENT"
 
@@ -18851,7 +18851,7 @@ event = {
 
 	date = { day = 24 month = december year = 1941 }
 	offset = 15
-	deathdate = { day = 29 month = january year = 1942 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = "AI_EVENT"
 
@@ -18874,7 +18874,7 @@ event = {
 
 	date = { day = 20 month = september year = 1943 }
 	offset = 15
-	deathdate = { day = 29 month = october year = 1943 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = "AI_EVENT"
 
@@ -18897,7 +18897,7 @@ event = {
 	
 	date = { day = 3 month = september year = 1938 }
 	offset = 15
-	deathdate = { day = 29 month = october year = 1938 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = "AI_EVENT"
 
@@ -18920,7 +18920,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1942 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1943 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = "AI_EVENT"
 

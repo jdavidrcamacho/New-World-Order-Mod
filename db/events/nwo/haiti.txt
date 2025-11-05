@@ -9,7 +9,7 @@ event = {
 
 	date = { day = 0 month = january year = 1950 }
 	offset = 180
-	deathdate = { day = 29 month = june year = 1950 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8006601_A
@@ -40,7 +40,7 @@ event = {
 
 	date = { day = 0 month = july year = 1950 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 1956 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -71,7 +71,7 @@ event = {
 
 	date = { day = 0 month = january year = 1957 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1970 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_LEFT
@@ -88,8 +88,8 @@ event = {
 		command = { type = dissent value = -4 }
 		command = { type = set_domestic which = democratic value = 6 }
 		command = { type = set_domestic which = political_left value = 3 }
-		command = { type = headofstate which = 350012 } # Louis Déjoie
-		command = { type = headofgovernment which = 350202 } # Louis Déjoie
+		command = { type = headofstate which = 350012 } # Louis DÃ©joie
+		command = { type = headofgovernment which = 350202 } # Louis DÃ©joie
 	}
 	action = {
 		name = EVT_ELECTIONS_NOCHANGE
@@ -109,15 +109,15 @@ event = {
 
 	date = { day = 0 month = january year = 1971 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1985 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_DEATH
 		ai_chance = 100
 		command = { type = set_domestic which = democratic value = 4 }
 		command = { type = set_domestic which = political_left value = 4 }
-		command = { type = sleepminister which = 350200 } # François Duvalier
-		command = { type = sleepminister which = 350201 } # François Duvalier
+		command = { type = sleepminister which = 350200 } # FranÃ§ois Duvalier
+		command = { type = sleepminister which = 350201 } # FranÃ§ois Duvalier
 		command = { type = headofstate which = 350203 } # Jean-Claude Duvalier
 		command = { type = headofgovernment which = 350204 } # Jean-Claude Duvalier
 	}
@@ -134,7 +134,7 @@ event = {
 
 	date = { day = 0 month = january year = 1986 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1987 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -157,7 +157,7 @@ event = {
 
 	date = { day = 0 month = january year = 1988 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1989 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -180,7 +180,7 @@ event = {
 
 	date = { day = 0 month = january year = 1990 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1990 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -203,7 +203,7 @@ event = {
 
 	date = { day = 0 month = january year = 1991 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -226,7 +226,7 @@ event = {
 
 	date = { day = 0 month = october year = 1954 }
 	offset = 20
-	deathdate = { day = 29 month = october year = 1954 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8006609_A
@@ -246,7 +246,7 @@ event = {
 
 	date = { day = 0 month = january year = 1960 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8006610_A
@@ -267,7 +267,7 @@ event = {
 
 	date = { day = 0 month = january year = 1980 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1983 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8006611_A

@@ -36,7 +36,7 @@ event = {
 
 	date = { day = 0 month = february year = 1958 }
 	offset = 14
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# Propose the union
 	action = {
@@ -73,7 +73,7 @@ event = {
 
 	date = { day = 0 month = february year = 1958 }
 	offset = 14
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# We want to join
 	action = {
@@ -157,7 +157,7 @@ event = {
 
 	date = { day = 0 month = february year = 1958 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# Propose the union
 	action = {
@@ -196,7 +196,7 @@ event = {
 
 	date = { day = 0 month = february year = 1958 }
 	offset = 14
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 
 	# It doesn't interest us
@@ -283,7 +283,7 @@ event = {
 
 	date = { day = 0 month = february year = 1958 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# Propose the union
 	action = {
@@ -322,7 +322,7 @@ event = {
 
 	date = { day = 0 month = february year = 1958 }
 	offset = 14
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# We want to join
 	action = {
@@ -387,7 +387,7 @@ event = {
 
 	date = { day = 0 month = february year = 1958 }
 	offset = 14
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8218010_A
@@ -434,7 +434,7 @@ event = {
 
 	date = { day = 28 month = september year = 1961 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8218011_A
@@ -506,7 +506,7 @@ event = {
 
 	date = { day = 0 month = february year = 1958 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# Propose the union
 	action = {
@@ -545,7 +545,7 @@ event = {
 
 	date = { day = 0 month = february year = 1958 }
 	offset = 14
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# We want to join
 	action = {
@@ -613,7 +613,7 @@ event = {
 
 	date = { day = 0 month = february year = 1958 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# Propose the union
 	action = {
@@ -652,7 +652,7 @@ event = {
 
 	date = { day = 0 month = february year = 1958 }
 	offset = 14
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# We want to join
 	action = {
@@ -718,7 +718,7 @@ event = {
 
 	date = { day = 0 month = february year = 1958 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT_8218030_A

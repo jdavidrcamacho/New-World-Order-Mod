@@ -17,7 +17,7 @@ event = {
 
 	date = { day = 0 month = march year = 1951 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1952 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8501001_A # Nationalize the fields
@@ -54,7 +54,7 @@ event = {
 
 	date = { day = 0 month = august year = 1951 }
 	offset = 30
-	deathdate = { day = 29 month = january year = 1953 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8501002_A # Impose sanctions
@@ -90,7 +90,7 @@ event = {
 
 	date = { day = 0 month = november year = 1951 }
 	offset = 30
-	deathdate = { day = 29 month = february year = 1953 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8501003_A # Sanctions are successful
@@ -125,7 +125,7 @@ event = {
 
 	date = { day = 0 month = march year = 1952 }
 	offset = 30
-	deathdate = { day = 29 month = march year = 1953 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8501004_A # Try to persevere
@@ -279,7 +279,7 @@ event = {
 
 	date = { day = 0 month = june year = 1953 }
 	offset = 90
-	deathdate = { day = 29 month = december year = 1953 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8501020_A # Operation Ajax succeeds
@@ -322,7 +322,7 @@ event = {
 
 	date = { day = 0 month = january year = 1954 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 1954 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8501021_A
@@ -346,7 +346,7 @@ event = {
 
 	date = { day = 0 month = january year = 1954 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1954 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8501022_A

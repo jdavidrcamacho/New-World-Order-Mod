@@ -65,7 +65,7 @@ event = {
 
 	date = { day = 19 month = july year = 1936 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTIONNAME2901A" # Send materiel and volunteers
@@ -162,7 +162,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1936 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action= {
 		name = "ACTIONNAME2902A"
@@ -284,7 +284,7 @@ event = {
 
 	date = { day = 18 month = july year = 1936 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		name = "ACTION_NAME_GREAT" # Great! 
@@ -328,7 +328,7 @@ event = {
 
 	date = { day = 18 month = july year = 1936 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		name = "ACTION_NAME_OK" # Ok
@@ -387,7 +387,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1936 }		 
 	offset = 5
-	deathdate = { day = 29 month = september year = 1999 }	
+deathdate = { day = 29 month = december year = 1999 }
 	
 	name = 459name
 	desc = 459desc
@@ -451,7 +451,7 @@ event = {
 
 	date = { day = 0 month = january year = 1944 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1947 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		name = "elec_IVA"
@@ -500,7 +500,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = ACTION_NAME_OK
@@ -563,7 +563,7 @@ event = {
 		command = { type = removeclaim which = 763 } # Qaminis - Libya
 		command = { type = removeclaim which = 764 } # Al Bayda - Libia
 		command = { type = removeclaim which = 765 } # Tobruk - Libia
-		command = { type = removeclaim which = 766 } # Al-Mukhayl· - Libya
+		command = { type = removeclaim which = 766 } # Al-Mukhayl√° - Libya
 		command = { type = removeclaim which = 767 } # Gazala - Libia
 		command = { type = removeclaim which = 768 } # Darnah - Libya
 		command = { type = removeclaim which = 769 } # Bir al Hukayim - Libya
@@ -1092,7 +1092,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 10
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		ai_chance = 100
@@ -1150,7 +1150,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 10
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "ACTION_NAME_EXCELLENT" #Excellent

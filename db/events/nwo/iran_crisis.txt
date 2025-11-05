@@ -17,7 +17,7 @@ event = {
 
 	date = { day = 0 month = december year = 1945 }
 	offset = 30
-	deathdate = { day = 29 month = march year = 1946 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8500901_A # Allow secessionist elements
@@ -51,7 +51,7 @@ event = {
 
 	date = { day = 0 month = december year = 1945 }
 	offset = 3
-	deathdate = { day = 29 month = april year = 1946 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8500902_A
@@ -78,7 +78,7 @@ event = {
 
 	date = { day = 0 month = march year = 1946 }
 	offset = 30
-	deathdate = { day = 29 month = june year = 1946 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8500903_A # Don't give support
@@ -217,7 +217,7 @@ event = {
 
 	date = { day = 0 month = march year = 1946 }
 	offset = 60
-	deathdate = { day = 29 month = september year = 1946 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8500908_A
@@ -325,7 +325,7 @@ event = {
 
 	date = { day = 0 month = july year = 1946 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1947 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8500920_A
@@ -362,7 +362,7 @@ event = {
 
 	date = { day = 0 month = july year = 1946 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1947 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8500921_A
@@ -390,7 +390,7 @@ event = {
 
 	date = { day = 0 month = january year = 1946 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8500922_A

@@ -9,7 +9,7 @@
 ### 2007026  SOV  The Finnish Winter War
 ### 2007027  SOV  The Finnish Winter War - Demands rejected
 ### 2007028  SOV  The Finnish Winter War - Finland gives in
-### 2030096  FIN  Lotta Sv鋜d
+### 2030096  FIN  Lotta Sv盲rd
 ### 2030097  FIN  Finnish reaction to the Molotov-ribbentrop pact
 ### 2030001  FIN  The Winter War
 ### 2030002  FIN  Swedish Material Aid
@@ -108,7 +108,7 @@ event = {
 		command = { type = addcore which = 272 } # Tartu - Baltic States
 		command = { type = addcore which = 275 } # Kuressaare - Baltic States
 		command = { type = addcore which = 270 } # Tallinn - Baltic States
-		command = { type = addcore which = 271 } # P鋜nu - Baltic States
+		command = { type = addcore which = 271 } # P盲rnu - Baltic States
 		command = { type = addcore which = 274 } # Narva - Baltic States
 		command = { type = addcore which = 273 } # Voru - Baltic States
 
@@ -146,17 +146,17 @@ event = {
 		command = { type = addclaim which = 256 } # Molodeczno - Poland
 		command = { type = addclaim which = 253 } # Slonim - Poland
 		command = { type = addclaim which = 255 } # Grodno - Poland
-		command = { type = addclaim which = 251 } # Nowogr骴ek - Poland
+		command = { type = addclaim which = 251 } # Nowogr贸dek - Poland
 		command = { type = addclaim which = 257 } # Glebokie - Poland
 		command = { type = addclaim which = 258 } # Wilno - Poland	
 		command = { type = addclaim which = 240 } # Tarnopol - Poland
 		command = { type = addclaim which = 241 } # Stryj - Poland
-		command = { type = addclaim which = 242 } # Lw體 - Poland
-		command = { type = addclaim which = 244 } # R體ne - Poland
+		command = { type = addclaim which = 242 } # Lw贸w - Poland
+		command = { type = addclaim which = 244 } # R贸wne - Poland
 		command = { type = addclaim which = 247 } # Brzesc Litewski - Poland
 		command = { type = addclaim which = 254 } # Bialystok - Poland
 		command = { type = addclaim which = 245 } # Luck - Poland
-		command = { type = addclaim which = 238 } # Stanislaw體 - Poland
+		command = { type = addclaim which = 238 } # Stanislaw贸w - Poland
 		command = { type = addclaim which = 248 } # Pinsk - Poland
 		command = { type = addclaim which = 250 } # Lomza - Poland
 		command = { type = addclaim which = 239 } # Przemysl - Poland
@@ -206,17 +206,17 @@ event = {
 		command = { type = addclaim which = 256 } # Molodeczno - Poland
 		command = { type = addclaim which = 253 } # Slonim - Poland
 		command = { type = addclaim which = 255 } # Grodno - Poland
-		command = { type = addclaim which = 251 } # Nowogr骴ek - Poland
+		command = { type = addclaim which = 251 } # Nowogr贸dek - Poland
 		command = { type = addclaim which = 257 } # Glebokie - Poland
 		command = { type = addclaim which = 258 } # Wilno - Poland	
 		command = { type = addclaim which = 240 } # Tarnopol - Poland
 		command = { type = addclaim which = 241 } # Stryj - Poland
-		command = { type = addclaim which = 242 } # Lw體 - Poland
-		command = { type = addclaim which = 244 } # R體ne - Poland
+		command = { type = addclaim which = 242 } # Lw贸w - Poland
+		command = { type = addclaim which = 244 } # R贸wne - Poland
 		command = { type = addclaim which = 247 } # Brzesc Litewski - Poland
 		command = { type = addclaim which = 254 } # Bialystok - Poland
 		command = { type = addclaim which = 245 } # Luck - Poland
-		command = { type = addclaim which = 238 } # Stanislaw體 - Poland
+		command = { type = addclaim which = 238 } # Stanislaw贸w - Poland
 		command = { type = addclaim which = 248 } # Pinsk - Poland
 		command = { type = addclaim which = 250 } # Lomza - Poland
 		command = { type = addclaim which = 239 } # Przemysl - Poland
@@ -275,7 +275,7 @@ event = {
 
 	date = { day = 24 month = august year = 1939 }
 	offset = 25
-	deathdate = { day = 28 month = january year = 1940 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "ACTIONNAME2605A" # We shall never forget this!
@@ -359,7 +359,7 @@ event = {
 
 	date = { day = 0 month = january year = 1937 }
 	offset = 30
-	deathdate = { day = 0 month = january year = 1965 }
+deathdate = { day = 29 month = december year = 1999 }
 		
 	action = {
 		name = "ACTIONNAME2606A" # Claim Bessarabia
@@ -434,7 +434,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 
 	action = {
@@ -524,7 +524,7 @@ event = {
 		command = { type = sleepleader which = 30723 } # Tupikov
 		command = { type = sleepleader which = 30650 } #Viktorov
 		#command = { type = sleepleader which = 30437 } #Rokossovsky
-		command = { type = sleepleader which = 30050 } #Bl點her
+		command = { type = sleepleader which = 30050 } #Bl眉cher
 		command = { type = sleepleader which = 30512 } #Smirnov
 		#command = { type = sleepleader which = 30007 } #Alekseev (Killed in 1941)
 		#command = { type = sleepleader which = 30374 } #Pavlov D.G. (Killed in 1941)
@@ -692,7 +692,7 @@ event = {
 
 	date = { day = 13 month = january year = 1936 }
 	offset = 6
-	deathdate = { day = 28 month = january year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "ACTIONNAME2620A" # Press claims
@@ -758,7 +758,7 @@ event = {
 	
 	trigger = { NOT = { government = communist } }
 
-	name = "EVT_2030096_NAME" #Lotta Sv鋜d
+	name = "EVT_2030096_NAME" #Lotta Sv盲rd
 	desc = "EVT_2030096_DESC"
 	style = 2
     picture = "lotta"
@@ -984,7 +984,7 @@ event = {
 	picture = "swedish_volunteers"
 	date = { day = 17 month = july year = 1936 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		trigger = {
@@ -1223,7 +1223,7 @@ event = {
 	
 	date = { day = 19 month = july year = 1936 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		ai_chance = 100
@@ -1304,7 +1304,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_88_ACTA
@@ -1365,7 +1365,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = 2611a
@@ -1403,7 +1403,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 17
-	deathdate = { day = 28 month = january year = 1943 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	trigger = { 
 		NOT = {
@@ -1474,7 +1474,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 7 
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "ACTIONNAME2627A" # We'll settle for what we asked for
@@ -1569,7 +1569,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 7 # Check for trigger conditions every seven days
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "ACTIONNAME2630A" # Let us stop this unnecissary fighting
@@ -1666,7 +1666,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 5 
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "ACTIONNAME2633A" # Let's move our industrial base to Sibiria
@@ -1706,7 +1706,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 7 
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "ACTIONNAME2634A" # Let's move our industrial base to Sibiria
@@ -1777,7 +1777,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 7 # Check for trigger conditions every seven days
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "ACTIONNAME2635A" # Let's move our industrial base to Sibiria
@@ -1843,7 +1843,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 7 
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "ACTIONNAME2627A" # We'll settle for what we asked for
@@ -1957,7 +1957,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1990 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = fbarb_event8_name
 	desc = fbarb_event8_desc
@@ -2146,7 +2146,7 @@ event = {
 
 	date = { day = 18 month = july year = 1936 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "ACTION_NAME_GREAT" # Great! 
@@ -2192,7 +2192,7 @@ event = {
 
 	date = { day = 18 month = july year = 1936 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "ACTION_NAME_OK" # Ok 
@@ -2230,7 +2230,7 @@ event = {
 
 	date = { day = 0 month = january year = 1939 }
 	offset = 2
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_3810_ACTA" #
@@ -2269,7 +2269,7 @@ event = {
 
 	date = { day = 0 month = january year = 1939 }
 	offset = 10
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_3812_ACTA" #
@@ -2366,7 +2366,7 @@ event = {
 	
 	date = { day = 0 month = november year = 1944 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_11_ACTA
@@ -2504,7 +2504,7 @@ event = {
 
 	date = { day = 2 month = january year = 1936 }
 	offset = 8
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = 2007057name
 	desc = 2007057desc
@@ -2901,16 +2901,16 @@ event = {
 		control = { province = 256 data = -1 } # Molodeczno - Poland
 		control = { province = 253 data = -1 } # Slonim - Poland
 		control = { province = 255 data = -1 } # Grodno - Poland
-		control = { province = 251 data = -1 } # Nowogr骴ek - Poland
+		control = { province = 251 data = -1 } # Nowogr贸dek - Poland
 		control = { province = 257 data = -1 } # Glebokie - Poland
 		control = { province = 258 data = -1 } # Wilno - Poland	
 		control = { province = 240 data = -1 } # Tarnopol - Poland
 		control = { province = 241 data = -1 } # Stryj - Poland
-		control = { province = 242 data = -1 } # Lw體 - Poland
-		control = { province = 244 data = -1 } # R體ne - Poland
+		control = { province = 242 data = -1 } # Lw贸w - Poland
+		control = { province = 244 data = -1 } # R贸wne - Poland
 		control = { province = 247 data = -1 } # Brzesc Litewski - Poland
 		control = { province = 245 data = -1 } # Luck - Poland
-		control = { province = 238 data = -1 } # Stanislaw體 - Poland
+		control = { province = 238 data = -1 } # Stanislaw贸w - Poland
 		control = { province = 248 data = -1 } # Pinsk - Poland
 		control = { province = 249 data = -1 } # Sarny - Poland
 	}
@@ -2922,7 +2922,7 @@ event = {
 
 	date = { day = 0 month = january year = 1945 }
 	offset = 151
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		trigger = {
@@ -2939,16 +2939,16 @@ event = {
 		command = { type = addcore which = 256 } # Molodeczno - Poland
 		command = { type = addcore which = 253 } # Slonim - Poland
 		command = { type = addcore which = 255 } # Grodno - Poland
-		command = { type = addcore which = 251 } # Nowogr骴ek - Poland
+		command = { type = addcore which = 251 } # Nowogr贸dek - Poland
 		command = { type = addcore which = 257 } # Glebokie - Poland
 		command = { type = addcore which = 258 } # Wilno - Poland	
 		command = { type = addcore which = 240 } # Tarnopol - Poland
 		command = { type = addcore which = 241 } # Stryj - Poland
-		command = { type = addcore which = 242 } # Lw體 - Poland
-		command = { type = addcore which = 244 } # R體ne - Poland
+		command = { type = addcore which = 242 } # Lw贸w - Poland
+		command = { type = addcore which = 244 } # R贸wne - Poland
 		command = { type = addcore which = 247 } # Brzesc Litewski - Poland
 		command = { type = addcore which = 245 } # Luck - Poland
-		command = { type = addcore which = 238 } # Stanislaw體 - Poland
+		command = { type = addcore which = 238 } # Stanislaw贸w - Poland
 		command = { type = addcore which = 248 } # Pinsk - Poland
 		command = { type = addcore which = 249 } # Sarny - Poland
 		command = { trigger = { OR = { control = { province = 182 data = -1 } owned = { province = 182 data = -1 } } } type = addcore which = 182 } # Tilsit
@@ -2978,16 +2978,16 @@ event = {
 		command = { type = addcore which = 256 } # Molodeczno - Poland
 		command = { type = addcore which = 253 } # Slonim - Poland
 		command = { type = addcore which = 255 } # Grodno - Poland
-		command = { type = addcore which = 251 } # Nowogr骴ek - Poland
+		command = { type = addcore which = 251 } # Nowogr贸dek - Poland
 		command = { type = addcore which = 257 } # Glebokie - Poland
 		command = { type = addcore which = 258 } # Wilno - Poland	
 		command = { type = addcore which = 240 } # Tarnopol - Poland
 		command = { type = addcore which = 241 } # Stryj - Poland
-		command = { type = addcore which = 242 } # Lw體 - Poland
-		command = { type = addcore which = 244 } # R體ne - Poland
+		command = { type = addcore which = 242 } # Lw贸w - Poland
+		command = { type = addcore which = 244 } # R贸wne - Poland
 		command = { type = addcore which = 247 } # Brzesc Litewski - Poland
 		command = { type = addcore which = 245 } # Luck - Poland
-		command = { type = addcore which = 238 } # Stanislaw體 - Poland
+		command = { type = addcore which = 238 } # Stanislaw贸w - Poland
 		command = { type = addcore which = 248 } # Pinsk - Poland
 		command = { type = addcore which = 249 } # Sarny - Poland
 		command = { trigger = { OR = { control = { province = 182 data = -1 } owned = { province = 182 data = -1 } } } type = addcore which = 182 } # Tilsit
@@ -3010,16 +3010,16 @@ event = {
 		command = { type = addcore which = 256 } # Molodeczno - Poland
 		command = { type = addcore which = 253 } # Slonim - Poland
 		command = { type = addcore which = 255 } # Grodno - Poland
-		command = { type = addcore which = 251 } # Nowogr骴ek - Poland
+		command = { type = addcore which = 251 } # Nowogr贸dek - Poland
 		command = { type = addcore which = 257 } # Glebokie - Poland
 		command = { type = addcore which = 258 } # Wilno - Poland	
 		command = { type = addcore which = 240 } # Tarnopol - Poland
 		command = { type = addcore which = 241 } # Stryj - Poland
-		command = { type = addcore which = 242 } # Lw體 - Poland
-		command = { type = addcore which = 244 } # R體ne - Poland
+		command = { type = addcore which = 242 } # Lw贸w - Poland
+		command = { type = addcore which = 244 } # R贸wne - Poland
 		command = { type = addcore which = 247 } # Brzesc Litewski - Poland
 		command = { type = addcore which = 245 } # Luck - Poland
-		command = { type = addcore which = 238 } # Stanislaw體 - Poland
+		command = { type = addcore which = 238 } # Stanislaw贸w - Poland
 		command = { type = addcore which = 248 } # Pinsk - Poland
 		command = { type = addcore which = 249 } # Sarny - Poland
 		command = { trigger = { OR = { control = { province = 182 data = -1 } owned = { province = 182 data = -1 } } } type = addcore which = 182 } # Tilsit
@@ -3051,7 +3051,7 @@ event = {
 
 	date = { day = 0 month = january year = 1943 }
 	offset = 120
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_EXCELLENT"		
@@ -3097,17 +3097,17 @@ event = {
 		command = { type = addclaim which = 256 } # Molodeczno - Poland
 		command = { type = addclaim which = 253 } # Slonim - Poland
 		command = { type = addclaim which = 255 } # Grodno - Poland
-		command = { type = addclaim which = 251 } # Nowogr骴ek - Poland
+		command = { type = addclaim which = 251 } # Nowogr贸dek - Poland
 		command = { type = addclaim which = 257 } # Glebokie - Poland
 		command = { type = addclaim which = 258 } # Wilno - Poland	
 		command = { type = addclaim which = 240 } # Tarnopol - Poland
 		command = { type = addclaim which = 241 } # Stryj - Poland
-		command = { type = addclaim which = 242 } # Lw體 - Poland
-		command = { type = addclaim which = 244 } # R體ne - Poland
+		command = { type = addclaim which = 242 } # Lw贸w - Poland
+		command = { type = addclaim which = 244 } # R贸wne - Poland
 		command = { type = addclaim which = 247 } # Brzesc Litewski - Poland
 		command = { type = addclaim which = 254 } # Bialystok - Poland
 		command = { type = addclaim which = 245 } # Luck - Poland
-		command = { type = addclaim which = 238 } # Stanislaw體 - Poland
+		command = { type = addclaim which = 238 } # Stanislaw贸w - Poland
 		command = { type = addclaim which = 248 } # Pinsk - Poland
 		command = { type = addclaim which = 250 } # Lomza - Poland
 		command = { type = addclaim which = 239 } # Przemysl - Poland
@@ -3139,7 +3139,7 @@ event = {
 
 	date = { day = 0 month = january year = 1941 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		ai_chance = 97
@@ -3155,7 +3155,7 @@ event = {
 		command = { type = headofgovernment which = 145031 } #Juho K. Paasikivi
 		command = { type = foreignminister which = 145046 } #Carl Ramsay
 		command = { type = armamentminister which = 145065 } #Edwin J. H. Linkomies
-		command = { type = ministerofsecurity which = 145084 } #Ky鰏ti N. J鋜vinen
+		command = { type = ministerofsecurity which = 145084 } #Ky枚sti N. J盲rvinen
 		command = { type = ministerofintelligence which = 145096 } #Georg A. de Gripenberg
 		command = { type = chiefofstaff which = 145102 } #C. Gustaf E. Mannerheim
 		command = { type = chiefofarmy which = 145107 } #C. Gustaf E. Mannerheim

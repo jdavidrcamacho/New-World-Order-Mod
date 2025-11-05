@@ -26,7 +26,7 @@
 ### 2002521  FRA  Athens on fire !
 ### 2002522  FRA  Renewed call for demobilization
 ### 2002523  FRA  Greece accepts our demands
-### 2002524  FRA  Les Vêpres Grecques
+### 2002524  FRA  Les VÃªpres Grecques
 ### 2002533  FRA  Ultimatum on Greece
 ### 2002525  FRA  Alsace-Moselle is still in German hands 
 ### 2002526  FRA  Partial success in Alsace-Moselle 
@@ -38,7 +38,7 @@
 ### 2002537  FRA  Lille is lost !
 ### 2002538  FRA  Reims is lost !
 ### 2002539  FRA  Calais is lost !
-### 2002540  FRA  Orléans is lost !
+### 2002540  FRA  OrlÃ©ans is lost !
 ### 2002541  FRA  Caen is lost !
 ### 2002542  FRA  Rennes is lost !
 ### 2002543  FRA  Lyon is lost !
@@ -47,11 +47,11 @@
 ### 2002546  FRA  Toulouse is lost !
 ### 2002547  FRA  Marseille is lost !
 ### 2002548  FRA  Russia opens secret negotiations
-### 2002549  FRA  aurès Assassination
+### 2002549  FRA  aurÃ¨s Assassination
 ### 2002550  FRA  Jissolve Viviani Government
 ### 2002552  BEL  Belgium moves its capital to the Kongo when nearly conquered
 ### 2002554  FRA  Appoint Foch as Supreme Commander
-### 2002555  FRA  Appoint Clémenceau
+### 2002555  FRA  Appoint ClÃ©menceau
 ### 2002556  FRA  The Franco-Russian Alliance
 ### 2002557  FRA  The Franco-Russian Alliance
 ### 2002558  FRA  Armistice with Germany
@@ -85,7 +85,7 @@ event = {
 
 	date = { day = 0 month = august year = 1914 }
 	offset = 1
-	deathdate = { day = 29 month = june year = 1916 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2002500_ACTIONA" # Mobilize
@@ -156,7 +156,7 @@ event = {
 	
 	date = { day = 0 month = february year = 1915 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1917 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2002502_ACTIONA" # Propose treaty !
@@ -250,7 +250,7 @@ event = {
 	
 	date = { day = 28 month = june year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action_a = {
 		name = "EVT1914_2002504_ACTIONA" # Propose a deal to Romania
@@ -336,7 +336,7 @@ event = {
 
 	date = { day = 0 month = january year = 1916 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = { trigger = { ai = yes }
 		name = "EVT1914_2002506_ACTIONA" # Propose a deal to Romania
@@ -390,7 +390,7 @@ event = {
 
 	date = { day = 0 month = january year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		ai_chance = 95
@@ -459,7 +459,7 @@ event = {
 
 	date = { day = 0 month = january year = 1914 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
    action = {
       name = "EVT1914_2002508_ACTIONA" # Propose treaty  
@@ -595,7 +595,7 @@ event = {
 
 	date = { day = 0 month = january year = 1914 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		name = "EVT1914_2002513_ACTIONA" # Ask Greece
@@ -746,7 +746,7 @@ event = {
 
 	date = { day = 0 month = january year = 1914 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		name = "EVT1914_2002521_ACTIONA" # Launch the operation
@@ -799,7 +799,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		name = "EVT1914_2002522_ACTIONA" # Ask Greece
@@ -833,7 +833,7 @@ event = {
 	}
 }
 event = {
-	id = 2002524	# "Les Vêpres Grecques"
+	id = 2002524	# "Les VÃªpres Grecques"
 	country = FRA
 	#triggered by GRE 2019521
    
@@ -858,7 +858,7 @@ event = {
 		flag = entente_hostility
 		flag = greece_mobilized
 		event = 2104531 #RUS Serbia accepts austrian ultimatum
-		event = 2002524 #FRA "Les Vêpres Grecques"
+		event = 2002524 #FRA "Les VÃªpres Grecques"
 		war = { country = FRA  country = U09 }
 		NOT = {
 			alliance = { country = GRE country = FRA }
@@ -874,7 +874,7 @@ event = {
 		flag = entente_hostility
 		flag = greece_mobilized
 		event = 2104531 #RUS Serbia accepts austrian ultimatum
-		event = 2002524 #FRA "Les Vêpres Grecques"
+		event = 2002524 #FRA "Les VÃªpres Grecques"
 		war = { country = FRA  country = U09 }
 		NOT = {
 			alliance = { country = GRE country = FRA }
@@ -891,7 +891,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action_a = {
 		name = "EVT1914_2002533_ACTIONA" # Ask for Konstantinos abdication
@@ -928,7 +928,7 @@ event = {
    
 	date = { day = 0 month = november year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1914 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 	name = "EVT1914_2002525_ACTIONA" # Damn !
@@ -963,7 +963,7 @@ event = {
    
 	date = { day = 0 month = november year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1914 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "ACTION_NAME_OK" # We can bo better
@@ -990,7 +990,7 @@ event = {
 	
 	date = { day = 0 month = november year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1914 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT1914_2002527_ACTIONA" # On to Berlin
@@ -1017,7 +1017,7 @@ event = {
    
 	date = { day = 0 month = january year = 1914 }
 	offset = 4
-	deathdate = { day = 29 month = november year = 1914 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT1914_2002528_ACTIONA" # We have been defeated
@@ -1125,7 +1125,7 @@ event = {
 	
 	date = { day = 0 month = december year = 1914 }
 	offset = 5
-	deathdate = { day = 15 month = november year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 	name = "EVT1914_2002529_ACTIONA" # We have been defeated
@@ -1209,7 +1209,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN" # Damn !
@@ -1233,7 +1233,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN" # Damn !
@@ -1257,7 +1257,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN" # Damn !
@@ -1281,7 +1281,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN" # Damn !
@@ -1305,7 +1305,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN" # Damn !
@@ -1313,7 +1313,7 @@ event = {
 	}
 }
 event = {
-	id = 2002540   # Orléans is lost !
+	id = 2002540   # OrlÃ©ans is lost !
 	country = FRA
 	
 	trigger = { 
@@ -1329,7 +1329,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN" # Damn !
@@ -1353,7 +1353,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN" # Damn !
@@ -1377,7 +1377,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN" # Damn !
@@ -1401,7 +1401,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN" # Damn !
@@ -1425,7 +1425,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN" # Damn !
@@ -1449,7 +1449,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN" # Damn !
@@ -1473,7 +1473,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN" # Damn !
@@ -1497,7 +1497,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN" # Damn !
@@ -1530,7 +1530,7 @@ event = {
 	}
 }
 ##############
-# Jaurès Assassination
+# JaurÃ¨s Assassination
 ####################
 event = {
 	id = 2002549
@@ -1556,16 +1556,16 @@ event = {
 event = {
 	id = 2002550
 	country = FRA
-	decision = { headofgovernment = 5292 } #René Viviani
+	decision = { headofgovernment = 5292 } #RenÃ© Viviani
 	decision_trigger = { }
 	trigger = { 
 		month = 9 
-		headofgovernment = 5292 #René Viviani
+		headofgovernment = 5292 #RenÃ© Viviani
 	}
 
 	date = { day = 0 month = january year = 1915 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1915 }
+deathdate = { day = 29 month = december year = 1999 }
    
 	name = "EVT1914_2002550_NAME"
 	desc = "EVT1914_2002550_DESC" 
@@ -1607,7 +1607,7 @@ event = {
 
 	date = { day = 0 month = january year = 1917 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1919 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	name = "EVT1914_2002554_NAME"
 	desc = "EVT1914_2002554_DESC" 
@@ -1622,7 +1622,7 @@ event = {
 	}
 }
 ##############
-# Appoint Clémenceau
+# Appoint ClÃ©menceau
 #################################
 event = {
 	id = 2002555 
@@ -1643,7 +1643,7 @@ event = {
 
 	date = { day = 0 month = january year = 1917 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1919 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	name = "EVT1914_2002555_NAME"
 	desc = "EVT1914_2002555_DESC" 
@@ -1652,8 +1652,8 @@ event = {
 	
 	action = {
 		name = "EVT1914_2002555_TEXT"
-		command = { type = headofgovernment which = 5287 } # Clémenceau
-		command = { type = armamentminister which = 5340 } # Clémenceau
+		command = { type = headofgovernment which = 5287 } # ClÃ©menceau
+		command = { type = armamentminister which = 5340 } # ClÃ©menceau
 	}
 }
 ################################

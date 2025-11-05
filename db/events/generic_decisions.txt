@@ -51,7 +51,7 @@ event = {
 
 	date = { day = 0 month = january year = 1914 }
 	offset = 10
-	deathdate = { day = 29 month = december year = 1945 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "GrandOffensiveText"
@@ -141,7 +141,7 @@ event = {
 
 	date = { day = 0 month = january year = 1914 }
 	offset = 10
-	deathdate = { day = 29 month = december year = 1945 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "GrandOffensiveText"
@@ -232,7 +232,7 @@ event = {
 
 	date = { day = 0 month = january year = 1914 }
 	offset = 10
-	deathdate = { day = 29 month = december year = 1945 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "GrandOffensiveText"
@@ -317,7 +317,7 @@ event = {
 
 	date = { day = 0 month = january year = 1914 }
 	offset = 10
-	deathdate = { day = 29 month = december year = 1945 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "GrandOffensiveText"
@@ -404,7 +404,7 @@ event = {
 
 	date = { day = 0 month = january year = 1914 }
 	offset = 10
-	deathdate = { day = 29 month = december year = 1945 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "GrandOffensiveText"
@@ -483,7 +483,7 @@ event = {
 
 	date = { day = 0 month = january year = 1914 }
 	offset = 10
-	deathdate = { day = 29 month = december year = 1945 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "GrandOffensiveText"
@@ -568,7 +568,7 @@ event = {
 
 	date = { day = 0 month = january year = 1914 }
 	offset = 10
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "GrandOffensiveText"
@@ -651,7 +651,7 @@ event = {
 
 	date = { day = 0 month = january year = 1914 }
 	offset = 10
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "GrandOffensiveText"
@@ -732,7 +732,7 @@ event = {
 
 	date = { day = 0 month = january year = 1914 }
 	offset = 10
-	deathdate = { day = 29 month = december year = 1945 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "GrandOffensiveText"
@@ -846,7 +846,7 @@ event = { #start winterequip production
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1945 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = { 
 		name = "equip_act"
@@ -902,7 +902,7 @@ event = {  #stop winterequip production
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1945 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "uequip_act"
@@ -1008,7 +1008,7 @@ event = { #start jungleequip production
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1945 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = { 
 		name = "equip_act"
@@ -1064,7 +1064,7 @@ event = { #stop jungleequip production
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1945 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	
 	action = { #issued
@@ -1169,7 +1169,7 @@ event = { #start desertequip production
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1945 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = { 
 		name = "equip_act"
@@ -1224,7 +1224,7 @@ event = { #stop desertequip production
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1945 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = { #issued
 		name = "uequip_act"
@@ -1326,7 +1326,7 @@ event = { #start sturdyequip production
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1945 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = { 
 		name = "equip_act"
@@ -1384,7 +1384,7 @@ event = { #stop sturdyequip production
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1945 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = { #issued
 		name = "uequip_act"
@@ -1510,7 +1510,7 @@ event = {
 
 	date = { day = 0 month = january year = 1914 }
 	offset = 120
-	deathdate = { day = 29 month = december year = 1945 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "9000021text"
@@ -1570,7 +1570,7 @@ event = {
 
 	date = { day = 0 month = january year = 1914 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 1945 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "9000022text"
@@ -1639,7 +1639,7 @@ event = {
 
 	date = { day = 0 month = january year = 1914 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 1945 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "9000023text"
@@ -1688,7 +1688,7 @@ event = {
 
 	date = { day = 0 month = january year = 1914 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 1945 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "9000025text"
@@ -1732,7 +1732,7 @@ event = {
 
 	date = { day = 0 month = january year = 1920 }
 	offset = 150
-	deathdate = { day = 29 month = december year = 1945 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {  trigger = { exists = USA money = 4000 technology = { country = USA value = 1396 } NOT = {motorized = { country = -1 value = 3 } } }
 		ai_chance = 25
@@ -1880,7 +1880,7 @@ event = {
 
 	date = { day = 0 month = january year = 1920 }
 	offset = 150
-	deathdate = { day = 29 month = december year = 1945 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {  trigger = { exists = USA money = 1500 technology = { country = USA value = 1410 } NOT = { motorized = { country = -1 value = 3 } } }
 		ai_chance = 25
@@ -2036,7 +2036,7 @@ event = {
 
 	date = { day = 0 month = january year = 1914 }
 	offset = 120
-	deathdate = { day = 29 month = december year = 1945 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "9000027text"
@@ -2100,7 +2100,7 @@ event = {
 
 	date = { day = 0 month = january year = 1914 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1945 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "9000028text"
@@ -2156,7 +2156,7 @@ event = {
 
 	date = { day = 0 month = january year = 1914 }
 	offset = 120
-	deathdate = { day = 29 month = december year = 1945 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "9000029a"
@@ -2285,7 +2285,7 @@ event = {
 
 	date = { day = 0 month = january year = 1914 }
 	offset = 120
-	deathdate = { day = 29 month = december year = 1945 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		trigger = { OR = { AND = { IC = 80 money = 1000 } AND = { IC = 50 NOT = { IC = 80 } money = 800 } AND = { IC = 15 NOT = { IC = 50 } money = 600 } AND = { NOT = { IC = 15 } money = 300 } } }
@@ -2416,7 +2416,7 @@ event = {
 
 	date = { day = 0 month = january year = 1914 }
 	offset = 120
-	deathdate = { day = 29 month = december year = 1945 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		trigger = { OR = { AND = { IC = 80 money = 1000 } AND = { IC = 50 NOT = { IC = 80 } money = 800 } AND = { IC = 15 NOT = { IC = 50 } money = 600 } AND = { NOT = { IC = 15 } money = 300 } } }
@@ -2521,7 +2521,7 @@ event = {
 
 	date = { day = 0 month = january year = 1914 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 1945 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "9000032text"
@@ -2622,7 +2622,7 @@ event = {
 
 	date = { day = 0 month = january year = 1914 }
 	offset = 90
-	deathdate = { day = 29 month = december year = 1945 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "9000033text"
@@ -2699,7 +2699,7 @@ event = {
 
 	date = { day = 0 month = january year = 1914 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 1945 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {  trigger = { country = GER }
 		name = "9000034text"
@@ -2749,7 +2749,7 @@ event = {
 
 	date = { day = 0 month = january year = 1914 }
 	offset = 90
-	deathdate = { day = 29 month = december year = 1945 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "9000037text"
@@ -2784,7 +2784,7 @@ event = {
 
    date = { day = 0 month = january year = 1914 }
    offset = 30
-   deathdate = { day = 29 month = december year = 1919 }
+deathdate = { day = 29 month = december year = 1999 }
    
    name = "EVT1914_9000038_NAME"
    desc = "EVT1914_9000038_DESC" 
@@ -2796,7 +2796,7 @@ event = {
 	name = "EVT1914_9000038_TEXT"
 		command = { type = 	dissent value = -5  }
 		command = { trigger = { country = FRA } type = domestic which = political_left value = 4 }
-		command = { trigger = { country = FRA } type = foreignminister which = 5273 } # Delcassé
+		command = { trigger = { country = FRA } type = foreignminister which = 5273 } # DelcassÃ©
 		command = { trigger = { country = FRA } type = armamentminister which = 5372 } # Millerand
 		command = { type = local_setflag which = sacred_union }
 
@@ -2891,7 +2891,7 @@ event = {
 
 	date = { day = 0 month = january year = 1914 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 1945 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "9000043text"
@@ -3076,7 +3076,7 @@ event = {
 
    date = { day = 0 month = january year = 1914 }
    offset = 210
-	deathdate = { day = 29 month = december year = 1945 }
+deathdate = { day = 29 month = december year = 1999 }
    
    name = "9000048name"
    desc = "9000048desc" 
@@ -3165,7 +3165,7 @@ event = {
 
 	date = { day = 0 month = january year = 1915 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 1945 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_GREAT"
@@ -3193,7 +3193,7 @@ event = {
 
 	date = { day = 0 month = january year = 1914 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 1945 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_GREAT"

@@ -38,7 +38,7 @@ event = {
 		
     date = { day = 0 month = january year = 1939 }
     offset = 30
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8380000_A
@@ -84,7 +84,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1939 }
     offset = 7
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	# Liberate the nations of All the Russias
 	action = {
@@ -137,7 +137,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1936 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8382000_A
@@ -177,7 +177,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1936 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8383000_A
@@ -244,7 +244,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1936 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8383001_A
@@ -303,7 +303,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1936 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8383002_A
@@ -382,7 +382,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1939 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = OK
@@ -422,7 +422,7 @@ event = {
 		
     date = { day = 0 month = january year = 1939 }
     offset = 7
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8389000_A
@@ -460,7 +460,7 @@ event = {
 		
     date = { day = 0 month = january year = 1939 }
     offset = 7
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8389001_A # Failure!
@@ -500,7 +500,7 @@ event = {
 		
     date = { day = 0 month = january year = 1939 }
     offset = 7
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8389002_A # Shake their hands

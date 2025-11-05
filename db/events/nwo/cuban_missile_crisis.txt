@@ -15,7 +15,7 @@ event = {
 
 	date = { day = 0 month = april year = 1962 }
 	offset = 7
-	deathdate = { day = 29 month = may year = 1962 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	# Secretly install missiles
 	action = {
@@ -51,7 +51,7 @@ event = {
 
 	date = { day = 0 month = april year = 1962 }
 	offset = 7
-	deathdate = { day = 29 month = may year = 1962 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	# Allow missiles
 	action = {
@@ -96,7 +96,7 @@ event = {
 
 	date = { day = 0 month = october year = 1962 }
 	offset = 7
-	deathdate = { day = 29 month = november year = 1962 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	# Missiles are spotted
 	action = {
@@ -309,7 +309,7 @@ event = {
 
 	date = { day = 20 month = october year = 1962 }
 	offset = 7
-	deathdate = { day = 29 month = november year = 1962 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	# Propose negotiations
 	action = {
@@ -531,7 +531,7 @@ event = {
 
 	date = { day = 0 month = december year = 1962 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT_8500213_A
@@ -564,7 +564,7 @@ event = {
 
 	date = { day = 0 month = december year = 1962 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT_8500214_A
@@ -595,7 +595,7 @@ event = {
 
 	date = { day = 0 month = december year = 1962 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT_8500215_A

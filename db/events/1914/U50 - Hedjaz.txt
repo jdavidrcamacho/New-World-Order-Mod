@@ -67,7 +67,7 @@ event = {
 	
 	date = { day = 0 month = june year = 1916 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2233502_ACTIONA" # Join the War !

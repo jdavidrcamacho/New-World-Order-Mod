@@ -35,7 +35,7 @@ event = {
 
 	date = { day = 0 month = january year = 1960 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1960 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8229000_A # Put forward those claims
@@ -74,7 +74,7 @@ event = {
 
 	date = { day = 0 month = january year = 1961 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1961 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8229001_A # Initiate the policy
@@ -114,7 +114,7 @@ event = {
 
 	date = { day = 0 month = june year = 1962 }
 	offset = 30
-	deathdate = { day = 29 month = june year = 1962 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8229002_A # Hold the line! (high risk of war with China)
@@ -152,7 +152,7 @@ event = {
 
 	date = { day = 0 month = august year = 1962 }
 	offset = 30
-	deathdate = { day = 29 month = august year = 1962 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8229003_A # This means war!
@@ -208,7 +208,7 @@ event = {
 
 	date = { day = 0 month = september year = 1962 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1962 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8229010_A # Send a letter
@@ -242,7 +242,7 @@ event = {
 
 	date = { day = 0 month = september year = 1962 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1962 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8229011_A # We can do better
@@ -294,7 +294,7 @@ event = {
 
 	date = { day = 0 month = november year = 1962 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8229020_A # It's enough for us, announce end of war
@@ -372,7 +372,7 @@ event = {
 
 	date = { day = 0 month = november year = 1962 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8229022_A # It's enough for us, announce end of war
@@ -456,7 +456,7 @@ event = {
 
 	date = { day = 0 month = november year = 1962 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8229030_A # It's enough for us, announce end of war
@@ -545,7 +545,7 @@ event = {
 
 	date = { day = 0 month = november year = 1962 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8229032_A # It's enough for us, announce end of war
@@ -636,7 +636,7 @@ event = {
 
 	date = { day = 0 month = november year = 1962 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8229034_A # Set Tibet free!
@@ -671,7 +671,7 @@ event = {
 
 	date = { day = 0 month = november year = 1962 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8229035_A
@@ -722,7 +722,7 @@ event = {
 
 	date = { day = 0 month = january year = 1960 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1960 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8229100_A # Put forward those claims
@@ -761,7 +761,7 @@ event = {
 
 	date = { day = 0 month = january year = 1961 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1961 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8229101_A # Initiate the policy
@@ -801,7 +801,7 @@ event = {
 
 	date = { day = 0 month = june year = 1962 }
 	offset = 30
-	deathdate = { day = 29 month = june year = 1962 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8229102_A # Hold the line! (high risk of war with China)
@@ -839,7 +839,7 @@ event = {
 
 	date = { day = 0 month = august year = 1962 }
 	offset = 30
-	deathdate = { day = 29 month = august year = 1962 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8229103_A # This means war!
@@ -895,7 +895,7 @@ event = {
 
 	date = { day = 0 month = september year = 1962 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1962 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8229110_A # Send a letter
@@ -929,7 +929,7 @@ event = {
 
 	date = { day = 0 month = september year = 1962 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1962 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8229111_A # We can do better
@@ -981,7 +981,7 @@ event = {
 
 	date = { day = 0 month = november year = 1962 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8229120_A # It's enough for us, announce end of war
@@ -1059,7 +1059,7 @@ event = {
 
 	date = { day = 0 month = november year = 1962 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8229122_A # It's enough for us, announce end of war
@@ -1143,7 +1143,7 @@ event = {
 
 	date = { day = 0 month = november year = 1962 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8229130_A # It's enough for us, announce end of war
@@ -1232,7 +1232,7 @@ event = {
 
 	date = { day = 0 month = november year = 1962 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8229132_A # It's enough for us, announce end of war
@@ -1323,7 +1323,7 @@ event = {
 
 	date = { day = 0 month = november year = 1962 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8229134_A # Set Tibet free!
@@ -1358,7 +1358,7 @@ event = {
 
 	date = { day = 0 month = november year = 1962 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8229135_A

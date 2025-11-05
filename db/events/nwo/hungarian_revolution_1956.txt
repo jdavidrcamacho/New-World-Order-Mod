@@ -16,7 +16,7 @@ event = {
 
 	date = { day = 23 month = october year = 1956 }
 	offset = 1
-	deathdate = { day = 25 month = october year = 1956 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8501101_A #"Topple the statue of Stalin"
@@ -56,7 +56,7 @@ event = {
 
 	date = { day = 29 month = october year = 1956 }
 	offset = 1
-	deathdate = { day = 2 month = november year = 1956 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8501102_A #"Freedom!"
@@ -93,7 +93,7 @@ event = {
 
 	date = { day = 4 month = november year = 1956 }
 	offset = 1
-	deathdate = { day = 6 month = november year = 1956 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8501103_A #"We must intervene"
@@ -134,7 +134,7 @@ event = {
 
 	date = { day = 29 month = october year = 1956 }
 	offset = 14
-	deathdate = { day = 29 month = december year = 1956 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = OK
@@ -285,7 +285,7 @@ event = {
 
 	date = { day = 0 month = june year = 1956 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1956 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT_8501110_A # Withdraw
@@ -381,7 +381,7 @@ event = {
 
 	date = { day = 0 month = june year = 1956 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1956 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT_8501112_A # Ignore

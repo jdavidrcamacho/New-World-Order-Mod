@@ -27,7 +27,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1933 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/EXP_Russia.ai" }
@@ -52,7 +52,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1933 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/GRE_Italy.ai" }
@@ -79,7 +79,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1933 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/EXP_Russia.ai" }
@@ -112,7 +112,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = alliance which = GER when = 1 }
@@ -140,7 +140,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		command = { type = secedearea which = GER value = "East Serbia" }
@@ -171,7 +171,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = secedearea which = GER value = "Central Serbia" }
@@ -206,7 +206,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = secedearea which = GER value = "Central Serbia" }
@@ -289,7 +289,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/YUG_Balklans.ai" }
@@ -318,7 +318,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = secedeprovince which = ITA value = 367 } # Ioannina - Balkan
@@ -371,7 +371,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = control which = ITA value = 367 }
@@ -415,7 +415,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = secedeprovince which = ITA value = 367 } # Ioannina - Balkan
@@ -471,7 +471,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = control which = ITA value = 367 }
@@ -518,7 +518,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = province_revoltrisk  which = 392 value = 15 }
@@ -576,7 +576,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = { 
 		command = { type = ai which = "switch/YUG_Neutrality.ai" }
@@ -606,7 +606,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = trigger which = 3003070 }
@@ -680,7 +680,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = { 
 		command = { type = ai which = "switch/BUL_Claims.ai" }
@@ -711,7 +711,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = { 
 		command = { type = ai which = "switch/Neutrality_Change.ai" }
@@ -747,7 +747,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = { 
 		command = { type = ai which = "switch/Neutrality_Change.ai" }
@@ -771,7 +771,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = { 
 		command = { type = ai which = "switch/CZE_Axis.ai" }
@@ -1041,7 +1041,7 @@ event = {
 	
 	date = { day = 13 month = november year = 1939 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/Neutrality_Change.ai" }
@@ -1075,7 +1075,7 @@ event = {
 	
 	date = { day = 13 month = november year = 1939 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = alliance which = GER when = 1 }
@@ -1108,7 +1108,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/POL_Defense_GER.ai" }
@@ -1143,7 +1143,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1940 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1942 }	
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		trigger = {
@@ -1181,7 +1181,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1935 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 19412 }	
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/Baltic_Claims.ai" }
@@ -1221,7 +1221,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1936 }
 	offset = 10
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	name = "AI_EVENT"
 	
 	action_a = {

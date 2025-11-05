@@ -16,7 +16,7 @@ event = {
 
 	date = { day = 0 month = january year = 1945 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1972 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -52,7 +52,7 @@ event = {
 
 	date = { day = 0 month = january year = 1973 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1973 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -81,7 +81,7 @@ event = {
 
 	date = { day = 0 month = january year = 1974 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1974 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -110,7 +110,7 @@ event = {
 
 	date = { day = 0 month = january year = 1975 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1975 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_DEATH
@@ -143,7 +143,7 @@ event = {
 
 	date = { day = 0 month = january year = 1976 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1976 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -169,7 +169,7 @@ event = {
 
 	date = { day = 0 month = january year = 1977 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1978 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_RIGHT
@@ -209,7 +209,7 @@ event = {
 
 	date = { day = 0 month = january year = 1979 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1980 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_RIGHT
@@ -249,7 +249,7 @@ event = {
 
 	date = { day = 0 month = january year = 1981 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1981 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -273,7 +273,7 @@ event = {
 
 	date = { day = 0 month = january year = 1982 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1985 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_LEFT
@@ -313,7 +313,7 @@ event = {
 
 	date = { day = 0 month = january year = 1986 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1988 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_LEFT
@@ -369,7 +369,7 @@ event = {
 #		command = { type = dissent value = -3 }
 #		command = { type = set_domestic which = democratic value = 8 }
 #		command = { type = set_domestic which = political_left value = 4 }
-#		command = { type = headofgovernment which = 35398 } # JosÈ Maria Aznar
+#		command = { type = headofgovernment which = 35398 } # Jos√© Maria Aznar
 #	}
 #	action = {
 #		name = EVT_ELECTIONS_NOCHANGE
@@ -400,7 +400,7 @@ event = {
 
 	date = { day = 0 month = january year = 1978 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1985 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8014312_A
@@ -427,7 +427,7 @@ event = {
 
 	date = { day = 0 month = january year = 1962 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1972 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -833,12 +833,12 @@ event = {
 		command = { type = dissent value = 5 }
 		command = { type = relation which = FRA value = 20 }
 		command = { type = money value = -1500 }
-		command = { type = add_corps which = "La LegiÛn EspaÒola" value = land where = 987 } #El Aiun 
-		command = { type = add_division which = "6a Bandera de la LegiÛn" value = infantry when = 16 where = artillery }
-		command = { type = add_division which = "2a Bandera de la LegiÛn" value = BERGSJAEGER when = 15 where = engineer }
-		command = { type = add_corps which = "GuarniciÛn Africana Oeste" value = land where = 715 } #Tangier
+		command = { type = add_corps which = "La Legi√≥n Espa√±ola" value = land where = 987 } #El Aiun 
+		command = { type = add_division which = "6a Bandera de la Legi√≥n" value = infantry when = 16 where = artillery }
+		command = { type = add_division which = "2a Bandera de la Legi√≥n" value = BERGSJAEGER when = 15 where = engineer }
+		command = { type = add_corps which = "Guarnici√≥n Africana Oeste" value = land where = 715 } #Tangier
 		command = { type = add_division which = "1a Division de Regulares" value = GARRISON when = 7 where = artillery }
-		command = { type = add_corps which = "GuarniciÛn Africana Este" value = land where = 716 } #Nador
+		command = { type = add_corps which = "Guarnici√≥n Africana Este" value = land where = 716 } #Nador
 		command = { type = add_division which = "2a Division de Regulares" value = GARRISON when = 7 where = artillery }		
 	}
 	action = {
@@ -1248,10 +1248,10 @@ event = {
 		ai_chance = 90
 		command = { type = dissent value = -7 }
 		command = { type = set_domestic which = political_left value = 7 }
-		command = { type = headofgovernment which = 76108 } # Felipe Gonz·lez M·rquez
-		command = { type = foreignminister which = 35003 } # Francisco Fernandez OrdoÒez
-		command = { type = armamentminister which = 35004 } # NarcÌs Serra i Serra
-		command = { type = ministerofsecurity which = 35005 } # JosÈ Barrionuevo PeÒa
+		command = { type = headofgovernment which = 76108 } # Felipe Gonz√°lez M√°rquez
+		command = { type = foreignminister which = 35003 } # Francisco Fernandez Ordo√±ez
+		command = { type = armamentminister which = 35004 } # Narc√≠s Serra i Serra
+		command = { type = ministerofsecurity which = 35005 } # Jos√© Barrionuevo Pe√±a
 	}
 	action = {
 		name = EVT_8018347_B
@@ -1285,7 +1285,7 @@ event = {
 	action = {
 		name = EVT_8018348_A
 		command = { type = dissent value = -1 }
-		command = { type = ministerofsecurity which = 76109 } # JosÈ Luis Corcuera Cuesta
+		command = { type = ministerofsecurity which = 76109 } # Jos√© Luis Corcuera Cuesta
 	}
 
 }
@@ -1315,10 +1315,10 @@ event = {
 		ai_chance = 90
 		command = { type = dissent value = -7 }
 		command = { type = set_domestic which = political_left value = 7 }
-		command = { type = headofgovernment which = 76108 } # Felipe Gonz·lez M·rquez
-		command = { type = foreignminister which = 35003 } # Francisco Fernandez OrdoÒez
-		command = { type = armamentminister which = 35004 } # NarcÌs Serra i Serra
-		command = { type = ministerofsecurity which = 76109 } # JosÈ Luis Corcuera Cuesta
+		command = { type = headofgovernment which = 76108 } # Felipe Gonz√°lez M√°rquez
+		command = { type = foreignminister which = 35003 } # Francisco Fernandez Ordo√±ez
+		command = { type = armamentminister which = 35004 } # Narc√≠s Serra i Serra
+		command = { type = ministerofsecurity which = 76109 } # Jos√© Luis Corcuera Cuesta
 	}
 	action = {
 		name = EVT_8018349_B
@@ -1358,10 +1358,10 @@ event = {
 		ai_chance = 90
 		command = { type = dissent value = -7 }
 		command = { type = set_domestic which = political_left value = 7 }
-		command = { type = headofgovernment which = 76108 } # Felipe Gonz·lez M·rquez
-		command = { type = foreignminister which = 35003 } # Francisco Fernandez OrdoÒez
-		command = { type = armamentminister which = 35004 } # NarcÌs Serra i Serra
-		command = { type = ministerofsecurity which = 76109 } # JosÈ Luis Corcuera Cuesta
+		command = { type = headofgovernment which = 76108 } # Felipe Gonz√°lez M√°rquez
+		command = { type = foreignminister which = 35003 } # Francisco Fernandez Ordo√±ez
+		command = { type = armamentminister which = 35004 } # Narc√≠s Serra i Serra
+		command = { type = ministerofsecurity which = 76109 } # Jos√© Luis Corcuera Cuesta
 	}
 	action = {
 		name = EVT_8018350_B
@@ -1410,10 +1410,10 @@ event = {
 		ai_chance = 10
 		command = { type = dissent value = -1 }
 		command = { type = set_domestic which = political_left value = 3 }
-		command = { type = headofgovernment which = 76108 } # Felipe Gonz·lez M·rquez
-		command = { type = foreignminister which = 35003 } # Francisco Fernandez OrdoÒez
-		command = { type = armamentminister which = 35004 } # NarcÌs Serra i Serra
-		command = { type = ministerofsecurity which = 76109 } # JosÈ Luis Corcuera Cuesta
+		command = { type = headofgovernment which = 76108 } # Felipe Gonz√°lez M√°rquez
+		command = { type = foreignminister which = 35003 } # Francisco Fernandez Ordo√±ez
+		command = { type = armamentminister which = 35004 } # Narc√≠s Serra i Serra
+		command = { type = ministerofsecurity which = 76109 } # Jos√© Luis Corcuera Cuesta
 	}
 }
 
@@ -1443,8 +1443,8 @@ event = {
 		command = { type = dissent value = -7 }
 		command = { type = set_domestic which = political_left value = 7 }
 		command = { type = headofgovernment which = 76001 } # Jose Maria Aznar
-		command = { type = foreignminister which = 76115 } # Josep PiquÈ Camps
-		command = { type = armamentminister which = 76018 } # ¡ngel Jes˙s Acebes Paniagua
+		command = { type = foreignminister which = 76115 } # Josep Piqu√© Camps
+		command = { type = armamentminister which = 76018 } # √Ångel Jes√∫s Acebes Paniagua
 		command = { type = ministerofsecurity which = 76113 } # Jaime Mayor Oreja
 	}
 	action = {
@@ -1452,7 +1452,7 @@ event = {
 		ai_chance = 10
 		command = { type = dissent value = -1 }
 		command = { type = set_domestic which = political_left value = 3 }
-		command = { type = headofgovernment which = 76114 } # JosÈ JoaquÌn Almunia Amann
+		command = { type = headofgovernment which = 76114 } # Jos√© Joaqu√≠n Almunia Amann
 	}
 }
 
@@ -1679,8 +1679,8 @@ event = {
 		command = { type = dissent value = -7 }
 		command = { type = set_domestic which = political_left value = 7 }
 		command = { type = headofgovernment which = 76035 } # Jose luis rodriguez zapatero
-		command = { type = foreignminister which = 76037 } # Miguel ¡ngel Moratinos
-		command = { type = armamentminister which = 76043 } # JosÈ Bono
+		command = { type = foreignminister which = 76037 } # Miguel √Ångel Moratinos
+		command = { type = armamentminister which = 76043 } # Jos√© Bono
 		command = { type = ministerofsecurity which = 76049 } # Jose Antonio Alonso
 		command = { type = chiefofstaff which = 76060 } # Jose Julio Rodriguez
 	}
@@ -1743,8 +1743,8 @@ event = {
 	action = {
 		name = EVT_8014363_A
 		command = { type = dissent value = 1 }
-		command = { type = sleepminister which = 76043 } # JosÈ Bono
-		command = { type = ministerofsecurity which = 76049 } # JosÈ Antonio Alonso
+		command = { type = sleepminister which = 76043 } # Jos√© Bono
+		command = { type = ministerofsecurity which = 76049 } # Jos√© Antonio Alonso
 		
 	}
 }
@@ -1805,7 +1805,7 @@ event = {
 
 
 # ##########################################################################
-# ETA Attack in  Sang¸esa Navarra
+# ETA Attack in  Sang√ºesa Navarra
 # ##########################################################################
 
 event = {
@@ -1971,7 +1971,7 @@ event = {
 
 	action = {
 		name = EVT_8014371_A
-		command = { type = add_corps which = "Brigada Plus Ultra" value = land where = 441 } #CoruÒa
+		command = { type = add_corps which = "Brigada Plus Ultra" value = land where = 441 } #Coru√±a
 		command = { type = add_division which = "Brigada Plus Ultra I" value = garrison when = 8 where = engineer }
 		command = { type = dissent value = 1 }
 		command = { type = relation which = DOM value = 50 }
@@ -3037,7 +3037,7 @@ event = {
 		command = { type = dissent value = -7 }
 		command = { type = set_domestic which = political_left value = 7 }
 		command = { type = headofgovernment which = 76035 } # Jose luis rodriguez zapatero
-		command = { type = foreignminister which = 76037 } # Miguel ¡ngel Moratinos
+		command = { type = foreignminister which = 76037 } # Miguel √Ångel Moratinos
 		command = { type = armamentminister which = 76049 } # Jose Antonio Alonso
 		command = { type = ministerofsecurity which = 76051 } # Alfredo Perez Rubalcaba
 		command = { type = chiefofstaff which = 76058 } # Felix Sanz Roldan
@@ -3092,7 +3092,7 @@ event = {
 		command = { type = dissent value = -1 }
 		command = { type = set_domestic which = political_left value = 7 }
 		command = { type = headofgovernment which = 76035 } # Jose luis rodriguez zapatero
-		command = { type = foreignminister which = 76037 } # Miguel ¡ngel Moratinos
+		command = { type = foreignminister which = 76037 } # Miguel √Ångel Moratinos
 		command = { type = armamentminister which = 76049 } # Jose Antonio Alonso
 		command = { type = ministerofsecurity which = 76051 } # Alfredo Perez Rubalcaba
 		command = { type = chiefofstaff which = 76058 } # Felix Sanz Roldan
@@ -3114,7 +3114,7 @@ event = {
 
 	date = { day = 0 month = january year = 1955 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1956 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_HAPPYBIRTHDAY"

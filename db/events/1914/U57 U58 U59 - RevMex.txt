@@ -55,7 +55,7 @@ event = {
 	
 	date = { day = 4 month = august year = 1914 }
 	offset = 14
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 	name = "EVT1914_2250500_ACTIONA" # Launch raid 
@@ -138,7 +138,7 @@ event = {
 	
 	date = { day = 4 month = august year = 1914 }
 	offset = 14
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 	name = "EVT1914_2250503_ACTIONA" # Launch raid 
@@ -183,7 +183,7 @@ event = {
 	
 	date = { day = 4 month = august year = 1914 }
 	offset = 14
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 	name = "EVT1914_2250504_ACTIONA" # Launch raid 
@@ -234,7 +234,7 @@ event = {
 	
 	date = { day = 4 month = august year = 1914 }
 	offset = 14
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 	name = "EVT1914_2250505_ACTIONA" # Launch raid 
@@ -279,7 +279,7 @@ event = {
 	
 	date = { day = 4 month = august year = 1914 }
 	offset = 14
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 	name = "EVT1914_2250506_ACTIONA" # Launch raid 
@@ -315,7 +315,7 @@ event = {
 
 	date = { day = 0 month = january year = 1915 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1964 }
+deathdate = { day = 29 month = december year = 1999 }
    
 	action = {
 		ai_chance = 5
@@ -354,7 +354,7 @@ event = {
 
 	date = { day = 0 month = january year = 1910 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = "EVT1914_2038550_NAME"
 	desc = "EVT1914_2038550_DESC"
@@ -394,7 +394,7 @@ event = {
 
 	date = { day = 0 month = january year = 1910 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT1914_2038551_ACTIONA"
@@ -424,7 +424,7 @@ event = {
 
 	date = { day = 0 month = january year = 1910 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = "EVT1914_2038550_NAME"
 	desc = "EVT1914_2038550_DESC"
@@ -464,7 +464,7 @@ event = {
 
 	date = { day = 0 month = january year = 1910 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT1914_2038551_ACTIONA"
@@ -496,7 +496,7 @@ event = {
 
 	date = { day = 0 month = january year = 1910 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1920 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		ai_chance = 5
@@ -551,7 +551,7 @@ event = {
 
 	date = { day = 0 month = january year = 1910 }
 	offset = 45
-	deathdate = { day = 29 month = december year = 1917 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		ai_chance = 3
@@ -595,7 +595,7 @@ event = {
 
 	date = { day = 0 month = january year = 1915 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1964 }
+deathdate = { day = 29 month = december year = 1999 }
    
 	action = {
 		ai_chance = 5

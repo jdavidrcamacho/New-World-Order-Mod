@@ -15,7 +15,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = 
 		{

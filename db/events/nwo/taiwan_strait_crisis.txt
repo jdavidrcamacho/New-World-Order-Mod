@@ -17,7 +17,7 @@ event = {
 
 	date = { day = 3 month = september year = 1954 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# Begin artillery bombardment
 	action = {
@@ -59,7 +59,7 @@ event = {
 
 	date = { day = 3 month = september year = 1954 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# Propose defense treaty
 	action = {
@@ -104,7 +104,7 @@ event = {
 
 	date = { day = 2 month = december year = 1954 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# Accept defense treaty
 	action = {
@@ -145,7 +145,7 @@ event = {
 
 	date = { day = 0 month = january year = 1955 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# "All-out war"
 	action = {
@@ -187,7 +187,7 @@ event = {
 
 	date = { day = 0 month = january year = 1955 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# Back down
 	action = {
@@ -228,7 +228,7 @@ event = {
 
 	date = { day = 23 month = august year = 1958 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# Bombardment and air clashes
 	action = {
@@ -297,7 +297,7 @@ event = {
 
 	date = { day = 0 month = january year = 1955 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# Take their side!
 	action = {
@@ -341,7 +341,7 @@ event = {
 
 	date = { day = 0 month = january year = 1955 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# Do nothing
 	action = {
@@ -386,7 +386,7 @@ event = {
 
 	date = { day = 0 month = january year = 1955 }
 	offset = 2
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	# Back off
 	action = {
@@ -426,7 +426,7 @@ event = {
 
 	date = { day = 0 month = january year = 1955 }
 	offset = 2
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	# So it is war (WW3)
 	action = {

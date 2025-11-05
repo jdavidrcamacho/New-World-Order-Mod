@@ -44,7 +44,7 @@ event = {
 
 	date = { day = 0 month = january year = 1945 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 9999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# 1945
 	action = {
@@ -181,7 +181,7 @@ event = {
 
 	date = { day = 0 month = january year = 1945 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 9999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# 1945
 	action = {
@@ -413,7 +413,7 @@ event = {
 
 	date = { day = 0 month = january year = 1945 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 9999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# 1945
 	action = {
@@ -567,7 +567,7 @@ event = {
 
 	date = { day = 0 month = january year = 1945 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 9999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# 1945
 	action = {
@@ -781,7 +781,7 @@ event = {
 
 	date = { day = 0 month = january year = 1945 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 9999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# 1945
 	action = {
@@ -950,7 +950,7 @@ event = {
 
 	date = { day = 0 month = january year = 1945 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 9999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# 1945
 	action = {
@@ -1077,7 +1077,7 @@ event = {
 
 	date = { day = 0 month = january year = 1945 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 9999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# 1945
 	action = {
@@ -1315,7 +1315,7 @@ event = {
 
 	date = { day = 0 month = january year = 1945 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 9999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# 1945
 	action = {
@@ -1551,7 +1551,7 @@ event = {
 
 	date = { day = 0 month = january year = 1945 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 9999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# 1945 WW3
 	action = {
@@ -1744,7 +1744,7 @@ event = {
 
 	date = { day = 0 month = january year = 1945 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1949 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# 1945 WW3
 	action = {
@@ -1792,7 +1792,7 @@ event = {
 
 	date = { day = 0 month = january year = 1945 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 9999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# 1945 WW3
 	action = {
@@ -1985,7 +1985,7 @@ event = {
 
 	date = { day = 0 month = january year = 1945 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1949 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# 1945 WW3
 	action = {
@@ -2033,7 +2033,7 @@ event = {
 
 	date = { day = 0 month = january year = 1945 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 9999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# 1945 WW3
 	action = {
@@ -2352,7 +2352,7 @@ event = {
 
 	date = { day = 0 month = january year = 1945 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 9999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# 1945 WW3
 	action = {
@@ -2675,7 +2675,7 @@ event = {
 
 	date = { day = 0 month = january year = 1945 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 9999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# 1945 WW3
 	action = {
@@ -3018,7 +3018,7 @@ event = {
 
 	date = { day = 0 month = january year = 1945 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 9999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# 1945
 	action = {
@@ -3215,7 +3215,7 @@ event = {
 
 	date = { day = 0 month = january year = 1945 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 9999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# 1945
 	action = {
@@ -3412,7 +3412,7 @@ event = {
 
 	date = { day = 0 month = january year = 1945 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 9999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# 1945 WW3
 	action = {
@@ -3731,7 +3731,7 @@ event = {
 
 	date = { day = 0 month = january year = 1945 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 9999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# 1945 WW3
 	action = {

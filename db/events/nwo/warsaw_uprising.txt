@@ -22,7 +22,7 @@ event = {
 
     date = { day = 0 month = january year = 1943 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1950 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8222000_A # Sink them in blood
@@ -54,7 +54,7 @@ event = { # Soviets consider supporting Warsaw Uprising
 
     date = { day = 0 month = january year = 1943 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1950 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8222001_A # Let us regroup and wait
@@ -93,7 +93,7 @@ event = { # Allied help for the Warsaw Uprising
 
     date = { day = 0 month = january year = 1943 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1950 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8222002_A # We cannot help much 
@@ -129,7 +129,7 @@ event = { # Randomizer
 
     date = { day = 0 month = january year = 1943 }
     offset = 30
-	deathdate = { day = 29 month = december year = 1950 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		ai_chance = 100
@@ -250,7 +250,7 @@ event = { # German reaction
 
     date = { day = 0 month = january year = 1943 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1950 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8222004_A
@@ -277,7 +277,7 @@ event = { # German reaction
 
     date = { day = 0 month = january year = 1943 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1950 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8222005_A
@@ -304,7 +304,7 @@ event = { # Soviet reaction
 
     date = { day = 0 month = january year = 1943 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1950 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8222006_A
@@ -327,7 +327,7 @@ event = { # Soviet reaction
 
     date = { day = 0 month = january year = 1943 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1950 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8222007_A
@@ -353,7 +353,7 @@ event = { # Soviet reaction
 
     date = { day = 0 month = january year = 1943 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1950 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8222008_A
@@ -379,7 +379,7 @@ event = {
 
     date = { day = 0 month = january year = 1943 }
     offset = 30
-	deathdate = { day = 29 month = december year = 1950 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8222009_A
@@ -396,13 +396,13 @@ event = {
 		command = { type = headofstate which = 60016 } #Wladyslaw Raczkiewicz
 		command = { type = headofgovernment which = 60025 } #Stanislaw Mikolajczyk
 		command = { type = foreignminister which = 60038 } # Tadeusz Romer
-		command = { type = armamentminister which = 60065 } # Józef Haller
+		command = { type = armamentminister which = 60065 } # JÃ³zef Haller
 		command = { type = ministerofsecurity which = 60069 } # Eugeniusz Kwiatkowski
 		command = { type = ministerofintelligence which = 60084 } # Adam Tarnowski
 		command = { type = chiefofstaff which = 60098 } # Leopold Okulicki
-		command = { type = chiefofarmy which = 60102 } # Tadeusz Bór-Komorowski
-		command = { type = chiefofnavy which = 60106 } # Józef Unrug
-		command = { type = chiefofair which = 60110 } # Ludomi³ Rayski
+		command = { type = chiefofarmy which = 60102 } # Tadeusz BÃ³r-Komorowski
+		command = { type = chiefofnavy which = 60106 } # JÃ³zef Unrug
+		command = { type = chiefofair which = 60110 } # LudomiÂ³ Rayski
 		
 		command = { type = guarantee which = ENG where = POL }
 		command = { type = guarantee which = USA where = POL }

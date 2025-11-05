@@ -82,7 +82,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 	name = "EVT1914_2023502_ACTIONA" # We are defeated
@@ -135,7 +135,7 @@ event = {
 	
 	date = { day = 28 month = june year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2023503_ACTIONA" # Romania lives its darkest hour...

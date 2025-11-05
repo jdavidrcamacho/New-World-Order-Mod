@@ -30,7 +30,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = 
 		{
@@ -43,7 +43,7 @@ event = {
 			ai_chance = 10
 			command = { type = setflag which = FRA1914StartupDone }
 			command = { type = setflag which = FRA1914_XXI }			
-			command = { type = war which = SCH }	#Plan XXI – reversed Rupprecht : offensive, with violation of Swiss neutrality if necessary				
+			command = { type = war which = SCH }	#Plan XXI Â– reversed Rupprecht : offensive, with violation of Swiss neutrality if necessary				
 			}
 }
 
@@ -63,7 +63,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = 
 		{
@@ -91,7 +91,7 @@ event = {
 
 	date = { day = 0 month = january year = 1916 }
 	offset = 91
-	deathdate = { day = 29 month = december year = 1920 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		command = { type = build_brigade value = super_heavy_armor when = 3 cost = 0.1 where = 90 }
@@ -115,7 +115,7 @@ event = {
 
 	date = { day = 0 month = january year = 1916 }
 	offset = 91
-	deathdate = { day = 29 month = december year = 1920 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		command = { type = build_brigade value = heavy_armor when = 3 cost = 0.1 where = 90 }

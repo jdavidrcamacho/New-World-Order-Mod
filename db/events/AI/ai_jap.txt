@@ -55,7 +55,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/JAP_China.ai" }
@@ -85,7 +85,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/JAP_Backoff.ai" }
@@ -114,7 +114,7 @@ event = {
 	
         date = { day = 1 month = june year = 1937 }
         offset = 5
-	deathdate = { day = 15 month = september year = 1937 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/JAP_Backoff.ai" }
@@ -138,7 +138,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/JAP_Vichy_IndoChina.ai" }
@@ -221,7 +221,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_setflag which = ChinaBackoff }
@@ -306,7 +306,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_clrflag which = ChinaBackoff }
@@ -453,7 +453,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_clrflag which = ChinaCenter }
@@ -595,7 +595,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_setflag which = ChinaCenter }
@@ -682,7 +682,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_clrflag which = ChinaCenter }
@@ -723,7 +723,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_clrflag which = AttackChina }
@@ -785,7 +785,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_setflag which = AttackChina }
@@ -831,7 +831,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_setflag which = AttackCGX }
@@ -872,7 +872,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_setflag which = AttackCSX }
@@ -910,7 +910,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_setflag which = JAPAirAINaval }
@@ -955,7 +955,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_clrflag which = JAPAirAINaval }
@@ -1033,7 +1033,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_setflag which = JAPInvadePHI }
@@ -1123,7 +1123,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_clrflag which = JAPInvadePHI }
@@ -1243,7 +1243,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_clrflag which = JAPInvadePHI }
@@ -1387,7 +1387,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_clrflag which = JAPInvadePHI }
@@ -1538,7 +1538,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_clrflag which = JAPInvadePHI }
@@ -1594,7 +1594,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_setflag which = JAPBuildStandard }
@@ -1647,7 +1647,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_clrflag which = JAPBuildStandard }
@@ -1720,7 +1720,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_setflag which = JAPHomeland }
@@ -1796,7 +1796,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_clrflag which = JAPHomeland }
@@ -1835,7 +1835,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_setflag which = ChinaBackoffSiam }
@@ -1874,7 +1874,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_setflag which = ChinaBackoffSiam }
@@ -1947,7 +1947,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1964 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		#command = { type = removeclaim which = 1245 } # Tangschan, so U87 is the AI leader in this theater

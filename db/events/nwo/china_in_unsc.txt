@@ -19,7 +19,7 @@ event = {
 
 	date = { day = 0 month = january year = 1944 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8207000_A
@@ -57,7 +57,7 @@ event = {
 
 	date = { day = 0 month = january year = 1944 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8207001_A
@@ -121,7 +121,7 @@ event = {
 
 	date = { day = 0 month = january year = 1950 }
 	offset = 30
-	deathdate = { day = 29 month = july year = 1950 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8207003_A
@@ -185,7 +185,7 @@ event = {
 
 	date = { day = 0 month = september year = 1950 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# End boycott
 	action = {

@@ -62,7 +62,7 @@ event = {
 
     date = { day = 0 month = january year = 1936 }
     offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		ai_chance = 50
@@ -178,7 +178,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8341001_A
@@ -219,7 +219,7 @@ event = { # The surrender instrument is signed
 	
 	date = { day = 0 month = january year = 1936 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8342000_A
@@ -538,7 +538,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1936 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8342005_A
@@ -580,7 +580,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1936 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8342006_A
@@ -619,7 +619,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1936 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8343000_A #"Install isolationist government and invite HRH Edward VIII"
@@ -761,7 +761,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1936 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT_8343010_A
@@ -811,7 +811,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1936 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8344000_A
@@ -986,7 +986,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1936 }
     offset = 7
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK

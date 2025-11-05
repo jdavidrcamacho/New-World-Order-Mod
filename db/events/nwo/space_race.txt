@@ -40,7 +40,7 @@ event = {
 
       date = { day = 0 month = january year = 1944 }
       offset = 30
-      deathdate = { day = 29 month = december year = 1948 }
+deathdate = { day = 29 month = december year = 1999 }
      
 	 # Soviets get the engineers
       action = {
@@ -74,7 +74,7 @@ event = {
         
       date = { day = 0 month = january year = 1944 }
       offset = 30
-      deathdate = { day = 29 month = december year = 1948 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	  # Americans get the engineers
       action = {
@@ -111,7 +111,7 @@ event = {
 
       date = { day = 0 month = january year = 1944 }
       offset = 30
-      deathdate = { day = 29 month = december year = 1948 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	  # Americans get the engineers
       action = {
@@ -199,7 +199,7 @@ event = {
 
       date = { day = 0 month = january year = 1956 }
       offset = 1000
-      deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	  # Soviets are first
       action = {
@@ -250,7 +250,7 @@ event = {
 
       date = { day = 0 month = january year = 1956 }
       offset = 360
-      deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	  # Soviets are first
       action = {
@@ -307,7 +307,7 @@ event = {
 
       date = { day = 0 month = january year = 1956 }
       offset = 360
-      deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	  # Soviets are first
       action = {
@@ -436,7 +436,7 @@ event = {
 
       date = { day = 0 month = january year = 1960 }
       offset = 360
-      deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	  # Soviets are first
       action = {
@@ -493,7 +493,7 @@ event = {
 
       date = { day = 0 month = january year = 1960 }
       offset = 360
-      deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	  # Soviets are first
       action = {
@@ -555,7 +555,7 @@ event = {
 
       date = { day = 0 month = january year = 1960 }
       offset = 360
-      deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
  
 	  # Soviets are first
       action = {
@@ -683,7 +683,7 @@ event = {
 
       date = { day = 0 month = january year = 1968 }
       offset = 360
-      deathdate = { day = 29 month = december year = 1975 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	  # Soviets are first
       action = {
@@ -740,7 +740,7 @@ event = {
 
       date = { day = 0 month = january year = 1968 }
       offset = 360
-      deathdate = { day = 29 month = december year = 1975 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	  # Soviets are first
       action = {
@@ -802,7 +802,7 @@ event = {
 
       date = { day = 0 month = january year = 1968 }
       offset = 360
-      deathdate = { day = 29 month = december year = 1975 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	  # Soviets are first
       action = {

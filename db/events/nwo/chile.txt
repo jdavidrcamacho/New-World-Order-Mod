@@ -13,7 +13,7 @@ event = {
 
 	date = { day = 0 month = january year = 1946 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1951 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_ELECTIONS_LEFT"
@@ -63,7 +63,7 @@ event = {
 
 	date = { day = 0 month = january year = 1952 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1957 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_ELECTIONS_RIGHT"
@@ -113,7 +113,7 @@ event = {
 
 	date = { day = 0 month = january year = 1958 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_ELECTIONS_RIGHT"
@@ -155,7 +155,7 @@ event = {
 
 	date = { day = 0 month = january year = 1964 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1969 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_RIGHT
@@ -197,7 +197,7 @@ event = {
 
 	date = { day = 0 month = january year = 1970 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1972 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_LEFT
@@ -236,7 +236,7 @@ event = {
 
 	date = { day = 0 month = january year = 1973 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1989 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8003006_A
@@ -271,7 +271,7 @@ event = {
 
 	date = { day = 0 month = january year = 1990 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_LEFT
@@ -279,8 +279,8 @@ event = {
 		command = { type = dissent value = -12 }
 		command = { type = set_domestic which = democratic value = 7 }
 		command = { type = set_domestic which = political_left value = 5 }
-		command = { type = headofstate which = 210307 } # Patricio Aylwin Azócar
-		command = { type = headofgovernment which = 210308 } # Patricio Aylwin Azócar
+		command = { type = headofstate which = 210307 } # Patricio Aylwin AzÃ³car
+		command = { type = headofgovernment which = 210308 } # Patricio Aylwin AzÃ³car
 	}
 	action = {
 		name = EVT_ELECTIONS_RIGHT
@@ -288,8 +288,8 @@ event = {
 		command = { type = dissent value = -4 }
 		command = { type = set_domestic which = democratic value = 7 }
 		command = { type = set_domestic which = political_left value = 4 }
-		command = { type = headofstate which = 210309 } # Hernan Büchi Buc
-		command = { type = headofgovernment which = 210310 } # Hernan Büchi Buc
+		command = { type = headofstate which = 210309 } # Hernan BÃ¼chi Buc
+		command = { type = headofgovernment which = 210310 } # Hernan BÃ¼chi Buc
 	}
 	action = {
 		name = EVT_ELECTIONS_NOCHANGE
@@ -320,7 +320,7 @@ event = {
 
 	date = { day = 0 month = january year = 1980 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1980 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8003008_A
@@ -354,7 +354,7 @@ event = {
 
 	date = { day = 0 month = january year = 1988 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1988 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8003009_A

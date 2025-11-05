@@ -35,7 +35,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = 
 		{
@@ -89,7 +89,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 
 	action_a = 
@@ -125,7 +125,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 
 	action_a = 
@@ -179,7 +179,7 @@ event = {
 	
 	date = { day = 29 month = january year = 1914 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = { #
         	command = { trigger = { control = { province = 402 data = U09 } } type = activate_division which = 14000 value = 1001 where = 402 when = 0 }

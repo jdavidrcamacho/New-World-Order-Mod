@@ -19,7 +19,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1944 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1945 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/Major_NoIgnore.ai" }
@@ -50,7 +50,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1944 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1949 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/Minor_NoIgnore.ai" }

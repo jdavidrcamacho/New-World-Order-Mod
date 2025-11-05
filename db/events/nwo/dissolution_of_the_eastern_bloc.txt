@@ -88,7 +88,7 @@ event = {
 
 	date = { day = 0 month = january year = 1940 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT_8225000_A
@@ -306,7 +306,7 @@ event = {
 
 	date = { day = 0 month = january year = 1940 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT_8225001_A
@@ -476,7 +476,7 @@ event = {
 		
     date = { day = 0 month = january year = 1939 }
     offset = 13 #1
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8225002_A
@@ -502,7 +502,7 @@ event = {
 		
     date = { day = 0 month = january year = 1939 }
     offset = 13 #1
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8225003_A
@@ -528,7 +528,7 @@ event = {
 		
     date = { day = 0 month = january year = 1939 }
     offset = 13 #1
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8225004_A
@@ -581,7 +581,7 @@ event = {
 		
     date = { day = 0 month = january year = 1939 }
     offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8225005_A
@@ -637,7 +637,7 @@ event = {
 		
     date = { day = 0 month = january year = 1990 }
     offset = 30
-	deathdate = { day = 29 month = december year = 1990 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8225006_A
@@ -696,7 +696,7 @@ event = {
 		
     date = { day = 0 month = january year = 1939 }
     offset = 7
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK

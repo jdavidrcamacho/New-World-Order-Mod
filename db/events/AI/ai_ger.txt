@@ -81,7 +81,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_setflag which = GERInvadeNorway }
@@ -121,7 +121,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_clrflag which = GERInvadeNorway }
@@ -151,7 +151,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1937 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action_a = {
 		command = { type = ai which = "switch/GER_Poland.ai" }
@@ -209,7 +209,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1948 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/GER_Poland_After.ai" }
@@ -261,7 +261,7 @@ event = {
 
 	date = { day = 1 month = january year = 1933 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1948 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = sleepevent which = 3003004 }
@@ -316,7 +316,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/GER_Standard_Front.ai" }
@@ -373,7 +373,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/GER_Baklans.ai" }
@@ -401,7 +401,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_clrflag which = GERInvadeYugoslavia }
@@ -459,7 +459,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = { #Russian Campaign
 		command = { type = sleepevent which = 3003013 }
@@ -551,7 +551,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = { #Russian Campaign
 		command = { type = ai which = "switch/GER_Russia.ai" }
@@ -584,7 +584,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		command = { type = war which = YUG }
@@ -609,7 +609,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/GER_atwar.ai" }
@@ -660,7 +660,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/GER_Russia_Buildup.ai" }
@@ -696,7 +696,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = { #Russian Campaign
 		ai_chance = 80
@@ -730,7 +730,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 42
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/GER_War_SOV_USA.ai" }
@@ -761,7 +761,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 42
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_setflag which = GERBalticGarrison }
@@ -799,7 +799,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 42
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/GER_Baltic2.ai" }
@@ -831,7 +831,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 42
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/GER_Baltic_Russia.ai" }
@@ -864,7 +864,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_setflag which = GERInvadeSpain }
@@ -900,7 +900,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/GER_Winter.ai" }
@@ -928,7 +928,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/GER_Russia_Second_Year.ai" }
@@ -972,7 +972,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_setflag which = GERInvadePoland }
@@ -1030,7 +1030,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = war which = DEN }
@@ -1104,7 +1104,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {  # Sub Patrol North Atlantic
 		ai_chance = 35
@@ -1218,7 +1218,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_setflag which = GERAirAINaval }
@@ -1311,7 +1311,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_clrflag which = GERAirAINaval }
@@ -1406,7 +1406,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_clrflag which = GERAirAINaval }
@@ -1459,7 +1459,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_setflag which = GERDefendItaly }
@@ -1512,7 +1512,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_clrflag which = GERDefendItaly }
@@ -1557,7 +1557,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_setflag which = GERInvadeRussia }
@@ -1602,7 +1602,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_setflag which = GERInvadeEngland }
@@ -1634,7 +1634,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_setflag which = GERInvadeSpain }
@@ -1691,7 +1691,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_clrflag which = GERInvadeEngland }
@@ -1752,7 +1752,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_setflag which = GERBuildStandard }
@@ -1801,7 +1801,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_clrflag which = GERBuildStandard }
@@ -1837,7 +1837,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		command = { type = local_clrflag which = GERBuildStandard }
@@ -1868,7 +1868,7 @@ event = {
 
 	date = { day = 1 month = january year = 1933 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1939 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/GER_Build_Fort.ai" }
@@ -1894,7 +1894,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		command = { type = military_control which = GER where = HUN value = 1 }
@@ -1917,7 +1917,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		command = { type = military_control which = GER where = ROM value = 1 }
@@ -2010,7 +2010,7 @@ event = {	# Allows German AI to release RKs and transural puppets after victory 
 	
 	date = { day = 1 month = january year = 1936 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		command = { type = ai which = "switch/GER_Bitter_Peace.ai" }

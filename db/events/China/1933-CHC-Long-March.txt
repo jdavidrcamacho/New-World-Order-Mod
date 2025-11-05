@@ -37,7 +37,7 @@ event = {
 
 	date = { day = 0 month = january year = 1931 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1965 }
+deathdate = { day = 29 month = december year = 1999 }
 
     style = 2
     picture = "ccip_craf"
@@ -139,7 +139,7 @@ event = {
 
 	date = { day = 0 month = january year = 1931 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1965 }
+deathdate = { day = 29 month = december year = 1999 }
 
     style = 2
     picture = "ccip_cw"

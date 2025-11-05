@@ -1645,7 +1645,7 @@ event = { #Backup event that triggers at war when the player forgot to mobilize 
 
 	date = { day = 0 month = january year = 1914 }
 	offset = 12
-	deathdate = { day = 29 month = december year = 1963 }	
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "1350002name" 
@@ -1691,7 +1691,7 @@ event = { #Backup event that triggers at war when the player forgot to mobilize 
 
 	date = { day = 0 month = january year = 1914 }
 	offset = 35
-	deathdate = { day = 29 month = december year = 1963 }	
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "1350002name" 
@@ -1737,7 +1737,7 @@ event = { # generates 16 militia divisions during war
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		 trigger = { 
@@ -1851,7 +1851,7 @@ event = { # generates 3 Infantry Divisions. Polish and french volunteers
 	
 	date = { day = 0 month = january year = 1936 }
 	offset = 10
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 
 	
@@ -1890,7 +1890,7 @@ event = { #Friendly Warning
 
 	date = { day = 0 month = january year = 1914 }
 	offset = 270
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "1350000text8"

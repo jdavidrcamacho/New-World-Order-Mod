@@ -122,7 +122,7 @@ event = {
  	picture = "news_paper"
 	date = { day = 2 month = january year = 1936 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTIONNAME3802A" # That will hurt us more than them!
@@ -157,7 +157,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		ai_chance = 100
@@ -216,7 +216,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1936 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	name = "EVT_3806_NAME"
 	desc = "EVT_3806_DESC"
@@ -325,7 +325,7 @@ event = {
  	picture = "news_paper"
 	date = { day = 0 month = january year = 1939 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_3813_ACTA" #
@@ -375,7 +375,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 2
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	name = "EVT_3808_NAME"
 	desc = "EVT_3808_DESC"
@@ -473,7 +473,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 10
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		ai_chance = 100
@@ -1041,7 +1041,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 10
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		ai_chance = 100
@@ -1720,7 +1720,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 1
-	deathdate = { day = 3 month = january year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = "EVT_3831_NAME"
 	desc = "EVT_3831_DESC"
@@ -1779,7 +1779,7 @@ event = {
 	
 	date = { year = 1936 month = january day = 1 }
 	offset = 10
-	deathdate = { year = 1948 month = january day = 3 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_HURRAH" 
@@ -1859,7 +1859,7 @@ event = {
 
 	date = { day = 0 month = february year = 1936 }
 	offset = 14
-	deathdate = { day = 29 month = august year = 1945 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		ai_chance = 100
@@ -1962,7 +1962,7 @@ event = {
 
 	date = { day = 11 month = may year = 1939 }
 	offset = 6
-	deathdate = { day = 20 month = september year = 1939 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_22_ACTA
@@ -2036,7 +2036,7 @@ event = {
 
 	date = { day = 15 month = july year = 1938 }
 	offset = 3
-	deathdate = { day = 20 month = september year = 1938 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_24_ACTA
@@ -2115,7 +2115,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1936 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_17_ACTA

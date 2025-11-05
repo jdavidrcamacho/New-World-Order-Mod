@@ -61,7 +61,7 @@ event = {  #Establish a professional military
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	
 	action = { #Establish a professional military
@@ -143,7 +143,7 @@ event = {  #Prolong Conscription
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	
 	action = { #Enact Selective Conscription
@@ -263,7 +263,7 @@ event = {  #Prolong Conscription through congress for democratic usa
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	
 	action = { #Enact Selective Conscription
@@ -369,7 +369,7 @@ event = {  #partial mob for all nations
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 
 	action = { #Enact Partial Mobilisation
@@ -439,7 +439,7 @@ event = {  #general mob for all nations
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = { #Enact General Mobilisation
 		
@@ -502,7 +502,7 @@ event = {  #total mob for all nations
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	
 	action = { #Enact Extended Mobilisation
@@ -590,7 +590,7 @@ event = { #general demob
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	
 	action = {
@@ -648,7 +648,7 @@ event = { #Swiss demob
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	
 	action = {

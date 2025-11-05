@@ -61,7 +61,7 @@ event = {
 	
 	date = { day = 25 month = july year = 1914 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1914 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		trigger = { event = 2084501 } # Russia supports us !
@@ -138,7 +138,7 @@ event = {
 
 	date = { day = 0 month = january year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		name = "EVT1914_2084503_ACTIONA" # Retreat into Albania
@@ -212,7 +212,7 @@ event = {
 	
 	date = { day = 28 month = june year = 1914 }
 	offset = 7
-	deathdate = { day = 29 month = june year = 1916 }  
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action_a = {
 		name = "EVT1914_2084507_ACTIONA" # Break from Austrian rule

@@ -13,7 +13,7 @@ event = {
 
 	date = { day = 0 month = january year = 1944 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1945 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -48,7 +48,7 @@ event = {
 
 	date = { day = 0 month = january year = 1946 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1947 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -77,7 +77,7 @@ event = {
 
 	date = { day = 0 month = january year = 1948 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1951 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -108,7 +108,7 @@ event = {
 
 	date = { day = 0 month = january year = 1952 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1952 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -137,7 +137,7 @@ event = {
 
 	date = { day = 0 month = april year = 1953 }
 	offset = 90
-	deathdate = { day = 29 month = december year = 1954 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -162,7 +162,7 @@ event = {
 
 	date = { day = 0 month = january year = 1955 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1955 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -187,7 +187,7 @@ event = {
 
 	date = { day = 0 month = january year = 1956 }
 	offset = 90
-	deathdate = { day = 29 month = march year = 1956 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -278,7 +278,7 @@ event = {
 
 	date = { day = 0 month = january year = 1958 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1960 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -304,7 +304,7 @@ event = {
 
 	date = { day = 0 month = january year = 1961 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1964 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -329,7 +329,7 @@ event = {
 
 	date = { day = 0 month = january year = 1965 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1966 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -353,7 +353,7 @@ event = {
 
 	date = { day = 0 month = january year = 1967 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1974 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -377,12 +377,12 @@ event = {
 
 	date = { day = 0 month = january year = 1975 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1986 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
 		ai_chance = 100
-		command = { type = headofgovernment which = 880112 } # Gyˆrgy Lazar
+		command = { type = headofgovernment which = 880112 } # Gy√∂rgy Lazar
 	}
 }
 
@@ -401,12 +401,12 @@ event = {
 
 	date = { day = 0 month = january year = 1987 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1987 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
 		ai_chance = 100
-		command = { type = headofgovernment which = 880113 } # Karoly GrÛsz
+		command = { type = headofgovernment which = 880113 } # Karoly Gr√≥sz
 	}
 }
 
@@ -425,13 +425,13 @@ event = {
 
 	date = { day = 0 month = january year = 1988 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
 		ai_chance = 100
-		command = { type = headofstate which = 880114 } # Karoly GrÛsz
-		command = { type = headofgovernment which = 880115 } # MiklÛs NÈmeth
+		command = { type = headofstate which = 880114 } # Karoly Gr√≥sz
+		command = { type = headofgovernment which = 880115 } # Mikl√≥s N√©meth
 	}
 }
 
@@ -450,7 +450,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1948 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1950 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8021317_A
@@ -466,7 +466,7 @@ event = {
 	country = U13
 
 	name = EVT_8021318_NAME #"The Rajk Trial"
-	desc = EVT_8021318_DESC #"The main opposition fraction in the party were the 'Hungarian' Communists who led the illegal party during the war. Their most influential leader, L·szlÛ Rajk, was arrested in May 1949. At his trial he made a forced confession to be an agent of MiklÛs Horthy, Trotsky, Tito and Western imperialism. He also admitted that he had taken part in a murder plot against M·ty·s R·kosi and Ernı Gerı. Rajk was found guilty and executed."
+	desc = EVT_8021318_DESC #"The main opposition fraction in the party were the 'Hungarian' Communists who led the illegal party during the war. Their most influential leader, L√°szl√≥ Rajk, was arrested in May 1949. At his trial he made a forced confession to be an agent of Mikl√≥s Horthy, Trotsky, Tito and Western imperialism. He also admitted that he had taken part in a murder plot against M√°ty√°s R√°kosi and Ern√µ Ger√µ. Rajk was found guilty and executed."
 	picture = nwo\rajk_trial
 	style = 1
 
@@ -483,7 +483,7 @@ event = {
 
 	date = { day = 0 month = may year = 1949 }
 	offset = 60
-	deathdate = { day = 29 month = october year = 1949 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8021318_A
@@ -514,7 +514,7 @@ event = {
 
 	date = { day = 0 month = june year = 1989 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1991 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8021319_A
@@ -550,7 +550,7 @@ event = {
 
 	date = { day = 0 month = october year = 1989 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1991 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8021320_A

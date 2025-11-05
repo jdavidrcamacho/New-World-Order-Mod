@@ -17,7 +17,7 @@ event = {
 
 	date = { day = 1 month = january year = 1933 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = "AI_EVENT"
 	style = 0
@@ -42,7 +42,7 @@ event = {
 
 	date = { day = 1 month = january year = 1933 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = "AI_EVENT"
 	style = 0
@@ -76,7 +76,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/CXB_EXP_Change.ai" }
@@ -111,7 +111,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_clrflag which = CXBAllEXPForces }
@@ -136,7 +136,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/CXB_Atwar_JAP.ai" }
@@ -167,7 +167,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/WAR_Backoff.ai" }

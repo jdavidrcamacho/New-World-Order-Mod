@@ -20,7 +20,7 @@ event = {
 
 	date = { day = 0 month = january year = 1946 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1950 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8020210_A
@@ -88,7 +88,7 @@ event = {
 
 	date = { day = 0 month = january year = 1946 }
 	offset = 720
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8020212_A
@@ -149,7 +149,7 @@ event = {
 
 	date = { day = 0 month = january year = 1947 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	# Decide on a partition
 	action = {
@@ -281,7 +281,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1950 }
 	offset = 1000
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT_8214020_A

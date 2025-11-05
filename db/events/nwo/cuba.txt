@@ -9,7 +9,7 @@ event = {
 
 	date = { day = 0 month = january year = 1948 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1949 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "OK"
@@ -30,7 +30,7 @@ event = {
 
 	date = { day = 0 month = january year = 1950 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1950 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "OK"
@@ -51,7 +51,7 @@ event = {
 
 	date = { day = 0 month = january year = 1951 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1951 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "OK"
@@ -73,7 +73,7 @@ event = {
 
 	date = { day = 0 month = january year = 1952 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1954 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "OK"
@@ -94,7 +94,7 @@ event = {
 
 	date = { day = 0 month = january year = 1955 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1956 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "OK"
@@ -115,7 +115,7 @@ event = {
 
 	date = { day = 0 month = january year = 1957 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1957 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "OK"
@@ -142,7 +142,7 @@ event = {
 
 	date = { day = 0 month = january year = 1958 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1958 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "OK"
@@ -195,7 +195,7 @@ event = {
 
 	date = { day = 0 month = january year = 1960 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1975 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "OK"
@@ -219,7 +219,7 @@ event = {
 
 	date = { day = 0 month = january year = 1976 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -253,7 +253,7 @@ event = {
 	
 	date = { day = 26 month = july year = 1953 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1954 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8003811_A
@@ -298,7 +298,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1954 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	## 1954-1956
 	
@@ -483,7 +483,7 @@ event = {
 	
 	date = { day = 0 month = december year = 1956 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1956 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8003814_A
@@ -523,7 +523,7 @@ event = {
 	
 	date = { day = 0 month = march year = 1961 }
 	offset = 30
-	deathdate = { day = 29 month = june year = 1961 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = 	EVT_8003815_A
@@ -554,7 +554,7 @@ event = { # Bay of Pigs invasion resolution
 	
 	date = { day = 0 month = april year = 1961 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1961 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# Failure
 	action = {
@@ -695,7 +695,7 @@ event = {
 	
 	date = { day = 05 month = april year = 1959 }
 	offset = 1
-	deathdate = { day = 26 month = april year = 1959 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8003821_A # Carry out charm offensive
@@ -732,7 +732,7 @@ event = {
 	
 	date = { day = 06 month = may year = 1959 }
 	offset = 1
-	deathdate = { day = 08 month = may year = 1959 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8003822_A # Land to the masses
@@ -770,7 +770,7 @@ event = {
 	
 	date = { day = 22 month = july year = 1959 }
 	offset = 1
-	deathdate = { day = 24 month = july year = 1959 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8003823_A # He's fervent anti-communist
@@ -810,7 +810,7 @@ event = {
 	
 	date = { day = 0 month = september year = 1960 }
 	offset = 1
-	deathdate = { day = 29 month = september year = 1960 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8003824_A # Stay at Shelburne Hotel
@@ -849,7 +849,7 @@ event = {
 	
 	date = { day = 05 month = april year = 1959 }
 	offset = 1
-	deathdate = { day = 26 month = april year = 1959 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8003825_A # Unite under the red banner!
@@ -885,7 +885,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1960 }
 	offset = 60
-	deathdate = { day = 29 month = february year = 1960 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8003826_A # We will lay hands on our black gold
@@ -928,7 +928,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1960 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1970 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8003830_A

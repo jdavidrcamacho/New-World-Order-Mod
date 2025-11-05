@@ -27,7 +27,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = 
 	{
@@ -57,7 +57,7 @@ event = {	# Send more troops to the active front leader to deal with SER/ROM/GRE
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 10
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = 
 	{
@@ -87,7 +87,7 @@ event = {	# Keep most troops at home when not at war with SER/ROM/GRE
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 10
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = 
 	{

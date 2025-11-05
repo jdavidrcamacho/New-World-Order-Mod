@@ -58,7 +58,7 @@ event = {
 	
 	date = { day = 0 month = 5 year = 1914 }
 	offset = 3
-	deathdate = { day = 0 month = january year = 1918 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT1914_133011402_ACTIONA #"There is no other choice"

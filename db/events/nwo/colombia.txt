@@ -13,7 +13,7 @@ event = {
 
 	date = { day = 0 month = january year = 1946 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1949 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_ELECTIONS_RIGHT"
@@ -63,7 +63,7 @@ event = {
 
 	date = { day = 0 month = january year = 1950 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1950 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8003202_A"
@@ -109,7 +109,7 @@ event = {
 
 	date = { day = 0 month = january year = 1951 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1952 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8003203_A"
@@ -130,7 +130,7 @@ event = {
 
 	date = { day = 0 month = january year = 1953 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1956 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8003204_A"
@@ -161,7 +161,7 @@ event = {
 
 	date = { day = 0 month = january year = 1957 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1957 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "OK"
@@ -182,7 +182,7 @@ event = {
 
 	date = { day = 0 month = january year = 1958 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1961 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_ELECTIONS_LEFT"
@@ -224,7 +224,7 @@ event = {
 
 	date = { day = 0 month = january year = 1962 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1965 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_ELECTIONS_RIGHT"
@@ -269,7 +269,7 @@ event = {
 
 	date = { day = 0 month = january year = 1966 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1969 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -299,7 +299,7 @@ event = {
 
 	date = { day = 0 month = january year = 1970 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1973 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -326,7 +326,7 @@ event = {
 
 	date = { day = 0 month = january year = 1974 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1977 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_LEFT
@@ -343,8 +343,8 @@ event = {
 		command = { type = dissent value = -4 }
 		command = { type = set_domestic which = democratic value = 7 }
 		command = { type = set_domestic which = political_left value = 3 }
-		command = { type = headofstate which = 175315 } # 羖varo G髆ez Hurtado
-		command = { type = headofgovernment which = 175316 } # 羖varo G髆ez Hurtado
+		command = { type = headofstate which = 175315 } # 脕lvaro G贸mez Hurtado
+		command = { type = headofgovernment which = 175316 } # 脕lvaro G贸mez Hurtado
 	}
 	action = {
 		name = EVT_ELECTIONS_NOCHANGE
@@ -368,7 +368,7 @@ event = {
 
 	date = { day = 0 month = january year = 1978 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1981 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_LEFT
@@ -376,8 +376,8 @@ event = {
 		command = { type = dissent value = -12 }
 		command = { type = set_domestic which = democratic value = 7 }
 		command = { type = set_domestic which = political_left value = 6 }
-		command = { type = headofstate which = 175317 } # Julio C閟ar Turbay Ayala
-		command = { type = headofgovernment which = 175318 } # Julio C閟ar Turbay Ayala
+		command = { type = headofstate which = 175317 } # Julio C茅sar Turbay Ayala
+		command = { type = headofgovernment which = 175318 } # Julio C茅sar Turbay Ayala
 	}
 	action = {
 		name = EVT_ELECTIONS_RIGHT
@@ -410,7 +410,7 @@ event = {
 
 	date = { day = 0 month = january year = 1982 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1985 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_RIGHT
@@ -452,7 +452,7 @@ event = {
 
 	date = { day = 0 month = january year = 1986 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1989 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_LEFT
@@ -469,8 +469,8 @@ event = {
 		command = { type = dissent value = -4 }
 		command = { type = set_domestic which = democratic value = 7 }
 		command = { type = set_domestic which = political_left value = 3 }
-		command = { type = headofstate which = 175315 } # Alvaro G髆ez Hurtado
-		command = { type = headofgovernment which = 175316 } # Alvaro G髆ez Hurtado
+		command = { type = headofstate which = 175315 } # Alvaro G贸mez Hurtado
+		command = { type = headofgovernment which = 175316 } # Alvaro G贸mez Hurtado
 	}
 	action = {
 		name = EVT_ELECTIONS_NOCHANGE
@@ -494,7 +494,7 @@ event = {
 
 	date = { day = 0 month = january year = 1990 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_LEFT
@@ -502,8 +502,8 @@ event = {
 		command = { type = dissent value = -12 }
 		command = { type = set_domestic which = democratic value = 7 }
 		command = { type = set_domestic which = political_left value = 6 }
-		command = { type = headofstate which = 175323 } # C閟ar Gaviria
-		command = { type = headofgovernment which = 175324 } # C閟ar Gaviria
+		command = { type = headofstate which = 175323 } # C茅sar Gaviria
+		command = { type = headofgovernment which = 175324 } # C茅sar Gaviria
 	}
 	action = {
 		name = EVT_ELECTIONS_RIGHT
@@ -511,8 +511,8 @@ event = {
 		command = { type = dissent value = -4 }
 		command = { type = set_domestic which = democratic value = 7 }
 		command = { type = set_domestic which = political_left value = 3 }
-		command = { type = headofstate which = 175315 } # Alvaro G髆ez Hurtado
-		command = { type = headofgovernment which = 175316 } # Alvaro G髆ez Hurtado
+		command = { type = headofstate which = 175315 } # Alvaro G贸mez Hurtado
+		command = { type = headofgovernment which = 175316 } # Alvaro G贸mez Hurtado
 	}
 	action = {
 		name = EVT_ELECTIONS_NOCHANGE
@@ -536,7 +536,7 @@ event = {
 
 	date = { day = 0 month = january year = 1985 }
 	offset = 1080
-	deathdate = { day = 29 month = december year = 1990 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8003215_A

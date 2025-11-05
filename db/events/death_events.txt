@@ -122,7 +122,7 @@ event = {
 
 	date = { day = 7 month = august year = 1944 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1945 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = "EVT_103_NAME"
 	desc = "EVT_103_DESC"
@@ -427,7 +427,7 @@ event = {
 
 #####################################
 
-### José Calvo-Sotelo passes away
+### JosÃ© Calvo-Sotelo passes away
 
 event = {
 	id = 2052012
@@ -454,7 +454,7 @@ event = {
 
 #####################################
 
-### Ramón Franco Bahamonde passes away
+### RamÃ³n Franco Bahamonde passes away
 
 event = {
 	id = 2008013
@@ -763,7 +763,7 @@ event = {
 
 #####################################
 
-### Kemal Atatürk passes away
+### Kemal AtatÃ¼rk passes away
 
 event = {
 	id = 2010003
@@ -878,7 +878,7 @@ event = {
 
 	date = { year = 1941 month = november day = 17 }
 	offset = 60
-	deathdate = { year = 1947 month = december day = 29 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = "EVT_348_NAME"
 	desc = "EVT_348_DESC"
@@ -972,7 +972,7 @@ event = {
 
 #####################################
 
-### Agustín Justo passes away
+### AgustÃ­n Justo passes away
 
 event = {
 	id = 2034002
@@ -1032,7 +1032,7 @@ event = {
 
 #####################################
 
-### Admiral François Darlan is assassinated!
+### Admiral FranÃ§ois Darlan is assassinated!
 
 event = {
 	id = 2002029
@@ -1049,7 +1049,7 @@ event = {
 
 	date = { year = 1942 month = december day = 12 }
 	offset = 15
-	deathdate = { year = 1944 month = december day = 13 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = "EVT_355_NAME"
 	desc = "EVT_355_DESC"
@@ -1081,7 +1081,7 @@ event = {
 
 	date = { year = 1938 month = january day = 28 }
 	offset = 15
-	deathdate = { year = 1947 month = december day = 29 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = "EVT_357_NAME"
 	desc = "EVT_357_DESC"
@@ -1237,7 +1237,7 @@ event = {
 
 #######################################################
 
-### Werner von Blomberg replaced by the Führer
+### Werner von Blomberg replaced by the FÃ¼hrer
 
 event = {
 	id = 2003091
@@ -1253,7 +1253,7 @@ event = {
 
 	date = { year = 1938 month = january day = 6 }
 	offset = 15
-	deathdate = { year = 1963 month = december day = 29 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = "EVT_362_NAME"
 	desc = "EVT_362_DESC"
@@ -1277,7 +1277,7 @@ event = {
 
 #######################################################
 
-### Hjalmar Schacht replaced by the Führer
+### Hjalmar Schacht replaced by the FÃ¼hrer
 
 event = {
 	id = 2003092
@@ -1294,7 +1294,7 @@ event = {
 
 	date = { year = 1939 month = january day = 6 }
 	offset = 15
-	deathdate = { year = 1963 month = january day = 7 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = "EVT_363_NAME"
 	desc = "EVT_363_DESC"
@@ -1355,7 +1355,7 @@ event = {
 
 	date = { year = 1941 month = may day = 10 }
 	offset = 30
-	deathdate = { year = 1941 month = october day = 11 } 
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = "EVT_364_NAME"
 	desc = "EVT_364_DESC"
@@ -2275,14 +2275,14 @@ event = {
 
 	action_a = {
 		name = "EVT_362_ACTC"
-		command = { trigger = { headofstate = 630001 } type = headofstate which = 630041 } # Karl Heinrich Lübke
-		command = { trigger = { headofstate = 630051 } type = headofstate which = 630052 } # Karl Heinrich Lübke
+		command = { trigger = { headofstate = 630001 } type = headofstate which = 630041 } # Karl Heinrich LÃ¼bke
+		command = { trigger = { headofstate = 630051 } type = headofstate which = 630052 } # Karl Heinrich LÃ¼bke
 		command = { type = sleepminister which = 630001 }
 		}
 	}
 
 
-### The Death of Tomás Masaryk
+### The Death of TomÃ¡s Masaryk
 
 event = {
 	id = 2025013
@@ -2713,7 +2713,7 @@ event = {
 
 	date = { day = 0 month = january year = 1944 }
 	offset = 30 
-	deathdate = { day = 29 month = december year = 1953 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = "EVT_413_NAME"
 	desc = "EVT_413_DESC"
@@ -2751,7 +2751,7 @@ event = {
 
 	date = { day = 0 month = january year = 1950 }
 	offset = 180 
-	deathdate = { day = 29 month = december year = 1953 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = "EVT_415_NAME"
 	desc = "EVT_415_DESC"
@@ -2821,7 +2821,7 @@ event = {
 
 	date = { day = 0 month = january year = 1950 }
 	offset = 30 
-	deathdate = { day = 29 month = december year = 1953 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = "EVT_415_NAME"
 	desc = "EVT_415_DESC"
@@ -3084,7 +3084,7 @@ event = {
 	}
 
 
-### The Death of Oscar A. Bolaños
+### The Death of Oscar A. BolaÃ±os
 
 event = {
 	id = 2070002
@@ -3490,7 +3490,7 @@ event = {
 		command = { type = sleepminister which = 365160 } #Faisal I
 	}
 }
-#Alberts Kviesis is replaced by Kàrlis Ulmanis as President of Latvia
+#Alberts Kviesis is replaced by KÃ rlis Ulmanis as President of Latvia
 event = {
 	id = 2108004
 	random = no
@@ -3499,7 +3499,7 @@ event = {
 	
 	trigger = {
 		headofstate =  135001 #Alberts Kviesis
-		headofgovernment =  135002 #Kàrlis Ulmanis
+		headofgovernment =  135002 #KÃ rlis Ulmanis
 	}
 
 	date = { day = 10 month = april year = 1936 }
@@ -3512,7 +3512,7 @@ event = {
 		name = "EVT_362_ACTC"
 		command = { type = set_domestic which = democratic value = 5 }
 		command = { type = set_domestic which = political_left value = 2 }			
-		command = { type = headofstate which = 135012 } #Kàrlis Ulmanis
+		command = { type = headofstate which = 135012 } #KÃ rlis Ulmanis
 	}
 }
 #Charles Bathurst Viscount Bledisloe is replaced by Sir John Buchan as Governor General of New Zealand
@@ -3567,7 +3567,7 @@ event = {
 		command = { type = sleepminister which = 325082 } #Theodore Roosevelt, Jr.
 	}
 }
-#Luis Miguel Sánchez Cerro is assassinated
+#Luis Miguel SÃ¡nchez Cerro is assassinated
 event = {
 	id = 2108007
 	random = no
@@ -3575,7 +3575,7 @@ event = {
 	style = 2
 	
 	trigger = {
-		headofstate = 185157 #Luis Miguel Sánchez Cerro
+		headofstate = 185157 #Luis Miguel SÃ¡nchez Cerro
 	}
 
 	date = { day = 29 month = april year = 1933 }
@@ -3587,7 +3587,7 @@ event = {
 	action_a = {
 		name = "EVT_362_ACTC"
 		command = { type = headofstate which = 185001 } #Oscar Benavides Larrea
-		command = { type = sleepminister which = 185157 } #Luis Miguel Sánchez Cerro
+		command = { type = sleepminister which = 185157 } #Luis Miguel SÃ¡nchez Cerro
 	}
 }
 #Rama VII abdicates
@@ -3656,7 +3656,7 @@ event = {
 
 	date = { day = 5 month = july year = 1935 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1939 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = "EVT_148_NAME"
 	desc = "EVT_148_DESC"
@@ -3668,7 +3668,7 @@ event = {
 		command = { type = sleepminister which = 440087 } #Reting Rimpoche (Regent)
 	}
 }
-#Juan Vicente Gómez dies
+#Juan Vicente GÃ³mez dies
 event = {
 	id = 2108011
 	random = no
@@ -3676,7 +3676,7 @@ event = {
 	style = 2
 	
 	trigger = {
-		headofstate = 180106 #Juan Vicente Gómez
+		headofstate = 180106 #Juan Vicente GÃ³mez
 	}
 
 	date = { day = 16 month = december year = 1935 }
@@ -3689,8 +3689,8 @@ event = {
 		name = "EVT_362_ACTC"
 		command = { type = headofstate which = 180001 } #Eleazar Contreras
 		command = { type = headofgovernment which = 180002 } #Eleazar Contreras
-		command = { type = foreignminister which = 180003 } #Esteban Gíl Borges
-		command = { type = sleepminister which = 180106 } #Juan Vicente Gómez
+		command = { type = foreignminister which = 180003 } #Esteban GÃ­l Borges
+		command = { type = sleepminister which = 180106 } #Juan Vicente GÃ³mez
 	}
 }
 #Aleksandar I of Yugoslavia is assassinated

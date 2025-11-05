@@ -6,7 +6,7 @@
 ### 
 ###2145502	OTT	The Fall of Constantinople
 ###2145511	OTT	The Armistice of Moudros
-###2145513	OTT	The Treaty of SËvres
+###2145513	OTT	The Treaty of S√®vres
 ##########################################################
 ### 2191560  U08  Baghdad Railway
 ### 2191561	 U08  Oil from Mosul
@@ -16,7 +16,7 @@
 ### 2191565	 U08  Section completed
 ### 2191567	 U08  Baghdad Railway: Nusaybin - Tall Kutschak
 ### 2191568	 U08  Section completed
-### 2191569	 U08  Baghdad Railway: Tall Kutschak ñ Samarra
+### 2191569	 U08  Baghdad Railway: Tall Kutschak ¬ñ Samarra
 ### 2191570	 U08  Section completed
 ### 2191571	 U08  Baghdad Railway: Rasulain - Nusaybin
 ### 2191572	 U08  Section completed
@@ -52,7 +52,7 @@
 ### 2145526 OTT The German 'Asienkorps' arrive
 ### 2145527 OTT The British naval mission leaves the country
 ### 2001570 ENG The naval mission to the Ottoman Empire returns home
-### 2191582 U08 Send the Sonderkommando Kaiserliche Marine T¸rkei
+### 2191582 U08 Send the Sonderkommando Kaiserliche Marine T√ºrkei
 ### 2145528 OTT Improve the Dardanelles defense network
 ### 2145529 OTT Dardanelles defense network finished
 ### 2001571 ENG Protect the oil fields in Southern Persia
@@ -97,7 +97,7 @@ event = {
 	
 	date = { day = 0 month = october year = 1914 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2145502_ACTIONA" # We are defeated
@@ -149,7 +149,7 @@ event = {
 		#Alexandretta
 		command = { type = removecore which = 1054 }		
 		
-		command = { type = trigger which = 2145513 } # The Treaty of SËvres
+		command = { type = trigger which = 2145513 } # The Treaty of S√®vres
 	}
 }
 # 2145503>2145510
@@ -192,7 +192,7 @@ event = {
 	
 	date = { day = 0 month = june year = 1915 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2145502_ACTIONA" # We are defeated
@@ -287,11 +287,11 @@ event = {
 		command = { type = removeclaim which = 1006 }
 		command = { type = removeclaim which = 1007 }
 		
-		# demobilization (only 12 units at 33% strenght, around 50 700 men as per Treaty of SËvres)
+		# demobilization (only 12 units at 33% strenght, around 50 700 men as per Treaty of S√®vres)
 		command = { type = demobilize which = land when = 0 where = 0 value = 12 }
 		command = { type = strength which = land when = 0 where = 0 value = 0.33 }
 		command = { type = strength which = air when = 0 where = 0 org = 0 value = 0 } #remove all air units
-		#remove bigger ships (as per Treaty of SËvres)
+		#remove bigger ships (as per Treaty of S√®vres)
 		command = { type = demobilize which = battleship when = 0 where = 0 value = 0 }
 		command = { type = demobilize which = battlecruiser when = 0 where = 0 value = 0 }
 		command = { type = demobilize which = heavy_cruiser when = 0 where = 0 value = 0 }
@@ -300,12 +300,12 @@ event = {
 		command = { type = secedearea which = U50 value = "Hedjaz" when = 0 }
 		command = { trigger = { puppet = { country = U50 country = OTT } } type = end_mastery which = U50  } 		
 
-		command = { type = trigger which = 2145513 } # The Treaty of SËvres
+		command = { type = trigger which = 2145513 } # The Treaty of S√®vres
 	}
 }
 
 event = {
-	id = 2145513 # The Treaty of SËvres
+	id = 2145513 # The Treaty of S√®vres
 	country = OTT
 	
 	name = "EVT1914_2145513_NAME"
@@ -428,7 +428,7 @@ event = {
 
 	date = { day = 0 month = january year = 1914 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT1914_2191560_ACTIONA"
@@ -461,7 +461,7 @@ event = {
 
 	date = { day = 0 month = january year = 1914 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = ACTION_NAME_OK
@@ -524,7 +524,7 @@ event = {
 
 	date = { day = 0 month = january year = 1914 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT1914_2191562_ACTIONA"
@@ -578,7 +578,7 @@ event = {
 
 	date = { day = 0 month = january year = 1914 }
 	offset = 31
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = ACTION_NAME_OK
@@ -625,7 +625,7 @@ event = {
 
 	date = { day = 0 month = january year = 1914 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT1914_2191562_ACTIONA"
@@ -679,7 +679,7 @@ event = {
 
 	date = { day = 0 month = january year = 1914 }
 	offset = 31
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = ACTION_NAME_OK
@@ -726,7 +726,7 @@ event = {
 
 	date = { day = 0 month = january year = 1914 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT1914_2191562_ACTIONA"
@@ -780,7 +780,7 @@ event = {
 
 	date = { day = 0 month = january year = 1914 }
 	offset = 31
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = ACTION_NAME_OK
@@ -790,7 +790,7 @@ event = {
 }	
 
 
-### Baghdad Railway: Tall Kutschak ñ Samarra
+### Baghdad Railway: Tall Kutschak ¬ñ Samarra
 
 event = {
 	id = 2191569
@@ -827,7 +827,7 @@ event = {
 
 	date = { day = 0 month = january year = 1914 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT1914_2191562_ACTIONA"
@@ -880,7 +880,7 @@ event = {
 
 	date = { day = 0 month = january year = 1914 }
 	offset = 31
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = ACTION_NAME_OK
@@ -927,7 +927,7 @@ event = {
 
 	date = { day = 0 month = january year = 1914 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT1914_2191562_ACTIONA"
@@ -981,7 +981,7 @@ event = {
 
 	date = { day = 0 month = january year = 1914 }
 	offset = 31
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = ACTION_NAME_OK
@@ -1017,7 +1017,7 @@ event = {
 
 	date = { day = 0 month = july year = 1914 }
 	offset = 1
-	deathdate = { day = 29 month = august year = 1914 }	
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action_a = {
 		name = "ACTION_NAME_YES" 
@@ -1267,7 +1267,7 @@ event = {
 	
 	date = { day = 28 month = june year = 1914 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1914 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2191547_ACTIONA"
@@ -1378,7 +1378,7 @@ event = {
 		command = { type = sleepevent which = 2191579 } #U08 Try to persuade the Ottomans to intervene
 		command = { type = sleepevent which = 2191580 } #U08 Extend military mission in the Ottoman Empire
 		command = { type = sleepevent which = 2191581 } #U08 Prepare the 'Asienkorps'
-		command = { type = sleepevent which = 2191582 } #U08 Send the Sonderkommando Kaiserliche Marine T¸rkei
+		command = { type = sleepevent which = 2191582 } #U08 Send the Sonderkommando Kaiserliche Marine T√ºrkei
 		command = { type = sleepevent which = 2191560 } #U08  Baghdad Railway
 		command = { type = sleepevent which = 2191561 } #U08  Oil from Mosul
 		command = { type = sleepevent which = 2191562 } #U08  Baghdad Railway: Karapinar-Dorak
@@ -1387,7 +1387,7 @@ event = {
 		command = { type = sleepevent which = 2191565 } #U08  Section completed
 		command = { type = sleepevent which = 2191567 } #U08  Baghdad Railway: Nusaybin - Tall Kutschak
 		command = { type = sleepevent which = 2191568 } #U08  Section completed
-		command = { type = sleepevent which = 2191569 } #U08  Baghdad Railway: Tall Kutschak ñ Samarra
+		command = { type = sleepevent which = 2191569 } #U08  Baghdad Railway: Tall Kutschak ¬ñ Samarra
 		command = { type = sleepevent which = 2191570 } #U08  Section completed
 		command = { type = sleepevent which = 2191571 } #U08  Baghdad Railway: Rasulain - Nusaybin
 		command = { type = sleepevent which = 2191572 } #U08  Section completed		
@@ -1472,7 +1472,7 @@ event = {
 		NOT = { alliance = { country = OTT country = U08 } }
 		NOT = { event = 2145502 } #OTT The Fall of Constantinople
 		NOT = { event = 2145511 } #OTT The Armistice of Moudros
-		NOT = { event = 2145513 } #OTT The Treaty of SËvres		
+		NOT = { event = 2145513 } #OTT The Treaty of S√®vres		
 		NOT = { event = 2191532 } #Fall of Berlin '14
 		NOT = { event = 2191514 } #Military defeat
 		NOT = { event = 2191520 } #Armistice
@@ -1496,7 +1496,7 @@ event = {
 		NOT = { alliance = { country = OTT country = U08 } }
 		NOT = { event = 2145502 } #OTT The Fall of Constantinople
 		NOT = { event = 2145511 } #OTT The Armistice of Moudros
-		NOT = { event = 2145513 } #OTT The Treaty of SËvres		
+		NOT = { event = 2145513 } #OTT The Treaty of S√®vres		
 		NOT = { event = 2191532 } #Fall of Berlin '14
 		NOT = { event = 2191514 } #Military defeat
 		NOT = { event = 2191520 } #Armistice			
@@ -1518,7 +1518,7 @@ event = {
 
 	date = { day = 28 month = july year = 1914 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1917 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		trigger = { NOT = { under_attack = U08 } }
@@ -1561,7 +1561,7 @@ event = {
 		NOT = { alliance = { country = OTT country = U08 } }
 		NOT = { event = 2145502 } #OTT The Fall of Constantinople
 		NOT = { event = 2145511 } #OTT The Armistice of Moudros
-		NOT = { event = 2145513 } #OTT The Treaty of SËvres		
+		NOT = { event = 2145513 } #OTT The Treaty of S√®vres		
 		NOT = { event = 2191532 } #Fall of Berlin '14
 		NOT = { event = 2191514 } #Military defeat
 		NOT = { event = 2191520 } #Armistice		
@@ -1581,7 +1581,7 @@ event = {
 		atwar = U08
 		NOT = { event = 2145502 } #OTT The Fall of Constantinople
 		NOT = { event = 2145511 } #OTT The Armistice of Moudros
-		NOT = { event = 2145513 } #OTT The Treaty of SËvres		
+		NOT = { event = 2145513 } #OTT The Treaty of S√®vres		
 		NOT = { event = 2191532 } #Fall of Berlin '14
 		NOT = { event = 2191514 } #Military defeat
 		NOT = { event = 2191520 } #Armistice		
@@ -1595,7 +1595,7 @@ event = {
 
 	date = { day = 9 month = october year = 1914 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1917 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2191579_ACTIONA" #"Try it"
@@ -1674,7 +1674,7 @@ event = {
 		}
 		NOT = { event = 2145502 } #OTT The Fall of Constantinople
 		NOT = { event = 2145511 } #OTT The Armistice of Moudros
-		NOT = { event = 2145513 } #OTT The Treaty of SËvres		
+		NOT = { event = 2145513 } #OTT The Treaty of S√®vres		
 		NOT = { event = 2191532 } #Fall of Berlin '14
 		NOT = { event = 2191514 } #Military defeat
 		NOT = { event = 2191520 } #Armistice		
@@ -1687,7 +1687,7 @@ event = {
 
 	date = { day = 28 month = july year = 1914 }
 	offset = 8
-	deathdate = { day = 29 month = december year = 1917 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2145523_ACTIONA" # "Try to appease"
@@ -1748,7 +1748,7 @@ event = {
 		}
 		NOT = { event = 2145502 } #OTT The Fall of Constantinople
 		NOT = { event = 2145511 } #OTT The Armistice of Moudros
-		NOT = { event = 2145513 } #OTT The Treaty of SËvres		
+		NOT = { event = 2145513 } #OTT The Treaty of S√®vres		
 		NOT = { event = 2191532 } #Fall of Berlin '14
 		NOT = { event = 2191514 } #Military defeat
 		NOT = { event = 2191520 } #Armistice		
@@ -1761,7 +1761,7 @@ event = {
 
 	date = { day = 28 month = july year = 1914 }
 	offset = 8
-	deathdate = { day = 29 month = december year = 1917 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2145523_ACTIONA" # "Try to appease"
@@ -1837,7 +1837,7 @@ event = {
 
 	date = { day = 28 month = july year = 1914 }
 	offset = 31
-	deathdate = { day = 29 month = december year = 1917 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_OK"
@@ -1868,7 +1868,7 @@ event = {
 		command = { type = dissent value = -1 }
 		#
 		command = { type = wakeminister which = 720217 } #Waldemar Pieper
-		command = { type = wakeminister which = 720218 } #Heinrich August Meiﬂner
+		command = { type = wakeminister which = 720218 } #Heinrich August Mei√üner
 		command = { type = wakeminister which = 720220 } #Sievert
 		command = { type = wakeminister which = 720221 } #Etienne Perrinet von Thauvenay
 		command = { type = wakeminister which = 720222 } #Friedrich Bronsart von Schellendorf
@@ -1876,7 +1876,7 @@ event = {
 		command = { type = wakeminister which = 720227 } #Konrad Goltz
 		#
 		command = { type = wakeleader which = 720268 } #Back
-		command = { type = wakeleader which = 720269 } #Bˆhme
+		command = { type = wakeleader which = 720269 } #B√∂hme
 		command = { type = wakeleader which = 720270 } #Bronsart von Schellendorf
 		command = { type = wakeleader which = 720271 } #Eggert
 		command = { type = wakeleader which = 720272 } #Ehrke
@@ -1891,14 +1891,14 @@ event = {
 		command = { type = wakeleader which = 720282 } #Hunger
 		command = { type = wakeleader which = 720283 } #Kannengiesser
 		command = { type = wakeleader which = 720284 } #Kiesling auf Kieslingstein
-		command = { type = wakeleader which = 720285 } #Kreﬂ von Kressenstein
-		command = { type = wakeleader which = 720286 } #Langenstraﬂ
+		command = { type = wakeleader which = 720285 } #Kre√ü von Kressenstein
+		command = { type = wakeleader which = 720286 } #Langenstra√ü
 		command = { type = wakeleader which = 720287 } #Lenthe
 		command = { type = wakeleader which = 720289 } #Lossow
 		command = { type = wakeleader which = 720290 } #Nicolai
 		command = { type = wakeleader which = 720291 } #Oppen
 		command = { type = wakeleader which = 720292 } #Posseldt
-		command = { type = wakeleader which = 720293 } #Pˆtrich
+		command = { type = wakeleader which = 720293 } #P√∂trich
 		command = { type = wakeleader which = 720294 } #Rabe
 		command = { type = wakeleader which = 720295 } #Rohdewald
 		command = { type = wakeleader which = 720296 } #Schlee
@@ -1917,7 +1917,7 @@ event = {
 		command = { type = wakeleader which = 720313 } #Grone
 		command = { type = wakeleader which = 720314 } #Langfeld
 		command = { type = wakeleader which = 720315 } #Liebermann
-		command = { type = wakeleader which = 720316 } #Preuﬂner
+		command = { type = wakeleader which = 720316 } #Preu√üner
 		command = { type = wakeleader which = 720317 } #Schueler van Krieken
 		command = { type = wakeleader which = 720318 } #Serno
 		#
@@ -1986,7 +1986,7 @@ event = {
 
 	date = { day = 28 month = july year = 1914 }
 	offset = 31
-	deathdate = { day = 29 month = december year = 1917 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_OK"
@@ -2066,7 +2066,7 @@ event = {
 
 	date = { day = 28 month = july year = 1914 }
 	offset = 10
-	deathdate = { day = 29 month = december year = 1917 }
+deathdate = { day = 29 month = december year = 1999 }
 		
 	action = {
 		name = "ACTION_NAME_OK"
@@ -2128,7 +2128,7 @@ event = {
 	
 	date = { day = 28 month = july year = 1914 }
 	offset = 31
-	deathdate = { day = 29 month = december year = 1917 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_OK"
@@ -2203,7 +2203,7 @@ event = {
 
 	date = { day = 28 month = july year = 1914 }
 	offset = 20
-	deathdate = { day = 29 month = december year = 1917 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_OK"
@@ -2269,7 +2269,7 @@ event = {
 
 	date = { day = 28 month = july year = 1914 }
 	offset = 20
-	deathdate = { day = 29 month = december year = 1917 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_OK"
@@ -2326,7 +2326,7 @@ event = {
 
 	date = { day = 0 month = january year = 1915 }
 	offset = 61
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_OK"
@@ -2369,7 +2369,7 @@ event = {
 
 	date = { day = 0 month = january year = 1915 }
 	offset = 61
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_OK"
@@ -2422,7 +2422,7 @@ event = {
 
 	date = { day = 0 month = january year = 1916 }
 	offset = 181
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_EXCELLENT"
@@ -2463,7 +2463,7 @@ event = {
 	decision = {
 		NOT = { event = 2145502 } #OTT	The Fall of Constantinople
 		NOT = { event = 2145511 } #OTT	The Armistice of Moudros
-		NOT = { event = 2145513 } #OTT	The Treaty of SËvres		
+		NOT = { event = 2145513 } #OTT	The Treaty of S√®vres		
 		NOT = { event = 2104546 } #RUS  Military Defeat
 		NOT = { event = 2104514 } #RUS Strikes at Petrograd
 	}
@@ -2478,7 +2478,7 @@ event = {
 		NOT = { event = 2145515 } #OTT Secret alliance pact with Germany
 		NOT = { event = 2145502 } #OTT	The Fall of Constantinople
 		NOT = { event = 2145511 } #OTT	The Armistice of Moudros
-		NOT = { event = 2145513 } #OTT	The Treaty of SËvres		
+		NOT = { event = 2145513 } #OTT	The Treaty of S√®vres		
 		NOT = { event = 2104546 } #RUS  Military Defeat
 		NOT = { event = 2104514 } #RUS Strikes at Petrograd
 		NOT = { atwar = OTT }
@@ -2496,7 +2496,7 @@ event = {
 
 	date = { day = 0 month = september year = 1916 }
 	offset = 181
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = ACTION_NAME_WAR
@@ -2522,7 +2522,7 @@ event = {
 
 	date = { day = 0 month = september year = 1916 }
 	offset = 31
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN"
@@ -2531,7 +2531,7 @@ event = {
 		command = { type = trigger which = 2191583 }
 		#
 		command = { type = sleepminister which = 720217 } # Waldemar Pieper
-		command = { type = sleepminister which = 720218 } # Heinrich August Meiﬂner
+		command = { type = sleepminister which = 720218 } # Heinrich August Mei√üner
 		command = { type = sleepminister which = 720219 } # Guido von Usedom
 		command = { type = sleepminister which = 720220 } # Sievert
 		command = { type = sleepminister which = 720221 } # Etienne Perrinet von Thauvenay
@@ -2543,7 +2543,7 @@ event = {
 		command = { type = sleepminister which = 720227 } # Konrad Goltz
 		#
 		command = { type = sleepleader which = 720268 } #Back
-		command = { type = sleepleader which = 720269 } #Bˆhme
+		command = { type = sleepleader which = 720269 } #B√∂hme
 		command = { type = sleepleader which = 720270 } #Bronsart von Schellendorf
 		command = { type = sleepleader which = 720271 } #Eggert
 		command = { type = sleepleader which = 720272 } #Ehrke
@@ -2559,15 +2559,15 @@ event = {
 		command = { type = sleepleader which = 720282 } #Hunger
 		command = { type = sleepleader which = 720283 } #Kannengiesser
 		command = { type = sleepleader which = 720284 } #Kiesling auf Kieslingstein
-		command = { type = sleepleader which = 720285 } #Kreﬂ von Kressenstein
-		command = { type = sleepleader which = 720286 } #Langenstraﬂ
+		command = { type = sleepleader which = 720285 } #Kre√ü von Kressenstein
+		command = { type = sleepleader which = 720286 } #Langenstra√ü
 		command = { type = sleepleader which = 720287 } #Lenthe
 		command = { type = sleepleader which = 720288 } #Liman von Sanders
 		command = { type = sleepleader which = 720289 } #Lossow
 		command = { type = sleepleader which = 720290 } #Nicolai
 		command = { type = sleepleader which = 720291 } #Oppen
 		command = { type = sleepleader which = 720292 } #Posseldt
-		command = { type = sleepleader which = 720293 } #Pˆtrich
+		command = { type = sleepleader which = 720293 } #P√∂trich
 		command = { type = sleepleader which = 720294 } #Rabe
 		command = { type = sleepleader which = 720295 } #Rohdewald
 		command = { type = sleepleader which = 720296 } #Schlee
@@ -2589,7 +2589,7 @@ event = {
 		command = { type = sleepleader which = 720313 } #Grone
 		command = { type = sleepleader which = 720314 } #Langfeld
 		command = { type = sleepleader which = 720315 } #Liebermann
-		command = { type = sleepleader which = 720316 } #Preuﬂner
+		command = { type = sleepleader which = 720316 } #Preu√üner
 		command = { type = sleepleader which = 720317 } #Schueler van Krieken
 		command = { type = sleepleader which = 720318 } #Serno
 		#
@@ -2708,7 +2708,7 @@ event = {
 		NOT = { alliance = { country = OTT country = U08 } }
 		NOT = { event = 2145502 } #OTT The Fall of Constantinople
 		NOT = { event = 2145511 } #OTT The Armistice of Moudros
-		NOT = { event = 2145513 } #OTT The Treaty of SËvres		
+		NOT = { event = 2145513 } #OTT The Treaty of S√®vres		
 		NOT = { event = 2191532 } #Fall of Berlin '14
 		NOT = { event = 2191514 } #Military defeat
 		NOT = { event = 2191520 } #Armistice			
@@ -2730,7 +2730,7 @@ event = {
 
 	date = { day = 28 month = july year = 1914 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1917 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		trigger = { NOT = { under_attack = U08 } }

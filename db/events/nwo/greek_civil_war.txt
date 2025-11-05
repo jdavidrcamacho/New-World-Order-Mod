@@ -25,7 +25,7 @@ event = {
 
 	date = { day = 0 month = january year = 1947 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 1950 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# Greeks ask Stalin for support: Less probable, far more profitable
 	action = {
@@ -205,7 +205,7 @@ event = {
 
 	date = { day = 0 month = january year = 1946 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1950 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	# Issue ultimatum
 	action = {
@@ -339,7 +339,7 @@ event = {
 
 	date = { day = 0 month = january year = 1946 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8500510_A #"It is time for war!"
@@ -395,7 +395,7 @@ event = {
 
 	date = { day = 0 month = january year = 1946 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8500511_A #"It is time for war!"
@@ -526,7 +526,7 @@ event = {
 
 	date = { day = 0 month = january year = 1946 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1950 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT_8500522_A
@@ -570,7 +570,7 @@ event = {
 
 	date = { day = 0 month = january year = 1946 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1950 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT_8500523_A
@@ -643,7 +643,7 @@ event = {
 
 	date = { day = 0 month = january year = 1945 }
 	offset = 120
-	deathdate = { day = 29 month = december year = 1949 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8500530_A" #Join the fight
@@ -683,7 +683,7 @@ event = {
 
 	date = { day = 0 month = january year = 1949 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1955 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8500540_A
@@ -724,7 +724,7 @@ event = {
 
 	date = { day = 0 month = january year = 1944 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8500541_A
@@ -777,7 +777,7 @@ event = {
 
 	date = { day = 0 month = january year = 1946 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1950 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	# Issue ultimatum
 	action = {
@@ -877,7 +877,7 @@ event = {
 
 	date = { day = 0 month = january year = 1946 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1950 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	# Issue ultimatum
 	action = {

@@ -10,8 +10,8 @@
 ### 2003002  GER  The Armistice of Rethondes
 ### 2002007  FRA  The Armistice of Rethondes
 ### 2006022  ITA  French Fleet Seized
-### 2003003  GER  L'Etat Français
-### 2002008  FRA  L'Etat Français
+### 2003003  GER  L'Etat FranÃ§ais
+### 2002008  FRA  L'Etat FranÃ§ais
 ### 2002031  FRA  Riom Trial
 ### 2001002  ENG  French-British union
 ### 2001003  ENG  De Gaulle's appeal
@@ -21,10 +21,10 @@
 ### 2186001  U03  Japan demands French Indochina
 ### 2011002  JAP  Japan demands French Indochina
 ### 2011003  JAP  Vichy refuses our demands
-### 2001004  ENG  The Attack on Mers-el-Kébir
-### 2002011  FRA  The Attack on Mers-el-Kébir
-### 2001005  ENG  The Attack on Mers-el-Kébir is a success!
-### 2001006  ENG  The Attack on Mers-el-Kébir is a failure!
+### 2001004  ENG  The Attack on Mers-el-KÃ©bir
+### 2002011  FRA  The Attack on Mers-el-KÃ©bir
+### 2001005  ENG  The Attack on Mers-el-KÃ©bir is a success!
+### 2001006  ENG  The Attack on Mers-el-KÃ©bir is a failure!
 ### 2002090  U01  Battle for Dakar
 ### 2002091  FRA  Battle for Dakar
 ### 2002012  FRA  New Caledonia and the Antilles join Free France!
@@ -145,7 +145,7 @@ event = {
 
 	date = { day = 19 month = july year = 1936 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 			trigger = { 
@@ -232,7 +232,7 @@ event = {
 
 	date = { day = 18 month = july year = 1936 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		name = "ACTION_NAME_GREAT" # Great! 
@@ -275,7 +275,7 @@ event = {
 
 	date = { day = 18 month = july year = 1936 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		name = "ACTION_NAME_OK" # Ok 
@@ -328,7 +328,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 6
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = "4050name"
 	desc = "4050desc"
@@ -577,7 +577,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = { 
         trigger = { flag = Rethondes1 }
@@ -678,7 +678,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = { trigger = { flag = Rethondes1 }
 		name = ACTION_NAME_OK
@@ -702,7 +702,7 @@ event = {
 		command = { trigger = { alliance = { country = GER country = ITA } } type = peace which = ITA value = 1 }
 		command = { trigger = { war = { country = JAP country = FRA } NOT = { ispuppet = JAP } } type = peace which = JAP value = 1 }
 		command = { type = ai which = "switch/YUG_Neutrality.ai"}
-		command = { type = trigger which = 2003003 } # L'Etat Français
+		command = { type = trigger which = 2003003 } # L'Etat FranÃ§ais
 		command = { type = delete_unit which = -1 }
 		command = { type = delete_unit which = -1 }
 		command = { type = delete_unit which = -1 }
@@ -833,7 +833,7 @@ event = {
 		command = { type = leave_alliance when = 1 }
 		command = { type = peace which = GER value = 1 }
 		command = { type = ai which = "switch/YUG_Neutrality.ai"}
-		command = { type = trigger which = 2003003 } # L'Etat Français
+		command = { type = trigger which = 2003003 } # L'Etat FranÃ§ais
 		command = { type = delete_unit which = -1 }
 		command = { type = delete_unit which = -1 }
 		command = { type = delete_unit which = -1 }
@@ -1023,7 +1023,7 @@ event = {
 					control = { province = 94 data = ITA }
 					}
 				}
-			type = remove_division which = 13500 value = 139 } #4ème Flottille de Contre-Torpilleurs - Destroyer 1
+			type = remove_division which = 13500 value = 139 } #4Ã¨me Flottille de Contre-Torpilleurs - Destroyer 1
         
 		command = { 
 			trigger = { war = { country = ITA country = FRA } 
@@ -1037,7 +1037,7 @@ event = {
 					control = { province = 94 data = ITA }
 					}
 				}
-			type = remove_division which = 13500 value = 138 } #5ème Flottille de Contre-Torpilleurs - Destroyer 1
+			type = remove_division which = 13500 value = 138 } #5Ã¨me Flottille de Contre-Torpilleurs - Destroyer 1
         
 		command = { 
 			trigger = { war = { country = ITA country = FRA } 
@@ -1051,7 +1051,7 @@ event = {
 					control = { province = 94 data = ITA }
 					}
 				}
-			type = remove_division which = 13500 value = 150 } #1ère Flottille de Sous-Marins - Submarine 6
+			type = remove_division which = 13500 value = 150 } #1Ã¨re Flottille de Sous-Marins - Submarine 6
         
 		command = { 
 			trigger = { war = { country = ITA country = FRA } 
@@ -1065,7 +1065,7 @@ event = {
 					control = { province = 94 data = ITA }
 					}
 				}
-			type = remove_division which = 13500 value = 151 } #2ème Flottille de Sous-Marins - Submarine 6
+			type = remove_division which = 13500 value = 151 } #2Ã¨me Flottille de Sous-Marins - Submarine 6
         
 		command = { 
 			trigger = { war = { country = ITA country = FRA } 
@@ -1079,7 +1079,7 @@ event = {
 					control = { province = 94 data = ITA }
 					}
 				}
-			type = remove_division which = 13500 value = 120 } #1ère Flottille de Convoi - Transport 1
+			type = remove_division which = 13500 value = 120 } #1Ã¨re Flottille de Convoi - Transport 1
         
 		command = { 
 			trigger = { war = { country = ITA country = FRA } 
@@ -1093,7 +1093,7 @@ event = {
 					control = { province = 94 data = ITA }
 					}
 				}
-			type = remove_division which = 13500 value = 115 } #2ème Flottille de Convoi - Transport 2
+			type = remove_division which = 13500 value = 115 } #2Ã¨me Flottille de Convoi - Transport 2
 			
 		command = { 
 			trigger = { war = { country = ITA country = FRA } 
@@ -1114,7 +1114,7 @@ event = {
 		command = { type = leave_alliance when = 1 }
 		command = { type = peace which = GER value = 1 }
 		command = { type = ai which = "switch/YUG_Neutrality.ai"}
-		command = { type = trigger which = 2003003 } # L'Etat Français
+		command = { type = trigger which = 2003003 } # L'Etat FranÃ§ais
 		command = { type = delete_unit which = -1 }
 		command = { type = delete_unit which = -1 }
 		command = { type = delete_unit which = -1 }
@@ -1235,17 +1235,17 @@ event = {
 		command = { type = add_division which = "Paris" value = battleship when = 2 }
 		command = { type = add_division which = "Pluton" value = light_cruiser when = 3 }
 		command = { type = add_division which = "Jeanne d'Arc" value = light_cruiser when = 3 }
-		command = { type = add_division which = "4ème Flottille de Contre-Torpilleurs" value = destroyer when = 0 }
-		command = { type = add_division which = "5ème Flottille de Contre-Torpilleurs" value = destroyer when = 0 }
-		command = { type = add_division which = "1ère Flottille de Sous-Marins" value = submarine when = 5 }
-		command = { type = add_division which = "2ème Flottille de Sous-Marins" value = submarine when = 5 }
-		command = { type = add_division which = "1ère Flottille de Convoi" value = transport when = 0 }
-		command = { type = add_division which = "2ème Flottille de Convoi" value = transport when = 0 }
+		command = { type = add_division which = "4Ã¨me Flottille de Contre-Torpilleurs" value = destroyer when = 0 }
+		command = { type = add_division which = "5Ã¨me Flottille de Contre-Torpilleurs" value = destroyer when = 0 }
+		command = { type = add_division which = "1Ã¨re Flottille de Sous-Marins" value = submarine when = 5 }
+		command = { type = add_division which = "2Ã¨me Flottille de Sous-Marins" value = submarine when = 5 }
+		command = { type = add_division which = "1Ã¨re Flottille de Convoi" value = transport when = 0 }
+		command = { type = add_division which = "2Ã¨me Flottille de Convoi" value = transport when = 0 }
     } 
 }
 
 ##########################
-# L'Etat Français
+# L'Etat FranÃ§ais
 ##########################
 event = {
 	id = 2003003
@@ -1253,14 +1253,14 @@ event = {
 	country = GER
 	style = 2
 
-	name = "4057name" # L'Etat Français
-	desc = "4057desc" # Field marshal Pétain uses the French defeat to take power. It flings a final blow to the Republic and sets up a strict regime, the French State. The emergence of such regime opens new geo-strategical opportunities for Germany.
+	name = "4057name" # L'Etat FranÃ§ais
+	desc = "4057desc" # Field marshal PÃ©tain uses the French defeat to take power. It flings a final blow to the Republic and sets up a strict regime, the French State. The emergence of such regime opens new geo-strategical opportunities for Germany.
 	picture = "Petain"
 
 	action = {
 		name = "evt_4055a"
 		command = { trigger = { NOT = { flag = Rethondes3 } } type = secedeprovince which = FRA value = 89 } # Marseille - France
-		command = { type = trigger which = 2002008 } # L'Etat Français
+		command = { type = trigger which = 2002008 } # L'Etat FranÃ§ais
     } 
 }
 event = {
@@ -1270,8 +1270,8 @@ event = {
 	style = 2
 	save_date = yes
 
-	name = "4057name" # L'Etat Français
-	desc = "4057desc" # Field marshal Pétain uses the French defeat to take power. It flings a final blow to the Republic and sets up a strict regime, the French State. The emergence of such regime opens new geo-strategical opportunities for Germany.
+	name = "4057name" # L'Etat FranÃ§ais
+	desc = "4057desc" # Field marshal PÃ©tain uses the French defeat to take power. It flings a final blow to the Republic and sets up a strict regime, the French State. The emergence of such regime opens new geo-strategical opportunities for Germany.
 	picture = "Petain"
 
 	action = {
@@ -1781,7 +1781,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = 21name
 	desc = 21desc
@@ -2054,7 +2054,7 @@ event = {
 	desc = "4060desc"
 
 	decision = { 
-		event = { id = 2002008 days = 30 } #L'Etat Français
+		event = { id = 2002008 days = 30 } #L'Etat FranÃ§ais
 		NOT = { 
 			exists = U01 
 			region = { region = France country = -3 data = 2 value = 1 } 
@@ -2062,19 +2062,19 @@ event = {
 		war =  { country = ENG country = GER }
 	}
 	decision_trigger = { 
-		event = { id = 2002008 days = 30 } #L'Etat Français
+		event = { id = 2002008 days = 30 } #L'Etat FranÃ§ais
 		NOT = { exists = U01 }
 		war =  { country = ENG country = GER }
 	}
 	trigger = { 
-		event = { id = 2002008 days = 30 } #L'Etat Français
+		event = { id = 2002008 days = 30 } #L'Etat FranÃ§ais
 		NOT = { exists = U01 }
 		war =  { country = ENG country = GER }
 	}
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "4060a"
@@ -2125,7 +2125,7 @@ event = {
 	
 		command = { type = sleepevent which = 2002012 } #New Caledonia and the Antilles join Free France!
 		command = { type = sleepevent which = 2002013 } #Sub-Saharan Africa joins Free France!
-		command = { type = sleepevent which = 2001004 } #The Attack on Mers-el-Kébir
+		command = { type = sleepevent which = 2001004 } #The Attack on Mers-el-KÃ©bir
 		command = { type = event which = 2002014 where = FRA when = 3 } #Syria and Lebanon join Free France!
 	} 
 	action = {
@@ -2187,7 +2187,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	name = "EVT_3803_NAME"
 	desc = "EVT_3803_DESC"
@@ -2339,7 +2339,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "4062a"
@@ -2484,7 +2484,7 @@ event = {
 
     date = { day = 0 month = january year = 1936 }
     offset = 60
-    deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
     name = "2002090name"
     desc = "2002090desc"
@@ -2554,7 +2554,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = "4066name"
 	desc = "4066desc"
@@ -2602,7 +2602,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = "4067name"
 	desc = "4067desc"
@@ -2645,7 +2645,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = "4068name"
 	desc = "4068desc"
@@ -2715,7 +2715,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = "4069name"
 	desc = "4069desc"
@@ -2782,7 +2782,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 3 # Check for trigger conditions every three days
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = "4070name"
 	desc = "4070desc"
@@ -4281,7 +4281,7 @@ event = {
 
 	date = { day = 2 month = january year = 1936 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		trigger = { control = { province = 55 data = U01 } owned = { province = 55 data = U01 } } #Free France controls Paris
@@ -4347,7 +4347,7 @@ event = {
 
 	date = { day = 2 month = january year = 1936 }
 	offset = 7 # Check for trigger conditions day
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT1914_2002550_TEXT" #Vive la France!
@@ -4769,23 +4769,23 @@ event = {
 		command = { type = addclaim which = 1743 }
 		command = { type = addclaim which = 1744 }
 		command = { type = addclaim which = 2135 } #Saint Pierre island near Newfoundland	
-		command = { type = sleepminister which = 5188 } #Phillipe Pétain
+		command = { type = sleepminister which = 5188 } #Phillipe PÃ©tain
 		command = { type = sleepminister which = 5189 } #Jean-Francois Darlan
 		command = { type = sleepminister which = 5023 } #Pierre Laval
-		command = { type = sleepleader which = 5237 } #Pétain
+		command = { type = sleepleader which = 5237 } #PÃ©tain
 		command = { type = sleepleader which = 5150 } #Darlan
 		command = { type = set_domestic which = democratic value = 9 } #Social Liberal
 		command = { type = set_domestic which = political_left value = 6 }
 		command = { type = headofstate which = 5011 } #Vincent Auriol
 		command = { type = headofgovernment which = 5018 } #Paul Ramadier
-		command = { type = foreignminister which = 5033 } #Léon Blum
+		command = { type = foreignminister which = 5033 } #LÃ©on Blum
 		command = { type = armamentminister which = 5069 } #Robert Schuman
 		command = { type = ministerofsecurity which = 5085 } #Jules Moch
-		command = { type = ministerofintelligence which = 5107 } #André Le Troquer 
+		command = { type = ministerofintelligence which = 5107 } #AndrÃ© Le Troquer 
 		command = { type = chiefofstaff which = 5126 } #Charles de Gaulle
 		command = { type = chiefofarmy which = 5135 } #Pierre Fabien
 		command = { type = chiefofnavy which = 5141 } #Etienne Schlumberger
-		command = { type = chiefofair which = 5150 } #Martial Valín		
+		command = { type = chiefofair which = 5150 } #Martial ValÃ­n		
 	}
 }
 
@@ -4807,14 +4807,14 @@ event = {
 		command = { type = set_domestic which = political_left value = 6 }		
 		command = { type = headofstate which = 5011 } #Vincent Auriol
 		command = { type = headofgovernment which = 5018 } #Paul Ramadier
-		command = { type = foreignminister which = 5033 } #Léon Blum
+		command = { type = foreignminister which = 5033 } #LÃ©on Blum
 		command = { type = armamentminister which = 5069 } #Robert Schuman
 		command = { type = ministerofsecurity which = 5085 } #Jules Moch
-		command = { type = ministerofintelligence which = 5107 } #André Le Troquer 
+		command = { type = ministerofintelligence which = 5107 } #AndrÃ© Le Troquer 
 		command = { type = chiefofstaff which = 5126 } #Charles de Gaulle
 		command = { type = chiefofarmy which = 5135 } #Pierre Fabien
 		command = { type = chiefofnavy which = 5141 } #Etienne Schlumberger
-		command = { type = chiefofair which = 5150 } #Martial Valín
+		command = { type = chiefofair which = 5150 } #Martial ValÃ­n
 		#remove cores on Syria-Lebanon if present and replace them with claims (unless they belong to puppets)
 		command = { trigger = { core = { province = 1014 } } type = removecore which = 1014 } #Deir es Zor
 		command = { trigger = { core = { province = 1015 } } type = removecore which = 1015 } #El Qamisli
@@ -4976,7 +4976,7 @@ event = {
 
 	date = { day = 2 month = january year = 1940 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_2184007_ACTIONA" #To Paris!
@@ -5004,7 +5004,7 @@ event = {
 
 	date = { day = 7 month = september year = 1938 }
 	offset = 1 
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		name = "ACTION_NAME_OK"
@@ -5054,7 +5054,7 @@ event = {
 
 	date = { day = 29 month = june year = 1939 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 
 	name = EVT_2002061_NAME
@@ -5132,7 +5132,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = ACTION_NAME_OK
@@ -5307,7 +5307,7 @@ event = {
 
 	date = { day = 2 month = january year = 1940 }
 	offset = 40
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = 2002088name

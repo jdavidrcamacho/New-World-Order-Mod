@@ -105,7 +105,7 @@ event = {
 	
 	date = { day = 0 month = march year = 1914 }
 	offset = 20
-	deathdate = { day = 29 month = december year = 1918 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2006503_ACTIONA" # We are at war
@@ -139,7 +139,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN" # Damn !
@@ -163,7 +163,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN" # Damn !
@@ -187,7 +187,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN" # Damn !
@@ -211,7 +211,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN" # Damn !
@@ -236,7 +236,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN" # Damn !
@@ -260,7 +260,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN" # Damn !
@@ -284,7 +284,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN" # Damn !
@@ -308,7 +308,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN" # Damn !
@@ -332,7 +332,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN" # Damn !
@@ -365,7 +365,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1915 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2006515_ACTIONA" # We have been defeated
@@ -438,7 +438,7 @@ event = {
 
 	date = { day = 0 month = january year = 1914 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	name = "EVT1914_2006516_NAME"
 	desc = "EVT1914_2006516_DESC" 

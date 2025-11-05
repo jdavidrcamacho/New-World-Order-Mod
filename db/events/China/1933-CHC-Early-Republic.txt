@@ -68,7 +68,7 @@ event = {
 
 	date = { day = 0 month = january year = 1933 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1935 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		trigger = {

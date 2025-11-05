@@ -58,7 +58,7 @@ event = {
 
 	date = { day = 0 month = august year = 1914 }
 	offset = 61
-	deathdate = { day = 29 month = december year = 1919 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_OK"
@@ -258,7 +258,7 @@ event = {
 
 	date = { day = 0 month = january year = 1915 }
 	offset = 121
-	deathdate = { day = 29 month = december year = 1919 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2145535_ACTIONA" #Ask the Senussi to launch a campaign against Egypt
@@ -301,11 +301,11 @@ event = {
 		command = { trigger = { alliance = { country = ENG country = ITA } } type = non_aggression which = LBY where = ITA }
 		command = { type = trigger which = 2145536 } #OTT The Senussi accepted our proposal
 		command = { type = event which = 2032003 where = LBY when = 2 }	#LBY Truce with Italy and France
-		command = { type = wakeminister which = 495043 } #Abdurrahman Nafiz Gürman (Chief of Staff)
+		command = { type = wakeminister which = 495043 } #Abdurrahman Nafiz GÃ¼rman (Chief of Staff)
 		command = { type = wakeminister which = 495044 } #Nuri Killigil (Chief of Army)	
 		command = { type = wakeminister which = 495045 } #Ishak Ferneli (Chief of Army)	
 		command = { type = wakeminister which = 495046 } #Cafer al-Askeri (Chief of Army)
-		command = { type = chiefofstaff which = 495043 } #Abdurrahman Nafiz Gürman (Chief of Staff)
+		command = { type = chiefofstaff which = 495043 } #Abdurrahman Nafiz GÃ¼rman (Chief of Staff)
 		command = { type = chiefofarmy which = 495044 } #Nuri Killigil (Chief of Army)	
 		command = { type = wakeleader which = 495058 }	#Cafer al-Askeri
 		command = { type = wakeleader which = 495059 }	#Nuri Killigil
@@ -370,7 +370,7 @@ event = {
 
 	date = { day = 0 month = january year = 1915 }
 	offset = 16
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_OK"
@@ -425,7 +425,7 @@ event = {
 
 	date = { day = 0 month = january year = 1915 }
 	offset = 121
-	deathdate = { day = 29 month = december year = 1919 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2191585_ACTIONA" #Send support to the Senussi
@@ -495,7 +495,7 @@ event = {
 
 	date = { day = 0 month = january year = 1915 }
 	offset = 31
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2032005_ACTIONA" #Offer a white peace
@@ -564,7 +564,7 @@ event = {
 		command = { type = trigger which = 2006518 } #ITA Recognize Idris al-Sanusi as Emir of Cyrenaica and Fezzan
 		command = { type = relation which = ITA value = 50 }
 		command = { type = sleepminister which = 495031 } #Ahmed Sharif al-Senussi
-		command = { type = sleepminister which = 495043 } #Abdurrahman Nafiz Gürman (Chief of Staff)
+		command = { type = sleepminister which = 495043 } #Abdurrahman Nafiz GÃ¼rman (Chief of Staff)
 		command = { type = sleepminister which = 495044 } #Nuri Killigil (Chief of Army)	
 		command = { type = sleepminister which = 495045 } #Ishak Ferneli (Chief of Army)	
 		command = { type = sleepminister which = 495046 } #Cafer al-Askeri (Chief of Army)
@@ -586,7 +586,7 @@ event = {
 		command = { type = ministerofintelligence which = 495042 } #Muhammad Idris al-Senussi	
 		command = { type = trigger which = 2006518 } #ITA Recognize Idris al-Sanusi as Emir of Cyrenaica and Fezzan
 		command = { type = sleepminister which = 495031 } #Ahmed Sharif al-Senussi
-		command = { type = sleepminister which = 495043 } #Abdurrahman Nafiz Gürman (Chief of Staff)
+		command = { type = sleepminister which = 495043 } #Abdurrahman Nafiz GÃ¼rman (Chief of Staff)
 		command = { type = sleepminister which = 495044 } #Nuri Killigil (Chief of Army)	
 		command = { type = sleepminister which = 495045 } #Ishak Ferneli (Chief of Army)	
 		command = { type = sleepminister which = 495046 } #Cafer al-Askeri (Chief of Army)
@@ -684,7 +684,7 @@ event = {
 
 	date = { day = 0 month = january year = 1919 }
 	offset = 151
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_WAR"
@@ -717,7 +717,7 @@ event = {
 
 	date = { day = 0 month = january year = 1915 }
 	offset = 61
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2006520_ACTIONA" #Offer peace
@@ -807,7 +807,7 @@ event = {
 		exists = OTT
 		NOT = { event = 2145502 } #OTT The Fall of Constantinople
 		NOT = { event = 2145511 } #OTT The Armistice of Moudros
-		NOT = { event = 2145513 } #OTT The Treaty of Sèvres		
+		NOT = { event = 2145513 } #OTT The Treaty of SÃ¨vres		
 	}
 	decision_trigger = {
 		NOT = { ispuppet = LBY }
@@ -822,7 +822,7 @@ event = {
 		region = { region = "Libya" country = LBY data = 1 value = 100 } #all provinces of Libya region controlled by Senussi
 		NOT = { event = 2145502 } #OTT The Fall of Constantinople
 		NOT = { event = 2145511 } #OTT The Armistice of Moudros
-		NOT = { event = 2145513 } #OTT The Treaty of Sèvres			
+		NOT = { event = 2145513 } #OTT The Treaty of SÃ¨vres			
 		NOT = { ispuppet = LBY }
 		NOT = { ispuppet = OTT }
 		NOT = { atwar = LBY }
@@ -836,7 +836,7 @@ event = {
 
 	date = { day = 0 month = january year = 1917 }
 	offset = 181
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_OK"
@@ -911,7 +911,7 @@ event = {
 
 	date = { day = 0 month = january year = 1917 }
 	offset = 121
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_OK"

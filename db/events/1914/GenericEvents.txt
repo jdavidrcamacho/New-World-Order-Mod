@@ -26,7 +26,7 @@ event = {
 
 	date = { day = 29 month = june year = 1915 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2000500_ACTIONA" # Damn !
@@ -52,7 +52,7 @@ event = {
 	
 	date = { day = 25 month = december year = 1914 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 		
 	action_a = { 		
 		name = "ACTION_NAME_DAMN" # Damn ! 	
@@ -78,7 +78,7 @@ event = {
 	
 	date = { day = 29 month = december year = 1915 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 		
 	action_a = { 		
 		name = "EVT1914_2001502_ACTIONA" # Damn ! 		
@@ -143,7 +143,7 @@ event = {
 	
 	date = { day = 25 month = december year = 1914 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 		
 	action = { 		
 		name = "ACTION_NAME_DAMN" # Damn ! 	
@@ -210,7 +210,7 @@ event = {
 	
 	date = { day = 25 month = december year = 1914 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 		
 	action = { 		
 		name = "ACTION_NAME_DAMN" # Damn ! 	
@@ -293,7 +293,7 @@ event = {
 	
 	date = { day = 25 month = december year = 1914 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 		
 	action = { 		
 		name = "ACTION_NAME_DAMN" # Damn ! 	
@@ -362,7 +362,7 @@ event = {
 	
 	date = { day = 25 month = december year = 1914 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 		
 	action = { 		
 		name = "ACTION_NAME_DAMN" # Damn ! 	
@@ -414,7 +414,7 @@ event = {
 
 	date = { day = 29 month = june year = 1915 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2000500_ACTIONA" # Damn !

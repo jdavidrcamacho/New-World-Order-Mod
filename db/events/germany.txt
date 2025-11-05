@@ -77,9 +77,9 @@
 ### 2008004  SPA  The Second Versailles Treaty
 ### 2006004  ITA  The Second Versailles Treaty
 ### 2003054  GER  The Second Versailles Treaty
-### 2003055  GER  Iraqi coup d'état
-### 2074001  IRQ  Iraqi coup d'état
-### 2187001  U04  Iraqi coup d'état
+### 2003055  GER  Iraqi coup d'Ã©tat
+### 2074001  IRQ  Iraqi coup d'Ã©tat
+### 2187001  U04  Iraqi coup d'Ã©tat
 ### 2003056  GER  Yugoslavia signs the Tripartite Treaty
 ### 2021001  YUG  Yugoslavia signs the Tripartite Treaty
 ### 2021002  YUG  Coup d'etat in Yugoslavia
@@ -112,7 +112,7 @@
 ### 2023002  ROM  Vienna dictates - Czechoslovakia at War
 ### 2001009  ENG  Operation Wilfred
 ### 2003066  GER  AI_EVENT
-### 2003067  GER  Operation Weserübung
+### 2003067  GER  Operation WeserÃ¼bung
 ### 3001074  ENG  AI_EVENT
 ### 2001010  ENG  Start the 'R 4' Plan
 ### 2014001  NOR  The British intervention is successful
@@ -183,7 +183,7 @@ event = {
 			garrison = { country = GER province = 131 size = 1 } #kln
 			garrison = { country = GER province = 129 size = 1 } #koblenz
 			garrison = { country = GER province = 128 size = 1 } #Trier
-			garrison = { country = GER province = 127 size = 1 } #Saarbrücken
+			garrison = { country = GER province = 127 size = 1 } #SaarbrÃ¼cken
 			garrison = { country = GER province = 130 size = 1 } #Mainz
 			garrison = { country = GER province = 136 size = 1 } #Karlsruhe
 			garrison = { country = GER province = 132 size = 1 } #Freiburg
@@ -208,7 +208,7 @@ event = {
 					garrison = { country = GER province = 131 size = 1 } #kln
 					garrison = { country = GER province = 129 size = 1 } #koblenz
 					garrison = { country = GER province = 128 size = 1 } #Trier
-					garrison = { country = GER province = 127 size = 1 } #Saarbrücken
+					garrison = { country = GER province = 127 size = 1 } #SaarbrÃ¼cken
 					garrison = { country = GER province = 130 size = 1 } #Mainz
 					garrison = { country = GER province = 136 size = 1 } #Karlsruhe
 					garrison = { country = GER province = 132 size = 1 } #Freiburg
@@ -227,7 +227,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "2003005a"
@@ -270,7 +270,7 @@ event = {
 
 	date = { day = 0 month = march year = 1936 }
 	offset = 45
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action_a = {
 		name = "ACTION_NAME_OK"
@@ -332,7 +332,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_71_ACTA
@@ -414,7 +414,7 @@ event = {
 	decision_picture = "decision_anticominternpact"
 	date = { day = 0 month = january year = 1936 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = 9007text
@@ -491,7 +491,7 @@ event = {
 
 	date = { day = 0 month = january year = 1937 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1945 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = ACTION_NAME_OK
@@ -584,7 +584,7 @@ event = {
 
 	date = { day = 0 month = march year = 1936 }
 	offset = 15
-	deathdate = { day = 12 month = march year = 1966 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = { 
 		name = 2001a
@@ -600,7 +600,7 @@ event = {
 		command = { type = dissent value = -10 }
 		command = { type = domestic which = defense_lobby value = 1 }
 
-		command = { type = wakeleader which = 36 } #Böhme
+		command = { type = wakeleader which = 36 } #BÃ¶hme
 		command = { type = wakeleader which = 44 } #de Angelis
 		command = { type = wakeleader which = 54 } #Eibl
 		command = { type = wakeleader which = 66 } #Fox
@@ -622,11 +622,11 @@ event = {
 		command = { type = wakeleader which = 553 } #Hammer
 		command = { type = wakeleader which = 558 } #Kubena
 		command = { type = wakeleader which = 559 } #Longin
-		command = { type = wakeleader which = 560 } #Löhr
+		command = { type = wakeleader which = 560 } #LÃ¶hr
 		command = { type = wakeleader which = 561 } #Materna
 		command = { type = wakeleader which = 562 } #Martinek
 		command = { type = wakeleader which = 563 } #Mickl
-		command = { type = wakeleader which = 567 } #Schöbel
+		command = { type = wakeleader which = 567 } #SchÃ¶bel
 		command = { type = wakeleader which = 571 } #Vodepp
 		command = { type = wakeleader which = 572 } #von Eimannsberger
 		command = { type = wakeleader which = 573 } #von Hubicki
@@ -639,7 +639,7 @@ event = {
 		command = { type = wakeleader which = 749 } #Hofmann
 		command = { type = wakeleader which = 816 } #von Haydringen
 		command = { type = wakeleader which = 821 } #von Jesser
-		command = { type = wakeleader which = 909 } #Fröhlich
+		command = { type = wakeleader which = 909 } #FrÃ¶hlich
 		command = { type = wakeleader which = 983 } #Adolf-Auffenberg-Komarow
 		command = { type = wakeleader which = 992 } #Scholz von Rerancze
 		command = { type = relation which = ENG value = -15 }
@@ -674,7 +674,7 @@ event = {
 		command = { type = domestic which = defense_lobby value = 1 }
 		#command = { type =	addcore which = 402 }
 
-		command = { type = wakeleader which = 36 } #Böhme
+		command = { type = wakeleader which = 36 } #BÃ¶hme
 		command = { type = wakeleader which = 44 } #de Angelis
 		command = { type = wakeleader which = 54 } #Eibl
 		command = { type = wakeleader which = 66 } #Fox
@@ -696,11 +696,11 @@ event = {
 		command = { type = wakeleader which = 553 } #Hammer
 		command = { type = wakeleader which = 558 } #Kubena
 		command = { type = wakeleader which = 559 } #Longin
-		command = { type = wakeleader which = 560 } #Löhr
+		command = { type = wakeleader which = 560 } #LÃ¶hr
 		command = { type = wakeleader which = 561 } #Materna
 		command = { type = wakeleader which = 562 } #Martinek
 		command = { type = wakeleader which = 563 } #Mickl
-		command = { type = wakeleader which = 567 } #Schöbel
+		command = { type = wakeleader which = 567 } #SchÃ¶bel
 		command = { type = wakeleader which = 571 } #Vodepp
 		command = { type = wakeleader which = 572 } #von Eimannsberger
 		command = { type = wakeleader which = 573 } #von Hubicki
@@ -713,7 +713,7 @@ event = {
 		command = { type = wakeleader which = 749 } #Hofmann
 		command = { type = wakeleader which = 816 } #von Haydringen
 		command = { type = wakeleader which = 821 } #von Jesser
-		command = { type = wakeleader which = 909 } #Fröhlich
+		command = { type = wakeleader which = 909 } #FrÃ¶hlich
 		command = { type = wakeleader which = 983 } #Adolf-Auffenberg-Komarow
 		command = { type = wakeleader which = 992 } #Scholz von Rerancze
 
@@ -847,7 +847,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 10
-	deathdate = { day = 12 month = march year = 1966 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "ACTIONNAME2030A"
@@ -856,7 +856,7 @@ event = {
 		command = { type = addcore which = 205 } # Karlovy Vary - Czechoslovakia
 		command = { type = addcore which = 200 } # Liberec - Czechoslovakia
 		command = { type = addcore which = 206 } # Opava - Czechoslovakia
-		command = { type = addcore which = 203 } # Tesín - Czechoslovakia
+		command = { type = addcore which = 203 } # TesÃ­n - Czechoslovakia
 		command = { type = addcore which = 204 } # Prachatice - Czechoslovakia
 		command = { type = relation which = FRA value = -10 }
 		command = { type = relation which = ENG value = -10 }
@@ -898,7 +898,7 @@ event = {
 		command = { type = secedeprovince which = GER value = 200 } # Liberec - Czechoslovakia
 		command = { type = secedeprovince which = GER value = 206 } # Opava - Czechoslovakia
 		command = { type = secedeprovince which = GER value = 204 } # Prachatice - Czechoslovakia
-		command = { type = secedeprovince which = POL value = 203 } # Tesín - Czechoslovakia
+		command = { type = secedeprovince which = POL value = 203 } # TesÃ­n - Czechoslovakia
 		command = { type = relation which = GER value = 10 }
 		command = { type = relation which = ENG value = -10 }
 		command = { type = relation which = FRA value = -10 }
@@ -1124,7 +1124,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 15
-	deathdate = { day = 12 month = march year = 1966 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "ACTIONNAME2040A" # Install Tiso in Slovakia
@@ -1141,10 +1141,10 @@ event = {
 		command = { type = trigger which = 2002001 } # France Gears up for war
 		command = { type = domestic which = interventionism value = 1 }
 		command = { type = addcore which = 199 } # Plzen - Czechoslovakia
-		command = { type = addcore which = 198 } # Hradec Králové - Czechoslovakia
+		command = { type = addcore which = 198 } # Hradec KrÃ¡lovÃ© - Czechoslovakia
 		command = { type = addcore which = 207 } # Praha - Czechoslovakia
 		command = { type = addcore which = 196 } # Brno - Czechoslovakia
-		command = { type = addcore which = 202 } # Ceské Budejovice - Czechoslovakia
+		command = { type = addcore which = 202 } # CeskÃ© Budejovice - Czechoslovakia
 		command = { type = addcore which = 201 } # Ostrava - Czechoslovakia
 	}
 	action = {
@@ -1164,10 +1164,10 @@ event = {
 		command = { type = trigger which = 2002001 } # France Gears up for war
 		command = { type = domestic which = interventionism value = 1 }
 		command = { type = addcore which = 199 } # Plzen - Czechoslovakia
-		command = { type = addcore which = 198 } # Hradec Králové - Czechoslovakia
+		command = { type = addcore which = 198 } # Hradec KrÃ¡lovÃ© - Czechoslovakia
 		command = { type = addcore which = 207 } # Praha - Czechoslovakia
 		command = { type = addcore which = 196 } # Brno - Czechoslovakia
-		command = { type = addcore which = 202 } # Ceské Budejovice - Czechoslovakia
+		command = { type = addcore which = 202 } # CeskÃ© Budejovice - Czechoslovakia
 		command = { type = addcore which = 201 } # Ostrava - Czechoslovakia
 		command = { type = alliance which = HUN when = 1 }
 		command = { type = trigger which = 2022007 } # HUN
@@ -1319,9 +1319,9 @@ event = {
 
 		command = { type = strength which = land when = 0 where = 0 org = 0 value = 0 } #remove all land units (so no units inherited from CZE)
 		command = { type = add_corps which = "Slovak Combat Group" value = land where = 208 } # Bratislava - Czechoslovakia
-        command = { type = add_division which = "1. Pesi divize 'Jánosík'" value = infantry when = 8 } #Anton Pulanich in sector Spišská Nová Ves - Prešov
-        command = { type = add_division which = "2. Pesi divize 'Skultéty'" value = infantry when = 8 } #Alexander Cunderlík in sector Brezno – Poprad
-        command = { type = add_division which = "3. Pesi divize 'Rázus'" value = infantry when = 8 } #Augustín Malár in sector High Tatra
+        command = { type = add_division which = "1. Pesi divize 'JÃ¡nosÃ­k'" value = infantry when = 8 } #Anton Pulanich in sector SpiÂšskÃ¡ NovÃ¡ Ves - PreÂšov
+        command = { type = add_division which = "2. Pesi divize 'SkultÃ©ty'" value = infantry when = 8 } #Alexander CunderlÃ­k in sector Brezno Â– Poprad
+        command = { type = add_division which = "3. Pesi divize 'RÃ¡zus'" value = infantry when = 8 } #AugustÃ­n MalÃ¡r in sector High Tatra
 		command = { type = manpowerpool value = 10 } # manpower
 	}
 }
@@ -1346,14 +1346,14 @@ event = {
 		command = { type = secedeprovince which = SOV value = 254 } # Bialystok - Poland#
 		command = { type = secedeprovince which = SOV value = 250 } # Lomza - Poland#			
 		command = { type = secedeprovince which = SOV value = 241 } # Stryj - Poland#
-		command = { type = secedeprovince which = SOV value = 242 } # Lwów - Poland#
-		command = { type = secedeprovince which = SOV value = 244 } # Równe - Poland#
+		command = { type = secedeprovince which = SOV value = 242 } # LwÃ³w - Poland#
+		command = { type = secedeprovince which = SOV value = 244 } # RÃ³wne - Poland#
 		command = { type = secedeprovince which = SOV value = 247 } # Brzesc Litewski - Poland#
 		command = { type = secedeprovince which = SOV value = 245 } # Luck - Poland#
-		command = { type = secedeprovince which = SOV value = 238 } # Stanislawów - Poland#
+		command = { type = secedeprovince which = SOV value = 238 } # StanislawÃ³w - Poland#
 		command = { type = secedeprovince which = SOV value = 248 } # Pinsk - Poland#
 		command = { type = secedeprovince which = SOV value = 240 } # Tarnopol - Poland#
-		command = { type = secedeprovince which = SOV value = 251 } # Nowogródek - Poland#
+		command = { type = secedeprovince which = SOV value = 251 } # NowogrÃ³dek - Poland#
 		command = { type = secedeprovince which = SOV value = 255 } # Grodno - Poland#
 		command = { type = secedeprovince which = SOV value = 257 } # Glebokie - Poland#
 		command = { type = secedeprovince which = SOV value = 258 } # Wilno - Poland#
@@ -1381,14 +1381,14 @@ event = {
 		command = { type = secedeprovince which = SOV value = 254 } # Bialystok - Poland#
 		command = { type = secedeprovince which = SOV value = 250 } # Lomza - Poland#			
 		command = { type = secedeprovince which = SOV value = 241 } # Stryj - Poland#
-		command = { type = secedeprovince which = SOV value = 242 } # Lwów - Poland#
-		command = { type = secedeprovince which = SOV value = 244 } # Równe - Poland#
+		command = { type = secedeprovince which = SOV value = 242 } # LwÃ³w - Poland#
+		command = { type = secedeprovince which = SOV value = 244 } # RÃ³wne - Poland#
 		command = { type = secedeprovince which = SOV value = 247 } # Brzesc Litewski - Poland#
 		command = { type = secedeprovince which = SOV value = 245 } # Luck - Poland#
-		command = { type = secedeprovince which = SOV value = 238 } # Stanislawów - Poland#
+		command = { type = secedeprovince which = SOV value = 238 } # StanislawÃ³w - Poland#
 		command = { type = secedeprovince which = SOV value = 248 } # Pinsk - Poland#
 		command = { type = secedeprovince which = SOV value = 240 } # Tarnopol - Poland#
-		command = { type = secedeprovince which = SOV value = 251 } # Nowogródek - Poland#
+		command = { type = secedeprovince which = SOV value = 251 } # NowogrÃ³dek - Poland#
 		command = { type = secedeprovince which = SOV value = 255 } # Grodno - Poland#
 		command = { type = secedeprovince which = SOV value = 257 } # Glebokie - Poland#
 		command = { type = secedeprovince which = SOV value = 258 } # Wilno - Poland#
@@ -1420,18 +1420,18 @@ event = {
 		command = { type = strength which = land when = 0 where = 0 org = 0 value = 0 } #remove all land units
 		
 		command = { type = secedeprovince which = HUN value = 213 } # Chust - Czechoslovakia
-		command = { type = secedeprovince which = HUN value = 210 } # Komárno - Czechoslovakia
+		command = { type = secedeprovince which = HUN value = 210 } # KomÃ¡rno - Czechoslovakia
 		command = { type = secedeprovince which = HUN value = 209 } # Kosice - Czechoslovakia
 		command = { type = secedeprovince which = HUN value = 215 } # Uzhorod - Czechoslovakia
 		command = { type = independence which = SLO value = 1 }
 		command = { type = end_mastery which = SLO }
 
-		command = { trigger = { ai = no } type = secedeprovince which = GER value = 198 } # Hradec Králové - Czechoslovakia
+		command = { trigger = { ai = no } type = secedeprovince which = GER value = 198 } # Hradec KrÃ¡lovÃ© - Czechoslovakia
 		command = { trigger = { ai = no } type = secedeprovince which = GER value = 207 } # Praha - Czechoslovakia
 		command = { trigger = { ai = no } type = secedeprovince which = GER value = 199 } # Plzen - Czechoslovakia
 		command = { trigger = { ai = no } type = secedeprovince which = GER value = 196 } # Brno - Czechoslovakia
 		command = { trigger = { ai = no } type = secedeprovince which = GER value = 201 } # Ostrava - Czechoslovakia
-		command = { trigger = { ai = no } type = secedeprovince which = GER value = 202 } # Ceské Budejovice - Czechoslovakia
+		command = { trigger = { ai = no } type = secedeprovince which = GER value = 202 } # CeskÃ© Budejovice - Czechoslovakia
 		
 		command = { type = trigger which = 2003016 } # GER
 	}
@@ -1547,7 +1547,7 @@ event = {
 		NOT = { ispuppet = LIT }
 		NOT = { ispuppet = GER }
 		#NOT = { event = 2007018 } # Mol-Rib pact
-		garrison = { country = GER province = 184 size = 1 } # Königsberg
+		garrison = { country = GER province = 184 size = 1 } # KÃ¶nigsberg
 	}
 	
 	trigger = {
@@ -1583,7 +1583,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 15
-	deathdate = { day = 12 month = march year = 1966 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "ACTIONNAME2008A"
@@ -1740,7 +1740,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 20
-	deathdate = { day = 12 month = march year = 1966 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		name = "ACTIONNAME2050A" # Historical Agreement
@@ -1957,7 +1957,7 @@ event = {
 
 	date = { day = 2 month = january year = 1936 }
 	offset = 3 # Check for trigger conditions every three days
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "ACTIONNAME2018A"
@@ -1966,17 +1966,17 @@ event = {
 		command = { type = secedeprovince which = SOV value = 256 } # Molodeczno - Poland#
 		command = { type = secedeprovince which = SOV value = 253 } # Slonim - Poland#
 		command = { type = secedeprovince which = SOV value = 255 } # Grodno - Poland#
-		command = { type = secedeprovince which = SOV value = 251 } # Nowogródek - Poland#
+		command = { type = secedeprovince which = SOV value = 251 } # NowogrÃ³dek - Poland#
 		command = { type = secedeprovince which = SOV value = 257 } # Glebokie - Poland#
 		command = { type = secedeprovince which = SOV value = 258 } # Wilno - Poland#		
 		command = { type = secedeprovince which = SOV value = 240 } # Tarnopol - Poland#
 		command = { type = secedeprovince which = SOV value = 241 } # Stryj - Poland#
-		command = { type = secedeprovince which = SOV value = 242 } # Lwów - Poland#
-		command = { type = secedeprovince which = SOV value = 244 } # Równe - Poland#
+		command = { type = secedeprovince which = SOV value = 242 } # LwÃ³w - Poland#
+		command = { type = secedeprovince which = SOV value = 244 } # RÃ³wne - Poland#
 		command = { type = secedeprovince which = SOV value = 247 } # Brzesc Litewski - Poland#
 		command = { type = secedeprovince which = SOV value = 254 } # Bialystok - Poland#
 		command = { type = secedeprovince which = SOV value = 245 } # Luck - Poland#
-		command = { type = secedeprovince which = SOV value = 238 } # Stanislawów - Poland#
+		command = { type = secedeprovince which = SOV value = 238 } # StanislawÃ³w - Poland#
 		command = { type = secedeprovince which = SOV value = 248 } # Pinsk - Poland#
 		command = { type = secedeprovince which = SOV value = 250 } # Lomza - Poland#
 		command = { type = secedeprovince which = SOV value = 239 } # Przemysl - Poland#
@@ -2061,7 +2061,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 20
-	deathdate = { day = 12 month = march year = 1966 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = 77007a
@@ -2182,7 +2182,7 @@ event = {
 
 	date = { day = 19 month = july year = 1936 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "ACTIONNAME2023A" # Send materiel and volunteers
@@ -2252,7 +2252,7 @@ event = {
 
 	date = { day = 0 month = january year = 1939 }
 	offset = 6
-	deathdate = { day = 29 month = december year = 1945 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		ai_chance = 100
@@ -2375,7 +2375,7 @@ event = {
 		}
 		OR = {
 			event = 2003011 # Germany demands Sudetenland
-			event = 2003107 #fall grün
+			event = 2003107 #fall grÃ¼n
 			control = { province = 207 data = -3 } #Prague in friendly hands
 		}
 		event = 2003005 # Germany re-occupies Rhineland
@@ -2417,7 +2417,7 @@ event = {
 		}
 		OR = {
 			event = 2003011 # Germany demands Sudetenland
-			event = 2003107 #fall grün
+			event = 2003107 #fall grÃ¼n
 			control = { province = 207 data = -3 } #Prague in friendly hands
 		}
 		event = 2003005 # Germany re-occupies Rhineland
@@ -2439,7 +2439,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "ACTIONNAME2027A" # Final Ultimatum - Danzig or War
@@ -2544,7 +2544,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 10
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = "EVT_2003119_NAME"
 	desc = "EVT_2003119_DESC"
@@ -2592,7 +2592,7 @@ event = {
 
 	date = { day = 18 month = july year = 1936 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		name = "ACTION_NAME_GREAT" # Great! 
@@ -2634,7 +2634,7 @@ event = {
 
 	date = { day = 18 month = july year = 1936 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		name = "ACTION_NAME_OK" # Ok 
@@ -2674,7 +2674,7 @@ event = {
 
 	date = { day = 2 month = january year = 1936 }
 	offset = 30 # Check for trigger conditions day
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		name = ACTION_NAME_OK  #
@@ -2710,7 +2710,7 @@ event = {
   	picture = "Vlassov"
 	date = { day = 0 month = january year = 1938 }
 	offset = 30 
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "ACTION_NAME_ACCEPT"
@@ -2771,7 +2771,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = { trigger = { ai = yes }
 		name = "4600b" # No need
@@ -2810,7 +2810,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = ACTION_NAME_OK
@@ -2844,7 +2844,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = ACTION_NAME_OK
@@ -2899,7 +2899,7 @@ event = {
 	}
 	date = { day = 0 month = january year = 1936 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	name = "evt_4700_name"
 	desc = "fg_event15_desc"
@@ -2956,7 +2956,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	name = "evt_4701_name"
 	desc = "fb_event1_desc"
 	style = 2
@@ -3003,7 +3003,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }		 
 	offset = 10
-	deathdate = { day = 29 month = september year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	name = "4702name"
 	desc = "4702desc"
@@ -3066,7 +3066,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }		 
 	offset = 8
-	deathdate = { day = 29 month = september year = 1999 }	
+deathdate = { day = 29 month = december year = 1999 }
 	name = "2003048name" # Montoire
 	desc = "2003048desc"
 	style = 2
@@ -3821,7 +3821,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }		 
 	offset = 10
-	deathdate = { day = 29 month = september year = 1999 }	
+deathdate = { day = 29 month = december year = 1999 }
 	
 	name = "4707name"
 	desc = "4707desc"
@@ -4321,7 +4321,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 10
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		ai_chance = 100
@@ -4470,7 +4470,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		name = 6a
@@ -4501,7 +4501,7 @@ event = {
 		command = { }
 	}
 }
-# Coup d'état
+# Coup d'Ã©tat
 event = {
 	id = 2021002
 	random = no
@@ -4521,7 +4521,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_6_ACTB
@@ -4641,7 +4641,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_4_ACTA
@@ -4713,7 +4713,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 16
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		ai_chance = 30
@@ -4963,7 +4963,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 21
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		trigger = { flag = Tur_Kaukasus }
@@ -5005,7 +5005,7 @@ event = {
 		exists = CZE
 		exists = HUN
 		control = { province = 200 data = GER } # liberec
-		control = { province = 210 data = CZE } # Komárno - Czechoslovakia 
+		control = { province = 210 data = CZE } # KomÃ¡rno - Czechoslovakia 
 		control = { province = 209 data = CZE } # Kosice - Czechoslovakia 
 		control = { province = 215 data = CZE } # Uzhorod - Czechoslovakia 
 		NOT = {
@@ -5017,7 +5017,7 @@ event = {
 
 	date = { day = 0 month = may year = 1938 }     
 	offset = 5
-	deathdate = { day = 29 month = september year = 1941 }  
+deathdate = { day = 29 month = december year = 1999 }
 	
 	name = "EVT_130601_NAME"
 	desc = "EVT_130601_DESC"
@@ -5084,7 +5084,7 @@ event = {
 		name = "EVT_130603_ACTA"
 		ai_chance = 100
 		command = { type = relation which = CZE value = -10 }
-		command = { type = addcore which = 210 } # Komárno - Czechoslovakia 
+		command = { type = addcore which = 210 } # KomÃ¡rno - Czechoslovakia 
 		command = { type = addcore which = 209 } # Kosice - Czechoslovakia 
 		command = { type = addcore which = 215 } # Uzhorod - Czechoslovakia 
 		command = { type = trigger which = 2025004 } #CZE
@@ -5119,7 +5119,7 @@ event = {
 		command = { type = construct which = land_fort where = 210 value = -10 }
 		command = { type = construct which = land_fort where = 209 value = -10 }
 		command = { type = construct which = land_fort where = 215 value = -10 }
-		command = { type = secedeprovince which = HUN value = 210 when = 1 } # Komárno - Czechoslovakia 
+		command = { type = secedeprovince which = HUN value = 210 when = 1 } # KomÃ¡rno - Czechoslovakia 
 		command = { type = secedeprovince which = HUN value = 209 when = 1 } # Kosice - Czechoslovakia 
 		command = { type = secedeprovince which = HUN value = 215 when = 1 } # Uzhorod - Czechoslovakia 
 	}
@@ -5230,7 +5230,7 @@ event = {
 	trigger = {
 		exists = CZE	
 		control = { province = 200 data = GER } # Liberec
-		control = { province = 210 data = CZE } # Komárno - Czechoslovakia 
+		control = { province = 210 data = CZE } # KomÃ¡rno - Czechoslovakia 
 		control = { province = 209 data = CZE } # Kosice - Czechoslovakia 
 		control = { province = 215 data = CZE } # Uzhorod - Czechoslovakia 
 		NOT = {
@@ -5243,7 +5243,7 @@ event = {
 
 	date = { day = 13 month = october year = 1938 }     
 	offset = 1
-	deathdate = { day = 29 month = september year = 1941 }  
+deathdate = { day = 29 month = december year = 1999 }
 	
 	name = "EVT_130609_NAME"
 	desc = "EVT_130609_DESC"
@@ -5253,7 +5253,7 @@ event = {
 	action = {
 		name = "EVT_130609_ACTA"
 		command = { type = relation which = CZE value = -15 }
-		command = { type = addcore which = 210 } # Komárno - Czechoslovakia 
+		command = { type = addcore which = 210 } # KomÃ¡rno - Czechoslovakia 
 		command = { type = addcore which = 209 } # Kosice - Czechoslovakia 
 		command = { type = addcore which = 215 } # Uzhorod - Czechoslovakia 
 		command = { type = trigger which = 2025005 } #cze
@@ -5298,7 +5298,7 @@ event = {
 
 	date = { day = 11 month = october year = 1938 }     
 	offset = 1
-	deathdate = { day = 29 month = september year = 1941 }  
+deathdate = { day = 29 month = december year = 1999 }
 	
 	name = "EVT_130611_NAME"
 	desc = "EVT_130611_DESC"
@@ -5329,7 +5329,7 @@ event = {
 
 	date = { day = 20 month = october year = 1938 }     
 	offset = 1
-	deathdate = { day = 29 month = september year = 1941 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	name = "ACTION_NAME_PRELUDE"
 	desc = "EVT_130612_DESC"
@@ -5385,7 +5385,7 @@ event = {
 
 	date = { day = 28 month = october year = 1938 }     
 	offset = 1
-	deathdate = { day = 29 month = september year = 1941 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	name = "ACTION_NAME_PRELUDE"
 	desc = "EVT_130614_DESC"
@@ -5502,7 +5502,7 @@ event = {
 
 	date = { day = 17 month = march year = 1939 }     
 	offset = 1
-	deathdate = { day = 29 month = september year = 1941 }   
+deathdate = { day = 29 month = december year = 1999 }
 	
 	name = "EVT_130618_NAME"
 	desc = "EVT_130618_DESC"
@@ -5669,7 +5669,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 5
-	deathdate = { day = 29 month = january year = 1960 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		ai_chance = 0
@@ -5709,7 +5709,7 @@ event = {
 	}
 }
 
-# Fall Weserübung
+# Fall WeserÃ¼bung
 event = {
 	id = 2003067
 	random = no
@@ -5775,7 +5775,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 6
-	deathdate = { day = 29 month = january year = 1960 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		name = 29a
@@ -5854,7 +5854,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 10
-	deathdate = { day = 29 month = january year = 1960 }	
+deathdate = { day = 29 month = december year = 1999 }
 	
 	name = 452name
 	desc = 29desc
@@ -5896,7 +5896,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 10
-	deathdate = { day = 29 month = january year = 1960 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		name = ACTION_NAME_OK
@@ -5993,7 +5993,7 @@ event = {
 
 	date = { day = 2 month = january year = 1936 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1970 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = ACTION_NAME_OK 
@@ -6021,7 +6021,7 @@ event = {
 
 	date = { day = 2 month = january year = 1936 }
 	offset = 10
-	deathdate = { day = 29 month = december year = 1950 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = ACTION_NAME_OK 
@@ -6047,7 +6047,7 @@ event = {
 
 	date = { day = 2 month = january year = 1936 }
 	offset = 10
-	deathdate = { day = 29 month = december year = 1950 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		name = ACTION_NAME_OK 
@@ -6075,7 +6075,7 @@ event = {
 
 	date = { day = 2 month = january year = 1936 }
 	offset = 10
-	deathdate = { day = 29 month = december year = 1950 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		name = ACTION_NAME_OK 
@@ -6114,7 +6114,7 @@ event = {
 
 	date = { day = 2 month = january year = 1936 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1950 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		name = ACTION_NAME_OK 
@@ -6214,7 +6214,7 @@ event = {
 
 	date = { day = 2 month = january year = 1936 }
 	offset = 2
-	deathdate = { day = 29 month = december year = 1950 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		name = ACTION_NAME_OK 
@@ -6263,7 +6263,7 @@ event = {
 
 	date = { day = 2 month = january year = 1936 }
 	offset = 2
-	deathdate = { day = 29 month = december year = 1950 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		name = ACTION_NAME_OK 
@@ -6271,7 +6271,7 @@ event = {
 	}
 }
 
-event = { #fall grün
+event = { #fall grÃ¼n
 	id = 2003107
 	random = no
 	country = GER
@@ -6309,7 +6309,7 @@ event = { #fall grün
 
 	date = { day = 0 month = june year = 1937 }
 	offset = 300
-	deathdate = { day = 12 month = march year = 1966 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = { 
 		name = "ACTIONNAME2003107"  
@@ -6353,7 +6353,7 @@ event = { # operation tannenbaum
 
 	date = { day = 0 month = january year = 1939 }
 	offset = 300
-	deathdate = { day = 12 month = march year = 1966 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = { 
 		name = "ACTIONNAME2003108"  
@@ -6403,7 +6403,7 @@ event = { # swiss forced trade
 
 	date = { day = 0 month = january year = 1939 }
 	offset = 300
-	deathdate = { day = 12 month = march year = 1966 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = { name = "ACTIONNAME2003109"  
 	command = { type = belligerence which = GER value = 5 }
@@ -6648,7 +6648,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = 2003112a
@@ -6701,7 +6701,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 10
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		ai_chance = 100
@@ -6767,7 +6767,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 300
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = ACTION_NAME_OF_COURSE
@@ -6836,7 +6836,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 300
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = ACTION_NAME_OF_COURSE
@@ -6903,7 +6903,7 @@ event = {
 
 	date = { day = 0 month = january year = 1940 }
 	offset = 91
-	deathdate = { day = 29 month = december year = 1963 }	
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action_a = {
 		name = "ACTION_NAME_OK"
@@ -6932,7 +6932,7 @@ event = {
 
 	date = { day = 0 month = january year = 1940 }
 	offset = 91
-	deathdate = { day = 29 month = december year = 1963 }	
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action_a = {
 		name = "ACTION_NAME_OK"
@@ -6959,7 +6959,7 @@ event = {
 
 	date = { day = 0 month = january year = 1940 }
 	offset = 91
-	deathdate = { day = 29 month = december year = 1963 }	
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action_a = {
 		name = "ACTION_NAME_OK"
@@ -6985,7 +6985,7 @@ event = {
 
 	date = { day = 0 month = january year = 1940 }
 	offset = 91
-	deathdate = { day = 29 month = december year = 1963 }	
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action_a = {
 		name = "ACTION_NAME_OK"
@@ -7029,7 +7029,7 @@ event = {
 
 	date = { day = 0 month = january year = 1942 }
 	offset = 120
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		trigger = { OR = { ai = yes rocket_test = 2 } }
@@ -7127,7 +7127,7 @@ event = {
 
 	date = { day = 0 month = january year = 1933 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1945 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "1300001text"
@@ -7180,7 +7180,7 @@ event = {
 
 	date = { day = 0 month = january year = 1933 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		ai_chance = 93 
@@ -7191,8 +7191,8 @@ event = {
 		trigger = { ai = no difficulty = 3 }
 		ai_chance = 7
 		name = 2003180b
-		command = { type = headofstate which = 11 } # Hermann Göring (at that time, he had been appointed as the successor of Hitler)
-		command = { type = headofgovernment which = 21 } # Hermann Göring
+		command = { type = headofstate which = 11 } # Hermann GÃ¶ring (at that time, he had been appointed as the successor of Hitler)
+		command = { type = headofgovernment which = 21 } # Hermann GÃ¶ring
 		command = { type = sleepminister which = 1 } # Adolf Hitler
 		command = { type = domestic which = freedom value = -1 }
 		command = { type = dissent value = 5 }
@@ -7236,7 +7236,7 @@ event = {
 
 	date = { day = 0 month = january year = 1941 }
 	offset = 16
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		trigger = { 
@@ -7277,7 +7277,7 @@ event = {
 		command = { type = sleepleader which = 814 } #von Hase
 		command = { type = sleepleader which = 828 } #von Rabenau
 		command = { type = sleepleader which = 229 } #Rommel
-		command = { type = sleepleader which = 343 } #von Stülpnagel  C.H
+		command = { type = sleepleader which = 343 } #von StÃ¼lpnagel  C.H
 		command = { type = sleepleader which = 537 } #Wagner
 		command = { type = sleepleader which = 354 } #von Witzleben
 		command = { type = sleepleader which = 244 } #Schmundt 
@@ -7318,7 +7318,7 @@ event = {
 		command = { type = sleepleader which = 814 } #von Hase
 		command = { type = sleepleader which = 828 } #von Rabenau
 		command = { type = sleepleader which = 229 } #Rommel
-		command = { type = sleepleader which = 343 } #von Stülpnagel  C.H
+		command = { type = sleepleader which = 343 } #von StÃ¼lpnagel  C.H
 		command = { type = sleepleader which = 537 } #Wagner
 		command = { type = sleepleader which = 354 } #von Witzleben
 		command = { type = sleepleader which = 244 } #Schmundt 
@@ -7341,13 +7341,13 @@ event = {
 		command = { type = ministerofintelligence which = 124 } #Georg Hansen
 		command = { type = dissent value = 20 }
 		#more Nazi leaders that would be removed from power
-		command = { type = sleepminister which = 10 } # Hermann Göring
+		command = { type = sleepminister which = 10 } # Hermann GÃ¶ring
 		command = { type = sleepminister which = 86 } # Heinrich Himmler
 		command = { type = sleepminister which = 12 } # Joseph Goebbels
 		command = { type = sleepminister which = 23 } # Martin Bormann
-		command = { type = sleepleader which = 439 } # Göring
+		command = { type = sleepleader which = 439 } # GÃ¶ring
 		command = { type = sleepleader which = 506 } # Himmler
-		command = { type = sleepteam which = 23 } #Hermann Göring
+		command = { type = sleepteam which = 23 } #Hermann GÃ¶ring
 		command = { type = sleepleader which = 244 } #Schmundt 
 		command = { type = sleepleader which = 641 } #Korten
 		command = { type = songs which = HitlerDeath.txt }	
@@ -7390,7 +7390,7 @@ event = {
 		command = { type = sleepleader which = 814 } #von Hase
 		command = { type = sleepleader which = 828 } #von Rabenau
 		command = { type = sleepleader which = 229 } #Rommel
-		command = { type = sleepleader which = 343 } #von Stülpnagel  C.H
+		command = { type = sleepleader which = 343 } #von StÃ¼lpnagel  C.H
 		command = { type = sleepleader which = 537 } #Wagner
 		command = { type = sleepleader which = 354 } #von Witzleben
 		command = { type = sleepleader which = 244 } #Schmundt 
@@ -7434,7 +7434,7 @@ event = {
 		command = { type = sleepleader which = 814 } #von Hase
 		command = { type = sleepleader which = 828 } #von Rabenau
 		command = { type = sleepleader which = 229 } #Rommel
-		command = { type = sleepleader which = 343 } #von Stülpnagel  C.H
+		command = { type = sleepleader which = 343 } #von StÃ¼lpnagel  C.H
 		command = { type = sleepleader which = 537 } #Wagner
 		command = { type = sleepleader which = 354 } #von Witzleben
 		command = { type = sleepleader which = 244 } #Schmundt 
@@ -7445,10 +7445,10 @@ event = {
 		ai_chance = 1
 		name = EVT_2003181_ACTIONE
 		command = { type = sleepminister which = 1 } # Adolf Hitler
-		command = { type = headofstate which = 11 } # Hermann Göring
-		command = { type = headofgovernment which = 21 } # Hermann Göring
-		command = { type = armamentminister which = 58 } # Hermann Göring	
-		command = { type = chiefofair which = 10 } # Hermann Göring
+		command = { type = headofstate which = 11 } # Hermann GÃ¶ring
+		command = { type = headofgovernment which = 21 } # Hermann GÃ¶ring
+		command = { type = armamentminister which = 58 } # Hermann GÃ¶ring	
+		command = { type = chiefofair which = 10 } # Hermann GÃ¶ring
 		command = { type = dissent value = 15 }
 		command = { type = manpowerpool value = -7 } # 7.000 arrested
 		command = { type = sleepminister which = 15 } # Ludwig Beck
@@ -7479,7 +7479,7 @@ event = {
 		command = { type = sleepleader which = 814 } #von Hase
 		command = { type = sleepleader which = 828 } #von Rabenau
 		command = { type = sleepleader which = 229 } #Rommel
-		command = { type = sleepleader which = 343 } #von Stülpnagel  C.H
+		command = { type = sleepleader which = 343 } #von StÃ¼lpnagel  C.H
 		command = { type = sleepleader which = 537 } #Wagner
 		command = { type = sleepleader which = 354 } #von Witzleben
 		command = { type = sleepleader which = 244 } #Schmundt 
@@ -7518,7 +7518,7 @@ event = {
 
 	date = { day = 0 month = january year = 1933 }
 	offset = 300
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = action_name_ok
@@ -7553,20 +7553,20 @@ event = {
 
     date = { day = 0 month = january year = 1933 }
     offset = 20
-    deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
     action = {
         ai_chance = 25
         name = 2003183a
         command = { type = dissent value = 5 }
-        command = { type = headofstate which = 11 } # Göring
+        command = { type = headofstate which = 11 } # GÃ¶ring
         command = { type = sleepminister which = 1 } # Hitler
     }
     action = {
         ai_chance = 10
         name = 2003183b
         command = { type = dissent value = 5 }
-        command = { type = headofstate which = 12 } # Göbbels
+        command = { type = headofstate which = 12 } # GÃ¶bbels
         command = { type = sleepminister which = 1 } # Hitler
     }
     action = {
@@ -7580,7 +7580,7 @@ event = {
         ai_chance = 50
         name = 2003183d
         command = { type = dissent value = 3 }
-        command = { type = headofstate which = 13 } # Dönitz
+        command = { type = headofstate which = 13 } # DÃ¶nitz
         command = { type = sleepminister which = 1 } # Hitler
     }
 }
@@ -7626,7 +7626,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 31
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "ACTION_NAME_GREAT"

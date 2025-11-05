@@ -16,7 +16,7 @@ event = {
 
 	date = { day = 0 month = august year = 1944 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1944 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8013801_A # Recall Sheng Shicai
@@ -49,7 +49,7 @@ event = {
 
 	date = { day = 0 month = august year = 1945 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1948 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8013802_A # Accept the offer
@@ -88,7 +88,7 @@ event = {
 
 	date = { day = 0 month = november year = 1944 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1948 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8013803_A
@@ -149,7 +149,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1949 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8013805_A # Create a plot to annex Turkestan
@@ -229,7 +229,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1949 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8013808_A # Demand them to join

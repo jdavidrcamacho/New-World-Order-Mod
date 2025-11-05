@@ -32,7 +32,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 10
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/EXP_Russia.ai" }
@@ -74,7 +74,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 10
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = { 
 		command = { type = ai which = "switch/HUN_Claims.ai" }
@@ -109,7 +109,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 14
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = { 
 		command = { type = ai which = "switch/Neutrality_Change.ai" }
@@ -143,7 +143,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 10
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_setflag which = HUNAggressive }
@@ -214,7 +214,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		command = { type = local_setflag which = HUNInvadeYUG }
@@ -249,7 +249,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = war which = YUG }
@@ -323,7 +323,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_setflag which = HUNInvadeROM }
@@ -348,7 +348,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = war which = ROM }
@@ -379,7 +379,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/EXP_95.ai" }
@@ -407,7 +407,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 10
-	deathdate = { day = 29 month = december year = 1963 }	
+deathdate = { day = 29 month = december year = 1999 }
 		
 	action_a = {
 		command = { type = local_clrflag which = HUNInvadeROM }

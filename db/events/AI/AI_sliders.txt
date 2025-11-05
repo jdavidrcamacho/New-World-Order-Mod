@@ -34,7 +34,7 @@ event = { # Free Market
 
 	date = { day = 1 month = january year = 1910 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		trigger = { government = democratic  }
@@ -81,7 +81,7 @@ event = { # Open Society
 
 	date = { day = 1 month = january year = 1910 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		trigger = { government = democratic  }
@@ -126,7 +126,7 @@ event = { # Hawk Lobby
 
 	date = { day = 1 month = january year = 1910 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		trigger = { government = democratic  }
@@ -159,7 +159,7 @@ event = { # Interventionism
 
 	date = { day = 1 month = january year = 1910 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = change_policy which = interventionism value = 1 }
@@ -191,7 +191,7 @@ event = { # Interventionism
 
 	date = { day = 1 month = january year = 1910 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = change_policy which = interventionism value = 1 }
@@ -217,7 +217,7 @@ event = { # Hawk Lobby
 
 	date = { day = 1 month = january year = 1910 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = change_policy which = defense_lobby value = 1 }
@@ -245,7 +245,7 @@ event = { # Interventionism
 
 	date = { day = 1 month = january year = 1910 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = change_policy which = interventionism value = 1 }
@@ -271,7 +271,7 @@ event = { # Free Market
 
 	date = { day = 1 month = january year = 1910 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = change_policy which = free_market value = 1 }
@@ -313,7 +313,7 @@ event = { # Hawk Lobby
 
 	date = { day = 1 month = january year = 1910 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = change_policy which = defense_lobby value = 1 }
@@ -344,7 +344,7 @@ event = { # Free Market
 
 	date = { day = 1 month = january year = 1910 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = change_policy which = free_market value = -1 }
@@ -386,7 +386,7 @@ event = { # Interventionism
 
 	date = { day = 1 month = january year = 1910 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = change_policy which = interventionism value = 1 }
@@ -427,7 +427,7 @@ event = { # Open Society
 
 	date = { day = 1 month = january year = 1910 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = change_policy which = freedom value = -1 }
@@ -454,7 +454,7 @@ event = { # Open Society
 
 	date = { day = 1 month = january year = 1910 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = change_policy which = freedom value = 1 }
@@ -490,7 +490,7 @@ event = { # Interventionism
 
 	date = { day = 1 month = january year = 1910 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = change_policy which = interventionism value = 1 }
@@ -522,7 +522,7 @@ event = { # Interventionism
 
 	date = { day = 1 month = january year = 1933 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = change_policy which = interventionism value = 1 }

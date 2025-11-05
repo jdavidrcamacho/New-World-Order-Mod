@@ -316,7 +316,7 @@ event = {
 
 	date = { day = 2 month = january year = 1933 }
 	offset = 14
-	deathdate = { day = 29 month = december year = 1964 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = ACTION_NAME_GREAT

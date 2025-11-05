@@ -96,7 +96,7 @@ event = {
 		command = { type = civil_war which = SPA }
 		command = { type = add_division value = militia when = 5 }
 		command = { type = add_division value = militia when = 5 }
-		command = { type = headofstate which = 255011 } #AzaÒa
+		command = { type = headofstate which = 255011 } #Aza√±a
 		command = { type = headofgovernment which = 255028 } #Largo Caballero
 		command = { type = foreignminister which = 255061 } #Barcia Trelles
 		command = { type = armamentminister which = 255104 } #Giner de los Rios
@@ -172,28 +172,28 @@ event = {
 		name = "EVT_2052011_ACTIONA" #To Victory!
 		command = { type = add_division which = "Milicias CNT" value = militia when = 5 }
 		command = { type = add_division which = "Milicias POUM" value = militia when = 5 }
-		command = { type = add_division which = "2 Brigada de CaballerÌa" value = cavalry when = 6 } 
-		command = { type = add_division which = "27 DivisiÛn" value = infantry when = 6 }
-		command = { type = add_division which = "28 DivisiÛn" value = infantry when = 6 }
-		command = { type = add_division which = "45 DivisiÛn Internacional" value = infantry when = 6 } 
+		command = { type = add_division which = "2 Brigada de Caballer√≠a" value = cavalry when = 6 } 
+		command = { type = add_division which = "27 Divisi√≥n" value = infantry when = 6 }
+		command = { type = add_division which = "28 Divisi√≥n" value = infantry when = 6 }
+		command = { type = add_division which = "45 Divisi√≥n Internacional" value = infantry when = 6 } 
 		command = { type = add_division which = "Escadra 11 de Cazas" value = interceptor when = 6 }
 		command = { type = add_division which = "Escadra 5 de Bombardeo" value = tactical_bomber when = 4 }
-		command = { type = add_division which = "39 DivisiÛn" value = infantry when = 6 }
-		command = { type = add_division which = "42 DivisiÛn" value = infantry when = 6 }				
-		command = { type = add_division which = "41 DivisiÛn" value = infantry when = 6 }
-		command = { type = add_division which = "64 DivisiÛn" value = infantry when = 6 }
-		command = { type = add_division which = "40 DivisiÛn" value = infantry when = 6 }
-		command = { type = add_division which = "35 DivisiÛn" value = infantry when = 6 }
-		command = { type = add_division which = "46 DivisiÛn" value = infantry when = 6 }
-		command = { type = add_division which = "47 DivisiÛn" value = infantry when = 6 }
-		command = { type = add_division which = "48 DivisiÛn Guerrilleros" value = militia when = 5 } # light division
-		command = { type = add_division which = "49 DivisiÛn Guerrilleros" value = militia when = 5 } # light division
-		command = { type = add_division which = "50 DivisiÛn Guerrilleros" value = militia when = 5 } # light division
-		command = { type = add_division which = "34 DivisiÛn" value = infantry when = 6 } 
-		command = { type = add_division which = "70 DivisiÛn" value = infantry when = 6 } 
-		command = { type = add_division which = "72 DivisiÛn" value = infantry when = 6 } 
-		command = { type = add_division which = "11 DivisiÛn" value = infantry when = 6 }
-		command = { type = add_division which = "25 DivisiÛn" value = infantry when = 6 }
+		command = { type = add_division which = "39 Divisi√≥n" value = infantry when = 6 }
+		command = { type = add_division which = "42 Divisi√≥n" value = infantry when = 6 }				
+		command = { type = add_division which = "41 Divisi√≥n" value = infantry when = 6 }
+		command = { type = add_division which = "64 Divisi√≥n" value = infantry when = 6 }
+		command = { type = add_division which = "40 Divisi√≥n" value = infantry when = 6 }
+		command = { type = add_division which = "35 Divisi√≥n" value = infantry when = 6 }
+		command = { type = add_division which = "46 Divisi√≥n" value = infantry when = 6 }
+		command = { type = add_division which = "47 Divisi√≥n" value = infantry when = 6 }
+		command = { type = add_division which = "48 Divisi√≥n Guerrilleros" value = militia when = 5 } # light division
+		command = { type = add_division which = "49 Divisi√≥n Guerrilleros" value = militia when = 5 } # light division
+		command = { type = add_division which = "50 Divisi√≥n Guerrilleros" value = militia when = 5 } # light division
+		command = { type = add_division which = "34 Divisi√≥n" value = infantry when = 6 } 
+		command = { type = add_division which = "70 Divisi√≥n" value = infantry when = 6 } 
+		command = { type = add_division which = "72 Divisi√≥n" value = infantry when = 6 } 
+		command = { type = add_division which = "11 Divisi√≥n" value = infantry when = 6 }
+		command = { type = add_division which = "25 Divisi√≥n" value = infantry when = 6 }
 	}
 }
 
@@ -226,7 +226,7 @@ event = {
 	# Note: historical date: May 3, 1937
 	date = { day = 3 month = april year = 1937 }
 	offset = 7
-	deathdate = { day = 3 month = june year = 1937 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		name = ACTION_NAME_OK
@@ -280,10 +280,10 @@ event = {
 		command = { type = supplies value = 2500 }
 		command = { type = add_division value = militia when = 5 }
 		command = { type = add_division value = militia when = 5 }
-		command = { type = add_division which = "Carros SoviÈticos" value = light_armor when = 0 }
+		command = { type = add_division which = "Carros Sovi√©ticos" value = light_armor when = 0 }
 		command = { type = add_division which = "Brigadas Internacionales" value = infantry when = 7 }
-		command = { type = add_division which = "Cazas soviÈticos" value = interceptor when = 5 }
-		command = { type = add_division which = "Katiuskas soviÈticos" value = tactical_bomber when = 4 }
+		command = { type = add_division which = "Cazas sovi√©ticos" value = interceptor when = 5 }
+		command = { type = add_division which = "Katiuskas sovi√©ticos" value = tactical_bomber when = 4 }
 		command = { type = gain_tech which = 1080 } #1926 Infantry
 		command = { type = gain_tech which = 2030 } #1936 Light Tank
 		command = { type = steal_tech which = SOV } 
@@ -406,7 +406,7 @@ event = {
 	action_a = {
 		name = ACTION_NAME_OK # En la Defensa de la Democracia!
 		command = { type = secedeprovince which = SPA value = 475 } # Palma de Mallorca
-		command = { type = secedeprovince which = SPA value = 715 } # Tetu·n
+		command = { type = secedeprovince which = SPA value = 715 } # Tetu√°n
 		command = { type = secedeprovince which = SPA value = 716 } # Nador 
 		command = { type = secedeprovince which = SPA value = 987 } # El Aiun
 		command = { type = secedeprovince which = SPA value = 988 } # Villa Cisneros
@@ -443,21 +443,21 @@ event = {
 	
 	date = { day = 18 month = july year = 1936 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		name = ACTION_NAME_OK
 		command = { type = name where = SPR }
 		# In case any Italian & German units given to SPA survives the war.
-		command = { type = remove_division which = "Bombarderos LegiÛn CÛndor" value = SPR }
+		command = { type = remove_division which = "Bombarderos Legi√≥n C√≥ndor" value = SPR }
 		command = { type = remove_division which = "Group 'Drohne'" value = SPR }
-		command = { type = remove_division which = "Blindada LegiÛn CÛndor" value = SPR }
+		command = { type = remove_division which = "Blindada Legi√≥n C√≥ndor" value = SPR }
 		command = { type = remove_division which = "Littorio" value = SPR }
 		command = { type = remove_division which = "Dio lo Vuole" value = SPR }
 		command = { type = remove_division which = "Fiamme Nere" value = SPR }
 		command = { type = remove_division which = "Penne Nere" value = SPR }
-		command = { type = remove_division which = "Bombarderos AviaciÛn Legionaria" value = SPR }
-		command = { type = remove_division which = "Cazas AviaciÛn Legionaria" value = SPR }
+		command = { type = remove_division which = "Bombarderos Aviaci√≥n Legionaria" value = SPR }
+		command = { type = remove_division which = "Cazas Aviaci√≥n Legionaria" value = SPR }
 
 		# In case any of these four Communist, Anarchist & Fascist militia survive SCW.
 		command = { type = remove_division which = "Milicias POUM" value = SPR }
@@ -465,24 +465,24 @@ event = {
 		command = { type = remove_division which = "1a Milicia Falangista" value = SPR }
 		command = { type = remove_division which = "2a Milicia Falangista" value = SPR }
 		# Soviet units
-		command = { type = remove_division which = "Carros SoviÈticos" value = SPR }	
+		command = { type = remove_division which = "Carros Sovi√©ticos" value = SPR }	
 		command = { type = remove_division which = "Brigadas Internacionales" value = SPR }
-		command = { type = remove_division which = "Cazas soviÈticos" value = SPR }
-		command = { type = remove_division which = "Katiuskas soviÈticos" value = SPR }
+		command = { type = remove_division which = "Cazas sovi√©ticos" value = SPR }
+		command = { type = remove_division which = "Katiuskas sovi√©ticos" value = SPR }
 		
 		#remove foreign leaders
 		command = { type = sleepleader which = 255008 } # Pavel Ivanovich Batov / SOV
 		command = { type = sleepleader which = 255020 } # Coronel Hans - Hans Kahle / DDR
 		command = { type = sleepleader which = 255035 } # Gallo - Luigi Longo / ITA
-		command = { type = sleepleader which = 255039 } # Generale GomÈz - Wilhelm Zaisser / DDR
-		command = { type = sleepleader which = 255047 } # KlÈber - Manfred Stern / SOV
+		command = { type = sleepleader which = 255039 } # Generale Gom√©z - Wilhelm Zaisser / DDR
+		command = { type = sleepleader which = 255047 } # Kl√©ber - Manfred Stern / SOV
 		command = { type = sleepleader which = 255048 } # Oliver Law / USA
-		command = { type = sleepleader which = 255051 } # Pavol Luk·cs - M·tÈ Zalka / HUN
+		command = { type = sleepleader which = 255051 } # Pavol Luk√°cs - M√°t√© Zalka / HUN
 		command = { type = sleepleader which = 255065 } # Robert Merriman / USA
 		command = { type = sleepleader which = 255082 } # Frank Ryan / IRE
 		command = { type = sleepleader which = 255091 } # Walter - Karol Swierczewski / POL
 		command = { type = sleepleader which = 255111 } # Chato - Ivan Trofimovich Yeremenko / SOV
-		command = { type = sleepleader which = 255118 } # AndrÈ Malraux / FRA
+		command = { type = sleepleader which = 255118 } # Andr√© Malraux / FRA
 
 		command = { type = sleepevent which = 2008008 }	# SPA SCW win event
 		command = { type = capital which = 460 }
@@ -556,10 +556,10 @@ event = {
 		command = { type = chiefofair which = 35010 }
 
 		command = { type = sleepleader which = 35061 }	#Sanjurjo
-		command = { type = sleepminister which = 35121 } #JosÈ Sanjurjo as CoS
-		#command = { type = sleepminister which = 35184 } #JosÈ Sanjurjo as HoS
-		#command = { type = sleepminister which = 35186 } #JosÈ Sanjurjo as HoG
-		#command = { type = sleepminister which = 35137 } #JosÈ Sanjurjo as CoA
+		command = { type = sleepminister which = 35121 } #Jos√© Sanjurjo as CoS
+		#command = { type = sleepminister which = 35184 } #Jos√© Sanjurjo as HoS
+		#command = { type = sleepminister which = 35186 } #Jos√© Sanjurjo as HoG
+		#command = { type = sleepminister which = 35137 } #Jos√© Sanjurjo as CoA
 
 		command = { trigger = { not = { money = 30 } } type = money value = 30 } #important to let them set up trades in the beginning
 		#command = { type = supplies value = 5000 }
@@ -584,33 +584,33 @@ event = {
 
 		command = { type = add_division which = "1a Milicia Falangista" value = militia when = 5 }
 		command = { type = add_division which = "2a Milicia Falangista" value = militia when = 5 }
-		command = { type = add_division which = "11 DivisiÛn" value = infantry when = 6 }
-		command = { type = add_division which = "12 DivisiÛn" value = infantry when = 6 }				
-		command = { type = add_division which = "13 DivisiÛn" value = infantry when = 6 }				
-		command = { type = add_division which = "21 DivisiÛn" value = infantry when = 6 }
-		command = { type = add_division which = "22 DivisiÛn" value = infantry when = 6 }				
-		command = { type = add_division which = "23 DivisiÛn" value = infantry when = 6 }				
-		command = { type = add_division which = "31 DivisiÛn" value = infantry when = 6 }
-		command = { type = add_division which = "32 DivisiÛn" value = infantry when = 6 }
-		command = { type = add_division which = "41 DivisiÛn" value = infantry when = 6 }
-		command = { type = add_division which = "42 DivisiÛn" value = infantry when = 6 }				
-		command = { type = add_division which = "43 DivisiÛn" value = infantry when = 6 }
-		command = { type = add_division which = "51 DivisiÛn" value = infantry when = 6 }
-		command = { type = add_division which = "52 DivisiÛn" value = infantry when = 6 }				
-		command = { type = add_division which = "60 DivisiÛn" value = infantry when = 6 }
-		command = { type = add_division which = "61 DivisiÛn" value = infantry when = 6 }
-		command = { type = add_division which = "62 DivisiÛn" value = infantry when = 6 }				
-		command = { type = add_division which = "63 DivisiÛn" value = infantry when = 6 }				
-		command = { type = add_division which = "71 DivisiÛn" value = infantry when = 6 }
-		command = { type = add_division which = "72 DivisiÛn" value = infantry when = 6 }				
-		command = { type = add_division which = "74 DivisiÛn" value = infantry when = 6 }				
-		command = { type = add_division which = "80 DivisiÛn" value = infantry when = 6 }
-		command = { type = add_division which = "81 DivisiÛn" value = infantry when = 6 }
-		command = { type = add_division which = "82 DivisiÛn" value = infantry when = 6 }		
-		command = { type = add_division which = "84 DivisiÛn" value = infantry when = 6 }		
+		command = { type = add_division which = "11 Divisi√≥n" value = infantry when = 6 }
+		command = { type = add_division which = "12 Divisi√≥n" value = infantry when = 6 }				
+		command = { type = add_division which = "13 Divisi√≥n" value = infantry when = 6 }				
+		command = { type = add_division which = "21 Divisi√≥n" value = infantry when = 6 }
+		command = { type = add_division which = "22 Divisi√≥n" value = infantry when = 6 }				
+		command = { type = add_division which = "23 Divisi√≥n" value = infantry when = 6 }				
+		command = { type = add_division which = "31 Divisi√≥n" value = infantry when = 6 }
+		command = { type = add_division which = "32 Divisi√≥n" value = infantry when = 6 }
+		command = { type = add_division which = "41 Divisi√≥n" value = infantry when = 6 }
+		command = { type = add_division which = "42 Divisi√≥n" value = infantry when = 6 }				
+		command = { type = add_division which = "43 Divisi√≥n" value = infantry when = 6 }
+		command = { type = add_division which = "51 Divisi√≥n" value = infantry when = 6 }
+		command = { type = add_division which = "52 Divisi√≥n" value = infantry when = 6 }				
+		command = { type = add_division which = "60 Divisi√≥n" value = infantry when = 6 }
+		command = { type = add_division which = "61 Divisi√≥n" value = infantry when = 6 }
+		command = { type = add_division which = "62 Divisi√≥n" value = infantry when = 6 }				
+		command = { type = add_division which = "63 Divisi√≥n" value = infantry when = 6 }				
+		command = { type = add_division which = "71 Divisi√≥n" value = infantry when = 6 }
+		command = { type = add_division which = "72 Divisi√≥n" value = infantry when = 6 }				
+		command = { type = add_division which = "74 Divisi√≥n" value = infantry when = 6 }				
+		command = { type = add_division which = "80 Divisi√≥n" value = infantry when = 6 }
+		command = { type = add_division which = "81 Divisi√≥n" value = infantry when = 6 }
+		command = { type = add_division which = "82 Divisi√≥n" value = infantry when = 6 }		
+		command = { type = add_division which = "84 Divisi√≥n" value = infantry when = 6 }		
 		command = { type = add_division which = "Brigadas Navarras" value = infantry when = 6 }
-		command = { type = add_corps which = "Tropas de ¡frica" value = land when = 35023 where = 474 } # Sevilla - Spain
-		command = { type = add_division which = "Regulares MarroquÌes" value = infantry when = 6 }
+		command = { type = add_corps which = "Tropas de √Åfrica" value = land when = 35023 where = 474 } # Sevilla - Spain
+		command = { type = add_division which = "Regulares Marroqu√≠es" value = infantry when = 6 }
 		command = { type = add_division value = transport when = 0 }
 		command = { type = add_division value = transport when = 0 }
 		command = { type = add_division value = transport when = 0 }
@@ -639,9 +639,9 @@ event = {
 		command = { type = supplies value = 5000 }
 		command = { type = wakeleader which = 35094 } #von Richthofen W.
 		command = { type = wakeleader which = 35095 } #Sperrle (GER)
-		command = { type = add_corps which = "LegiÛn CÛndor" value = air when = 35094 where = 441 } # La CoruÒa - Spain 
-		command = { type = add_division which = "Bombarderos LegiÛn CÛndor" value = tactical_bomber when = 4 }
-		command = { type = add_corps which = "LegiÛn CÛndor" value = land when = 35067 where = 451 } # Burgos - Spain 
+		command = { type = add_corps which = "Legi√≥n C√≥ndor" value = air when = 35094 where = 441 } # La Coru√±a - Spain 
+		command = { type = add_division which = "Bombarderos Legi√≥n C√≥ndor" value = tactical_bomber when = 4 }
+		command = { type = add_corps which = "Legi√≥n C√≥ndor" value = land when = 35067 where = 451 } # Burgos - Spain 
 		command = { type = add_division which = "Fuhrungsstab Legion Condor " value = hq when = 2 where = anti_air } 
 		command = { type = add_division which = "Group 'Drohne'" value = light_armor when = 0 }
 		command = { type = transport_pool which = SPA value = 25 }
@@ -686,10 +686,10 @@ event = {
 		command = { type = add_division which = "Dio lo Vuole" value = infantry when = 7 }
 		command = { type = add_division which = "Fiamme Nere" value = infantry when = 7 }
 		command = { type = add_division which = "Penne Nere" value = infantry when = 7 }
-		command = { type = add_corps which = "AviaciÛn Legionaria" value = air where = 441 } # La CoruÒa - Spain 
-		command = { type = add_division which = "Bombarderos AviaciÛn Legionaria I" value = tactical_bomber when = 3 }
-		command = { type = add_division which = "Bombarderos AviaciÛn Legionaria II" value = cas when = 1 }
-		command = { type = add_division which = "Cazas AviaciÛn Legionaria" value = interceptor when = 6 }	
+		command = { type = add_corps which = "Aviaci√≥n Legionaria" value = air where = 441 } # La Coru√±a - Spain 
+		command = { type = add_division which = "Bombarderos Aviaci√≥n Legionaria I" value = tactical_bomber when = 3 }
+		command = { type = add_division which = "Bombarderos Aviaci√≥n Legionaria II" value = cas when = 1 }
+		command = { type = add_division which = "Cazas Aviaci√≥n Legionaria" value = interceptor when = 6 }	
 		command = { type = transport_pool which = SPA value = 25 }
 	   	command = { type = gain_tech which = 1080 } #26 inf	
 	   	command = { type = gain_tech which = 1090 } #31 inf	
@@ -725,7 +725,7 @@ event = {
 	
 	date = { day = 18 month = july year = 1936 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 
 	action_a = {
@@ -745,20 +745,20 @@ event = {
 		command = { type = chiefofnavy which = 35147 }
 
 		command = { type = belligerence which = SPA value = -10 }
-		command = { type = remove_division which = "Bombarderos LegiÛn CÛndor" value = SPA }
+		command = { type = remove_division which = "Bombarderos Legi√≥n C√≥ndor" value = SPA }
 		command = { type = remove_division which = "Group 'Drohne'" value = SPA }
 		command = { type = remove_division which = "Littorio" value = SPA }
 		command = { type = remove_division which = "Dio lo Vuole" value = SPA }
 		command = { type = remove_division which = "Fiamme Nere" value = SPA }
 		command = { type = remove_division which = "Penne Nere" value = SPA }
-		#command = { type = remove_division which = "Bombarderos AviaciÛn Legionaria" value = SPA } #Italy left airplanes to Nat Spain
-		#command = { type = remove_division which = "Cazas AviaciÛn Legionaria" value = SPA } #Italy left airplanes to Nat Spain
+		#command = { type = remove_division which = "Bombarderos Aviaci√≥n Legionaria" value = SPA } #Italy left airplanes to Nat Spain
+		#command = { type = remove_division which = "Cazas Aviaci√≥n Legionaria" value = SPA } #Italy left airplanes to Nat Spain
 
 		# New for Armageddon 1.3 removing any surviving "Soviet" Units SPA recive through Anneks of SPR 
-		command = { type = remove_division which = "Carros SoviÈticos" value = SPA }	
+		command = { type = remove_division which = "Carros Sovi√©ticos" value = SPA }	
 		command = { type = remove_division which = "Brigadas Internacionales" value = SPA }
-		command = { type = remove_division which = "Cazas soviÈticos" value = SPA }
-		command = { type = remove_division which = "Katiuskas soviÈticos" value = SPA }
+		command = { type = remove_division which = "Cazas sovi√©ticos" value = SPA }
+		command = { type = remove_division which = "Katiuskas sovi√©ticos" value = SPA }
 		# New for Armageddon 1.3 removing the communist and anarchist militias if SPA gets them, when they anneks SPR.
 		command = { type = remove_division which = "Milicias POUM" value = SPA }
 		command = { type = remove_division which = "Milicias CNT" value = SPA }

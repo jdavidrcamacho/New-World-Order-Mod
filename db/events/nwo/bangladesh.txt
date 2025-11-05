@@ -21,7 +21,7 @@ event = {
 	
 	date = { day = 0 month = december year = 1971 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1972 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	# Conflict gets out of hand
 	action = {
@@ -92,7 +92,7 @@ event = {
 	
 	date = { day = 0 month = december year = 1971 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1972 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	# Support the rebels
 	action = {
@@ -142,7 +142,7 @@ event = {
 
 	date = { day = 05 month = december year = 1971 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1972 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT_8017051_A
@@ -194,7 +194,7 @@ event = {
 
 	date = { day = 0 month = february year = 1972 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1972 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT_8017053_A
@@ -229,7 +229,7 @@ event = {
 
 	date = { day = 05 month = december year = 1971 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1972 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT_8017054_A

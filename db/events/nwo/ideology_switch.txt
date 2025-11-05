@@ -23,7 +23,7 @@ event = {
 
    date = { day = 0 month = january year = 1936 }
    offset = 30
-   deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
    action = {
       name = EVT_COMMIESWITCH_SWITCH
@@ -60,7 +60,7 @@ event = {
 
    date = { day = 0 month = january year = 1936 }
    offset = 30
-   deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
    action = {
       name = EVT_DEMOSWITCH_SWITCH
@@ -100,7 +100,7 @@ event = {
 
    date = { day = 0 month = january year = 1936 }
    offset = 30
-   deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
    action = {
       name = EVT_COMMIESWITCH_SWITCH
@@ -136,7 +136,7 @@ event = {
 
    date = { day = 0 month = january year = 1936 }
    offset = 30
-   deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
    action = {
       name = EVT_DEMOSWITCH_SWITCH
@@ -176,7 +176,7 @@ event = {
 
    date = { day = 0 month = january year = 1936 }
    offset = 30
-   deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
    action = {
       name = EVT_COMMIESWITCH_SWITCH
@@ -212,7 +212,7 @@ event = {
 
    date = { day = 0 month = january year = 1936 }
    offset = 30
-   deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
    action = {
       name = EVT_DEMOSWITCH_SWITCH
@@ -252,7 +252,7 @@ event = {
 
    date = { day = 0 month = january year = 1936 }
    offset = 30
-   deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
    action = {
       name = EVT_COMMIESWITCH_SWITCH
@@ -288,7 +288,7 @@ event = {
 
    date = { day = 0 month = january year = 1936 }
    offset = 30
-   deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
    action = {
       name = EVT_DEMOSWITCH_SWITCH
@@ -328,7 +328,7 @@ event = {
 
    date = { day = 0 month = january year = 1936 }
    offset = 30
-   deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
    action = {
       name = EVT_COMMIESWITCH_SWITCH
@@ -364,7 +364,7 @@ event = {
 
    date = { day = 0 month = january year = 1936 }
    offset = 30
-   deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
    action = {
       name = EVT_DEMOSWITCH_SWITCH
@@ -404,7 +404,7 @@ event = {
 
    date = { day = 0 month = january year = 1936 }
    offset = 30
-   deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
    action = {
       name = EVT_COMMIESWITCH_SWITCH
@@ -440,7 +440,7 @@ event = {
 
    date = { day = 0 month = january year = 1936 }
    offset = 30
-   deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
    action = {
       name = EVT_DEMOSWITCH_SWITCH
@@ -480,7 +480,7 @@ event = {
 
    date = { day = 0 month = january year = 1936 }
    offset = 30
-   deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
    action = {
       name = EVT_COMMIESWITCH_SWITCH
@@ -516,7 +516,7 @@ event = {
 
    date = { day = 0 month = january year = 1936 }
    offset = 30
-   deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
    action = {
       name = EVT_DEMOSWITCH_SWITCH
@@ -556,7 +556,7 @@ event = {
 
    date = { day = 0 month = january year = 1936 }
    offset = 30
-   deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
    action = {
       name = EVT_COMMIESWITCH_SWITCH
@@ -592,7 +592,7 @@ event = {
 
    date = { day = 0 month = january year = 1936 }
    offset = 30
-   deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
    action = {
       name = EVT_DEMOSWITCH_SWITCH
@@ -632,7 +632,7 @@ event = {
 
    date = { day = 0 month = january year = 1936 }
    offset = 30
-   deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
    action = {
       name = EVT_COMMIESWITCH_SWITCH
@@ -668,7 +668,7 @@ event = {
 
    date = { day = 0 month = january year = 1936 }
    offset = 30
-   deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
    action = {
       name = EVT_DEMOSWITCH_SWITCH
@@ -707,7 +707,7 @@ event = {
 
    date = { day = 0 month = january year = 1936 }
    offset = 30
-   deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
    action = {
       name = EVT_COMMIESWITCH_SWITCH
@@ -743,7 +743,7 @@ event = {
 
    date = { day = 0 month = january year = 1936 }
    offset = 30
-   deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
    action = {
       name = EVT_DEMOSWITCH_SWITCH
@@ -783,7 +783,7 @@ event = {
 
    date = { day = 0 month = january year = 1936 }
    offset = 30
-   deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
    action = {
       name = EVT_COMMIESWITCH_SWITCH
@@ -819,7 +819,7 @@ event = {
 
    date = { day = 0 month = january year = 1936 }
    offset = 30
-   deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
    action = {
       name = EVT_DEMOSWITCH_SWITCH
@@ -859,7 +859,7 @@ event = {
 
    date = { day = 0 month = january year = 1936 }
    offset = 30
-   deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
    action = {
       name = EVT_COMMIESWITCH_SWITCH
@@ -896,7 +896,7 @@ event = {
 
    date = { day = 0 month = january year = 1936 }
    offset = 30
-   deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
    action = {
       name = EVT_DEMOSWITCH_SWITCH
@@ -936,7 +936,7 @@ event = {
 
    date = { day = 0 month = january year = 1936 }
    offset = 30
-   deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
    action = {
       name = EVT_COMMIESWITCH_SWITCH
@@ -972,7 +972,7 @@ event = {
 
    date = { day = 0 month = january year = 1936 }
    offset = 30
-   deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
    action = {
       name = EVT_DEMOSWITCH_SWITCH
@@ -1011,7 +1011,7 @@ event = {
 
    date = { day = 0 month = january year = 1936 }
    offset = 30
-   deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
    action = {
       name = EVT_COMMIESWITCH_SWITCH
@@ -1047,7 +1047,7 @@ event = {
 
    date = { day = 0 month = january year = 1936 }
    offset = 30
-   deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
    action = {
       name = EVT_DEMOSWITCH_SWITCH
@@ -1087,7 +1087,7 @@ event = {
 
    date = { day = 0 month = january year = 1936 }
    offset = 30
-   deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
    action = {
       name = EVT_COMMIESWITCH_SWITCH
@@ -1123,7 +1123,7 @@ event = {
 
    date = { day = 0 month = january year = 1936 }
    offset = 30
-   deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
    action = {
       name = EVT_DEMOSWITCH_SWITCH
@@ -1163,7 +1163,7 @@ event = {
 
    date = { day = 0 month = january year = 1936 }
    offset = 30
-   deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
    action = {
       name = EVT_COMMIESWITCH_SWITCH
@@ -1199,7 +1199,7 @@ event = {
 
    date = { day = 0 month = january year = 1936 }
    offset = 30
-   deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
    action = {
       name = EVT_DEMOSWITCH_SWITCH
@@ -1239,7 +1239,7 @@ event = {
 
    date = { day = 0 month = january year = 1936 }
    offset = 30
-   deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
    action = {
       name = EVT_COMMIESWITCH_SWITCH
@@ -1275,7 +1275,7 @@ event = {
 
    date = { day = 0 month = january year = 1936 }
    offset = 30
-   deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
    action = {
       name = EVT_DEMOSWITCH_SWITCH
@@ -1315,7 +1315,7 @@ event = {
 
    date = { day = 0 month = january year = 1936 }
    offset = 30
-   deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
    action = {
       name = EVT_COMMIESWITCH_SWITCH
@@ -1351,7 +1351,7 @@ event = {
 
    date = { day = 0 month = january year = 1936 }
    offset = 30
-   deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
    action = {
       name = EVT_DEMOSWITCH_SWITCH
@@ -1391,7 +1391,7 @@ event = {
 
    date = { day = 0 month = january year = 1936 }
    offset = 30
-   deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
    action = {
       name = EVT_COMMIESWITCH_SWITCH
@@ -1427,7 +1427,7 @@ event = {
 
    date = { day = 0 month = january year = 1936 }
    offset = 30
-   deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
    action = {
       name = EVT_DEMOSWITCH_SWITCH
@@ -1467,7 +1467,7 @@ event = {
 
    date = { day = 0 month = january year = 1936 }
    offset = 30
-   deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
    action = {
       name = EVT_COMMIESWITCH_SWITCH
@@ -1503,7 +1503,7 @@ event = {
 
    date = { day = 0 month = january year = 1936 }
    offset = 30
-   deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
    action = {
       name = EVT_DEMOSWITCH_SWITCH
@@ -1543,7 +1543,7 @@ event = {
 
    date = { day = 0 month = january year = 1936 }
    offset = 30
-   deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
    action = {
       name = EVT_COMMIESWITCH_SWITCH
@@ -1579,7 +1579,7 @@ event = {
 
    date = { day = 0 month = january year = 1936 }
    offset = 30
-   deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
    action = {
       name = EVT_DEMOSWITCH_SWITCH
@@ -1619,7 +1619,7 @@ event = {
 
    date = { day = 0 month = january year = 1936 }
    offset = 30
-   deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
    action = {
       name = EVT_COMMIESWITCH_SWITCH
@@ -1655,7 +1655,7 @@ event = {
 
    date = { day = 0 month = january year = 1936 }
    offset = 30
-   deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
    action = {
       name = EVT_DEMOSWITCH_SWITCH
@@ -1695,7 +1695,7 @@ event = {
 
    date = { day = 0 month = january year = 1936 }
    offset = 30
-   deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
    action = {
       name = EVT_COMMIESWITCH_SWITCH
@@ -1731,7 +1731,7 @@ event = {
 
    date = { day = 0 month = january year = 1936 }
    offset = 30
-   deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
    action = {
       name = EVT_DEMOSWITCH_SWITCH
@@ -1772,7 +1772,7 @@ event = {
 
    date = { day = 0 month = january year = 1936 }
    offset = 30
-   deathdate = { day = 29 month = december year = 1985 }
+deathdate = { day = 29 month = december year = 1999 }
 
    action = {
       name = EVT_COMMIESWITCH_SWITCH
@@ -1809,7 +1809,7 @@ event = {
 
    date = { day = 0 month = january year = 1936 }
    offset = 30
-   deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
    action = {
       name = EVT_DEMOSWITCH_SWITCH

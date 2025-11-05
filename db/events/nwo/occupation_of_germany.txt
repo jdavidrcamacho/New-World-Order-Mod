@@ -29,7 +29,7 @@ event = {
 
 	date = { day = 0 month = january year = 1944 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8204000_A"
@@ -75,7 +75,7 @@ event = {
 
 	date = { day = 0 month = january year = 1944 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8204001_A"
@@ -150,7 +150,7 @@ event = {
 
 	date = { day = 0 month = january year = 1944 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8204002_A"
@@ -232,7 +232,7 @@ event = {
 
 	date = { day = 0 month = january year = 1944 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8204003_A"
@@ -281,7 +281,7 @@ event = {
 
 	date = { day = 0 month = january year = 1947 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8204004_A"
@@ -321,7 +321,7 @@ event = {
 
 	date = { day = 0 month = january year = 1947 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8204005_A"
@@ -373,7 +373,7 @@ event = {
 
 	date = { day = 0 month = january year = 1946 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8204010_A
@@ -419,7 +419,7 @@ event = {
 
 	date = { day = 0 month = january year = 1944 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# Hard terms
 	action = {
@@ -465,7 +465,7 @@ event = {
 
 	date = { day = 0 month = january year = 1944 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# Hard terms
 	action = {
@@ -511,7 +511,7 @@ event = {
 
 	date = { day = 0 month = january year = 1944 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# Hard terms
 	action = {
@@ -556,7 +556,7 @@ event = {
 
 	date = { day = 0 month = january year = 1946 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8204020_A
@@ -603,7 +603,7 @@ event = {
 
 	date = { day = 0 month = january year = 1944 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1955 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# Hard terms
 	action = {
@@ -663,7 +663,7 @@ event = {
 
 	date = { day = 0 month = january year = 1944 }
 	offset = 14
-	deathdate = { day = 29 month = december year = 1950 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8204030_A"
@@ -697,7 +697,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1944 }
 	offset = 14
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8204031_A"
@@ -728,7 +728,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1944 }
 	offset = 14
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8204032_A"
@@ -765,7 +765,7 @@ event = {
 	
 	date = { day = 06 month = february year = 1946 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1956 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8204035_A"
@@ -789,7 +789,7 @@ event = {
 	
 	date = { day = 06 month = february year = 1946 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1956 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8204036_A"
@@ -808,7 +808,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1956 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8204037_A"
@@ -842,7 +842,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1956 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8204038_A"
@@ -871,7 +871,7 @@ event = {
 
 	date = { day = 0 month = may year = 1948 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1949 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# Propose the reform (unification and Berlin blockade possible)
 	action = {
@@ -928,7 +928,7 @@ event = {
 
 	date = { day = 0 month = may year = 1948 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1949 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# Oppose the reform
 	action = {
@@ -989,7 +989,7 @@ event = {
 
 	date = { day = 09 month = june year = 1948 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1949 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# Organize it, no chance for united Germany
 	action = {
@@ -1039,7 +1039,7 @@ event = {
 
 	date = { day = 0 month = march year = 1949 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1949 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action  = {
 		name = EVT_8204060_A
@@ -1126,7 +1126,7 @@ event = {
 
 	date = { day = 0 month = september year = 1949 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8204100_A
@@ -1153,7 +1153,7 @@ event = {
 
 	date = { day = 05 month = september year = 1949 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8204101_A
@@ -1176,7 +1176,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1955 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8204200_A
@@ -1208,7 +1208,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1944 }
 	offset = 14
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8204301_A
@@ -1251,7 +1251,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1944 }
 	offset = 14
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8204302_A
@@ -1276,7 +1276,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1944 }
 	offset = 14
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8204303_A
@@ -1302,7 +1302,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1944 }
 	offset = 14
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8204304_A
@@ -1339,7 +1339,7 @@ event = {
 	
 	date = { day = 00 month = march year = 1952 }
 	offset = 7
-	deathdate = { day = 29 month = march year = 1952 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8204400_A
@@ -1376,7 +1376,7 @@ event = {
 	
 	date = { day = 00 month = march year = 1952 }
 	offset = 7
-	deathdate = { day = 29 month = march year = 1952 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# Accept only non-neutral Germany
 	action = {
@@ -1429,7 +1429,7 @@ event = {
 	
 	date = { day = 00 month = march year = 1952 }
 	offset = 7
-	deathdate = { day = 29 month = march year = 1952 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# Accept only non-neutral Germany
 	action = {
@@ -1482,7 +1482,7 @@ event = {
 	
 	date = { day = 00 month = march year = 1952 }
 	offset = 7
-	deathdate = { day = 29 month = march year = 1952 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# Accept only non-neutral Germany
 	action = {
@@ -1537,7 +1537,7 @@ event = {
 	
 	date = { day = 0 month = may year = 1952 }
 	offset = 30
-	deathdate = { day = 29 month = may year = 1952 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# No
 	action = {
@@ -1577,7 +1577,7 @@ event = {
 	
 	date = { day = 0 month = april year = 1952 }
 	offset = 30
-	deathdate = { day = 29 month = april year = 1952 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# Yes
 	action = {
@@ -1671,7 +1671,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1946 }
 	offset = 360
-	deathdate = { day = 29 month = april year = 1948 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# Pass the sentence, as just as possible
 	action = {
@@ -1728,7 +1728,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1948 }
 	offset = 30
-	deathdate = { day = 29 month = april year = 1952 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# Historical outcome
 	action = {
@@ -1741,10 +1741,10 @@ event = {
 		command = { type = sleepminister value = 630055 } # Alexander Andrae
 		command = { type = sleepminister value = 630056 } # Baldur Schirach
 		command = { type = sleepminister value = 630057 } # Hans Ulrich Rudel
-		command = { type = sleepminister value = 630058 } # Karl Dönitz
-		command = { type = sleepminister value = 630059 } # Karl Dönitz
-		command = { type = sleepminister value = 630060 } # Karl Dönitz
-		command = { type = sleepminister value = 630061 } # Karl Dönitz
+		command = { type = sleepminister value = 630058 } # Karl DÃ¶nitz
+		command = { type = sleepminister value = 630059 } # Karl DÃ¶nitz
+		command = { type = sleepminister value = 630060 } # Karl DÃ¶nitz
+		command = { type = sleepminister value = 630061 } # Karl DÃ¶nitz
 		command = { type = sleepminister value = 630062 } # Adolf Galland
 		command = { type = sleepminister value = 630063 } # Albert Kesselring
 		command = { type = sleepminister value = 630064 } # Albert Speer
@@ -1754,7 +1754,7 @@ event = {
 		command = { type = sleepminister value = 630069 } # Adolf von Thadden
 		command = { type = sleepminister value = 630070 } # Walther Funk
 		command = { type = sleepminister value = 630071 } # Hasso von Manteuffel
-		command = { type = sleepminister value = 630072 } # Heinz Günther Guderian
+		command = { type = sleepminister value = 630072 } # Heinz GÃ¼nther Guderian
 		command = { type = sleepminister value = 630074 } # Anton-Detlev von Plato
 		command = { type = sleepminister value = 630075 } # Hans Globke
 		command = { type = sleepminister value = 630077 } # August Thiele
@@ -1782,7 +1782,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1948 }
 	offset = 30
-	deathdate = { day = 29 month = april year = 1952 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# Harsh
 	action = {
@@ -1800,10 +1800,10 @@ event = {
 		command = { type = sleepminister value = 630055 } # Alexander Andrae
 		command = { type = sleepminister value = 630056 } # Baldur Schirach
 		command = { type = sleepminister value = 630057 } # Hans Ulrich Rudel
-		command = { type = sleepminister value = 630058 } # Karl Dönitz
-		command = { type = sleepminister value = 630059 } # Karl Dönitz
-		command = { type = sleepminister value = 630060 } # Karl Dönitz
-		command = { type = sleepminister value = 630061 } # Karl Dönitz
+		command = { type = sleepminister value = 630058 } # Karl DÃ¶nitz
+		command = { type = sleepminister value = 630059 } # Karl DÃ¶nitz
+		command = { type = sleepminister value = 630060 } # Karl DÃ¶nitz
+		command = { type = sleepminister value = 630061 } # Karl DÃ¶nitz
 		command = { type = sleepminister value = 630062 } # Adolf Galland
 		command = { type = sleepminister value = 630063 } # Albert Kesselring
 		command = { type = sleepminister value = 630064 } # Albert Speer
@@ -1813,7 +1813,7 @@ event = {
 		command = { type = sleepminister value = 630069 } # Adolf von Thadden
 		command = { type = sleepminister value = 630070 } # Walther Funk
 		command = { type = sleepminister value = 630071 } # Hasso von Manteuffel
-		command = { type = sleepminister value = 630072 } # Heinz Günther Guderian
+		command = { type = sleepminister value = 630072 } # Heinz GÃ¼nther Guderian
 		command = { type = sleepminister value = 630074 } # Anton-Detlev von Plato
 		command = { type = sleepminister value = 630075 } # Hans Globke
 		command = { type = sleepminister value = 630077 } # August Thiele
@@ -1841,7 +1841,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1948 }
 	offset = 30
-	deathdate = { day = 29 month = april year = 1952 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# Lenient
 	action = {
@@ -1875,7 +1875,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1948 }
 	offset = 30
-	deathdate = { day = 29 month = april year = 1960 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8204084_A

@@ -33,7 +33,7 @@ event = {
 		
     date = { day = 0 month = january year = 1939 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# Apply for unconditional surrender
 	action = { 
@@ -77,7 +77,7 @@ event = {
 		
     date = { day = 0 month = january year = 1939 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# "The fascist beast is dead"
 	action = {
@@ -116,7 +116,7 @@ event = {
 		
     date = { day = 0 month = january year = 1939 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8310002_A
@@ -171,7 +171,7 @@ event = {
 		
     date = { day = 0 month = january year = 1939 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8310002_A
@@ -288,7 +288,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1939 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT_8310020_A
@@ -324,7 +324,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1939 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT_8310020_A
@@ -354,7 +354,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1939 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT_8310020_A
@@ -384,7 +384,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1939 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT_8310020_A
@@ -411,7 +411,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1939 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = OK
@@ -442,7 +442,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1939 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT_8310101_A
@@ -578,7 +578,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1939 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT_8310110_A #"Brussels will be red. Let's remain where we are."
@@ -626,7 +626,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1939 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT_8310111_A #"Amsterdam will be red. Let's remain where we are."
@@ -674,7 +674,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1939 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT_8310112_A #"All in vain"
@@ -758,7 +758,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1939 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = OK
@@ -923,7 +923,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1939 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8310203_A
@@ -951,7 +951,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1939 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# Historical: Compensate loss of Kresy with Oder-Neisse line
 	action = {
@@ -1001,7 +1001,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1939 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = OK
@@ -1331,7 +1331,7 @@ event = {
 
 	date = { day = 0 month = january year = 1939 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT_8310303_A #"Cede Bessarabia to USSR"
@@ -1386,7 +1386,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1939 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8310305_A
@@ -1434,7 +1434,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1939 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT_8310400_A
@@ -1607,7 +1607,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1939 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = OK

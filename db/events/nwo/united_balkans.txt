@@ -17,7 +17,7 @@ event = {
 
 	date = { day = 0 month = july year = 1946 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1947 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8216010_A #"It will be beneficial"
@@ -53,7 +53,7 @@ event = {
 
 	date = { day = 0 month = july year = 1946 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1947 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8216011_A
@@ -82,7 +82,7 @@ event = {
 
 	date = { day = 0 month = july year = 1948 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8216012_A #"We stand by USSR"
@@ -133,7 +133,7 @@ event = {
 
 	date = { day = 0 month = july year = 1950 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1953 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8216013_A #"We invite people of Albania"
@@ -170,7 +170,7 @@ event = {
 
 	date = { day = 0 month = july year = 1950 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1953 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8216014_A #"Let them"
@@ -205,7 +205,7 @@ event = {
 	
 	date = { day = 0 month = july year = 1950 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1953 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8216015_A #"We will welcome this proposal (Game Over)"
@@ -260,7 +260,7 @@ event = {
 
 	date = { day = 29 month = july year = 1947 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1947 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8216020_A #"Let's cement our friendship"
@@ -297,7 +297,7 @@ event = {
 
 	date = { day = 29 month = july year = 1947 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1947 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8216021_A #"Let's cement our friendship"
@@ -334,7 +334,7 @@ event = {
 
 	date = { day = 0 month = july year = 1950 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1953 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8216022_A #"We invite people of Bulgaria"
@@ -371,7 +371,7 @@ event = {
 
 	date = { day = 0 month = july year = 1950 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1953 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8216023_A #"Let them"
@@ -406,7 +406,7 @@ event = {
 
 	date = { day = 0 month = july year = 1950 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1953 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8216024_A #"We will welcome this proposal (Game Over)"

@@ -9,7 +9,7 @@ event = {
 
 	date = { day = 0 month = january year = 1945 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1969 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -38,7 +38,7 @@ event = {
 
 	date = { day = 0 month = january year = 1954 }
 	offset = 300
-	deathdate = { day = 29 month = december year = 1959 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8010802_A #"Fight with the Imam!"
@@ -71,7 +71,7 @@ event = {
 
 	date = { day = 0 month = january year = 1955 }
 	offset = 300
-	deathdate = { day = 29 month = december year = 1960 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8010803_A # We prevailed
@@ -98,7 +98,7 @@ event = {
 
 	date = { day = 0 month = january year = 1970 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8010804_A

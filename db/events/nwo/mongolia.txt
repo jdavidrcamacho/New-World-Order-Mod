@@ -16,7 +16,7 @@ event = {
 
 	date = { day = 0 month = january year = 1952 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1953 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -47,7 +47,7 @@ event = {
 
 	date = { day = 0 month = january year = 1954 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1973 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -75,12 +75,12 @@ event = {
 
 	date = { day = 0 month = january year = 1974 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1983 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
 		ai_chance = 100
-		command = { type = headofgovernment which = 300206 } # Jambyn Batmönkh
+		command = { type = headofgovernment which = 300206 } # Jambyn BatmÃ¶nkh
 	}
 }
 
@@ -102,12 +102,12 @@ event = {
 
 	date = { day = 0 month = january year = 1984 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1989 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
 		ai_chance = 100
-		command = { type = headofstate which = 300205 } # Jambyn Batmönkh
+		command = { type = headofstate which = 300205 } # Jambyn BatmÃ¶nkh
 		command = { type = headofgovernment which = 300201 } # Dumaagiin Sodnom
 	}
 }
@@ -130,7 +130,7 @@ event = {
 
 	date = { day = 0 month = january year = 1990 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1990 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -160,12 +160,12 @@ event = {
 
 	date = { day = 0 month = january year = 1991 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
 		ai_chance = 100
-		command = { type = headofgovernment which = 300204 } # Dashiin Byambasüren
+		command = { type = headofgovernment which = 300204 } # Dashiin ByambasÃ¼ren
 	}
 }
 
@@ -186,7 +186,7 @@ event = {
 
 	date = { day = 0 month = january year = 1950 }
 	offset = 1000
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8009807_A
@@ -220,7 +220,7 @@ event = {
 
 	date = { day = 0 month = january year = 1960 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8009808_A #"Stand beside USSR"

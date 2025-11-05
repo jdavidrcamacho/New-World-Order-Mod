@@ -16,7 +16,7 @@ event = {
 
 	date = { day = 0 month = january year = 1946 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1950 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_ELECTIONS_LEFT"
@@ -69,7 +69,7 @@ event = {
 
 	date = { day = 0 month = january year = 1951 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1954 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_ELECTIONS_LEFT"
@@ -107,7 +107,7 @@ event = {
 
 	date = { day = 0 month = january year = 1955 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1957 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8000803_A"
@@ -157,7 +157,7 @@ event = {
 
 	date = { day = 0 month = january year = 1958 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1962 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_ELECTIONS_LEFT"
@@ -206,7 +206,7 @@ event = {
 
 	date = { day = 0 month = january year = 1963 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1964 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_ELECTIONS_RIGHT"
@@ -251,7 +251,7 @@ event = {
 
 	date = { day = 0 month = january year = 1966 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1969 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8000806_A
@@ -274,7 +274,7 @@ event = {
 
 	date = { day = 0 month = january year = 1970 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1970 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -297,7 +297,7 @@ event = {
 
 	date = { day = 0 month = january year = 1971 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1972 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -327,7 +327,7 @@ event = {
 
 	date = { day = 0 month = january year = 1973 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1973 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_RIGHT
@@ -335,8 +335,8 @@ event = {
 		command = { type = dissent value = -6 }
 		command = { type = set_domestic which = democratic value = 6 }
 		command = { type = set_domestic which = political_left value = 3 }
-		command = { type = headofstate which = 165320 } # Juan Domingo Per髇
-		command = { type = headofgovernment which = 165321 } # Isabel Martinez de Per髇
+		command = { type = headofstate which = 165320 } # Juan Domingo Per贸n
+		command = { type = headofgovernment which = 165321 } # Isabel Martinez de Per贸n
 	}
 	action = {
 		name = EVT_ELECTIONS_LEFT
@@ -372,21 +372,21 @@ event = {
 
 	date = { day = 0 month = july year = 1974 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1975 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8000810_A
 		ai_chance = 100
 		command = { trigger = { headofstate = 165320 } type = set_domestic which = democratic value = 6 }
 		command = { trigger = { headofstate = 165320 } type = set_domestic which = political_left value = 4 }
-		command = { type = sleepminister which = 165024 } # Juan Domingo Per髇
-		command = { type = sleepminister which = 165038 } # Juan Domingo Per髇
-		command = { type = sleepminister which = 165071 } # Juan Domingo Per髇
-		command = { type = sleepminister which = 165134 } # Juan Domingo Per髇
-		command = { type = sleepminister which = 165144 } # Juan Domingo Per髇
-		command = { type = sleepminister which = 165152 } # Juan Domingo Per髇
-		command = { type = sleepminister which = 165320 } # Juan Domingo Per髇
-		command = { trigger = { headofstate = 165320 } type = headofstate which = 165321 } # Isabel Martinez de Per髇
+		command = { type = sleepminister which = 165024 } # Juan Domingo Per贸n
+		command = { type = sleepminister which = 165038 } # Juan Domingo Per贸n
+		command = { type = sleepminister which = 165071 } # Juan Domingo Per贸n
+		command = { type = sleepminister which = 165134 } # Juan Domingo Per贸n
+		command = { type = sleepminister which = 165144 } # Juan Domingo Per贸n
+		command = { type = sleepminister which = 165152 } # Juan Domingo Per贸n
+		command = { type = sleepminister which = 165320 } # Juan Domingo Per贸n
+		command = { trigger = { headofstate = 165320 } type = headofstate which = 165321 } # Isabel Martinez de Per贸n
 	}
 }
 
@@ -408,7 +408,7 @@ event = {
 
 	date = { day = 0 month = january year = 1976 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1980 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8000811_A
@@ -431,7 +431,7 @@ event = {
 
 	date = { day = 0 month = january year = 1981 }
 	offset = 180
-	deathdate = { day = 29 month = june year = 1981 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -454,7 +454,7 @@ event = {
 
 	date = { day = 0 month = july year = 1981 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 1981 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -477,7 +477,7 @@ event = {
 
 	date = { day = 0 month = january year = 1982 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1982 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -507,7 +507,7 @@ event = {
 
 	date = { day = 0 month = january year = 1983 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1988 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_LEFT
@@ -515,8 +515,8 @@ event = {
 		command = { type = dissent value = -3 }
 		command = { type = set_domestic which = democratic value = 7 }
 		command = { type = set_domestic which = political_left value = 7 }
-		command = { type = headofstate which = 165330 } # Ra鷏 Alfons韓
-		command = { type = headofgovernment which = 165331 } # V韈tor Mart韓ez
+		command = { type = headofstate which = 165330 } # Ra煤l Alfons铆n
+		command = { type = headofgovernment which = 165331 } # V铆ctor Mart铆nez
 	}
 	action = {
 		name = EVT_ELECTIONS_RIGHT
@@ -552,7 +552,7 @@ event = {
 
 	date = { day = 0 month = january year = 1989 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_RIGHT
@@ -596,7 +596,7 @@ event = {
 
 	date = { day = 0 month = january year = 1947 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1948 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8000817_A"
@@ -627,7 +627,7 @@ event = {
 
 	date = { day = 26 month = july year = 1952 }
 	offset = 1
-	deathdate = { day = 29 month = july year = 1952 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8000818_A"

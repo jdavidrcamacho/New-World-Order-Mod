@@ -27,7 +27,7 @@ event = { # medium sized puppets get some initial police forces to maintain cont
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 120
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		trigger = {
@@ -83,7 +83,7 @@ event = { # remove initial police forces again
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 120
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		trigger = { ispuppet = yes }
@@ -122,7 +122,7 @@ event = { # "colonies and minors don't mobilize at peace"
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		trigger = { atwar = no }
@@ -172,7 +172,7 @@ event = { # "medium sized puppets mobilize"
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 16
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		trigger = { atwar = no }
@@ -225,7 +225,7 @@ event = { # medium sized non-puppets mobilize
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 12
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		trigger = { atwar = no }
@@ -278,7 +278,7 @@ event = { # ai - mobilisation partial
 	
 	date = { day = 0 month = january year = 1908 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 
 	
@@ -316,7 +316,7 @@ event = { #high threat mobilisation, general mobilisation usually only kicks in 
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 40
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		trigger = {
@@ -427,7 +427,7 @@ event = { #uk ai - mobilisation selective conscription
 	
 	date = { day = 0 month = january year = 1933 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "MOB3name"
@@ -471,7 +471,7 @@ event = { #uk ai - mobilisation partial
 	
 	date = { day = 0 month = january year = 1933 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 
 	
@@ -507,7 +507,7 @@ event = { #ai uk - general mobilisation
 	
 	date = { day = 0 month = january year = 1933 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 		action = {
 		name = "MOB8name"
@@ -541,7 +541,7 @@ event = { #GRE ai - mobilisation partial
 	
 	date = { day = 0 month = january year = 1933 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 
 	
@@ -580,7 +580,7 @@ event = { #ai GRE - general mobilisation
 	
 	date = { day = 0 month = january year = 1933 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 		action = {
 		name = "MOB8name"
@@ -615,7 +615,7 @@ event = { #USA ai - mobilisation selective conscription
 	
 	date = { day = 0 month = january year = 1933 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		
@@ -652,7 +652,7 @@ event = { #USA ai - mobilisation 1 year conscription
 	
 	date = { day = 0 month = january year = 1933 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		
@@ -686,7 +686,7 @@ event = { #USA ai - 3 year
 	
 	date = { day = 0 month = january year = 1933 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		
@@ -725,7 +725,7 @@ event = { #POL ai - mobilisation partial
 	
 	date = { day = 0 month = january year = 1933 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 
 	
@@ -758,7 +758,7 @@ event = { #POL ai - enable demob
 	
 	date = { day = 0 month = january year = 1933 }
 	offset = 14
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "MOB7name"
@@ -813,7 +813,7 @@ event = { #GER ai - 2 year conscription
 	
 	date = { day = 0 month = january year = 1933 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 
 	
@@ -849,7 +849,7 @@ event = { #GER ai - mobilisation partial
 	
 	date = { day = 0 month = january year = 1933 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1940 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		
@@ -880,7 +880,7 @@ event = { #GER ai - enable demob
 	
 	date = { day = 0 month = january year = 1933 }
 	offset = 14
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 
 	
@@ -932,7 +932,7 @@ event = { #FIN ai - mobilisation partial
 	
 	date = { day = 0 month = january year = 1933 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 
 	
@@ -965,7 +965,7 @@ event = { #FIN ai - general mobilisation
 	
 	date = { day = 0 month = january year = 1933 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 		action = {
 		name = "MOB8name"
@@ -994,7 +994,7 @@ event = { #FIN ai - enable demob
 	
 	date = { day = 0 month = january year = 1933 }
 	offset = 14
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 
 	
@@ -1045,7 +1045,7 @@ event = { #LAT ai - mobilisation partial
 	
 	date = { day = 0 month = january year = 1933 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 
 	
@@ -1079,7 +1079,7 @@ event = { #LAT ai - general mobilisation
 	
 	date = { day = 0 month = january year = 1933 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 		action = {
 		name = "MOB8name"
@@ -1109,7 +1109,7 @@ event = { #LAT ai - enable demob
 	
 	date = { day = 0 month = january year = 1933 }
 	offset = 14
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 
 	
@@ -1160,7 +1160,7 @@ event = { #LIT ai - mobilisation partial
 	
 	date = { day = 0 month = january year = 1933 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 
 	
@@ -1194,7 +1194,7 @@ event = { #LIT ai - general mobilisation
 	
 	date = { day = 0 month = january year = 1933 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 		action = {
 		name = "MOB8name"
@@ -1224,7 +1224,7 @@ event = { #LIT ai - enable demob
 	
 	date = { day = 0 month = january year = 1933 }
 	offset = 14
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 
 	
@@ -1275,7 +1275,7 @@ event = { #EST ai - mobilisation partial
 	
 	date = { day = 0 month = january year = 1933 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 
 	
@@ -1309,7 +1309,7 @@ event = { #EST ai - general mobilisation
 	
 	date = { day = 0 month = january year = 1933 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 		action = {
 		name = "MOB8name"
@@ -1339,7 +1339,7 @@ event = { #EST ai - enable demob
 	
 	date = { day = 0 month = january year = 1933 }
 	offset = 14
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 
 	
@@ -1397,7 +1397,7 @@ event = { #HUN ai - 2 year conscription
 	
 	date = { day = 0 month = january year = 1933 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 
 	
@@ -1437,7 +1437,7 @@ event = { #HUN ai - mobilisation partial
 	
 	date = { day = 0 month = january year = 1933 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 
 	
@@ -1473,7 +1473,7 @@ event = { #HUN ai - mobilisation general
 	
 	date = { day = 0 month = january year = 1933 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 
 	
@@ -1503,7 +1503,7 @@ event = { #HUN ai - enable demob
 	
 	date = { day = 0 month = january year = 1933 }
 	offset = 14
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 
 	
@@ -1606,7 +1606,7 @@ event = { #ITA ai - mobilisation partial (GER in Paris?)
 	
 	date = { day = 0 month = january year = 1933 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 
 	
@@ -1639,7 +1639,7 @@ event = { #ITA ai - enable demob
 	
 	date = { day = 0 month = january year = 1933 }
 	offset = 14
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 
 	
@@ -1692,7 +1692,7 @@ event = { #CAN ai - mobilisation selective conscription
 	
 	date = { day = 0 month = january year = 1933 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 
@@ -1723,7 +1723,7 @@ event = { #CAN ai - mobilisation 1 year conscription
 	
 	date = { day = 0 month = january year = 1933}
 	offset = 15
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		
@@ -1764,7 +1764,7 @@ event = { #high threat mobilisation, general mobilisation usually only kicks in 
 	
 	date = { day = 0 month = january year = 1933 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 		action = {
 		trigger = {	
@@ -1829,7 +1829,7 @@ event = { #CHI ai - mobilisation path
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	
 	action = { #Establish a professional military
@@ -2059,7 +2059,7 @@ event = { #IND ai - mobilisation path
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	
 	action = { #Establish a professional military
@@ -2267,7 +2267,7 @@ event = { #SCH ai - general mobilisation
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 		action = {
 		name = "MOB8name"
@@ -2302,7 +2302,7 @@ event = { #SCH ai - extended mobilisation
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 		action = {
 		name = "MOB9name"
@@ -2334,7 +2334,7 @@ event = { #SCH demob after fall of France
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 
 	
@@ -2385,7 +2385,7 @@ event = { #bel ai - mobilisation partial past munich + units
 
 	date = { day = 0 month = january year = 1933 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 
 
@@ -2396,12 +2396,12 @@ event = { #bel ai - mobilisation partial past munich + units
 
 		command = { type = trigger which = 8300107 }
 		command = { type = build_division which = infantry value = armored_car cost = 0.8 name = "Chasseurs ardennais 2" where = 280 }
-		command = { type = build_division which = infantry cost = 0.8 name = "7ème Division d'infanterie" where = 280 }
-		command = { type = build_division which = infantry cost = 0.8 name = "8ème Division d'infanterie" where = 280 }
-		command = { type = build_division which = infantry cost = 0.8 name = "9ème Division d'infanterie" where = 280 }
-		command = { type = build_division which = infantry cost = 0.8 name = "10ème Division d'infanterie" where = 280 }
-		command = { type = build_division which = infantry cost = 0.8 name = "11ème Division d'infanterie" where = 280 }
-		command = { type = build_division which = infantry cost = 0.8 name = "12ème Division d'infanterie" where = 280 }
+		command = { type = build_division which = infantry cost = 0.8 name = "7Ã¨me Division d'infanterie" where = 280 }
+		command = { type = build_division which = infantry cost = 0.8 name = "8Ã¨me Division d'infanterie" where = 280 }
+		command = { type = build_division which = infantry cost = 0.8 name = "9Ã¨me Division d'infanterie" where = 280 }
+		command = { type = build_division which = infantry cost = 0.8 name = "10Ã¨me Division d'infanterie" where = 280 }
+		command = { type = build_division which = infantry cost = 0.8 name = "11Ã¨me Division d'infanterie" where = 280 }
+		command = { type = build_division which = infantry cost = 0.8 name = "12Ã¨me Division d'infanterie" where = 280 }
 	}
 }
 	
@@ -2432,7 +2432,7 @@ event = { # "RK mobilization"
 	
 	date = { day = 0 month = january year = 1932 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		trigger = { atwar = no }
@@ -2488,7 +2488,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1908 }
 	offset = 16
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 	
@@ -2518,7 +2518,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1908 }
 	offset = 29
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 	

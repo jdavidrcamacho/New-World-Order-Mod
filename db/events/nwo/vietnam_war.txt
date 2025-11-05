@@ -19,7 +19,7 @@ event = {
 
 	date = { day = 0 month = january year = 1945 }
 	offset = 90
-	deathdate = { day = 29 month = december year = 1955 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# Let's ask Americans and Chinese for assistance (they may help but also give Vietnam to Chinese)
 	action = {
@@ -222,7 +222,7 @@ event = {
 
 	date = { day = 0 month = july year = 1946 }
 	offset = 120
-	deathdate = { day = 29 month = december year = 1954 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8228010_A #"It is time for war!"
@@ -268,7 +268,7 @@ event = {
 
 	date = { day = 0 month = july year = 1946 }
 	offset = 120
-	deathdate = { day = 29 month = december year = 1954 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8228011_A #"It is time for war!"
@@ -308,7 +308,7 @@ event = {
 
 	date = { day = 0 month = january year = 1947 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 1955 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8228020_A #"Great to see!"
@@ -341,7 +341,7 @@ event = {
 
 	date = { day = 0 month = january year = 1949 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 1955 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8228021_A #"Great to see!"
@@ -395,7 +395,7 @@ event = {
 
 	date = { day = 0 month = january year = 1947 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1955 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8228022_A #Increase support
@@ -456,7 +456,7 @@ event = {
 
 	date = { day = 0 month = january year = 1949 }
 	offset = 720
-	deathdate = { day = 29 month = december year = 1955 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8228030_A
@@ -487,7 +487,7 @@ event = {
 
 	date = { day = 0 month = january year = 1948 }
 	offset = 720
-	deathdate = { day = 29 month = december year = 1952 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8228031_A
@@ -516,7 +516,7 @@ event = {
 
 	date = { day = 0 month = january year = 1948 }
 	offset = 720
-	deathdate = { day = 29 month = december year = 1955 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8228032_A	
@@ -544,7 +544,7 @@ event = {
 
 	date = { day = 0 month = january year = 1948 }
 	offset = 720
-	deathdate = { day = 29 month = december year = 1955 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8228033_A
@@ -574,7 +574,7 @@ event = {
 
 	date = { day = 0 month = january year = 1950 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1955 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8228034_A
@@ -604,7 +604,7 @@ event = {
 
 	date = { day = 0 month = january year = 1952 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8228040_A
@@ -708,7 +708,7 @@ event = {
 
 	date = { day = 0 month = january year = 1955 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8228050_A
@@ -768,7 +768,7 @@ event = {
 
 	date = { day = 0 month = january year = 1955 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8228052_A # Rig the elections!
@@ -801,7 +801,7 @@ event = {
 
 	date = { day = 0 month = january year = 1955 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8228053_A # Rig the elections!
@@ -838,7 +838,7 @@ event = {
 
 	date = { day = 0 month = january year = 1955 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# Both elections are rigged (note: Nth Vietnam is slightly denser populated)
 	action = {
@@ -1338,7 +1338,7 @@ event = {
 
 	date = { day = 0 month = january year = 1956 }
 	offset = 120
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8228100_A #"It is time for war!"
@@ -1384,7 +1384,7 @@ event = {
 
 	date = { day = 0 month = january year = 1956 }
 	offset = 120
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8228101_A #"It is time for war!"
@@ -1423,7 +1423,7 @@ event = {
 
 	date = { day = 0 month = january year = 1956 }
 	offset = 240
-	deathdate = { day = 29 month = december year = 1975 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8228110_A
@@ -1457,7 +1457,7 @@ event = {
 
 	date = { day = 0 month = january year = 1956 }
 	offset = 240
-	deathdate = { day = 29 month = december year = 1975 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8228111_A
@@ -1493,7 +1493,7 @@ event = {
 
 	date = { day = 0 month = january year = 1956 }
 	offset = 120
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8228111_A
@@ -1530,7 +1530,7 @@ event = {
 
 	date = { day = 0 month = january year = 1957 }
 	offset = 720
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8228120_A # Offer limited help
@@ -1581,7 +1581,7 @@ event = {
 
 	date = { day = 0 month = january year = 1957 }
 	offset = 720
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8228130_A
@@ -1618,7 +1618,7 @@ event = {
 
 	date = { day = 0 month = january year = 1958 }
 	offset = 720
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8228131_A
@@ -1658,7 +1658,7 @@ event = {
 
 	date = { day = 0 month = january year = 1958 }
 	offset = 720
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8228132_A
@@ -1692,7 +1692,7 @@ event = {
 
 	date = { day = 0 month = january year = 1970 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8228140_A
@@ -1723,7 +1723,7 @@ event = {
 
 	date = { day = 0 month = january year = 1958 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8228150_A
@@ -1762,7 +1762,7 @@ event = {
 
 	date = { day = 0 month = january year = 1959 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# More involvement
 	action = {
@@ -1818,7 +1818,7 @@ event = {
 
 	date = { day = 0 month = january year = 1945 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8228198_A
@@ -1837,7 +1837,7 @@ event = {
 
 	date = { day = 0 month = january year = 1945 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8228199_A
@@ -1871,7 +1871,7 @@ event = {
 
 	date = { day = 0 month = january year = 1959 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8228200_A

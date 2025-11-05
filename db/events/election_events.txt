@@ -2503,7 +2503,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 } 
 	offset = 5 # Event fires within 5 days after war declared
-	deathdate = { day = 29 month = december year = 1947 } 
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		ai_chance = 85
@@ -2617,8 +2617,8 @@ event = {
 		command = { type = dissent value = -3 }
 		command = { type = set_domestic which = democratic value = 7 }
 		command = { type = set_domestic which = political_left value = 7 }
-		command = { type = headofstate which = 175001 } #Alfonso LÛpez Pumarejo
-		command = { type = headofgovernment which = 175002 } #Alfonso LÛpez Pumarejo
+		command = { type = headofstate which = 175001 } #Alfonso L√≥pez Pumarejo
+		command = { type = headofgovernment which = 175002 } #Alfonso L√≥pez Pumarejo
 		command = { type = foreignminister which = 175003 } #Ernesto Gonzalez Piedrahita
 		command = { type = armamentminister which = 175004 } #Benito Hernandez
 		command = { type = ministerofsecurity which = 175005 } #Jorge Roa Martinez
@@ -2632,8 +2632,8 @@ event = {
 		command = { type = set_domestic which = political_left value = 4 }
 		command = { type = headofstate which = 175185 } #Enrique Olaya Herrera
 		command = { type = headofgovernment which = 175186 } #Enrique Olaya Herrera
-		command = { type = foreignminister which = 175044 } #Roberto Urdaneta Arbel·ez
-		command = { type = armamentminister which = 175063 } #Carlos Arango VÈlez
+		command = { type = foreignminister which = 175044 } #Roberto Urdaneta Arbel√°ez
+		command = { type = armamentminister which = 175063 } #Carlos Arango V√©lez
 	}
 	action = {
 		ai_chance = 5
@@ -2642,7 +2642,7 @@ event = {
 	}
 }
 
-#Carlos Mendieta resigns and JosÈ Barnet becomes president of Cuba
+#Carlos Mendieta resigns and Jos√© Barnet becomes president of Cuba
 event = {
 	id = 2109002
 	random = no
@@ -2666,9 +2666,9 @@ event = {
 		name = ACTION_NAME_OK
 		command = { type = set_domestic which = democratic value = 8 }
 		command = { type = set_domestic which = political_left value = 4 }		
-		command = { type = headofstate which = 85001 } #JosÈ Barnet y Vinageras
-		command = { type = headofgovernment which = 85002 } #Miguel GÛmez y Arias
-		command = { type = foreignminister which = 85003 } #JosÈ Barnet y Vinageras
+		command = { type = headofstate which = 85001 } #Jos√© Barnet y Vinageras
+		command = { type = headofgovernment which = 85002 } #Miguel G√≥mez y Arias
+		command = { type = foreignminister which = 85003 } #Jos√© Barnet y Vinageras
 		command = { type = armamentminister which = 85004 } #Carlos Prio
 		command = { type = ministerofsecurity which = 85005 } #Sergio Carbo
 		command = { type = ministerofintelligence which = 85006 } #Manuel Ferrara
@@ -2680,7 +2680,7 @@ event = {
 	}
 }
 
-#Tom·s Masaryk resigns and Edouard Benes becomes the new President of Czechoslovakia
+#Tom√°s Masaryk resigns and Edouard Benes becomes the new President of Czechoslovakia
 event = {
 	id = 2109003
 	random = no
@@ -2709,7 +2709,7 @@ event = {
 		command = { type = foreignminister which = 120003 } #Edouard Benes
 		command = { type = armamentminister which = 120004 } #Josef Kalfus
 		command = { type = ministerofsecurity which = 120005 } #Ivan Derer
-		command = { type = ministerofintelligence which = 120006 } #Frantisek MachnÌk
+		command = { type = ministerofintelligence which = 120006 } #Frantisek Machn√≠k
 	}	
 	action = {
 		ai_chance = 5
@@ -2742,7 +2742,7 @@ event = {
 	}
 }
 
-#JosÈ MarÌa Velasco Ibarra is elected as new President of Ecuador
+#Jos√© Mar√≠a Velasco Ibarra is elected as new President of Ecuador
 event = {
 	id = 2109005
 	random = no
@@ -2766,8 +2766,8 @@ event = {
 		name = "ELECT_A"
 		command = { type = set_domestic which = democratic value = 7 }
 		command = { type = set_domestic which = political_left value = 8 }		
-		command = { type = headofstate which = 190013 } #JosÈ MarÌa Velasco Ibarra
-		command = { type = headofgovernment which = 190031 } #JosÈ MarÌa Velasco Ibarra
+		command = { type = headofstate which = 190013 } #Jos√© Mar√≠a Velasco Ibarra
+		command = { type = headofgovernment which = 190031 } #Jos√© Mar√≠a Velasco Ibarra
 	}	
 	action = {
 		ai_chance = 5
@@ -2828,7 +2828,7 @@ event = {
 	}
 }
 
-#Konstantin P‰ts is replaced by Jaan Tınisson as President of Estonia
+#Konstantin P√§ts is replaced by Jaan T√µnisson as President of Estonia
 event = {
 	id = 2109007
 	random = no
@@ -2836,7 +2836,7 @@ event = {
 	style = 2
 	
 	trigger = {
-		headofstate = 130001 #Konstantin P‰ts
+		headofstate = 130001 #Konstantin P√§ts
 	}
 
 	date = { day = 20 month = october year = 1933 }
@@ -2849,13 +2849,13 @@ event = {
 		name = ACTION_NAME_OK
 		command = { type = set_domestic which = democratic value = 8 }
 		command = { type = set_domestic which = political_left value = 2 }		
-		command = { type = headofstate which = 130076 } #Jaan Tınisson
-		command = { type = headofgovernment which = 130077 } #Jaan Tınisson
+		command = { type = headofstate which = 130076 } #Jaan T√µnisson
+		command = { type = headofgovernment which = 130077 } #Jaan T√µnisson
 		command = { type = foreignminister which = 130026 } #Ants Piip
 	}
 }
 
-#Jaan Tınisson is replaced by Konstantin P‰ts as President of Estonia
+#Jaan T√µnisson is replaced by Konstantin P√§ts as President of Estonia
 event = {
 	id = 2109008
 	random = no
@@ -2863,7 +2863,7 @@ event = {
 	style = 2
 	
 	trigger = {
-		headofstate = 130076 #Jaan Tınisson
+		headofstate = 130076 #Jaan T√µnisson
 	}
 
 	date = { day = 23 month = january year = 1934 }
@@ -2876,13 +2876,13 @@ event = {
 		name = ACTION_NAME_OK
 		command = { type = set_domestic which = democratic value = 7 }
 		command = { type = set_domestic which = political_left value = 1 }		
-		command = { type = headofstate which = 130001 } #Konstantin P‰ts
-		command = { type = headofgovernment which = 130002 } #Konstantin P‰ts
+		command = { type = headofstate which = 130001 } #Konstantin P√§ts
+		command = { type = headofgovernment which = 130002 } #Konstantin P√§ts
 		command = { type = foreignminister which = 130003 } #Julius Seljamaa
 	}
 }
 
-#L·zaro C·rdenas is elected as new President of Mexico
+#L√°zaro C√°rdenas is elected as new President of Mexico
 event = {
 	id = 2109009
 	random = no
@@ -2906,8 +2906,8 @@ event = {
 		name = "ELECT_A"
 		command = { type = set_domestic which = democratic value = 8 }
 		command = { type = set_domestic which = political_left value = 8 }		
-		command = { type = headofstate which = 170001 } #L·zaro C·rdenas
-		command = { type = headofgovernment which = 170002 } #L·zaro C·rdenas
+		command = { type = headofstate which = 170001 } #L√°zaro C√°rdenas
+		command = { type = headofgovernment which = 170002 } #L√°zaro C√°rdenas
 	}	
 	action = {
 		ai_chance = 5
@@ -2955,7 +2955,7 @@ event = {
 		command = { type = dissent value = -1 }
 	}
 }
-#Maximilliano Hernandez MartÌnez is replaced by AndrÈs Ignacio MenÈndez as President of El Salvador
+#Maximilliano Hernandez Mart√≠nez is replaced by Andr√©s Ignacio Men√©ndez as President of El Salvador
 event = {
 	id = 2109011
 	random = no
@@ -2963,7 +2963,7 @@ event = {
 	style = 2
 	
 	trigger = {
-		headofstate = 345001 #Maximilliano Hernandez MartÌnez
+		headofstate = 345001 #Maximilliano Hernandez Mart√≠nez
 	}
 
 	date = { day = 28 month = august year = 1934 }
@@ -2976,11 +2976,11 @@ event = {
 		name = ACTION_NAME_OK
 		command = { type = set_domestic which = democratic value = 5 }
 		command = { type = set_domestic which = political_left value = 2 }		
-		command = { type = headofstate which = 345011 } #AndrÈs Ignacio MenÈndez
-		command = { type = headofgovernment which = 345014 } #AndrÈs Ignacio MenÈndez
+		command = { type = headofstate which = 345011 } #Andr√©s Ignacio Men√©ndez
+		command = { type = headofgovernment which = 345014 } #Andr√©s Ignacio Men√©ndez
 	}
 }
-#Ignacio MenÈndez is replaced by AndrÈs Maximilliano Hernandez MartÌnez as President of El Salvador
+#Ignacio Men√©ndez is replaced by Andr√©s Maximilliano Hernandez Mart√≠nez as President of El Salvador
 event = {
 	id = 2109012
 	random = no
@@ -2988,7 +2988,7 @@ event = {
 	style = 2
 	
 	trigger = {
-		headofstate = 345011 #Ignacio MenÈndez
+		headofstate = 345011 #Ignacio Men√©ndez
 	}
 
 	date = { day = 0 month = march year = 1935 }
@@ -3001,8 +3001,8 @@ event = {
 		name = ACTION_NAME_OK
 		command = { type = set_domestic which = democratic value = 5 }
 		command = { type = set_domestic which = political_left value = 2 }		
-		command = { type = headofstate which = 345001 } #Maximilliano Hernandez MartÌnez
-		command = { type = headofgovernment which = 345002 } #Maximilliano Hernandez MartÌnez
+		command = { type = headofstate which = 345001 } #Maximilliano Hernandez Mart√≠nez
+		command = { type = headofgovernment which = 345002 } #Maximilliano Hernandez Mart√≠nez
 	}
 }
 #Jin Shuren is replaced by Sheng Shicai as Governor of Sinkiang
@@ -3118,7 +3118,7 @@ event = {
 
 	date = { day = 25 month = may year = 1915 }
 	offset = 15
-	deathdate = { day = 29 month = june year = 1915 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = "EVT_120_NAME"
 	desc = "EVT_120_DESC"

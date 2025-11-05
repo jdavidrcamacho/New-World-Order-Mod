@@ -79,7 +79,7 @@ event = {
 
 	date = { day = 0 month = september year = 1939 }
 	offset = 1
-	deathdate = { day = 29 month = october year = 1939 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		name = "FW_EVT_900001_ACTIONA" #End Game
@@ -128,7 +128,7 @@ event = {
  
 	date = { day = 1 month = may year = 1939 }
 	offset = 1 
-	deathdate = { day = 17 month = september year = 1939 }
+deathdate = { day = 29 month = december year = 1999 }
  
  	action_a = {
  		name = ACTION_NAME_OK
@@ -152,7 +152,7 @@ event = {
 	
 	date = { day = 1 month = may year = 1939 }
 	offset = 1 
-	deathdate = { day = 17 month = september year = 1939 }
+deathdate = { day = 29 month = december year = 1999 }
  
  	action_a = {
  		name = "FW_EVT_900006_ACTIONA"
@@ -176,7 +176,7 @@ event = {
 	
 	date = { day = 1 month = may year = 1939 }
 	offset = 1 
-	deathdate = { day = 17 month = september year = 1939 }
+deathdate = { day = 29 month = december year = 1999 }
  
  	action_a = {
 		name = ACTION_NAME_FIGHT
@@ -205,7 +205,7 @@ event = {
 
 	date = { day = 0 month = september year = 1939 }
 	offset = 3 # Check for trigger conditions every three days
-	deathdate = { day = 16 month = september year = 1939 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		name = "FW_EVT_900008_ACTIONA" #No to dangerous
@@ -347,7 +347,7 @@ event = {
 
 	date = { day = 1 month = october year = 1939 }
 	offset = 3
-	deathdate = { day = 29 month = october year = 1939 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		name = "FW_EVT_900010_ACTIONA" #Yes we did it!

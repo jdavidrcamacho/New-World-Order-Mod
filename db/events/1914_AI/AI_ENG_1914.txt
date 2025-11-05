@@ -15,7 +15,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		command = { type = ai which = "switch/ENG1914_ITAEntente.ai" }	
@@ -44,7 +44,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		command = { type = setflag which = ENG1914_Gallipolli }
@@ -67,7 +67,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		command = { type = ai which = "switch/ENG1914_Senussi.ai" }
@@ -91,7 +91,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 16
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		command = { type = ai which = "ENG_1914.ai" } #always load the default AI first, then apply possible switches
@@ -118,7 +118,7 @@ event = {
 
 	date = { day = 0 month = january year = 1916 }
 	offset = 91
-	deathdate = { day = 29 month = december year = 1920 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		command = { type = build_brigade value = super_heavy_armor when = 3 cost = -0.1 where = 45 }
@@ -142,7 +142,7 @@ event = {
 
 	date = { day = 0 month = january year = 1916 }
 	offset = 91
-	deathdate = { day = 29 month = december year = 1920 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		command = { type = build_brigade value = heavy_armor when = 3 cost = -0.1 where = 45 }

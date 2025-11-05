@@ -113,7 +113,7 @@ event = {
 
 	date = { day = 0 month = 5 year = 1916 }
 	offset = 15
-	deathdate = { day = 0 month = january year = 1924 }
+deathdate = { day = 29 month = december year = 1999 }
 
 
 	action = {
@@ -144,7 +144,7 @@ event = {
 
 	date = { day = 0 month = 5 year = 1916 }
 	offset = 30
-	deathdate = { day = 0 month = january year = 1924 }
+deathdate = { day = 29 month = december year = 1999 }
 
 
 	action = {
@@ -200,7 +200,7 @@ event = {
 
 	date = { day = 0 month = 5 year = 1916 }
 	offset = 15
-	deathdate = { day = 0 month = january year = 1924 }
+deathdate = { day = 29 month = december year = 1999 }
 
 
 	action = {
@@ -228,7 +228,7 @@ event = {
 
 	date = { day = 0 month = 5 year = 1916 }
 	offset = 15
-	deathdate = { day = 0 month = january year = 1924 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT1914_133011306_ACTIONA # "Seek reconciliation"
@@ -395,7 +395,7 @@ event = {
 
 	date = { day = 0 month = 5 year = 1916 }
 	offset = 15
-	deathdate = { day = 0 month = january year = 1924 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = ACTION_NAME_OK
@@ -489,7 +489,7 @@ event = {
 
 	date = { day = 0 month = 5 year = 1916 }
 	offset = 15
-	deathdate = { day = 0 month = january year = 1924 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = ACTION_NAME_OK
@@ -565,7 +565,7 @@ event = {
 
 	date = { day = 0 month = 5 year = 1916 }
 	offset = 15
-	deathdate = { day = 0 month = january year = 1924 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = ACTION_NAME_OK
@@ -762,7 +762,7 @@ event = {
 
 	date = { day = 0 month = 5 year = 1916 }
 	offset = 15
-	deathdate = { day = 0 month = january year = 1924 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = ACTION_NAME_DAMN
@@ -807,7 +807,7 @@ event = {
 
 	date = { day = 0 month = 5 year = 1916 }
 	offset = 15
-	deathdate = { day = 0 month = january year = 1924 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = ACTION_NAME_OK
@@ -1270,7 +1270,7 @@ event = {
 
 	date = { day = 0 month = january year = 1917 }
 	offset = 5
-	deathdate = { day = 0 month = january year = 1924 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = ACTION_NAME_DAMN
@@ -1318,7 +1318,7 @@ event = {
 
 	date = { day = 0 month = january year = 1917 }
 	offset = 5
-	deathdate = { day = 0 month = january year = 1924 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = ACTION_NAME_EXCELLENT
@@ -1395,7 +1395,7 @@ event = {
 
 	date = { day = 0 month = january year = 1917 }
 	offset = 5
-	deathdate = { day = 0 month = january year = 1924 }
+deathdate = { day = 29 month = december year = 1999 }
 
 
 	action = {
@@ -1436,7 +1436,7 @@ event = {
 
 	date = { day = 0 month = january year = 1917 }
 	offset = 5
-	deathdate = { day = 0 month = january year = 1924 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = ACTION_NAME_EXCELLENT

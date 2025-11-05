@@ -88,7 +88,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		ai_chance = 100
@@ -155,7 +155,7 @@ event = {
 
 	date = { day = 5 month = may year = 1937 }
 	offset = 5
-	deathdate = { day = 29 month = august year = 1939 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		ai_chance = 100
@@ -250,7 +250,7 @@ event = {
 		OR = {
 			NOT = { control = { province = 2089 data = CAN } } #Vancouver
 			NOT = { control = { province = 2090 data = CAN } } #Victoria
-			NOT = { control = { province = 2117 data = CAN } } #Québec
+			NOT = { control = { province = 2117 data = CAN } } #QuÃ©bec
 			NOT = { control = { province = 2118 data = CAN } } #Sherbrooke
 			NOT = { control = { province = 2132 data = CAN } } #Halifax
 			NOT = { control = { province = 2128 data = CAN } } #Fredericton
@@ -268,9 +268,9 @@ event = {
 			control = { province = 2135 data = SOV } #St. piere's
 			control = { province = 2135 data = JAP } #St. piere's
 			control = { province = 1783 data = GER } #Greenland
-			control = { province = 1 data = GER } #Reykjavík
+			control = { province = 1 data = GER } #ReykjavÃ­k
 			control = { province = 1783 data = SOV } #Greenland
-			control = { province = 1 data = SOV } #Reykjavík
+			control = { province = 1 data = SOV } #ReykjavÃ­k
 			control = { province = 1773 data = GER } #Hamilton - Bermuda
 			control = { province = 1773 data = ITA } #Hamilton - Bermuda
 			control = { province = 1773 data = SOV } #Hamilton - Bermuda
@@ -353,7 +353,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		ai_chance = 95
@@ -407,7 +407,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 20
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = 28a
@@ -536,7 +536,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = ACTION_NAME_OK
@@ -642,7 +642,7 @@ event = {
 
 	date = { day = 0 month = january year = 1940 }
 	offset = 30 # Check month
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "3701a" # Dictate ultimatum to Japan
@@ -795,7 +795,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 45
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		ai_chance = 50
@@ -837,7 +837,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 45
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		ai_chance = 50
@@ -872,7 +872,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 45
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = 130655name
 	desc = 130655desc
@@ -991,12 +991,12 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 30 # Changed for DD1.3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = ACTION_NAME_OK # Offer to take control of Greenland and Iceland
 		command = { type = trigger which = 2001033 } #ENG
-		command = { type = addcore which = 1 } # Reykjavík - Iceland
+		command = { type = addcore which = 1 } # ReykjavÃ­k - Iceland
 		command = { type = addcore which = 3 } # Akurejri - Iceland
 		command = { type = addcore which = 1783 } # Greenland - Greenland
 	}
@@ -1022,7 +1022,7 @@ event = {
 
 	date = { day = 8 month = january year = 1945 }
 	offset = 7 # Check every week
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = ACTION_NAME_OK # Oh, the Tragedy! The man who could rise up from his wheel-chair!
@@ -1487,7 +1487,7 @@ event = {
 
 	date = { day = 0 month = january year = 1933 }
 	offset = 25 # Check for this every 25 days
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		ai_chance = 50
@@ -1600,7 +1600,7 @@ event = {
 
 	date = { day = 0 month = january year = 1933 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = ACTION_NAME_OK
@@ -1634,7 +1634,7 @@ event = {
 
 	date = { day = 0 month = january year = 1933 }
 	offset = 4
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = ACTION_NAME_OK
@@ -1685,7 +1685,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = ACTION_NAME_OK
@@ -1719,7 +1719,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 10
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = ACTION_NAME_OK
@@ -1762,7 +1762,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		ai_chance = 100
@@ -1898,7 +1898,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		ai_chance = 100
@@ -1955,7 +1955,7 @@ event = { #start construction of dutch harbor naval base
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		ai_chance = 50
@@ -2052,7 +2052,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = ACTION_NAME_OK
@@ -2117,7 +2117,7 @@ event = {
 	}
 	date = { day = 0 month = january year = 1936 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_2049106_NAME

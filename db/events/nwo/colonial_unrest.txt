@@ -14,7 +14,7 @@ event = {
 
 	date = { day = 0 month = january year = 1946 }
 	offset = 1080
-	deathdate = { day = 29 month = december year = 1948 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -45,7 +45,7 @@ event = {
 
 	date = { day = 0 month = january year = 1952 }
 	offset = 1080
-	deathdate = { day = 29 month = december year = 1954 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK

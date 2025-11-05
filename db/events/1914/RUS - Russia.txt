@@ -115,7 +115,7 @@ event = {
 	
 	date = { day = 28 month = june year = 1914 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1914 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2104502_ACTIONA" # Reject ultimatum
@@ -136,7 +136,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN" # Damn !
@@ -156,7 +156,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN" # Damn !
@@ -176,7 +176,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN" # Damn !
@@ -196,7 +196,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN" # Damn !
@@ -216,7 +216,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN" # Damn !
@@ -236,7 +236,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN" # Damn !
@@ -256,7 +256,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN" # Damn !
@@ -276,7 +276,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN" # Damn !
@@ -296,7 +296,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN" # Damn !
@@ -316,7 +316,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN" # Damn !
@@ -336,7 +336,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN" # Damn !
@@ -377,7 +377,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN" # Damn !
@@ -399,7 +399,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2104515_ACTIONA" # Damn !
@@ -422,7 +422,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 2
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2104516_ACTIONA" # Send the troops !
@@ -445,7 +445,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 2
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2104517_ACTIONA" # Russia has turned upside down 
@@ -480,7 +480,7 @@ event = {
    
 	date = { day = 0 month = january year = 1914 }
 	offset = 2
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "ACTION_NAME_OK" # Ok
@@ -510,7 +510,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 2
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN" # Damn !
@@ -533,7 +533,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 2
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT1914_2104520_ACTIONA" # Will this calm them down ?
@@ -564,7 +564,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2104521_ACTIONA" # Interesting...
@@ -611,7 +611,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 8
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2104523_ACTIONA" # Again ?!
@@ -636,7 +636,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2104525_ACTIONA" # The Bolsheviks were not prepared
@@ -661,7 +661,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2104526_ACTIONA" # Appoint Kornilov
@@ -688,7 +688,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 2
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2104527_ACTIONA" # Uh oh...
@@ -714,7 +714,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action_a = {
 		name = "EVT1914_2104528_ACTIONA" # Suppress him with the Bolsheviks
@@ -762,7 +762,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 2
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		name = "EVT1914_2104529_ACTIONA" # Free them
@@ -791,7 +791,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 2
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2104524_ACTIONA" # Soldiers go back to the contryside
@@ -818,7 +818,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2104530_ACTIONA" # Storm the Winter Palace !
@@ -951,7 +951,7 @@ event = {
 	
 	date = { day = 28 month = june year = 1914 }
 	offset = 2
-	deathdate = { day = 29 month = december year = 1915 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2104532_ACTIONA" # Mobilize
@@ -987,7 +987,7 @@ event = {
 	
 	date = { day = 28 month = june year = 1914 }
 	offset = 2
-	deathdate = { day = 29 month = december year = 1915 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2104533_ACTIONA" # Send diplomats
@@ -1055,7 +1055,7 @@ event = {
 	
 	date = { day = 28 month = june year = 1914 }
 	offset = 2
-	deathdate = { day = 29 month = december year = 1915 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2104536_ACTIONA" # Send diplomats
@@ -1165,7 +1165,7 @@ event = {
 	
 	date = { day = 28 month = june year = 1914 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1916 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2104541_ACTIONA" # Declare war
@@ -1218,7 +1218,7 @@ event = {
 	
 	date = { day = 28 month = june year = 1914 }
 	offset = 7
-	deathdate = { day = 29 month = june year = 1916 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2104542_ACTIONA" # Support partisans
@@ -1247,7 +1247,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1915 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN" # Damn !
@@ -1272,7 +1272,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1915 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN" # Damn !
@@ -1297,7 +1297,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1915 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN" # Damn !
@@ -1348,7 +1348,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN" # Damn !
@@ -1376,7 +1376,7 @@ event = {
 	
 	date = { day = 0 month = december year = 1914 }
 	offset = 7
-	deathdate = { day = 15 month = november year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2001540_ACTIONA" # We have been defeated
@@ -1448,7 +1448,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 15
-	deathdate = { day = 0 month = july year = 1916 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		name = "ACTION_NAME_HURRAH"
@@ -1473,7 +1473,7 @@ event = {
 		
 	date = { day = 0 month = january year = 1914 }
 	offset = 15	
-	deathdate = { day = 0 month = july year = 1916 }
+deathdate = { day = 29 month = december year = 1999 }
 		
 	action_a = {
 		name = "ACTION_NAME_HURRAH"

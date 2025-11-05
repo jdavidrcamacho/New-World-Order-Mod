@@ -125,7 +125,7 @@ event = {
 
 	date = { day = 5 month = july year = 1916 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		trigger = {
@@ -263,7 +263,7 @@ event = {
 
 	date = { day = 5 month = july year = 1916 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		trigger = {
@@ -393,7 +393,7 @@ event = {
 
 	date = { day = 5 month = july year = 1916 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		trigger = {
@@ -526,7 +526,7 @@ event = {
 
 	date = { day = 5 month = july year = 1916 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		trigger = { 
@@ -916,7 +916,7 @@ event = {
 
 	date = { day = 5 month = july year = 1916 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		trigger = { 
@@ -1300,7 +1300,7 @@ event = {
 
 	date = { day = 5 month = july year = 1916 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		trigger = {
@@ -1781,7 +1781,7 @@ event = {
 
 	date = { day = 5 month = july year = 1916 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1927 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	decision_picture = "decision_diplomatic_campaign"
 	picture = "diplomatic_campaign"
@@ -1971,7 +1971,7 @@ event = {
 
 	date = { day = 5 month = july year = 1916 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1927 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	decision_picture = "decision_diplomatic_campaign"
 	picture = "diplomatic_campaign"
@@ -2089,7 +2089,7 @@ event = {
 
 	date = { day = 5 month = july year = 1916 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1927 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	decision_picture = "decision_diplomatic_campaign"
 	picture = "ccip_versaillesprotest"
@@ -2187,7 +2187,7 @@ event = {
 
 	date = { day = 5 month = july year = 1916 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1927 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	decision_picture = "decision_diplomatic_campaign"
 	picture = "ccip_versaillesprotest"

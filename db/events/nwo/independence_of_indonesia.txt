@@ -17,7 +17,7 @@ event = {
 
 	date = { day = 0 month = january year = 1944 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8206001_A
@@ -59,7 +59,7 @@ event = {
 
 	date = { day = 0 month = january year = 1944 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8206002_A
@@ -114,7 +114,7 @@ event = {
 
 	date = { day = 0 month = october year = 1945 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8206003_A
@@ -183,7 +183,7 @@ event = {
 
 	date = { day = 25 month = october year = 1945 }
 	offset = 10
-	deathdate = { day = 29 month = november year = 1945 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	# Propose ceasefire
 	action = {
@@ -219,7 +219,7 @@ event = {
 
 	date = { day = 25 month = october year = 1945 }
 	offset = 10
-	deathdate = { day = 29 month = november year = 1945 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	# Ceasefire fails
 	action = {
@@ -260,7 +260,7 @@ event = {
 
 	date = { day = 25 month = october year = 1945 }
 	offset = 10
-	deathdate = { day = 29 month = november year = 1945 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	# Agree
 	action = {
@@ -302,7 +302,7 @@ event = {
 
 	date = { day = 0 month = january year = 1946 }
 	offset = 90
-	deathdate = { day = 29 month = march year = 1946 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	# Never! (resumption of war)
 	action = {
@@ -359,7 +359,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1946 }
 	offset = 90
-	deathdate = { day = 29 month = june year = 1946 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT_8206030_A
@@ -391,7 +391,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1946 }
 	offset = 90
-	deathdate = { day = 29 month = june year = 1946 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT_8206031_A
@@ -450,7 +450,7 @@ event = {
 	
 	date = { day = 0 month = november year = 1946 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1946 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	# Propose agreement
 	action = {
@@ -489,7 +489,7 @@ event = {
 
 	date = { day = 0 month = january year = 1947 }
 	offset = 90
-	deathdate = { day = 29 month = march year = 1947 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	# Ratify
 	action = {
@@ -522,7 +522,7 @@ event = {
 	
 	date = { day = 0 month = july year = 1947 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1947 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	# Carry out police action!!!
 	action = {
@@ -581,7 +581,7 @@ event = {
 	
 	date = { day = 0 month = december year = 1948 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1948 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	# Carry out police action!!!
 	action = {
@@ -698,7 +698,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1948 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 1949 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT_8206060_A
@@ -726,7 +726,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1950 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT_8206060_A
@@ -764,7 +764,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1945 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 1947 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	# End the War
 	action = {
@@ -813,7 +813,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1948 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 1948 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	# End the War
 	action = {
@@ -875,7 +875,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1949 }
 	offset = 90
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	# End the War
 	action = {
@@ -941,7 +941,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1949 }
 	offset = 90
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	# End the War
 	action = {
@@ -984,7 +984,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1949 }
 	offset = 90
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	# End the War
 	action = {
@@ -1078,7 +1078,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1945 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT_8206071_A
@@ -1132,7 +1132,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1962 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	# OK
 	action = {
@@ -1225,7 +1225,7 @@ event = {
 
 	date = { day = 0 month = september year = 1945 }
 	offset = 7
-	deathdate = { day = 29 month = september year = 1955 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8206050_A
@@ -1251,7 +1251,7 @@ event = {
 
 	date = { day = 0 month = september year = 1945 }
 	offset = 7
-	deathdate = { day = 29 month = september year = 1955 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8206051_A
@@ -1278,7 +1278,7 @@ event = {
 
 	date = { day = 0 month = september year = 1961 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8206052_A

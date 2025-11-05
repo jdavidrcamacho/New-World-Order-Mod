@@ -34,7 +34,7 @@ event = {
 
     date = { day = 0 month = january year = 1936 }
     offset = 30
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		ai_chance = 80
@@ -69,7 +69,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1936 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# Create Union of Soviet Socialist States of America!! (USSSA)
 	action = {
@@ -135,7 +135,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1936 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# Let Mexicans have their share
 	action = {
@@ -204,7 +204,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1936 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8392000_A
@@ -270,7 +270,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1936 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT_8392001_A
@@ -303,7 +303,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1936 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8392002_A
@@ -355,7 +355,7 @@ event = { # USSSA will be formed
 	
 	date = { day = 0 month = january year = 1936 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	#  Invite CPUSA to rule
 	action = {
@@ -393,7 +393,7 @@ event = { # Isolationist USA
 	
 	date = { day = 0 month = january year = 1936 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# Make Socialists rule
 	action = {
@@ -431,7 +431,7 @@ event = { # USA will be fragmented
 	
 	date = { day = 0 month = january year = 1936 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8393002_A
@@ -619,7 +619,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1936 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8394000_A
@@ -652,7 +652,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1936 }
     offset = 5
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK

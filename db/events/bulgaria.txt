@@ -32,7 +32,7 @@ event = {
 
 	date = { day = 6 month = september year = 1940 }
 	offset = 21
-	deathdate = { day = 29 month = december year = 1942 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		name = "EVT_2710_ACTA" # Bulgaria demands Dobrich from Romania
@@ -117,7 +117,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 1 # Check for trigger conditions day
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = "EVT_2714_NAME"
 	desc = "EVT_2714_DESC"
@@ -204,7 +204,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 1 # Check for trigger conditions day
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		name = ACTION_NAME_OK # Bulgaria has lost
@@ -242,7 +242,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 1 # Check for trigger conditions day
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		name = ACTION_NAME_OK # Bulgaria has lost
@@ -297,7 +297,7 @@ event = {
 
 	date = { day = 0 month = january year = 1938 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		name = ACTION_NAME_OK

@@ -13,7 +13,7 @@ event = {
 
 	date = { day = 0 month = january year = 1952 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1957 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_LEFT
@@ -63,7 +63,7 @@ event = {
 
 	date = { day = 0 month = january year = 1958 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_LEFT
@@ -105,7 +105,7 @@ event = {
 
 	date = { day = 0 month = january year = 1964 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1969 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_LEFT
@@ -122,8 +122,8 @@ event = {
 		command = { type = dissent value = -4 }
 		command = { type = set_domestic which = democratic value = 8 }
 		command = { type = set_domestic which = political_left value = 2 }
-		command = { type = headofstate which = 170405 } # JosÈ Gonz·lez Torres
-		command = { type = headofgovernment which = 170406 } # JosÈ Gonz·lez Torres
+		command = { type = headofstate which = 170405 } # Jos√© Gonz√°lez Torres
+		command = { type = headofgovernment which = 170406 } # Jos√© Gonz√°lez Torres
 	}
 	action = {
 		name = EVT_ELECTIONS_NOCHANGE
@@ -147,7 +147,7 @@ event = {
 
 	date = { day = 0 month = january year = 1970 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1975 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_LEFT
@@ -155,8 +155,8 @@ event = {
 		command = { type = dissent value = -12 }
 		command = { type = set_domestic which = democratic value = 8 }
 		command = { type = set_domestic which = political_left value = 7 }
-		command = { type = headofstate which = 170407 } # Luis EcheverrÌa
-		command = { type = headofgovernment which = 170408 } # Luis EcheverrÌa
+		command = { type = headofstate which = 170407 } # Luis Echeverr√≠a
+		command = { type = headofgovernment which = 170408 } # Luis Echeverr√≠a
 	}
 	action = {
 		name = EVT_ELECTIONS_RIGHT
@@ -164,8 +164,8 @@ event = {
 		command = { type = dissent value = -4 }
 		command = { type = set_domestic which = democratic value = 8 }
 		command = { type = set_domestic which = political_left value = 2 }
-		command = { type = headofstate which = 170409 } # EfraÌn Gonz·lez MorfÌn
-		command = { type = headofgovernment which = 170410 } # EfraÌn Gonz·lez MorfÌn
+		command = { type = headofstate which = 170409 } # Efra√≠n Gonz√°lez Morf√≠n
+		command = { type = headofgovernment which = 170410 } # Efra√≠n Gonz√°lez Morf√≠n
 	}
 	action = {
 		name = EVT_ELECTIONS_NOCHANGE
@@ -189,7 +189,7 @@ event = {
 
 	date = { day = 0 month = january year = 1976 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1981 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_LEFT
@@ -197,8 +197,8 @@ event = {
 		command = { type = dissent value = -12 }
 		command = { type = set_domestic which = democratic value = 8 }
 		command = { type = set_domestic which = political_left value = 7 }
-		command = { type = headofstate which = 170411 } # JosÈ LÛpez Portillo
-		command = { type = headofgovernment which = 170412 } # JosÈ LÛpez Portillo
+		command = { type = headofstate which = 170411 } # Jos√© L√≥pez Portillo
+		command = { type = headofgovernment which = 170412 } # Jos√© L√≥pez Portillo
 	}
 	action = {
 		name = EVT_ELECTIONS_RIGHT
@@ -206,8 +206,8 @@ event = {
 		command = { type = dissent value = -4 }
 		command = { type = set_domestic which = democratic value = 8 }
 		command = { type = set_domestic which = political_left value = 2 }
-		command = { type = headofstate which = 170413 } # Manuel Gonz·lez Hinojosa
-		command = { type = headofgovernment which = 170414 } # Manuel Gonz·lez Hinojosa
+		command = { type = headofstate which = 170413 } # Manuel Gonz√°lez Hinojosa
+		command = { type = headofgovernment which = 170414 } # Manuel Gonz√°lez Hinojosa
 	}
 	action = {
 		name = EVT_ELECTIONS_NOCHANGE
@@ -231,7 +231,7 @@ event = {
 
 	date = { day = 0 month = january year = 1982 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1987 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_LEFT
@@ -273,7 +273,7 @@ event = {
 
 	date = { day = 0 month = january year = 1988 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_LEFT
@@ -290,7 +290,7 @@ event = {
 		command = { type = dissent value = -4 }
 		command = { type = set_domestic which = democratic value = 8 }
 		command = { type = set_domestic which = political_left value = 2 }
-		command = { type = headofstate which = 170430 } # CuauhtÈmoc C·rdenas 
+		command = { type = headofstate which = 170430 } # Cuauht√©moc C√°rdenas 
 		command = { type = headofgovernment which = 170417 } # Manuel Clouthier
 	}
 	action = {
@@ -316,7 +316,7 @@ event = {
 
 	date = { day = 0 month = january year = 1950 }
 	offset = 1000
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8009509_A

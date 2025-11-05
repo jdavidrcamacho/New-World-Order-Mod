@@ -24,7 +24,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_setflag which = BELDDay }
@@ -49,7 +49,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_clrflag which = BELDDay }
@@ -67,7 +67,7 @@ event = {
 	trigger = {
 		ai = yes
 		war = { country = GER }
-		control = { province = 899 data = -1 } # Léopoldville
+		control = { province = 899 data = -1 } # LÃ©opoldville
 		NOT = { 
 			control = { province = 115 data = BEL } # Antwerpen
 			control = { province = 108 data = BEL } # Liege
@@ -80,7 +80,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = { 
 		command = { type = capital which = 899 } # Leopoldville

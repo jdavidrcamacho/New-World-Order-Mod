@@ -16,7 +16,7 @@ event = {
 
 	date = { day = 0 month = january year = 1941 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1950 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -43,7 +43,7 @@ event = {
 
 	date = { day = 0 month = january year = 1951 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -71,7 +71,7 @@ event = {
 
 	date = { day = 0 month = july year = 1949 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8015103_A #"Put pressure"
@@ -127,7 +127,7 @@ event = {
 
 	date = { day = 21 month = may year = 1951 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8015104_A #"Seek coperation risking submission"
@@ -170,7 +170,7 @@ event = {
 
 	date = { day = 23 month = may year = 1951 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "OK"
@@ -209,7 +209,7 @@ event = {
 
 	date = { day = 0 month = march year = 1959 }
 	offset = 14
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8015106_A #"Revolt is the only option"
@@ -291,7 +291,7 @@ event = {
 
 	date = { day = 0 month = march year = 1959 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8015108_A
@@ -305,8 +305,8 @@ event = {
 		command = { type = armamentminister which = 440027 } # Jigme Taring
 		command = { type = ministerofsecurity which = 440036 } # Gedun Choephel
 		command = { type = ministerofintelligence which = 440040 } # Chama Sanampo
-		command = { type = chiefofstaff which = 440044 } # Jampal Rabgyé Rinpoche
-		command = { type = chiefofarmy which = 440049 } # Jampal Rabgyé Rinpoche
+		command = { type = chiefofstaff which = 440044 } # Jampal RabgyÃ© Rinpoche
+		command = { type = chiefofarmy which = 440049 } # Jampal RabgyÃ© Rinpoche
 		command = { type = chiefofnavy which = 440051 } # Lhalu Tsewang Dorje
 		command = { type = chiefofair which = 440054 } # Bapa Yeshe
 	}
@@ -330,7 +330,7 @@ event = {
 
 	date = { day = 0 month = march year = 1959 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8015109_A # "Organize the training"
@@ -363,7 +363,7 @@ event = {
 
 	date = { day = 0 month = march year = 1959 }
 	offset = 14
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8015110_A
@@ -391,7 +391,7 @@ event = {
 
 	date = { day = 0 month = january year = 1960 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8015111_A
@@ -420,7 +420,7 @@ event = {
 
 	date = { day = 0 month = march year = 1955 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8015120_A #Demand them to join us
@@ -512,7 +512,7 @@ event = {
 
 	date = { day = 0 month = january year = 1960 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "OK"
@@ -538,7 +538,7 @@ event = {
 
 	date = { day = 0 month = january year = 1950 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8015124_A

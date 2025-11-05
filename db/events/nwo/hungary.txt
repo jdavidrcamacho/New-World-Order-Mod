@@ -13,7 +13,7 @@ event = {
 
 	date = { day = 0 month = january year = 1944 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1945 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -46,7 +46,7 @@ event = {
 
 	date = { day = 0 month = january year = 1946 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1946 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -71,7 +71,7 @@ event = {
 
 	date = { day = 0 month = january year = 1947 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1948 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -96,7 +96,7 @@ event = {
 
 	date = { day = 0 month = january year = 1949 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1960 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -117,15 +117,15 @@ event = {
 
 	date = { day = 0 month = january year = 1989 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1989 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
 		ai_chance = 100
 		command = { type = set_domestic which = democratic value = 8 }
 		command = { type = set_domestic which = political_left value = 8 }
-		command = { type = headofstate which = 105316 } # Matyas Szurös
-		command = { type = headofgovernment which = 105317 } # Miklós Németh
+		command = { type = headofstate which = 105316 } # Matyas SzurÃ¶s
+		command = { type = headofgovernment which = 105317 } # MiklÃ³s NÃ©meth
 	}
 }
 
@@ -144,7 +144,7 @@ event = {
 
 	date = { day = 0 month = january year = 1990 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_RIGHT
@@ -152,8 +152,8 @@ event = {
 		command = { type = dissent value = -6 }
 		command = { type = set_domestic which = democratic value = 9 }
 		command = { type = set_domestic which = political_left value = 4 }
-		command = { type = headofstate which = 105304 } # Arpad Göncz
-		command = { type = headofgovernment which = 105305 } # József Antall
+		command = { type = headofstate which = 105304 } # Arpad GÃ¶ncz
+		command = { type = headofgovernment which = 105305 } # JÃ³zsef Antall
 	}
 	
 	action = {
@@ -162,7 +162,7 @@ event = {
 		command = { type = dissent value = -2 }
 		command = { type = set_domestic which = democratic value = 9 }
 		command = { type = set_domestic which = political_left value = 8 }
-		command = { type = headofstate which = 105316 } # Matyas Szurös
+		command = { type = headofstate which = 105316 } # Matyas SzurÃ¶s
 		command = { type = headofgovernment which = 105303 } # Gyula Horn
 	}
 	

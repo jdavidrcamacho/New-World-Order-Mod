@@ -54,7 +54,7 @@ event = {
 
     date = { day = 0 month = 0 year = 1927 }
     offset = 90
-    deathdate = { day = 0 month = 0 year = 1990 }
+deathdate = { day = 29 month = december year = 1999 }
 
     action = {
         name = ACTION_NAME_OK

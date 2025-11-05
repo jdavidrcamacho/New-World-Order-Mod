@@ -37,7 +37,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1933 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/EXP_Russia.ai" }
@@ -69,7 +69,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1933 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/EXP_90.ai" }
@@ -104,7 +104,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 10
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = alliance which = GER when = 1 }
@@ -136,7 +136,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 10
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_setflag which = ROMInvadeYUG }
@@ -165,7 +165,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 10
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { trigger = { NOT = { alliance = { country = YUG country = GER } } } type = war which = YUG }
@@ -204,7 +204,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 10
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/Minor_Gear_Up.ai" }
@@ -231,7 +231,7 @@ event = {
 	
 	date = { day = 1 month = january year = 1933 }
 	offset = 10
-	deathdate = { day = 29 month = december year = 1963 }	
+deathdate = { day = 29 month = december year = 1999 }
 		
 	action_a = {
 		command = { type = local_clrflag which = ROMInvadeYUG }

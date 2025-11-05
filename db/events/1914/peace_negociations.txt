@@ -66,7 +66,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action_a = {
 		ai_chance = 90
@@ -208,7 +208,7 @@ event = {
 		command = { trigger = { OR = { event = 2192504 alliance = { country = U08 country = ITA }  } } type = secedeprovince which = ITA value = 833 when = 1 } # Djibouti
 		command = { trigger = { NOT = { alliance = { country = U08 country = ITA } } } type = secedeprovince which = U08 value = 833 when = 1 } # Djibouti
 		command = { trigger = { OR = { event = 2192504 alliance = { country = U08 country = ITA }  } } type = secedeprovince which = ITA value = 94 when = 1 } # Corsica
-		command = { trigger = { OR = { event = 2192504 alliance = { country = U08 country = ITA }  } } type = secedeprovince which = ITA value = 91 when = 1 } # Chambéry
+		command = { trigger = { OR = { event = 2192504 alliance = { country = U08 country = ITA }  } } type = secedeprovince which = ITA value = 91 when = 1 } # ChambÃ©ry
 		command = { trigger = { OR = { event = 2192504 alliance = { country = U08 country = ITA }  } } type = secedeprovince which = ITA value = 87 when = 1 } # Nice
 		# demobilization (only 24 units at 33% strenght, around 100 000 men as per Treaty of Versailles)
 		command = { type = demobilize which = land when = 0 where = 0 value = 24 }
@@ -350,7 +350,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action_a = {
 		ai_chance = 95
@@ -491,7 +491,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action_a = {
 		ai_chance = 95
@@ -705,7 +705,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action_a = {
 		ai_chance = 90
@@ -726,7 +726,7 @@ event = {
 		command = { type = secedeprovince which = BEL value = 115 when = 1  } #Antwerpen
 		command = { type = secedeprovince which = BEL value = 116 when = 1  } #Brussels
 		command = { type = secedeprovince which = BEL value = 117 when = 1  } #Hasselt
-		command = { type = addclaim which = 127 } #Saarbrücken
+		command = { type = addclaim which = 127 } #SaarbrÃ¼cken
 		command = { type = addclaim which = 128 } #Trier
 		command = { type = addclaim which = 129 } #Koblenz
 		command = { type = addclaim which = 130 } #Mainz
@@ -759,7 +759,7 @@ event = {
 		command = { type = secedeprovince which = BEL value = 115 when = 1  } #Antwerpen
 		command = { type = secedeprovince which = BEL value = 116 when = 1  } #Brussels
 		command = { type = secedeprovince which = BEL value = 117 when = 1  } #Hasselt
-		command = { type = addclaim which = 127 } #Saarbrücken
+		command = { type = addclaim which = 127 } #SaarbrÃ¼cken
 		command = { type = addclaim which = 948 } #Kara
 		command = { type = addclaim which = 950 } #Lome
 		command = { type = addclaim which = 908 } #Ouesso
@@ -822,7 +822,7 @@ event = {
 		command = { type = secedeprovince which = FRA value = 105 when = 1 }
 		command = { type = secedeprovince which = FRA value = 107 when = 1 }
 		# Europe
-		command = { type = secedeprovince which = FRA value = 127 when = 1 } #Saarbrücken
+		command = { type = secedeprovince which = FRA value = 127 when = 1 } #SaarbrÃ¼cken
 		command = { type = secedeprovince which = FRA value = 128 when = 1 } #Trier
 		command = { type = secedeprovince which = FRA value = 129 when = 1 } #Koblenz
 		command = { type = secedeprovince which = FRA value = 130 when = 1 } #Mainz	
@@ -1157,7 +1157,7 @@ event = {
 		command = { type = secedeprovince which = FRA value = 105 when = 1 }
 		command = { type = secedeprovince which = FRA value = 107 when = 1 }
 		# Europe
-		command = { type = secedeprovince which = FRA value = 127 when = 1 } #Saarbrücken
+		command = { type = secedeprovince which = FRA value = 127 when = 1 } #SaarbrÃ¼cken
 		command = { trigger = { NOT = { exists = HOL } } type = independence which = HOL value = 1 when = 1 }
 		command = { type = secedearea which = HOL value = "Netherlands" when = 1  } #Liege
 		command = { type = secedeprovince which = HOL value = 1761 when = 1  } #Saba Island
@@ -1606,7 +1606,7 @@ event = {
 
 	date = { day = 0 month = january year = 1914 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		ai_chance = 100
@@ -1696,7 +1696,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action_a = {
 		ai_chance = 100
@@ -1966,7 +1966,7 @@ event = {
 
 	date = { day = 0 month = january year = 1914 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		ai_chance = 90
@@ -2043,7 +2043,7 @@ event = {
 
 	date = { day = 0 month = january year = 1914 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
    action_a = {
 	  ai_chance = 90
@@ -2122,7 +2122,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action_a = {
 		ai_chance = 90
@@ -2343,7 +2343,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		ai_chance = 90

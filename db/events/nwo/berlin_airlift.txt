@@ -25,7 +25,7 @@ event = {
 
 	date = { day = 0 month = july year = 1948 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1949 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# Organize airlift
 	action = {
@@ -67,7 +67,7 @@ event = {
 	
 	date = { day = 0 month = october year = 1948 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1949 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# We succeed
 	action = {
@@ -104,7 +104,7 @@ event = {
 
 	date = { day = 0 month = october year = 1948 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1949 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# "Hamper airlifts further and organize a putsch"
 	action = {
@@ -168,7 +168,7 @@ event = {
 	
 	date = { day = 0 month = october year = 1948 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1949 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# We succeed
 	action = {
@@ -206,7 +206,7 @@ event = {
 	
 	date = { day = 0 month = september year = 1948 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1949 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	# Putsch fails miserably
 	action = {
@@ -284,7 +284,7 @@ event = {
 	
 	date = { day = 0 month = april year = 1949 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1949 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8500607_A

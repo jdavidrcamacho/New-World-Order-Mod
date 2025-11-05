@@ -134,7 +134,7 @@ event = {
 	
 	date = { day = 28 month = june year = 1914 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT1914_2020502_ACTIONA" # We are defeated
@@ -189,7 +189,7 @@ event = {
 	
 	date = { day = 28 month = june year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT1914_2020503_ACTIONA" # Bulgaria lives its darkest hour...
@@ -242,7 +242,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 91
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action_a = {
 		name = "EVT1914_2020504_ACTIONA" # Offer resources in exchange for control of Vardar Macedonia

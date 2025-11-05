@@ -16,7 +16,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {		 # Konprinz Plan
 		ai_chance = 10
@@ -69,7 +69,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = { trigger = { local_flag = Kronprinz }
 		name = "EVT1914_2191505_ACTIONA" # Konprinz Plan
@@ -137,7 +137,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = { 
 		name = "EVT1914_2191505_ACTIONA" # Konprinz Plan
@@ -170,7 +170,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1914 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/U09_1914ExpForcesToGER.ai" }
@@ -197,7 +197,7 @@ event = {
 
 	date = { day = 0 month = january year = 1916 }
 	offset = 91
-	deathdate = { day = 29 month = december year = 1920 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		command = { type = build_brigade value = super_heavy_armor when = 6 cost = -0.1 where = 60 }
@@ -221,7 +221,7 @@ event = {
 
 	date = { day = 0 month = january year = 1916 }
 	offset = 91
-	deathdate = { day = 29 month = december year = 1920 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		command = { type = build_brigade value = heavy_armor when = 6 cost = -0.1 where = 60 }

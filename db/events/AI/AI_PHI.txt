@@ -18,7 +18,7 @@ event = {
 
 	date = { day = 0 month = january year = 1933 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1935 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		command = { type = ai which = "PHI_1936.ai" }

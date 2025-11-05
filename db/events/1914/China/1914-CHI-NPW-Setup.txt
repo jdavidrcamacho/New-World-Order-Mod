@@ -109,7 +109,7 @@ event = {
 	
 	date = { day = 0 month = november year = 1913 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1990 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT_2052011_NAME #"For the defense of democracy"
@@ -592,7 +592,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1915 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1915 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT1914_133011012_ACTIONA #"For a stronger China! Long live Emperor Hongxian!"
@@ -645,7 +645,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1915 }
 	offset = 15
-	deathdate = { day = 0 month = january year = 1916 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT1914_133011017_ACTIONA #"It is time to reform the government"

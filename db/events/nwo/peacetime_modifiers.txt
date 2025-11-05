@@ -37,7 +37,7 @@ event = {
 
 	date = { day = 0 month = january year = 1944 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 9999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_PEACETIME_A"
@@ -78,7 +78,7 @@ event = {
 
 	date = { day = 0 month = january year = 1944 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 9999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_WARTIME_A"
@@ -128,7 +128,7 @@ event = {
 
 	date = { day = 0 month = january year = 1944 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 9999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_PEACETIME_A"
@@ -176,7 +176,7 @@ event = {
 
 	date = { day = 0 month = january year = 1944 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 9999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_WARTIME_A"
@@ -219,7 +219,7 @@ event = {
 
 	date = { day = 0 month = january year = 1944 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 9999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_PEACETIME_A"
@@ -260,7 +260,7 @@ event = {
 
 	date = { day = 0 month = january year = 1944 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 9999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_WARTIME_A"
@@ -303,7 +303,7 @@ event = {
 
 	date = { day = 0 month = january year = 1944 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 9999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_PEACETIME_A"
@@ -344,7 +344,7 @@ event = {
 
 	date = { day = 0 month = january year = 1944 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 9999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_WARTIME_A"
@@ -387,7 +387,7 @@ event = {
 
 	date = { day = 0 month = january year = 1944 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 9999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_PEACETIME_A"
@@ -428,7 +428,7 @@ event = {
 
 	date = { day = 0 month = january year = 1944 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 9999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_WARTIME_A"
@@ -470,7 +470,7 @@ event = {
 
 	date = { day = 0 month = january year = 1944 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 9999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_PEACETIME_A"
@@ -510,7 +510,7 @@ event = {
 
 	date = { day = 0 month = january year = 1944 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 9999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_WARTIME_A"
@@ -553,7 +553,7 @@ event = {
 
 	date = { day = 0 month = january year = 1944 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 9999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_PEACETIME_A"
@@ -594,7 +594,7 @@ event = {
 
 	date = { day = 0 month = january year = 1944 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 9999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_WARTIME_A"
@@ -642,7 +642,7 @@ event = {
 
 	date = { day = 0 month = january year = 1944 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 9999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_PEACETIME_A"
@@ -683,7 +683,7 @@ event = {
 
 	date = { day = 0 month = january year = 1944 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 9999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_WARTIME_A"
@@ -725,7 +725,7 @@ event = {
 
 	date = { day = 0 month = january year = 1944 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 9999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_PEACETIME_A"
@@ -791,7 +791,7 @@ event = {
 
 	date = { day = 0 month = january year = 1944 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 9999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_WARTIME_A"
@@ -859,7 +859,7 @@ event = {
 
 	date = { day = 0 month = january year = 1944 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 9999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_PEACETIME_A"
@@ -900,7 +900,7 @@ event = {
 
 	date = { day = 0 month = january year = 1944 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 9999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_WARTIME_A"
@@ -950,7 +950,7 @@ event = {
 
 	date = { day = 0 month = january year = 1950 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 9999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_PEACETIME_A"
@@ -998,7 +998,7 @@ event = {
 
 	date = { day = 0 month = january year = 1944 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 9999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_WARTIME_A"
@@ -1040,7 +1040,7 @@ event = {
 
 	date = { day = 0 month = january year = 1944 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 9999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_PEACETIME_A"
@@ -1079,7 +1079,7 @@ event = {
 
 	date = { day = 0 month = january year = 1944 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 9999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_WARTIME_A"
@@ -1118,7 +1118,7 @@ event = {
 
 	date = { day = 0 month = january year = 1944 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 9999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8930099_A"

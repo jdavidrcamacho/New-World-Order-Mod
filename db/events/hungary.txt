@@ -1,7 +1,7 @@
 #
 # HoI - Hungarian Events
 #
-#		written by Henrik FÂhraeus
+#		written by Henrik F√•hraeus
 #
 ### 2022006  HUN  The End of Czechoslovakia - Ruthenia ceded to Hungary
 ### 2022007  HUN  The End of Czechoslovakia - Slovakia given to Hungary
@@ -57,12 +57,12 @@ event = {
 		command = { type = dissent value = -20 }
 		command = { type = relation which = GER value = 10 }
 		command = { type = addcore which = 208 } # Bratislava - Czechoslovakia
-		command = { type = addcore which = 211 } # Bansk· Bystrica - Czechoslovakia
+		command = { type = addcore which = 211 } # Bansk√° Bystrica - Czechoslovakia
 		command = { type = addcore which = 212 } # Zilina - Czechoslovakia
 		command = { type = addcore which = 209 } # Kosice - Czechoslovakia
 		command = { type = addcore which = 213 } # Chust - Czechoslovakia
 		### added by ewphoenix123 ###
-		command = { type = addcore which = 210 } # Kom·rno - Czechoslovakia
+		command = { type = addcore which = 210 } # Kom√°rno - Czechoslovakia
 		command = { type = addcore which = 209 } # Kosice - Czechoslovakia
 		command = { type = addcore which = 215 } # Uzhorod - Czechoslovakia
 		command = { type = addcore which = 214 } # Presov - Czechoslovakia
@@ -223,14 +223,14 @@ event = {
 		command = { type = secedeprovince which = SOV value = 254 } # Bialystok - Poland#
 		command = { type = secedeprovince which = SOV value = 250 } # Lomza - Poland#	
 		command = { type = secedeprovince which = SOV value = 241 } # Stryj - Poland#
-		command = { type = secedeprovince which = SOV value = 242 } # LwÛw - Poland#
-		command = { type = secedeprovince which = SOV value = 244 } # RÛwne - Poland#
+		command = { type = secedeprovince which = SOV value = 242 } # Lw√≥w - Poland#
+		command = { type = secedeprovince which = SOV value = 244 } # R√≥wne - Poland#
 		command = { type = secedeprovince which = SOV value = 247 } # Brzesc Litewski - Poland#
 		command = { type = secedeprovince which = SOV value = 245 } # Luck - Poland#
-		command = { type = secedeprovince which = SOV value = 238 } # StanislawÛw - Poland#
+		command = { type = secedeprovince which = SOV value = 238 } # Stanislaw√≥w - Poland#
 		command = { type = secedeprovince which = SOV value = 248 } # Pinsk - Poland#
 		command = { type = secedeprovince which = SOV value = 240 } # Tarnopol - Poland#
-		command = { type = secedeprovince which = SOV value = 251 } # NowogrÛdek - Poland#
+		command = { type = secedeprovince which = SOV value = 251 } # Nowogr√≥dek - Poland#
 		command = { type = secedeprovince which = SOV value = 255 } # Grodno - Poland#
 		command = { type = secedeprovince which = SOV value = 257 } # Glebokie - Poland#
 		command = { type = secedeprovince which = SOV value = 258 } # Wilno - Poland#
@@ -263,7 +263,7 @@ event = {
 
 	date = { day = 2 month = january year = 1936 }
 	offset = 7 # Check for trigger conditions day
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		name = "EVT_2713_ACTA" # Hungary gang-bangs Romania
@@ -355,7 +355,7 @@ event = {
 
 	date = { day = 2 month = january year = 1936 }
 	offset = 1 # Check for trigger conditions day
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		name = "EVT_2725_ACTA" # Magyars are unlucky
@@ -366,7 +366,7 @@ event = {
 		command = { type = secedeprovince which = ROM value = 293 } # Miercurea Ciuc - Romania
 		command = { type = secedeprovince which = ROM value = 296 } # Oradea - Romania
 		#command = { type = secedeprovince which = ROM value = 281 } # Debrecen - Hungary
-		#command = { type = secedeprovince which = ROM value = 283 } # BÈkÈscsaba - Hungary
+		#command = { type = secedeprovince which = ROM value = 283 } # B√©k√©scsaba - Hungary
 		command = { type = removecore which = 288 } # Cluj - Romania
 		command = { type = removecore which = 293 } # Miercurea Ciuc - Romania
 		command = { type = removecore which = 296 } # Oradea - Romania

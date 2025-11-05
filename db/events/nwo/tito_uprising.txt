@@ -27,7 +27,7 @@ event = { # The launch of Tito large scale uprising
 
     date = { day = 0 month = january year = 1943 }
     offset = 15
-	deathdate = { day = 29 month = december year = 1950 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8223000_A # Withdraw in stages
@@ -68,7 +68,7 @@ event = { # Soviet reaction
 
     date = { day = 0 month = january year = 1943 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1950 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8223001_A # Cooperate with Tito
@@ -112,7 +112,7 @@ event = { # Randomizer
 
     date = { day = 0 month = january year = 1943 }
     offset = 30
-	deathdate = { day = 29 month = december year = 1950 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		ai_chance = 95
@@ -208,7 +208,7 @@ event = { # German reaction
 
     date = { day = 0 month = january year = 1943 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1950 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8223004_A
@@ -235,7 +235,7 @@ event = { # German reaction
 
     date = { day = 0 month = january year = 1943 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1950 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8223005_A
@@ -266,7 +266,7 @@ event = { # Soviet reaction
 
     date = { day = 0 month = january year = 1943 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1950 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8223006_A
@@ -301,7 +301,7 @@ event = { # Soviet reaction
 
     date = { day = 0 month = january year = 1943 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1950 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8223007_A
@@ -327,7 +327,7 @@ event = {
 
     date = { day = 0 month = january year = 1943 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1960 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8223008_A
@@ -372,7 +372,7 @@ event = {
 
     date = { day = 0 month = january year = 1943 }
     offset = 3
-	deathdate = { day = 29 month = december year = 1960 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8223009_A

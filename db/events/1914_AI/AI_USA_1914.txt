@@ -16,7 +16,7 @@ event = {
 
 	date = { day = 0 month = january year = 1916 }
 	offset = 91
-	deathdate = { day = 29 month = december year = 1920 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		command = { type = build_brigade value = super_heavy_armor when = 3 cost = 2 }
@@ -40,7 +40,7 @@ event = {
 
 	date = { day = 0 month = january year = 1916 }
 	offset = 91
-	deathdate = { day = 29 month = december year = 1920 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		command = { type = build_brigade value = heavy_armor when = 3 cost = 2 }

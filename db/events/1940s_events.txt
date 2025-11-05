@@ -32,7 +32,7 @@ event = {
 
     date = { day = 0 month = july year = 1943 }
     offset = 29
-    deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
     action = {
 		name = "ACTION_NAME_OK"
@@ -191,7 +191,7 @@ event = {
 
     date = { day = 0 month = july year = 1943 }
     offset = 29
-    deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
     action = {
 		name = "ACTION_NAME_OK"
@@ -277,7 +277,7 @@ event = {
 
     date = { day = 0 month = july year = 1943 }
     offset = 29
-    deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
     action = {
 		name = "ACTION_NAME_OK"
@@ -422,7 +422,7 @@ event = {
 
     date = { day = 0 month = january year = 1945 }
     offset = 61
-    deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
     action = {
         name = "ACTION_NAME_OK"
@@ -454,7 +454,7 @@ event = {
 
     date = { day = 0 month = june year = 1944 }
     offset = 32
-    deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
     action = {
         name = "ACTION_NAME_OK"

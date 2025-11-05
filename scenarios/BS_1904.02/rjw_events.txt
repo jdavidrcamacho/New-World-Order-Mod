@@ -138,7 +138,7 @@ event = {
 
 	date = { day = 5 month = february year = 1904 }
 	offset = 1
-	deathdate = { day = 8 month = february year = 1904 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action_a = {
 		name = "4000005actiona"
@@ -305,7 +305,7 @@ event = {
 
 	date = { day = 6 month = february year = 1904 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1905 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN"
@@ -357,7 +357,7 @@ event = {
 
 	date = { day = 6 month = february year = 1904 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1905 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_GOOD"
@@ -405,7 +405,7 @@ event = {
 
 	date = { day = 6 month = february year = 1904 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1905 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN"
@@ -430,7 +430,7 @@ event = {
 
 	date = { day = 6 month = february year = 1904 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1905 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN"
@@ -455,7 +455,7 @@ event = {
 
 	date = { day = 6 month = february year = 1904 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1905 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN"
@@ -486,7 +486,7 @@ event = {
 
 	date = { day = 6 month = february year = 1904 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1905 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN"
@@ -675,7 +675,7 @@ event = {
 	
 	date = { day = 21 month = january year = 1905 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1905 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "4000027actiona" #Shoot them down
@@ -707,7 +707,7 @@ event = {
 
 	date = { day = 13 month = june year = 1905 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1905 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN"
@@ -734,7 +734,7 @@ event = {
 
 	date = { day = 0 month = august year = 1905 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1905 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN"
@@ -758,7 +758,7 @@ event = {
 
 	date = { day = 25 month = may year = 1904 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1905 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_GOOD"
@@ -787,7 +787,7 @@ event = {
 
 	date = { day = 6 month = february year = 1904 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1905 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN"
@@ -818,7 +818,7 @@ event = {
 
 	date = { day = 6 month = february year = 1904 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1905 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN"

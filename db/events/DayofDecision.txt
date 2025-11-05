@@ -135,7 +135,7 @@ event = {
 
 	date = { day = 0 month = january year = 1933 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1935 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "2049086a"
@@ -172,7 +172,7 @@ event = {
 
 	date = { day = 0 month = january year = 1933 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1964 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "2049087a"
@@ -208,7 +208,7 @@ event = {
 
 	date = { day = 0 month = january year = 1933 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1964 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "2049088a"
@@ -245,7 +245,7 @@ event = {
 
 	date = { day = 0 month = january year = 1933 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1964 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "2049089a"
@@ -282,7 +282,7 @@ event = {
 
 	date = { day = 0 month = january year = 1933 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1964 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "2049090a"
@@ -311,7 +311,7 @@ event = {
 
 	date = { day = 0 month = january year = 1933 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1964 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "2049091a"
@@ -342,7 +342,7 @@ event = {
 
 	date = { day = 0 month = january year = 1933 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1964 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "2049092a"
@@ -381,7 +381,7 @@ event = {
 
 	date = { day = 0 month = january year = 1933 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1964 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "2049093a"
@@ -411,7 +411,7 @@ event = {
 
 	date = { day = 0 month = january year = 1933 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1964 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "2049094a"
@@ -446,7 +446,7 @@ event = {
 
 	date = { day = 0 month = january year = 1933 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1964 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "2049095a"
@@ -474,7 +474,7 @@ event = {
 	style = 2
 	date = { day = 16 month = november year = 1933 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1935 }
+deathdate = { day = 29 month = december year = 1999 }
 	picture = "news_paper"
 	action = {
 		name = "ACTION_NAME_OK"
@@ -524,7 +524,7 @@ event = {
 	style = 2
 	date = { day = 0 month = april year = 1933 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1933 }
+deathdate = { day = 29 month = december year = 1999 }
 	picture = "fireside_chat"
 	decision_picture = "decision_fireside_chat"
 	action = {
@@ -557,7 +557,7 @@ event = {
 	style = 2
 	date = { day = 0 month = january year = 1934 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1934 }
+deathdate = { day = 29 month = december year = 1999 }
 	picture = "fireside_chat"
 	decision_picture = "decision_fireside_chat"
 	action = {
@@ -590,7 +590,7 @@ event = {
 	style = 2
 	date = { day = 0 month = january year = 1935 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1935 }
+deathdate = { day = 29 month = december year = 1999 }
 	picture = "fireside_chat"
 	decision_picture = "decision_fireside_chat"
 	action = {
@@ -612,7 +612,7 @@ event = {
 	style = 2
 	date = { day = 0 month = january year = 1934 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	picture = "dust_bowl"
 	action = {
 		name = "2049101a"
@@ -634,7 +634,7 @@ event = {
 
 	date = { day = 0 month = january year = 1933 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = "2049102name"
 	desc = "2049102desc"
@@ -672,7 +672,7 @@ event = {
 	style = 2
 	date = { day = 0 month = january year = 1935 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1935 }
+deathdate = { day = 29 month = december year = 1999 }
 	picture = "diplomatic_campaign"
 	decision_picture = "decision_diplomatic_campaign"
 	action = {
@@ -752,7 +752,7 @@ event = {
 
 	date = { day = 0 month = january year = 1933 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1964 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "2049107a"
@@ -785,7 +785,7 @@ event = {
 	style = 2
 	date = { day = 0 month = january year = 1934 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1935 }
+deathdate = { day = 29 month = december year = 1999 }
 	picture = "philippines_independence"
 	decision_picture = "decision_diplomatic_campaign"
 	action = {
@@ -818,7 +818,7 @@ event = {
 	style = 2
 	date = { day = 0 month = may year = 1933 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1935 }
+deathdate = { day = 29 month = december year = 1999 }
 	picture = "Aramco"
 	decision_picture = "decision_anticominternpact"
 	action = {
@@ -849,7 +849,7 @@ event = {
 	style = 2
 	date = { day = 0 month = may year = 1933 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 	picture = "Aramco"
 	action = {
 		name = "ACTION_NAME_OK"
@@ -909,7 +909,7 @@ event = {
 	style = 2
 	date = { day = 0 month = may year = 1933 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 	picture = "Quincy_Agreement"
 	decision_picture = "decision_anticominternpact"
 	action = {
@@ -960,7 +960,7 @@ event = {
 
 	date = { day = 0 month = january year = 1933 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1935 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "2011038a"
@@ -1031,7 +1031,7 @@ event = {
 
 	date = { day = 0 month = january year = 1933 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1935 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "2011038a"
@@ -1070,7 +1070,7 @@ event = {
 		command = { type = domestic which = political_left value = 5 }
 		command = { type = domestic which = democratic value = -2 }
 		command = { type = headofstate which = 625041 } # Ernst Toller
-		command = { type = headofgovernment which = 625036 } # Ernst Th鋖mann
+		command = { type = headofgovernment which = 625036 } # Ernst Th盲lmann
 		command = { type = foreignminister which = 625038 } # Helmut Herzfelde
 		command = { type = armamentminister which = 625039 } # Willie Munzenberg
 		command = { type = ministerofsecurity which = 625045 } # Arkadi Maslow
@@ -1096,7 +1096,7 @@ event = {
 		command = { type = waketeam which = 625029 } #Focke-Wulf
 		command = { type = waketeam which = 625030 } #Arado
 		command = { type = waketeam which = 625031 } #Adolf Galland
-		command = { type = waketeam which = 625032 } #J鋑er Kampfschule
+		command = { type = waketeam which = 625032 } #J盲ger Kampfschule
 		#Cores on eastern provinces of Germany
 		command = { type = addcore which = 158 where = DDR} #Stettin
 		command = { type = addcore which = 155 where = DDR} #Stolp
@@ -1151,7 +1151,7 @@ event = {
 	}
 	date = { day = 0 month = january year = 1933 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1964 }
+deathdate = { day = 29 month = december year = 1999 }
 	name = "2003131name"
 	desc = "2003131desc"
 	style = 2
@@ -1185,7 +1185,7 @@ event = {
 	}
 	date = { day = 0 month = january year = 1933 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1964 }
+deathdate = { day = 29 month = december year = 1999 }
 	name = "2003132name"
 	desc = "2003132desc"
 	style = 2
@@ -1219,7 +1219,7 @@ event = {
 	}
 	date = { day = 0 month = january year = 1933 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1964 }
+deathdate = { day = 29 month = december year = 1999 }
 	name = "2003132name"
 	desc = "2003132desc"
 	style = 2
@@ -1257,7 +1257,7 @@ event = {
 	}
 	date = { day = 0 month = january year = 1935 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1964 }
+deathdate = { day = 29 month = december year = 1999 }
 	name = "2003134name"
 	desc = "2003134desc"
 	style = 2
@@ -1295,7 +1295,7 @@ event = {
 
 	date = { day = 0 month = january year = 1933 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1964 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "2049092a"
@@ -1341,7 +1341,7 @@ event = {
 	}
 	date = { day = 29 month = june year = 1934 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1935 }
+deathdate = { day = 29 month = december year = 1999 }
 	name = "2003138name"
 	desc = "2003138desc"
 	style = 2
@@ -1353,8 +1353,8 @@ event = {
 		command = { type = domestic which = political_left value = -1 }
 		command = { type = domestic which = freedom value = -1 }
 		command = { type = sleepminister which = 269 } #Kurt von Schleicher
-		command = { type = sleepminister which = 270 } #Ernst R鰄m
-		command = { type = sleepminister which = 271 } #Heinrich Br黱ing
+		command = { type = sleepminister which = 270 } #Ernst R枚hm
+		command = { type = sleepminister which = 271 } #Heinrich Br眉ning
 		command = { type = sleepminister which = 272 } #Gregor Strasser
 	}
 }
@@ -1380,7 +1380,7 @@ event = {
 	}
 	date = { day = 0 month = january year = 1935 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1964 }
+deathdate = { day = 29 month = december year = 1999 }
 	name = "2003139name"
 	desc = "2003139desc"
 	style = 2
@@ -1480,7 +1480,7 @@ event = {
 	}
 	date = { day = 0 month = january year = 1933 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1964 }
+deathdate = { day = 29 month = december year = 1999 }
 	name = "2003140name"
 	desc = "2003140desc"
 	style = 2
@@ -1530,7 +1530,7 @@ event = {
 	}
 	date = { day = 0 month = january year = 1934 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1964 }
+deathdate = { day = 29 month = december year = 1999 }
 	name = "2003141name"
 	desc = "2003141desc"
 	style = 2
@@ -1607,7 +1607,7 @@ event = {
 
 	date = { day = 0 month = january year = 1933 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1935 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "2003143a"
@@ -1647,7 +1647,7 @@ event = {
 
 	date = { day = 0 month = january year = 1933 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	name = 2003144name
 	desc = 2003144desc
@@ -1704,7 +1704,7 @@ event = {
 
 	date = { day = 0 month = january year = 1933 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1935 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "2011038a"
@@ -1736,7 +1736,7 @@ event = {
 	}
 	date = { day = 0 month = january year = 1933 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1964 }
+deathdate = { day = 29 month = december year = 1999 }
 	name = "2003132name"
 	desc = "2003152desc"
 	style = 2
@@ -1770,7 +1770,7 @@ event = {
 	}
 	date = { day = 0 month = january year = 1933 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1964 }
+deathdate = { day = 29 month = december year = 1999 }
 	name = "2003132name"
 	desc = "2003152desc"
 	style = 2
@@ -1805,7 +1805,7 @@ event = {
 
 	date = { day = 0 month = january year = 1933 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1964 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "2049092a"
@@ -1836,7 +1836,7 @@ event = {
 	}
 	date = { day = 0 month = january year = 1933 }
 	offset = 20
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	name = "2003156name"
 	desc = "2003156desc"
@@ -1873,7 +1873,7 @@ event = {
 	}
 	date = { day = 0 month = january year = 1933 }
 	offset = 20
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	name = "2003157name"
 	desc = "2003157desc"
@@ -1912,7 +1912,7 @@ event = {
 	}
 	date = { day = 0 month = january year = 1933 }
 	offset = 20
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	name = "2003157name"
 	desc = "2003157desc"
@@ -1951,7 +1951,7 @@ event = {
 	}
 	date = { day = 0 month = january year = 1933 }
 	offset = 20
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	name = "2003157name"
 	desc = "2003157desc"
@@ -2024,7 +2024,7 @@ event = {
 	}
 	date = { day = 0 month = january year = 1933 }
 	offset = 20
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	name = "2003157name"
 	desc = "2003157desc"
@@ -2063,7 +2063,7 @@ event = {
 	}
 	date = { day = 0 month = january year = 1933 }
 	offset = 20
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	name = "2003157name"
 	desc = "2003157desc"
@@ -2102,7 +2102,7 @@ event = {
 	}
 	date = { day = 0 month = january year = 1933 }
 	offset = 20
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	name = "2003157name"
 	desc = "2003157desc"
@@ -2141,7 +2141,7 @@ event = {
 	}
 	date = { day = 0 month = january year = 1933 }
 	offset = 20
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	name = "2003157name"
 	desc = "2003157desc"
@@ -2180,7 +2180,7 @@ event = {
 	}
 	date = { day = 0 month = january year = 1933 }
 	offset = 20
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	name = "2003157name"
 	desc = "2003157desc"
@@ -2219,7 +2219,7 @@ event = {
 	}
 	date = { day = 0 month = january year = 1933 }
 	offset = 20
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	name = "2003157name"
 	desc = "2003157desc"
@@ -2258,7 +2258,7 @@ event = {
 	}
 	date = { day = 0 month = january year = 1933 }
 	offset = 20
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	name = "2003157name"
 	desc = "2003157desc"
@@ -2299,7 +2299,7 @@ event = {
 	}
 	date = { day = 0 month = january year = 1933 }
 	offset = 20
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	name = "2003157name"
 	desc = "2003157desc"
@@ -2362,7 +2362,7 @@ event = {
 	}
 	date = { day = 0 month = january year = 1933 }
 	offset = 40
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	name = "20031686name"
 	desc = "20031686desc"
@@ -2406,7 +2406,7 @@ event = {
 
 	date = { day = 0 month = january year = 1933 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1935 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "2011038a"
@@ -2436,7 +2436,7 @@ event = {
 
 	date = { day = 0 month = january year = 1933 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1964 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "2049092a"
@@ -2592,7 +2592,7 @@ event = {
 	style = 2
 	date = { day = 0 month = january year = 1933 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1938 }
+deathdate = { day = 29 month = december year = 1999 }
 	picture = "news_paper"
 	decision_picture = "decision_anticominternpact"
 	name = "2002084name"
@@ -2657,7 +2657,7 @@ event = {
 
 	date = { day = 0 month = january year = 1933 }
 	offset = 180
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "2002086a"
@@ -2728,7 +2728,7 @@ event = {
 	}
 }
 #### Fascist path
-# When the British requested embargo on Italy, PM Pierre Laval vetoed the resolution. On January 7, 1935, a meeting between Laval and Mussolini resulted in the "Franco朓talian Agreement". This treaty gave Italy parts of French Somaliland (now Djibouti), redefined the official status of Italians in French-held Tunisia, and essentially gave the Italians a free hand in dealing with Ethiopia. In exchange for this, France hoped for Italian support against German aggression.
+# When the British requested embargo on Italy, PM Pierre Laval vetoed the resolution. On January 7, 1935, a meeting between Laval and Mussolini resulted in the "Franco聳Italian Agreement". This treaty gave Italy parts of French Somaliland (now Djibouti), redefined the official status of Italians in French-held Tunisia, and essentially gave the Italians a free hand in dealing with Ethiopia. In exchange for this, France hoped for Italian support against German aggression.
 # France should thus be able to veto the embargo, leave its alliance with UK and form a Stresa Front with Italy. France becomes fascist (It could even become fascist on February 1934).
 # Rhineland reoccupation and Anschluss should then still happen.
 # And what happens next?
@@ -2769,7 +2769,7 @@ event = {
 
 	date = { day = 0 month = january year = 1933 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1935 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "2011038a"
@@ -2809,7 +2809,7 @@ event = {
 
 	date = { day = 0 month = january year = 1933 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1964 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "2049092a"
@@ -2872,7 +2872,7 @@ event = {
 
 	date = { day = 0 month = january year = 1934 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1935 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "2001093a"
@@ -2903,7 +2903,7 @@ event = {
 
 	date = { day = 0 month = january year = 1934 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1939 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "2001094a"
@@ -2953,7 +2953,7 @@ event = {
 	}
 	date = { day = 0 month = january year = 1933 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1964 }
+deathdate = { day = 29 month = december year = 1999 }
 	name = "2007103name"
 	desc = "2007103desc"
 	style = 2
@@ -2983,7 +2983,7 @@ event = {
 	style = 2
 	date = { day = 0 month = september year = 1933 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1935 }
+deathdate = { day = 29 month = december year = 1999 }
 	picture = "news_paper"
 	decision_picture = "decision_anticominternpact"
 	name = "2007104name"
@@ -3038,7 +3038,7 @@ event = {
 	style = 2
 	date = { day = 0 month = january year = 1933 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1935 }
+deathdate = { day = 29 month = december year = 1999 }
 	picture = "news_paper"
 	decision_picture = "decision_league_of_nations"
 	name = "2007107name"
@@ -3080,7 +3080,7 @@ event = {
 
 	date = { day = 0 month = january year = 1933 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "ACTIONNAME2609A" # Purge the traitors!
@@ -3127,7 +3127,7 @@ event = {
 
 	date = { day = 0 month = april year = 1933 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = 2007109a
@@ -3176,7 +3176,7 @@ event = {
 
 	date = { day = 0 month = january year = 1933 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1935 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "2011038a"
@@ -3216,7 +3216,7 @@ event = {
 
 	date = { day = 0 month = january year = 1933 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1964 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "2049092a"
@@ -3252,7 +3252,7 @@ event = {
 
 	date = { day = 0 month = january year = 1935 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1964 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "2006028a"
@@ -3280,7 +3280,7 @@ event = {
 
 	date = { day = 0 month = january year = 1935 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1964 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "ACTION_NAME_EXCELLENT"
@@ -3358,7 +3358,7 @@ event = {
 
 	date = { day = 19 month = july year = 1936 }
 	offset = 16
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		ai_chance = 10
@@ -3459,7 +3459,7 @@ event = {
 
 	date = { day = 18 month = july year = 1936 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		name = "ACTION_NAME_GREAT" # Great! 
@@ -3500,7 +3500,7 @@ event = {
 
 	date = { day = 18 month = july year = 1936 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		name = "ACTION_NAME_OK" # Ok 
@@ -3533,7 +3533,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 16
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = ACTION_NAME_OK
@@ -3596,7 +3596,7 @@ event = {
 	
 	date = { day = 0 month = march year = 1933 }
 	offset = 65
-	deathdate = { day = 29 month = december year = 1940 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = EVT_2003186_ACTIONA #Demand the restitution of our provinces
@@ -3671,16 +3671,16 @@ event = {
 							control = { province = 256 data = U32 } # Vilejka - Poland
 							control = { province = 253 data = U32 } # Slonim - Poland
 							control = { province = 255 data = U32 } # Grodno - Poland
-							control = { province = 251 data = U32 } # Nowogr骴ek - Poland
+							control = { province = 251 data = U32 } # Nowogr贸dek - Poland
 							control = { province = 257 data = U32 } # Glebokie - Poland
 							control = { province = 258 data = U32 } # Wilno - Poland	
 							control = { province = 240 data = U32 } # Tarnopol - Poland
 							control = { province = 241 data = U32 } # Stryj - Poland
-							control = { province = 242 data = U32 } # Lw體 - Poland
-							control = { province = 244 data = U32 } # R體ne - Poland
+							control = { province = 242 data = U32 } # Lw贸w - Poland
+							control = { province = 244 data = U32 } # R贸wne - Poland
 							control = { province = 247 data = U32 } # Brzesc Litewski - Poland
 							control = { province = 245 data = U32 } # Luck - Poland
-							control = { province = 238 data = U32 } # Stanislaw體 - Poland
+							control = { province = 238 data = U32 } # Stanislaw贸w - Poland
 							control = { province = 248 data = U32 } # Pinsk - Poland
 							control = { province = 249 data = U32 } # Sarny - Poland
 						}
@@ -3703,16 +3703,16 @@ event = {
 				control = { province = 256 data = U32 } # Vilejka - Poland
 				control = { province = 253 data = U32 } # Slonim - Poland
 				control = { province = 255 data = U32 } # Grodno - Poland
-				control = { province = 251 data = U32 } # Nowogr骴ek - Poland
+				control = { province = 251 data = U32 } # Nowogr贸dek - Poland
 				control = { province = 257 data = U32 } # Glebokie - Poland
 				control = { province = 258 data = U32 } # Wilno - Poland	
 				control = { province = 240 data = U32 } # Tarnopol - Poland
 				control = { province = 241 data = U32 } # Stryj - Poland
-				control = { province = 242 data = U32 } # Lw體 - Poland
-				control = { province = 244 data = U32 } # R體ne - Poland
+				control = { province = 242 data = U32 } # Lw贸w - Poland
+				control = { province = 244 data = U32 } # R贸wne - Poland
 				control = { province = 247 data = U32 } # Brzesc Litewski - Poland
 				control = { province = 245 data = U32 } # Luck - Poland
-				control = { province = 238 data = U32 } # Stanislaw體 - Poland
+				control = { province = 238 data = U32 } # Stanislaw贸w - Poland
 				control = { province = 248 data = U32 } # Pinsk - Poland
 				control = { province = 249 data = U32 } # Sarny - Poland
 			}
@@ -3749,16 +3749,16 @@ event = {
 		command = { type = addcore which = 256 } # Vilejka - Poland
 		command = { type = addcore which = 253 } # Slonim - Poland
 		command = { type = addcore which = 255 } # Grodno - Poland
-		command = { type = addcore which = 251 } # Nowogr骴ek - Poland
+		command = { type = addcore which = 251 } # Nowogr贸dek - Poland
 		command = { type = addcore which = 257 } # Glebokie - Poland
 		command = { type = addcore which = 258 } # Wilno - Poland	
 		command = { type = addcore which = 240 } # Tarnopol - Poland
 		command = { type = addcore which = 241 } # Stryj - Poland
-		command = { type = addcore which = 242 } # Lw體 - Poland
-		command = { type = addcore which = 244 } # R體ne - Poland
+		command = { type = addcore which = 242 } # Lw贸w - Poland
+		command = { type = addcore which = 244 } # R贸wne - Poland
 		command = { type = addcore which = 247 } # Brzesc Litewski - Poland
 		command = { type = addcore which = 245 } # Luck - Poland
-		command = { type = addcore which = 238 } # Stanislaw體 - Poland
+		command = { type = addcore which = 238 } # Stanislaw贸w - Poland
 		command = { type = addcore which = 248 } # Pinsk - Poland
 		command = { type = addcore which = 249 } # Sarny - Poland
 		command = { type = addcore which = 517 } # Petsamo - Finland
@@ -3842,16 +3842,16 @@ event = {
 		command = { type = secedeprovince which = SOV value = 256 when = 2 } # Vilejka - Poland
 		command = { type = secedeprovince which = SOV value = 253 when = 2 } # Slonim - Poland
 		command = { type = secedeprovince which = SOV value = 255 when = 2 } # Grodno - Poland
-		command = { type = secedeprovince which = SOV value = 251 when = 2 } # Nowogr骴ek - Poland
+		command = { type = secedeprovince which = SOV value = 251 when = 2 } # Nowogr贸dek - Poland
 		command = { type = secedeprovince which = SOV value = 257 when = 2 } # Glebokie - Poland
 		command = { type = secedeprovince which = SOV value = 258 when = 2 } # Wilno - Poland	
 		command = { type = secedeprovince which = SOV value = 240 when = 2 } # Tarnopol - Poland
 		command = { type = secedeprovince which = SOV value = 241 when = 2 } # Stryj - Poland
-		command = { type = secedeprovince which = SOV value = 242 when = 2 } # Lw體 - Poland
-		command = { type = secedeprovince which = SOV value = 244 when = 2 } # R體ne - Poland
+		command = { type = secedeprovince which = SOV value = 242 when = 2 } # Lw贸w - Poland
+		command = { type = secedeprovince which = SOV value = 244 when = 2 } # R贸wne - Poland
 		command = { type = secedeprovince which = SOV value = 247 when = 2 } # Brzesc Litewski - Poland
 		command = { type = secedeprovince which = SOV value = 245 when = 2 } # Luck - Poland
-		command = { type = secedeprovince which = SOV value = 238 when = 2 } # Stanislaw體 - Poland
+		command = { type = secedeprovince which = SOV value = 238 when = 2 } # Stanislaw贸w - Poland
 		command = { type = secedeprovince which = SOV value = 248 when = 2 } # Pinsk - Poland
 		command = { type = secedeprovince which = SOV value = 249 when = 2 } # Sarny - Poland
 		command = { type = trigger which = 2003188 } # DDR The Poles agreed
@@ -3920,16 +3920,16 @@ event = {
 		command = { type = addcore which = 256 } # Vilejka - Poland
 		command = { type = addcore which = 253 } # Slonim - Poland
 		command = { type = addcore which = 255 } # Grodno - Poland
-		command = { type = addcore which = 251 } # Nowogr骴ek - Poland
+		command = { type = addcore which = 251 } # Nowogr贸dek - Poland
 		command = { type = addcore which = 257 } # Glebokie - Poland
 		command = { type = addcore which = 258 } # Wilno - Poland	
 		command = { type = addcore which = 240 } # Tarnopol - Poland
 		command = { type = addcore which = 241 } # Stryj - Poland
-		command = { type = addcore which = 242 } # Lw體 - Poland
-		command = { type = addcore which = 244 } # R體ne - Poland
+		command = { type = addcore which = 242 } # Lw贸w - Poland
+		command = { type = addcore which = 244 } # R贸wne - Poland
 		command = { type = addcore which = 247 } # Brzesc Litewski - Poland
 		command = { type = addcore which = 245 } # Luck - Poland
-		command = { type = addcore which = 238 } # Stanislaw體 - Poland
+		command = { type = addcore which = 238 } # Stanislaw贸w - Poland
 		command = { type = addcore which = 248 } # Pinsk - Poland
 		command = { type = addcore which = 249 } # Sarny - Poland
 		command = { type = addcore which = 517 } # Petsamo - Finland
@@ -3966,16 +3966,16 @@ event = {
 		command = { type = secedeprovince which = SOV value = 256 when = 2 } # Vilejka - Poland
 		command = { type = secedeprovince which = SOV value = 253 when = 2 } # Slonim - Poland
 		command = { type = secedeprovince which = SOV value = 255 when = 2 } # Grodno - Poland
-		command = { type = secedeprovince which = SOV value = 251 when = 2 } # Nowogr骴ek - Poland
+		command = { type = secedeprovince which = SOV value = 251 when = 2 } # Nowogr贸dek - Poland
 		command = { type = secedeprovince which = SOV value = 257 when = 2 } # Glebokie - Poland
 		command = { type = secedeprovince which = SOV value = 258 when = 2 } # Wilno - Poland	
 		command = { type = secedeprovince which = SOV value = 240 when = 2 } # Tarnopol - Poland
 		command = { type = secedeprovince which = SOV value = 241 when = 2 } # Stryj - Poland
-		command = { type = secedeprovince which = SOV value = 242 when = 2 } # Lw體 - Poland
-		command = { type = secedeprovince which = SOV value = 244 when = 2 } # R體ne - Poland
+		command = { type = secedeprovince which = SOV value = 242 when = 2 } # Lw贸w - Poland
+		command = { type = secedeprovince which = SOV value = 244 when = 2 } # R贸wne - Poland
 		command = { type = secedeprovince which = SOV value = 247 when = 2 } # Brzesc Litewski - Poland
 		command = { type = secedeprovince which = SOV value = 245 when = 2 } # Luck - Poland
-		command = { type = secedeprovince which = SOV value = 238 when = 2 } # Stanislaw體 - Poland
+		command = { type = secedeprovince which = SOV value = 238 when = 2 } # Stanislaw贸w - Poland
 		command = { type = secedeprovince which = SOV value = 248 when = 2 } # Pinsk - Poland
 		command = { type = secedeprovince which = SOV value = 249 when = 2 } # Sarny - Poland
 		command = { type = trigger which = 2007113 } # SOV The Poles agreed
@@ -4024,7 +4024,7 @@ event = {
 	
 	date = { day = 0 month = march year = 1933 }
 	offset = 5
-	deathdate = { day = 29 month = june year = 1941 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = ACTION_NAME_ACCEPT
@@ -4087,7 +4087,7 @@ event = {
 	
 	date = { day = 0 month = march year = 1933 }
 	offset = 5
-	deathdate = { day = 29 month = june year = 1941 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = ACTION_NAME_ACCEPT
@@ -4190,7 +4190,7 @@ event = {
 	
 	date = { day = 0 month = march year = 1933 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1941 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		command = { type = secedeprovince which = U32 value = 223 when = 2 } #Lodz
@@ -4214,16 +4214,16 @@ event = {
 		command = { type = secedeprovince which = SOV value = 256 when = 2 } # Vilejka - Poland
 		command = { type = secedeprovince which = SOV value = 253 when = 2 } # Slonim - Poland
 		command = { type = secedeprovince which = SOV value = 255 when = 2 } # Grodno - Poland
-		command = { type = secedeprovince which = SOV value = 251 when = 2 } # Nowogr骴ek - Poland
+		command = { type = secedeprovince which = SOV value = 251 when = 2 } # Nowogr贸dek - Poland
 		command = { type = secedeprovince which = SOV value = 257 when = 2 } # Glebokie - Poland
 		command = { type = secedeprovince which = SOV value = 258 when = 2 } # Wilno - Poland	
 		command = { type = secedeprovince which = SOV value = 240 when = 2 } # Tarnopol - Poland
 		command = { type = secedeprovince which = SOV value = 241 when = 2 } # Stryj - Poland
-		command = { type = secedeprovince which = SOV value = 242 when = 2 } # Lw體 - Poland
-		command = { type = secedeprovince which = SOV value = 244 when = 2 } # R體ne - Poland
+		command = { type = secedeprovince which = SOV value = 242 when = 2 } # Lw贸w - Poland
+		command = { type = secedeprovince which = SOV value = 244 when = 2 } # R贸wne - Poland
 		command = { type = secedeprovince which = SOV value = 247 when = 2 } # Brzesc Litewski - Poland
 		command = { type = secedeprovince which = SOV value = 245 when = 2 } # Luck - Poland
-		command = { type = secedeprovince which = SOV value = 238 when = 2 } # Stanislaw體 - Poland
+		command = { type = secedeprovince which = SOV value = 238 when = 2 } # Stanislaw贸w - Poland
 		command = { type = secedeprovince which = SOV value = 248 when = 2 } # Pinsk - Poland
 		command = { type = secedeprovince which = SOV value = 249 when = 2 } # Sarny - Poland
 	}
@@ -4245,7 +4245,7 @@ event = {
 	
 	date = { day = 0 month = march year = 1933 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1941 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		command = { type = secedeprovince which = U32 value = 223 when = 2 } #Lodz

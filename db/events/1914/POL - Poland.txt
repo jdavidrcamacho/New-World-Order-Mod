@@ -1,5 +1,5 @@
 ### 2193500 POL The Republic of Poland
-### 2193501 POL Polish–Soviet War
+### 2193501 POL PolishÂ–Soviet War
 ### 2193502 POL Offer Peace to the Soviets
 ### 2193503 SOV Poland offers peace
 ### 2193504 POL The Peace of Riga
@@ -30,8 +30,8 @@ event = {
 		command = { type = foreignminister which = 60155 } #Ignacy Paderewski
 		command = { type = armamentminister which = 60175 } #Wladyslaw Grabski
 		command = { type = ministerofsecurity which = 60204 } #Stanislaw Wojciechowski
-		command = { type = chiefofstaff which = 60147 } #Józef Pilsudski
-		command = { type = chiefofarmy which = 60137 } #Józef Pilsudski
+		command = { type = chiefofstaff which = 60147 } #JÃ³zef Pilsudski
+		command = { type = chiefofarmy which = 60137 } #JÃ³zef Pilsudski
 		#remove post WWII cores, add post WWI cores
 		command = { type = removecore which = 155 } #Stolp
 		command = { type = removecore which = 158 } #Stettin
@@ -119,7 +119,7 @@ event = {
 
 	date = { day = 0 month = january year = 1916 }
 	offset = 180            
-	deathdate = { day = 0 month = january year = 1930 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = { 	
 		name = "ACTION_NAME_FIGHT"    
@@ -183,7 +183,7 @@ event = {
 	style = 2
 
 	date = { day = 0 month = 0 year = 1914 }
-	deathdate = { day = 0 month = 0 year = 1931 }            
+deathdate = { day = 29 month = december year = 1999 }
 	offset = 7                 
 
 	action = {
@@ -330,7 +330,7 @@ event = {
     country = POL
     
     date = { day = 0 month = 0 year = 1914 }
-    deathdate = { day = 0 month = 0 year = 1931 }
+deathdate = { day = 29 month = december year = 1999 }
     offset = 7
     
     trigger = {

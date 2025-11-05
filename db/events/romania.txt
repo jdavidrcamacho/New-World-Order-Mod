@@ -1,7 +1,7 @@
 #
 # HoI - Romania Events
 #
-#		written by Henrik F録raeus
+#		written by Henrik F氓hraeus
 #
 ### 2023003  ROM  USSR Claims Bessarabia
 ### 2023004  ROM  The Vienna Dictate
@@ -201,16 +201,16 @@ event = {
 		command = { type = secedeprovince which = SOV value = 239 } # Przemysl - Poland#
 		command = { type = secedeprovince which = SOV value = 250 } # Lomza - Poland#			
 		command = { type = secedeprovince which = SOV value = 241 } # Stryj - Poland
-		command = { type = secedeprovince which = SOV value = 242 } # Lw體 - Poland
-		command = { type = secedeprovince which = SOV value = 244 } # R體ne - Poland
+		command = { type = secedeprovince which = SOV value = 242 } # Lw贸w - Poland
+		command = { type = secedeprovince which = SOV value = 244 } # R贸wne - Poland
 		command = { type = secedeprovince which = SOV value = 247 } # Brzesc Litewski - Poland
 		command = { type = secedeprovince which = SOV value = 254 } # Bialystok - Poland
 		command = { type = secedeprovince which = SOV value = 245 } # Luck - Poland
-		command = { type = secedeprovince which = SOV value = 238 } # Stanislaw體 - Poland
+		command = { type = secedeprovince which = SOV value = 238 } # Stanislaw贸w - Poland
 		command = { type = secedeprovince which = SOV value = 248 } # Pinsk - Poland
 		command = { type = secedeprovince which = SOV value = 240 } # Tarnopol - Poland
 		command = { type = secedeprovince which = SOV value = 231 } # Wloclawek - Poland
-		command = { type = secedeprovince which = SOV value = 251 } # Nowogr骴ek - Poland
+		command = { type = secedeprovince which = SOV value = 251 } # Nowogr贸dek - Poland
 		command = { type = secedeprovince which = SOV value = 255 } # Grodno - Poland
 		command = { type = secedeprovince which = SOV value = 227 } # Czestochowa - Poland
 		command = { type = secedeprovince which = SOV value = 257 } # Glebokie - Poland
@@ -307,7 +307,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 1 # Check for trigger conditions day
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		name = ACTION_NAME_OK # Romania surrenders
@@ -352,7 +352,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 1 # Check for trigger conditions day
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		name = ACTION_NAME_OK # Romania surrenders
@@ -468,7 +468,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 1 # Check for trigger conditions day
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		name = ACTION_NAME_OK # Romania surrenders

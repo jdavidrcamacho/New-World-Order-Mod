@@ -666,7 +666,7 @@ event = {
 	
 	date = { day = 5 month = 1 year = 1915 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		trigger = {
@@ -800,7 +800,7 @@ event = {
 	
 	date = { day = 5 month = 1 year = 1915 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		trigger = {

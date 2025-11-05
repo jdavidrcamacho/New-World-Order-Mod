@@ -18,7 +18,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1945 }
   	offset = 90
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_COLONIALCLAIMS_A
@@ -195,7 +195,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1945 }
   	offset = 90
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_COLONIALCLAIMS_A
@@ -340,7 +340,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1945 }
   	offset = 90
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_COLONIALCLAIMS_A
@@ -387,7 +387,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1945 }
   	offset = 90
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_COLONIALCLAIMS_A
@@ -425,7 +425,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1945 }
   	offset = 90
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_COLONIALCLAIMS_A
@@ -481,7 +481,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1945 }
   	offset = 90
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_COLONIALCLAIMS_A
@@ -523,7 +523,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1945 }
   	offset = 90
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_COLONIALCLAIMS_A
@@ -625,7 +625,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1945 }
   	offset = 90
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_COLONIALCLAIMS_A

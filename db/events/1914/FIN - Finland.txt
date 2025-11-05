@@ -40,7 +40,7 @@ event = {
 	
 	date = { day = 0 month = june year = 1915 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN"
@@ -68,7 +68,7 @@ event = {
 		command = { type = headofgovernment which = 145142 } #Pehr Evind Svinhufvud
 		command = { type = foreignminister which = 145149 } #Otto Stenroth
 		command = { type = armamentminister which = 145164 } #Heikki Gabriel Renvall;
-		command = { type = ministerofsecurity which = 145184 } #Arthur CastrÈn
+		command = { type = ministerofsecurity which = 145184 } #Arthur Castr√©n
 		command = { type = ministerofintelligence which = 145194 } #Eino Suolahti
 		command = { type = chiefofstaff which =  145200 } #Paul Martin Wetzer
 		command = { type = chiefofarmy which = 145210 } #Carl Gustaf Emil Mannerheim
@@ -264,7 +264,7 @@ event = {
 	
 	date = { day = 0 month = june year = 1915 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1925 }	
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action_a = {
 		name = "ACTION_NAME_GREAT"
@@ -306,7 +306,7 @@ event = {
 	
 	date = { day = 0 month = june year = 1915 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1925 }	
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action_a = {
 		name = "EVT1914_2030014_ACTIONA" #Long live the Kingdom of Finland
@@ -341,7 +341,7 @@ event = {
 
 	date = { day = 0 month = june year = 1915 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action_a = {
 		name = "EVT1914_2030015_ACTIONA" #Long live the Republic of Finland
@@ -371,7 +371,7 @@ event = {
 	
 	date = { day = 0 month = june year = 1915 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN"
@@ -387,10 +387,10 @@ event = {
 		command = { type = trigger which = 2103001 } #U20  The Finnish Socialist Workers' Republic
 		command = { type = add_corps which = "Hjalmarsonin osasto" value = land when = 145134 where = 528 } #Mikkeli (leader Heiskanen J. H.)
 		command = { type = add_division which = "Hjalmarsonin osasto" value = infantry when = 3 where = artillery }
-		command = { type = add_corps which = "Linderin ryhm‰" value = land where = 521 } #Vaasa
-		command = { type = add_division which = "Linderin ryhm‰" value = infantry when = 3 where = artillery }
-		command = { type = add_corps which = "L‰nsiarmeijan_reservi" value = land when = 145123 where = 522 } #Koupio (leader Martin Wetzer)
-		command = { type = add_division which = "L‰nsiarmeijan_reservi" value = infantry when = 3 }			
+		command = { type = add_corps which = "Linderin ryhm√§" value = land where = 521 } #Vaasa
+		command = { type = add_division which = "Linderin ryhm√§" value = infantry when = 3 where = artillery }
+		command = { type = add_corps which = "L√§nsiarmeijan_reservi" value = land when = 145123 where = 522 } #Koupio (leader Martin Wetzer)
+		command = { type = add_division which = "L√§nsiarmeijan_reservi" value = infantry when = 3 }			
 	}
 }
 
@@ -408,9 +408,9 @@ event = {
 		command = { type = name where = U20 which = U20_1918 } #Finnish Socialist Workers' Republic
 		command = { type = set_domestic which = democratic value = 2 } 
 		command = { type = set_domestic which = political_left value = 8 } #Leninist
-		command = { type = headofstate which = 915038 } #Valfrid Perttil‰
+		command = { type = headofstate which = 915038 } #Valfrid Perttil√§
 		command = { type = headofgovernment which = 915039 } #Kullervo Manner
-		command = { type = foreignminister which = 915040 } #Yrjˆ Sirola
+		command = { type = foreignminister which = 915040 } #Yrj√∂ Sirola
 		command = { type = armamentminister which = 915041 } #Oskari Tokoi
 		command = { type = ministerofsecurity which = 915043 } #Jalo Kohonen
 		command = { type = ministerofintelligence which = 915046 } #Eero Haapalainen
@@ -484,7 +484,7 @@ event = {
 	
 	date = { day = 0 month = june year = 1915 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1925 }	
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action_a = {
 		ai_chance = 97
@@ -540,7 +540,7 @@ event = {
 	
 	date = { day = 0 month = june year = 1915 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN"
@@ -569,7 +569,7 @@ event = {
 	
 	date = { day = 0 month = june year = 1915 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_DAMN"
@@ -608,7 +608,7 @@ event = {
 	
 	date = { day = 0 month = june year = 1915 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		ai_chance = 50
@@ -673,7 +673,7 @@ event = {
 
 	date = { day = 0 month = june year = 1915 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1925 }	
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		ai_chance = 100
@@ -780,11 +780,11 @@ event = {
 	
 	action = {
 		ai_chance = 70
-		name = "EVT1914_2030021_ACTIONA" #StÂhlberg will lead Finland
+		name = "EVT1914_2030021_ACTIONA" #St√•hlberg will lead Finland
 		command = { }
 		command = { type = set_domestic which = democratic value = 8 } 
 		command = { type = set_domestic which = political_left value = 5 } #Market Liberal
-		command = { type = headofstate which = 145141 } #Kaarlo Juho StÂhlberg
+		command = { type = headofstate which = 145141 } #Kaarlo Juho St√•hlberg
 		command = { type = headofgovernment which = 145146 } #Juho Vennola 
 		command = { type = foreignminister which = 145151 } #Rudolf Holsti
 		command = { type = armamentminister which = 145167 } #Eero Erkko

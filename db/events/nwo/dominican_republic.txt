@@ -13,7 +13,7 @@ event = {
 
 	date = { day = 0 month = january year = 1946 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1951 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_ELECTIONS_RIGHT"
@@ -66,7 +66,7 @@ event = {
 
 	date = { day = 0 month = january year = 1952 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1956 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "OK"
@@ -96,7 +96,7 @@ event = {
 
 	date = { day = 0 month = january year = 1957 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1959 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "OK"
@@ -126,7 +126,7 @@ event = {
 
 	date = { day = 0 month = january year = 1960 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1961 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "OK"
@@ -156,7 +156,7 @@ event = {
 
 	date = { day = 0 month = january year = 1962 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1962 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "OK"
@@ -186,7 +186,7 @@ event = {
 
 	date = { day = 0 month = january year = 1963 }
 	offset = 180
-	deathdate = { day = 29 month = september year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8004606_A"
@@ -203,7 +203,7 @@ event = {
 		command = { type = set_domestic which = democratic value = 6 }
 		command = { type = set_domestic which = political_left value = 4 }
 		command = { type = headofstate which = 320210 } # Viriato Fiallo
-		command = { type = headofgovernment which = 320211 } # JosÈ Fernando Caminero
+		command = { type = headofgovernment which = 320211 } # Jos√© Fernando Caminero
 	}
 }
 
@@ -218,7 +218,7 @@ event = {
 
 	date = { day = 0 month = october year = 1963 }
 	offset = 90
-	deathdate = { day = 29 month = december year = 1964 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8004607_A"
@@ -245,15 +245,15 @@ event = {
 
 	date = { day = 0 month = january year = 1965 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1965 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8004608_A
 		ai_chance = 100
 		command = { type = set_domestic which = democratic value = 4 }
 		command = { type = set_domestic which = political_left value = 3 }
-		command = { type = headofstate which = 320212 } # HÈctor GarcÌa Godoy
-		command = { type = headofgovernment which = 320213 } # HÈctor GarcÌa Godoy
+		command = { type = headofstate which = 320212 } # H√©ctor Garc√≠a Godoy
+		command = { type = headofgovernment which = 320213 } # H√©ctor Garc√≠a Godoy
 	}
 }
 
@@ -272,14 +272,14 @@ event = {
 
 	date = { day = 0 month = january year = 1966 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1969 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8004609_A
 		ai_chance = 100
 		command = { type = set_domestic which = democratic value = 5 }
 		command = { type = set_domestic which = political_left value = 3 }
-		command = { type = headofstate which = 320202 } # JoaquÌn Balaguer
+		command = { type = headofstate which = 320202 } # Joaqu√≠n Balaguer
 		command = { type = headofgovernment which = 320214 } # Francisco Augusto Lora
 	}
 }
@@ -299,7 +299,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1970 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1977 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -325,14 +325,14 @@ event = {
 	
 	date = { day = 0 month = january year = 1978 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1981 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
 		ai_chance = 100
 		command = { type = set_domestic which = democratic value = 7 }
 		command = { type = set_domestic which = political_left value = 6 }
-		command = { type = headofstate which = 320216 } # Antonio Guzm·n Fern·ndez
+		command = { type = headofstate which = 320216 } # Antonio Guzm√°n Fern√°ndez
 		command = { type = headofgovernment which = 320217 } # Jacobo Majluta Azar
 	}
 }
@@ -352,7 +352,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1982 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1985 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -379,14 +379,14 @@ event = {
 	
 	date = { day = 0 month = january year = 1986 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
 		ai_chance = 100
 		command = { type = set_domestic which = democratic value = 5 }
 		command = { type = set_domestic which = political_left value = 4 }
-		command = { type = headofstate which = 320220 } # JoaquÌn Balaguer
+		command = { type = headofstate which = 320220 } # Joaqu√≠n Balaguer
 		command = { type = headofgovernment which = 320219 } # Carlos Morales Troncoso
 	}
 }
@@ -402,7 +402,7 @@ event = {
 
 	date = { day = 29 month = may year = 1961 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1961 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_8004614_A"
@@ -444,7 +444,7 @@ event = {
 
 	date = { day = 0 month = january year = 1965 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1965 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8004615_A

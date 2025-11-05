@@ -154,7 +154,7 @@ event = {
 	
 	date = { day = 0 month = august year = 1914 }
 	offset = 14
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2049504_ACTIONA" # 'As the defender of Liberty and Democracy...'
@@ -333,7 +333,7 @@ event = {
 	
 	date = { day = 4 month = august year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 } 
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2049509_ACTIONA" # Join the Entente
@@ -359,7 +359,7 @@ event = {
 	
 	date = { day = 10 month = october year = 1914 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1925 }   
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "ACTION_NAME_GREAT" # Great
@@ -389,7 +389,7 @@ event = {
 	
 	date = { day = 4 month = august year = 1914 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2049511_ACTIONA" # Leave Veracruz
@@ -655,7 +655,7 @@ event = {
 	
 	date = { day = 4 month = august year = 1914 }
 	offset = 15
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2049522_ACTIONA" # Launch operation
@@ -692,7 +692,7 @@ event = {
 	
 	date = { day = 4 month = august year = 1914 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2049523_ACTIONA" # Send diplomats
@@ -744,7 +744,7 @@ event = {
 	
 	date = { day = 4 month = august year = 1914 }
 	offset = 14
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 	name = "EVT1914_2049525_ACTIONA" # Declare war
@@ -784,7 +784,7 @@ event = {
 	
 	date = { day = 4 month = august year = 1914 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2049523_ACTIONA" # Send diplomats
@@ -837,7 +837,7 @@ event = {
 	
 	date = { day = 4 month = august year = 1914 }
 	offset = 14
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 	name = "EVT1914_2049525_ACTIONA" # Declare war
@@ -904,7 +904,7 @@ event = {
 	
 	date = { day = 4 month = august year = 1914 }
 	offset = 14
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		name = "EVT1914_2049526_ACTIONA" # Retire troops
@@ -987,7 +987,7 @@ event = {
 	
 	date = { day = 24 month = april year = 1914 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
 		ai_chance = 100
@@ -1085,7 +1085,7 @@ event = {
 
 	date = { day = 27 month = july year = 1915 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		ai_chance = 90
@@ -1144,7 +1144,7 @@ event = {
 
 	date = { day = 12 month = may year = 1916 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		ai_chance = 90
@@ -1181,7 +1181,7 @@ event = {
 	desc = "EVT1914_2049540_DESC"
 	date = { day = 0 month = october year = 1912 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1918 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT1914_2049540_ACTIONA"
@@ -1223,7 +1223,7 @@ event = {
 
 	date = { day = 0 month = january year = 1917 }
 	offset = 121
-	deathdate = { day = 29 month = december year = 1925 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		ai_chance = 100

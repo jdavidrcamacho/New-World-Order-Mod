@@ -16,7 +16,7 @@ event = {
 
 	date = { day = 0 month = january year = 1946 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1946 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -43,7 +43,7 @@ event = {
 
 	date = { day = 0 month = january year = 1947 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1948 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -70,7 +70,7 @@ event = {
 
 	date = { day = 0 month = january year = 1949 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1949 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -97,7 +97,7 @@ event = {
 
 	date = { day = 0 month = january year = 1950 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1959 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -127,7 +127,7 @@ event = {
 
 	date = { day = 0 month = january year = 1960 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1960 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8015505_A
@@ -157,7 +157,7 @@ event = {
 
 	date = { day = 0 month = january year = 1961 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1964 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -186,14 +186,14 @@ event = {
 
 	date = { day = 0 month = january year = 1965 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1965 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
 		ai_chance = 100
 		command = { type = set_domestic which = democratic value = 6 }
 		command = { type = set_domestic which = political_left value = 3 }
-		command = { type = headofgovernment which = 45202 } # Suat Hayri Ürgüplü
+		command = { type = headofgovernment which = 45202 } # Suat Hayri ÃœrgÃ¼plÃ¼
 	}
 }
 
@@ -215,7 +215,7 @@ event = {
 
 	date = { day = 0 month = january year = 1966 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1970 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -223,7 +223,7 @@ event = {
 		command = { type = set_domestic which = democratic value = 6 }
 		command = { type = set_domestic which = political_left value = 3 }
 		command = { type = headofstate which = 45203 } # Cevdet Sunay
-		command = { type = headofgovernment which = 45204 } # Süleyman Demirel
+		command = { type = headofgovernment which = 45204 } # SÃ¼leyman Demirel
 	}
 }
 
@@ -245,7 +245,7 @@ event = {
 
 	date = { day = 0 month = january year = 1971 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1971 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -272,7 +272,7 @@ event = {
 
 	date = { day = 0 month = january year = 1972 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1972 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
@@ -301,14 +301,14 @@ event = {
 
 	date = { day = 0 month = january year = 1973 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1973 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
 		ai_chance = 100
 		command = { type = set_domestic which = democratic value = 7 }
 		command = { type = set_domestic which = political_left value = 3 }
-		command = { type = headofstate which = 45207 } # Fahri Korutürk
+		command = { type = headofstate which = 45207 } # Fahri KorutÃ¼rk
 		command = { type = headofgovernment which = 45208 } # Naim Talu
 	}
 }
@@ -331,14 +331,14 @@ event = {
 
 	date = { day = 0 month = january year = 1974 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1974 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
 		ai_chance = 100
 		command = { type = set_domestic which = democratic value = 7 }
 		command = { type = set_domestic which = political_left value = 6 }
-		command = { type = headofgovernment which = 45209 } # Bülent Ecevit
+		command = { type = headofgovernment which = 45209 } # BÃ¼lent Ecevit
 	}
 }
 
@@ -360,14 +360,14 @@ event = {
 
 	date = { day = 0 month = january year = 1975 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1976 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
 		ai_chance = 100
 		command = { type = set_domestic which = democratic value = 7 }
 		command = { type = set_domestic which = political_left value = 3 }
-		command = { type = headofgovernment which = 45204 } # Süleyman Demirel
+		command = { type = headofgovernment which = 45204 } # SÃ¼leyman Demirel
 	}
 }
 
@@ -389,7 +389,7 @@ event = {
 
 	date = { day = 0 month = january year = 1977 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1977 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_ELECTIONS_RIGHT
@@ -397,7 +397,7 @@ event = {
 		command = { type = dissent value = -6 }
 		command = { type = set_domestic which = democratic value = 8 }
 		command = { type = set_domestic which = political_left value = 3 }
-		command = { type = headofgovernment which = 45204 } # Süleyman Demirel
+		command = { type = headofgovernment which = 45204 } # SÃ¼leyman Demirel
 	}
 	action = {
 		name = EVT_ELECTIONS_LEFT
@@ -405,7 +405,7 @@ event = {
 		command = { type = dissent value = -2 }
 		command = { type = set_domestic which = democratic value = 8 }
 		command = { type = set_domestic which = political_left value = 6 }
-		command = { type = headofgovernment which = 45209 } # Bülent Ecevit
+		command = { type = headofgovernment which = 45209 } # BÃ¼lent Ecevit
 	}
 	action = {
 		name = EVT_ELECTIONS_NOCHANGE
@@ -434,14 +434,14 @@ event = {
 
 	date = { day = 0 month = january year = 1978 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1978 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
 		ai_chance = 100
 		command = { type = set_domestic which = democratic value = 8 }
 		command = { type = set_domestic which = political_left value = 6 }
-		command = { type = headofgovernment which = 45209 } # Bülent Ecevit
+		command = { type = headofgovernment which = 45209 } # BÃ¼lent Ecevit
 	}
 }
 
@@ -465,14 +465,14 @@ event = {
 
 	date = { day = 0 month = january year = 1979 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1979 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
 		ai_chance = 100
 		command = { type = set_domestic which = democratic value = 8 }
 		command = { type = set_domestic which = political_left value = 3 }
-		command = { type = headofgovernment which = 45204 } # Süleyman Demirel
+		command = { type = headofgovernment which = 45204 } # SÃ¼leyman Demirel
 	}
 }
 
@@ -494,7 +494,7 @@ event = {
 
 	date = { day = 0 month = january year = 1980 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1982 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8015517_A
@@ -502,7 +502,7 @@ event = {
 		command = { type = set_domestic which = democratic value = 5 }
 		command = { type = set_domestic which = political_left value = 3 }
 		command = { type = headofstate which = 45210 } # Kenan Evren
-		command = { type = headofgovernment which = 45211 } # Bülend Ulusu
+		command = { type = headofgovernment which = 45211 } # BÃ¼lend Ulusu
 	}
 }
 
@@ -524,12 +524,12 @@ event = {
 
 	date = { day = 0 month = january year = 1983 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1988 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
 		ai_chance = 100
-		command = { type = headofgovernment which = 45212 } # Turgut Özal
+		command = { type = headofgovernment which = 45212 } # Turgut Ã–zal
 	}
 }
 
@@ -551,14 +551,14 @@ event = {
 
 	date = { day = 0 month = january year = 1989 }
 	offset = 360
-	deathdate = { day = 29 month = december year = 1999 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = OK
 		ai_chance = 100
 		command = { type = set_domestic which = democratic value = 6 }
 		command = { type = set_domestic which = political_left value = 3 }
-		command = { type = headofstate which = 45213 } # Turgut Özal
+		command = { type = headofstate which = 45213 } # Turgut Ã–zal
 		command = { type = headofgovernment which = 45214 } # Yildirim Akbulut
 	}
 }

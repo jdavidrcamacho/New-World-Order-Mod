@@ -19,7 +19,7 @@
 ### 2036002  COL  Peru at war with Ecuador
 ### 2053001  CHC  The Chinese Civil War
 ### 2012025  CHI  The Chinese Civil War
-### 2031001  PER  A democratic coup d'Ètat happened to us
+### 2031001  PER  A democratic coup d'√©tat happened to us
 ### 2001067  ENG  Install a Puppet
 ### 2007067  SOV  The End of the Soviet Occupation of Persia
 ### 2004004  HOL  The Fate of the Dutch East Indies
@@ -152,7 +152,7 @@ event = {
 
     date = { day = 0 month = january year = 1938 }
     offset = 7
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		ai_chance = 97
@@ -163,7 +163,7 @@ event = {
 		command = { type = removeclaim which = 341 } # Novi Sad
 		command = { type = removeclaim which = 188 } # Eisenstadt
 		command = { type = removeclaim which = 208 } # Bratislava
-		command = { type = removeclaim which = 211 } # Bansk· Bystrica
+		command = { type = removeclaim which = 211 } # Bansk√° Bystrica
 		command = { type = removeclaim which = 212 } # Zilina
 		command = { type = removeclaim which = 213 } # Chust
 		command = { type = removeclaim which = 214 } # Presov
@@ -189,25 +189,25 @@ event = {
 		command = { type = secedeprovince which = CZE value = 214 } # Presov - Czechoslovakia
 		command = { type = secedeprovince which = CZE value = 209 } # Kosice - Czechoslovakia
 		command = { type = secedeprovince which = CZE value = 212 } # Zilina - Czechoslovakia
-		command = { type = secedeprovince which = CZE value = 211 } # Bansk· Bystrica - Czechoslovakia
+		command = { type = secedeprovince which = CZE value = 211 } # Bansk√° Bystrica - Czechoslovakia
 		command = { type = secedeprovince which = CZE value = 208 } # Bratislava - Czechoslovakia
-		command = { type = secedeprovince which = CZE value = 210 } # Kom·rno - Czechoslovakia
+		command = { type = secedeprovince which = CZE value = 210 } # Kom√°rno - Czechoslovakia
 		command = { type = secedeprovince which = SOV value = 213 } # Chust - Czechoslovakia
 		command = { type = secedeprovince which = SOV value = 215 } # Uzhorod - Czechoslovakia
 		command = { type = secedeprovince which = SOV value = 214 } # Presov - Czechoslovakia
 		command = { type = secedeprovince which = SOV value = 209 } # Kosice - Czechoslovakia
 		command = { type = secedeprovince which = SOV value = 212 } # Zilina - Czechoslovakia
-		command = { type = secedeprovince which = SOV value = 211 } # Bansk· Bystrica - Czechoslovakia
+		command = { type = secedeprovince which = SOV value = 211 } # Bansk√° Bystrica - Czechoslovakia
 		command = { type = secedeprovince which = SOV value = 208 } # Bratislava - Czechoslovakia
-		command = { type = secedeprovince which = SOV value = 210 } # Kom·rno - Czechoslovakia
+		command = { type = secedeprovince which = SOV value = 210 } # Kom√°rno - Czechoslovakia
 		command = { type = secedeprovince which = GER value = 213 } # Chust - Czechoslovakia
 		command = { type = secedeprovince which = GER value = 215 } # Uzhorod - Czechoslovakia
 		command = { type = secedeprovince which = GER value = 214 } # Presov - Czechoslovakia
 		command = { type = secedeprovince which = GER value = 209 } # Kosice - Czechoslovakia
 		command = { type = secedeprovince which = GER value = 212 } # Zilina - Czechoslovakia
-		command = { type = secedeprovince which = GER value = 211 } # Bansk· Bystrica - Czechoslovakia
+		command = { type = secedeprovince which = GER value = 211 } # Bansk√° Bystrica - Czechoslovakia
 		command = { type = secedeprovince which = GER value = 208 } # Bratislava - Czechoslovakia
-		command = { type = secedeprovince which = GER value = 210 } # Kom·rno - Czechoslovakia
+		command = { type = secedeprovince which = GER value = 210 } # Kom√°rno - Czechoslovakia
 		command = { type = secedeprovince which = YUG value = 341 } # Novi Sad - Balkan
 		command = { type = secedeprovince which = GER value = 341 } # Novi Sad - Balkan
 		
@@ -259,7 +259,7 @@ event = {
 
 	date = { day = 0 month = january year = 1938 }
 	offset = 7
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		ai_chance = 95
@@ -316,7 +316,7 @@ event = {
 
 	date = { day = 0 month = january year = 1941 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		ai_chance = 97
@@ -460,7 +460,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 3
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		ai_chance = 90
@@ -498,7 +498,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		ai_chance = 99
@@ -511,9 +511,9 @@ event = {
 		 command = { type = domestic which = democratic value = -2 }
 		 command = { type = relation which = GER value = 10 }
 		command = { type = secedeprovince which = ENG value = 1783 } # Greenland - Greenland 
-		command = { type = secedeprovince which = ENG value = 1 } # ReykjavÌk - Iceland 
+		command = { type = secedeprovince which = ENG value = 1 } # Reykjav√≠k - Iceland 
 		command = { type = secedeprovince which = ENG value = 3 } # Akureyri - Iceland 
-		command = { type = secedeprovince which = ENG value = 2 } # TÛrshavn - Iceland 
+		command = { type = secedeprovince which = ENG value = 2 } # T√≥rshavn - Iceland 
 		command = { type = trigger which = 2003086 }
 	}
 
@@ -567,7 +567,7 @@ event = {
 
 	date = { day = 0 month = july year = 1941 }
 	offset = 5
-	deathdate = { day = 29 month = december year = 1943 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		ai_chance = 90
@@ -608,7 +608,7 @@ event = {
 		command = { type = dissent value = 2 }
 		command = { type = secedeprovince which = PRU value = 2008 } # Iquitos - Amazonas 
 		command = { type = secedeprovince which = PRU value = 2010 } # Nauta - Amazonas 
-		command = { type = secedeprovince which = PRU value = 2033 } # JaÈn - Andes 
+		command = { type = secedeprovince which = PRU value = 2033 } # Ja√©n - Andes 
 		command = { type = sleepevent which = 2036002 }
 	}
 
@@ -682,7 +682,7 @@ event = {
 
 	date = { day = 0 month = january year = 1938 }
 	offset = 17
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = ACTION_NAME_OK
@@ -782,7 +782,7 @@ event = {
 
 	date = { day = 15 month = january year = 1938 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "EVT_9362_ACTA"
@@ -821,7 +821,7 @@ event = {
 
        date = { day = 0 month = march year = 1943 } # got the tech as us with a nuke research rush in may 43
        offset = 9
-       deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
        
        action
        = {
@@ -848,7 +848,7 @@ event = {
 
        date = { day = 0 month = march year = 1943 }
        offset = 9
-       deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
        
        action
        = {
@@ -875,7 +875,7 @@ event = {
 
        date = { day = 2 month = march year = 1943 } # got the tech as us with a nuke research rush in may 43
        offset = 9
-       deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
        
        action
        = {
@@ -897,12 +897,12 @@ event = {
 
        trigger = {
           event = 2003087
-          nuked = { country = GER data = -1 where = 179 } # M¸nchen - Germany
+          nuked = { country = GER data = -1 where = 179 } # M√ºnchen - Germany
           }
 
        date = { day = 2 month = march year = 1943 }
        offset = 9
-       deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
        
        action
        = {
@@ -929,7 +929,7 @@ event = {
 
        date = { day = 3 month = march year = 1943 } # got the tech as us with a nuke research rush in may 43
        offset = 9
-       deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
        
        action
        = {
@@ -956,7 +956,7 @@ event = {
 
        date = { day = 3 month = march year = 1943 }
        offset = 9
-       deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
        
        action
        = {
@@ -983,7 +983,7 @@ event = {
 
        date = { day = 4 month = march year = 1943 } # got the tech as us with a nuke research rush in may 43
        offset = 9
-       deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
        
        action
        = {
@@ -1010,7 +1010,7 @@ event = {
 
        date = { day = 4 month = march year = 1943 }
        offset = 9
-       deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
        
        action
        = {
@@ -1037,7 +1037,7 @@ event = {
 
        date = { day = 5 month = march year = 1943 } # got the tech as us with a nuke research rush in may 43
        offset = 9
-       deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
        
        action
        = {
@@ -1064,7 +1064,7 @@ event = {
 
        date = { day = 5 month = march year = 1943 }
        offset = 9
-       deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
        
        action
        = {
@@ -1091,7 +1091,7 @@ event = {
 
        date = { day = 6 month = march year = 1943 } # got the tech as us with a nuke research rush in may 43
        offset = 9
-       deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
        
        action
        = {
@@ -1118,7 +1118,7 @@ event = {
 
        date = { day = 6 month = march year = 1943 }
        offset = 9
-       deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
        
        action
        = {
@@ -1144,7 +1144,7 @@ event = {
 
        date = { day = 7 month = march year = 1943 } # got the tech as us with a nuke research rush in may 43
        offset = 9
-       deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
        
        action
        = {
@@ -1171,7 +1171,7 @@ event = {
 
        date = { day = 7 month = march year = 1943 }
        offset = 9
-       deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
        
        action
        = {
@@ -1197,7 +1197,7 @@ event = {
 
        date = { day = 8 month = march year = 1943 } # got the tech as us with a nuke research rush in may 43
        offset = 9
-       deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
        
        action
        = {
@@ -1224,7 +1224,7 @@ event = {
 
        date = { day = 8 month = march year = 1943 }
        offset = 9
-       deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
        
        action
        = {
@@ -1249,7 +1249,7 @@ event = {
 
        date = { day = 9 month = march year = 1943 } # got the tech as us with a nuke research rush in may 43
        offset = 9
-       deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
        
        action
        = {
@@ -1276,7 +1276,7 @@ event = {
 
        date = { day = 9 month = march year = 1943 }
        offset = 9
-       deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
        
        action
        = {
@@ -1374,7 +1374,7 @@ event = {
 	
 	date = { day = 0 month = january year = 1936 }
   	offset = 30
-	deathdate = { day = 29 month = december year = 1938 }
+deathdate = { day = 29 month = december year = 1999 }
 	
 	action = { 				
 		command = { type = name where = SIA }
@@ -1399,7 +1399,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 200
-	deathdate = { day = 0 month = april year = 1960 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "750034_act"
@@ -1433,7 +1433,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 200
-	deathdate = { day = 9 month = april year = 1960 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "750034_act"
@@ -1464,7 +1464,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 250
-	deathdate = { day = 9 month = april year = 1960 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "750034_act"
@@ -1496,7 +1496,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 250
-	deathdate = { day = 9 month = april year = 1960 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "750034_act"
@@ -1530,7 +1530,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 250
-	deathdate = { day = 9 month = april year = 1960 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "750034_act"
@@ -1576,7 +1576,7 @@ event = {
 
     date = { day = 0 month = january year = 1936 }
     offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		ai_chance = 100
@@ -1627,7 +1627,7 @@ event = {
 
     date = { day = 0 month = january year = 1936 }
     offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		ai_chance = 100
@@ -1692,7 +1692,7 @@ event = {
 
     date = { day = 0 month = january year = 1936 }
     offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		ai_chance = 100
@@ -1761,7 +1761,7 @@ event = {
 
     date = { day = 0 month = january year = 1936 }
     offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		ai_chance = 100
@@ -1863,7 +1863,7 @@ event = {
 
     date = { day = 0 month = january year = 1936 }
     offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		ai_chance = 100
@@ -1934,7 +1934,7 @@ event = {
 
     date = { day = 0 month = january year = 1936 }
     offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		ai_chance = 100
@@ -1991,7 +1991,7 @@ event = {
 
     date = { day = 0 month = january year = 1936 }
     offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		ai_chance = 100
@@ -2047,7 +2047,7 @@ event = {
 
     date = { day = 0 month = january year = 1936 }
     offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		ai_chance = 100
@@ -2152,7 +2152,7 @@ event = {
 
 	date = { day = 0 month = january year = 1942 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		command = { type = trigger which = 2024004 } #New oil fields
@@ -2234,7 +2234,7 @@ event = {
 
 	date = { day = 0 month = january year = 1942 }
 	offset = 30
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		command = { type = trigger which = 2024006 } #New oil fields
@@ -2277,7 +2277,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 33
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		ai_chance = 100
@@ -2302,7 +2302,7 @@ event = {
 
 	date = { day = 0 month = january year = 1936 }
 	offset = 16
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		ai_chance = 100
@@ -2385,7 +2385,7 @@ event = {
 
 	date = { day = 0 month = january year = 1933 }
 	offset = 60
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "ACTION_NAME_OK"
@@ -2443,7 +2443,7 @@ event = {
 
 	date = { day = 0 month = january year = 1933 }
 	offset = 45
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = "ACTION_NAME_OK"

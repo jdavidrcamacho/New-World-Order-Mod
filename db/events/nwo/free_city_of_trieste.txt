@@ -20,7 +20,7 @@ event = {
 
 	date = { day = 00 month = february year = 1946 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1950 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8020300_A
@@ -63,7 +63,7 @@ event = {
 
 	date = { day = 5 month = october year = 1954 }
 	offset = 1
-	deathdate = { day = 29 month = december year = 1963 }
+deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8020301_A
