@@ -60,3 +60,19 @@ ENG;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 100058;Westland Helicopters;T100058;8;1961;1999;rt_user_1;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 100059;Bristol Helicopter Division;T100059;7;1944;1999;rt_user_1;aeronautics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 100060;Secret Intelligence Service;T100060;8;1909;2000;rt_user_2;training;individual_courage;small_unit_tactics;mathematics;electronics;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000477;Coventry Plant Design Bureau;T313;9;1930;2000;aeronautics;fighter_design;general_equipment;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000478;Rosyth Dockyard;T313;6;1930;2000;naval_engineering;naval_artillery;general_equipment;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000479;Republican Parachute Regiment;republican_parachute;6;1930;2000;airborne_training;small_unit_tactics;general_equipment;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000480;Woolwich Arsenal;T313;6;1930;2000;artillery;mechanics;chemistry;general_equipment;munitions;training;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000481;British Pharmaceutical Bureau;British_Pharma_Bureau;6;1891;2000;medicine;chemistry;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000482;Bernard Montgomery;T_ENG_Bernard_Montgomery2;6;1936;1950;large_unit_tactics;centralized_execution;individual_courage;combined_arms_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000483;Gloster Aircraft Design Bureau;T313;7;1936;2000;aeronautics;fighter_design;rocketry;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000484;Briton Bomber Design Bureau;T313;7;1930;2000;aeronautics;bomber_design;general_equipment;munitions;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+100061;DM1 Churchill's Toy room;T100061;6;1939;1946;rt_user_2;electronics;mechanics;mathematics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+100062;Department of Miscellaneous Weapons Development;T100062;6;1939;1946;rocketry;nuclear_physics;electronics;chemistry;technical_efficiency;mathematics;management;;;;;;;;;;;;;;;;;;;;;;;;;;x
+100063;Harry Brearley;T100063;10;1908;1948;chemistry;industrial_engineering;general_equipment;mechanics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900000;Cavendish Laboratory;NWO3_TT_UNIVERSITY;7;1874;2000;nuclear_physics;mathematics;electronics;technical_efficiency;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900004;Bletchley Park (Station X);NWO3_TT_LAB;8;1939;2000;electronics;technical_efficiency;mechanics;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900012;Airbus Industrie;NWO3_TT_COMPANY;8;1970;2000;technical_efficiency;industrial_engineering;mechanics;aeronautics;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900016;Tim Berners-Lee;NWO3_TT_SCIENTIST;8;1955;2000;electronics;technical_efficiency;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900017;Tommy Flowers;NWO3_TT_ENGINEER;6;1905;1998;electronics;technical_efficiency;mechanics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

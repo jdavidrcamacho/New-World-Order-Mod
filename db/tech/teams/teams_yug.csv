@@ -13,3 +13,13 @@ YUG;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 100012;Aleksandar Cincar-Markovic;T3811;3;1930;2000;large_unit_tactics;centralized_execution;infantry_focus;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 100013;Zastava Arsenal;T3812;5;1900;2000;general_equipment;mechanics;artillery;munitions;rt_user_3;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 100014;UTVA;TT100014;4;1937;2000;aeronautics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001127;Bogoljub Ilic;T3800;3;1930;2000;large_taskforce_tactics;centralized_execution;naval_training;seamanship;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001128;Belgrade University;T3800;2;1930;2000;mechanics;management;chemistry;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001129;Zorka;T3814;3;1938;2000;chemistry;management;medicine;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001130;Skola Specijalnih Jedinica;T3817;4;1938;2000;small_unit_tactics;mountain_training;airborne_training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001131;Pavle Savic;T3813;7;1932;1961;nuclear_physics;mathematics;chemistry;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001132;Friedrich Navratil;T3800;2;1930;2000;small_taskforce_tactics;seamanship;naval_training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001133;Yugoslavian State Railways;T3800;5;1930;2000;mechanics;electronics;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001134;Miroslav Stumberger;T3819;3;1930;2000;rocketry;technical_efficiency;submarine_design;electronics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001135;Jasenica AD;T3815;3;1939;2000;vehicle_engineering;mechanics;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001136;Institut Nikole Tesle;T3816;5;1939;2000;electronics;mechanics;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

@@ -105,3 +105,9 @@ LEB;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 375122;Chief of Army;Rashid Karami;1984;1988;1988;SD;Decisive Battle Doctrine;Medium;LEB2;X
 375123;Chief of Navy;Amine Gemayel;1984;2020;2020;SC;Power Projection Doctrine;Medium;LEB1;X
 375124;Chief of Air Force;Rashid Karami;1984;1988;1988;SD;Naval Aviation Doctrine;Medium;LEB2;X
+9510661;Head of State;Emile Eddeh;1936;1964;1999;SL;Pig-headed Isolationist;High;unknownminister;x
+9510662;Minister of Armament;Alfred Nacchache;1936;1964;1999;SL;Air to Ground Proponent;Medium;unknownminister;x
+9510663;Head of State;Alfred Nacchache;1940;1964;1999;SC;Autocratic Charmer;High;unknownminister;x
+9510664;Head of Government;Alfred Nacchache;1941;1964;1999;SL;Ambitious Union Boss;High;unknownminister;x
+9510665;Foreign Minister;Emile Eddeh;1936;1964;1999;PA;Ideological Crusader;High;unknownminister;x
+9510666;Chief of Staff;Nicolas Rouminatzoff;1936;1964;1999;PA;School of Psychology;Medium;unknownminister;x

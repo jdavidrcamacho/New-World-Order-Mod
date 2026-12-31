@@ -246,3 +246,620 @@ HUN;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 105333;Chief of Army;Béla Király;1980;2009;2010;PA;Guerilla Warfare Doctrine;Very High;HUN16;X
 105334;Chief of Navy;N/A;1936;2020;2020;PA;Generic;Undying;Unknown;X
 105335;Chief of Air Force;Béla Király;1980;2009;2010;PA;Army Aviation Doctrine;Very High;HUN16;X
+9508302;Head of State;Kun Béla;1920;1946;1999;ST;Totalist President;High;MBela_Kun;X
+9508303;Foreign Minister;Kun Béla;1920;1946;1999;ST;Iron Fisted Brute;High;MBela_Kun;X
+9508304;Head of State;Rákosi Mátyás;1944;1970;1999;ST;Ruthless Powermonger;High;M21032;X
+9508305;Head of Government;Rákosi Mátyás;1936;1970;1999;ST;Backroom Backstabber;High;M21032;X
+9508306;Head of State;Rajk László;1952;1970;1999;ST;Autocratic Charmer;High;M21035;X
+9508307;Foreign Minister;Rajk László;1948;1970;1999;ST;Iron Fisted Brute;High;M21035;X
+9508308;Minister of Security;Rajk László;1946;1970;1999;ST;Back Stabber;High;M21035;X
+9508309;Head of State;Karikás Frigyes;1940;1956;1999;LE;Syndicalist Demagogue;High;MKarikas_Frigyes;X
+9508310;Head of State;Demény Pál;1952;1970;1999;LE;Die-hard Reformer;High;MDemeny_Pal;X
+9508311;Head of Government;Demény Pál;1944;1970;1999;LE;Pragmatic Statesman;High;MDemeny_Pal;X
+9508312;Head of State;Fiedler Rezso;1936;1949;1999;LWR;Die-hard Reformer;High;MFiedler_Rezso;X
+9508313;Minister of Armament;Fiedler Rezso;1936;1949;1999;LWR;Military Entrepreneur;High;MFiedler_Rezso;X
+9508314;Head of State;Nagy Imre;1948;1970;1999;LWR;Benevolent Gentleman;High;M21113;X
+9508315;Head of Government;Nagy Imre;1946;1970;1999;LWR;Naive Optimist;High;M21113;X
+9508316;Minister of Security;Nagy Imre;1944;1970;1999;LWR;Man of the People;High;M21113;X
+9508317;Head of State;Peidl Gyula;1920;1940;1999;SD;Die-hard Reformer;High;MPeidl_Gyula;X
+9508318;Head of State;Böhm Vilmos;1936;1949;1999;SD;Weary Stiffneck;High;MBohm_Vilmos;X
+9508319;Foreign Minister;Böhm Vilmos;1920;1949;1999;SD;Apologetic Clerk;High;MBohm_Vilmos;X
+9508320;Head of State;Buchinger Manó;1936;1950;1999;SD;Die-hard Reformer;High;MBuchinger_Mano;X
+9508321;Foreign Minister;Buchinger Manó;1919;1950;1999;SD;Biased Intellectual;High;MBuchinger_Mano;X
+9508322;Head of State;Mónus Illés;1940;1958;1999;SD;Die-hard Reformer;High;MMonus_Illes;X
+9508323;Head of State;Szakasits Árpád;1946;1963;1999;SD;Insignificant Layman;High;M21061;X
+9508324;Head of Government;Szakasits Árpád;1940;1963;1999;SD;Backroom Backstabber;High;M21061;X
+9508325;Minister of Security;Szakasits Árpád;1936;1963;1999;SD;Back Stabber;High;M21061;X
+9508326;Head of State;Dobi István;1956;1968;1999;SD;Insignificant Layman;High;MDobi_Istvan;X
+9508327;Head of Government;Dobi István;1952;1968;1999;SD;Naive Optimist;High;MDobi_Istvan;X
+9508328;Minister of Security;Dobi István;1946;1968;1999;SD;Man of the People;High;MDobi_Istvan;X
+9508329;Head of State;Kéthly Anna;1956;1970;1999;SD;Die-hard Reformer;High;MKethly_Anna;X
+9508330;Foreign Minister;Kéthly Anna;1944;1964;1999;SD;Ideological Crusader;High;MKethly_Anna;X
+9508331;Head of State;Szabó Pál;1938;1970;1999;SD;Popular Figurehead;High;MSzabo_Pal;X
+9508332;Head of Government;Szabó Pál;1938;1970;1999;SD;Naive Optimist;High;MSzabo_Pal;X
+9508333;Foreign Minister;Szabó Pál;1938;1963;1999;SD;Ideological Crusader;High;MSzabo_Pal;X
+9508334;Head of State;Veres Péter;1945;1970;1999;SD;Benevolent Gentleman;High;MVeres_Peter;X
+9508335;Head of Government;Veres Péter;1938;1970;1999;SD;Happy Amateur;High;MVeres_Peter;X
+9508336;Minister of Security;Veres Péter;1938;1967;1999;SD;Compassionate Gentleman;High;MVeres_Peter;X
+9508337;Head of State;Károlyi Mihály;1936;1955;1999;SL;Popular Figurehead;High;MKarolyi_Mihaly;X
+9508338;Head of State;Jászi Oszkár;1936;1955;1999;SL;Die-hard Reformer;High;MJaszi_Oszkar;X
+9508339;Head of Government;Jászi Oszkár;1936;1955;1999;SL;Naive Optimist;High;MJaszi_Oszkar;X
+9508340;Head of State;Harrer Ferenc;1943;1969;1999;SL;Popular Figurehead;High;MHarrer_Ferenc;X
+9508341;Head of Government;Harrer Ferenc;1943;1969;1999;SL;Silent Workhorse;High;MHarrer_Ferenc;X
+9508342;Head of State;Supka Géza;1936;1950;1999;ML;Popular Figurehead;High;MSupka_Geza;X
+9508343;Minister of Security;Supka Géza;1936;1950;1999;ML;Media Magnate;High;MSupka_Geza;X
+9508344;Head of State;Sulyok Dezso;1948;1965;1999;ML;Die-hard Reformer;High;MSulyok_Dezso;X
+9508345;Minister of Security;Sulyok Dezso;1943;1965;1999;ML;Crime Fighter;High;MSulyok_Dezso;X
+9508346;Head of State;Szijj Bálint;1930;1945;1999;SC;Popular Figurehead;High;MSzijj_Balint;X
+9508347;Head of State;Bartha Albert;1936;1956;1999;SC;Resigned Generalissimo;High;MBartha_Albert;X
+9508348;Foreign Minister;Bartha Albert;1922;1947;1999;SC;General Staffer;High;MBartha_Albert;X
+9508349;Head of State;Tildy Zoltán;1945;1961;1999;SC;Die-hard Reformer;High;M21011;X
+9508350;Head of Government;Tildy Zoltán;1936;1961;1999;SC;Silent Workhorse;High;M21011;X
+9508351;Head of State;Nagy Ferenc;1950;1970;1999;SC;Die-hard Reformer;High;M21012;X
+9508352;Head of Government;Nagy Ferenc;1945;1970;1999;SC;Ambitious Union Boss;High;M21012;X
+9508353;Foreign Minister;Nagy Ferenc;1943;1970;1999;SC;Great Compromiser;High;M21012;X
+9508354;Head of State;Apponyi II. György Alexander;1950;1970;1999;SC;Weary Stiffneck;High;MApponyi_Gyorgy_Alexander;X
+9508355;Foreign Minister;Apponyi II. György Alexander;1944;1970;1999;SC;Biased Intellectual;High;MApponyi_Gyorgy_Alexander;X
+9508356;Head of State;Bethlen István;1936;1945;1999;PA;Weary Stiffneck;High;kaiserreich Bethlen;X
+9508357;Head of Government;Bethlen István;1921;1945;1999;PA;Political Protege;High;kaiserreich Bethlen;X
+9508358;Foreign Minister;Bethlen István;1921;1945;1999;PA;The Cloak N Dagger Schemer;High;kaiserreich Bethlen;X
+9508359;Head of State;Andrássy Sándor;1936;1946;1999;PA;Weary Stiffneck;High;MAndrassy_Sandor;X
+9508360;Head of State;Bánffy Dániel;1936;1963;1999;PA;Benevolent Gentleman;High;MBanffy_Daniel;X
+9508361;Head of State;Kállay Miklós;1942;1967;1999;PA;Weary Stiffneck;High;M21057;X
+9508362;Head of Government;Kállay Miklós;1936;1967;1999;PA;Political Protege;High;M21057;X
+9508363;Minister of Security;Kállay Miklós;1936;1962;1999;PA;Compassionate Gentleman;High;M21057;X
+9508364;Head of State;Esterházy I. Pál;1936;1970;1999;PA;Popular Figurehead;High;HUN_pal;X
+9508365;Head of State;Szász-Coburg-Gotha-Koháry I. Fülöp;1936;1970;1999;PA;German Aristocrat;High;MPhilipp_Josias_von_Sachsen-Coburg_und_Gotha;X
+9508366;Head of State;S.K.u.K.M. Habsburg Ottó;1936;1970;1999;PA;Young Kaiser;High;unknownminister;X
+9508367;Head of State;S.K.u.K.M. Habsburg IV. Károly;1916;1941;1999;FA;Die-hard Reformer;High;MKarl_von_Habsburg;X
+9508368;Head of State;Habsburg-Lotaringiai József Ágost;1920;1962;1999;FA;Stern Imperialist;High;MJoseph_August_vonOsterreich;X
+9508369;Head of State;Barthá Karoly;1936;1964;1999;FA;Resigned Generalissimo;High;Bartha_Karoly_hun;X
+9508370;Head of Government;Barthá Karoly;1936;1964;1999;FA;Old General;High;Bartha_Karoly_hun;X
+9508371;Chief of Army;Barthá Karoly;1936;1949;1999;FA;Guns and Butter Doctrine;High;Bartha_Karoly_hun;X
+9508372;Head of State;Eckhardt Tibor;1936;1970;1999;FA;Autocratic Charmer;High;MEckhardt_Tibor;X
+9508373;Head of Government;Eckhardt Tibor;1936;1970;1999;FA;Backroom Backstabber;High;MEckhardt_Tibor;X
+9508374;Foreign Minister;Eckhardt Tibor;1936;1958;1999;FA;Iron Fisted Brute;High;MEckhardt_Tibor;X
+9508375;Head of State;Habsburg-Lotaringiai József Ferenc;1948;1970;1999;FA;Stern Imperialist;High;MJosef_Franz_vonOsterreich;X
+9508376;Head of State;Teleki Mihály;1936;1970;1999;FA;Stern Imperialist;High;MTeleki_Mihaly;X
+9508377;Head of Government;Teleki Mihály;1949;1970;1999;FA;Pragmatic Statesman;High;MTeleki_Mihaly;X
+9508378;Minister of Armament;Teleki Mihály;1938;1966;1999;FA;Mixed Economy;High;MTeleki_Mihaly;X
+9508379;Head of State;Imrédy Béla;1940;1970;1999;NS;Ruthless Powermonger;High;M21024;X
+9508380;Head of Government;Imrédy Béla;1940;1970;1999;NS;Corporate Suit;High;M21024;X
+9508381;Minister of Armament;Imrédy Béla;1936;1961;1999;NS;Industrialiser;High;M21024;X
+9508382;Head of Government;Gero Erno;1945;1970;1999;ST;Totalist Chairman;High;M21093;X
+9508383;Head of Military Intelligence;Gero Erno;1941;1968;1999;ST;Counterintelligence Specialist;High;M21093;X
+9508384;Head of Government;Somogyi Miklós;1940;1970;1999;LE;Silent Workhorse;High;MSomogyi_Miklos;X
+9508385;Head of Government;Rózsa Ferenc;1956;1970;1999;LE;Ambitious Union Boss;High;MRozsa_Ferenc;X
+9508386;Head of Government;Hirossik János;1936;1949;1999;LWR;Happy Amateur;High;MHirossik_Janos;X
+9508387;Head of Government;Szántó Zoltán;1948;1970;1999;LWR;Ambitious Union Boss;High;MSzanto_Zoltan;X
+9508388;Foreign Minister;Szántó Zoltán;1944;1963;1999;LWR;The Cloak N Dagger Schemer;High;MSzanto_Zoltan;X
+9508389;Head of Military Intelligence;Szántó Zoltán;1936;1963;1999;LWR;Political Specialist;High;MSzanto_Zoltan;X
+9508390;Head of Government;Horváth Márton;1956;1970;1999;LWR;Pragmatic Statesman;High;MHorvath_Marton;X
+9508391;Minister of Security;Horváth Márton;1950;1970;1999;LWR;Media Magnate;High;MHorvath_Marton;X
+9508392;Head of Government;Szeder Ferenc;1936;1951;1999;SD;Ambitious Union Boss;High;MSzeder_Ferenc;X
+9508393;Minister of Security;Szeder Ferenc;1920;1951;1999;SD;Man of the People;High;MSzeder_Ferenc;X
+9508394;Head of Government;Peyer Károly;1936;1951;1999;SD;Ambitious Union Boss;High;M21045;X
+9508395;Minister of Security;Peyer Károly;1920;1951;1999;SD;Man of the People;High;M21045;X
+9508396;Head of Military Intelligence;Peyer Károly;1918;1951;1999;SD;Industrial Specialist;High;M21045;X
+9508397;Head of Government;Polányi Károly;1936;1964;1999;SD;Silent Workhorse;High;MKarl_Polanyi;X
+9508398;Minister of Armament;Polányi Károly;1936;1964;1999;SD;Mixed Economy;High;MKarl_Polanyi;X
+9508399;Head of Government;Kühtreiber Ödön;1956;1970;1999;SD;Silent Workhorse;High;MKuhtreiber_Kishazi_Odon;X
+9508400;Head of Military Intelligence;Kühtreiber Ödön;1950;1970;1999;SD;Industrial Specialist;High;MKuhtreiber_Kishazi_Odon;X
+9508401;Head of Government;Rupert Rezso;1936;1955;1999;SL;Naive Optimist;High;MRupert_Rezso;X
+9508402;Head of Government;Kovács Imre;1954;1970;1999;SL;Silent Workhorse;High;MKovacs_Imre;X
+9508403;Minister of Armament;Kovács Imre;1947;1970;1999;SL;Mixed Economy;High;MKovacs_Imre;X
+9508404;Foreign Minister;Kovács Imre;1949;1970;1999;SL;Ideological Crusader;High;MKovacs_Imre;X
+9508405;Head of Government;Vázsonyi János;1945;1970;1999;ML;Political Protege;High;MVazsonyi_Janos;X
+9508406;Minister of Security;Vázsonyi János;1940;1970;1999;ML;Silent Lawyer;High;MVazsonyi_Janos;X
+9508407;Head of Government;Kovács Béla;1950;1970;1999;ML;Ambitious Union Boss;High;MKovacs_Bela;X
+9508408;Minister of Security;Kovács Béla;1948;1970;1999;ML;Man of the People;High;MKovacs_Bela;X
+9508409;Head of Government;Rassay Károly;1936;1950;1999;SC;Flamboyant Tough Guy;High;rassay_karoly;X
+9508410;Head of Government;P. Ábrahám Dezso;1936;1956;1999;SC;Backroom Backstabber;High;MPattantyus-Abraham_Dezso;X
+9508411;Minister of Security;P. Ábrahám Dezso;1936;1945;1999;SC;Back Stabber;High;MPattantyus-Abraham_Dezso;X
+9508412;Head of Government;Oltványi Imre;1945;1963;1999;SC;Corporate Suit;High;M21086;X
+9508413;Minister of Armament;Oltványi Imre;1943;1963;1999;SC;Bank President;High;M21086;X
+9508414;Head of Government;Marschall Ferenc;1942;1970;1999;SC;Silent Workhorse;High;MMarschall_Ferenc;X
+9508415;Minister of Security;Marschall Ferenc;1936;1962;1999;SC;Man of the People;High;MMarschall_Ferenc;X
+9508416;Head of Government;Teleki Béla;1944;1970;1999;SC;Silent Workhorse;High;MTeleki_Bela1899;X
+9508417;Minister of Armament;Teleki Béla;1940;1970;1999;SC;Administrative Genius;High;MTeleki_Bela1899;X
+9508418;Head of Government;Barankovics István;1949;1970;1999;SC;Pragmatic Statesman;High;MBarankovics_Istvan;X
+9508419;Minister of Security;Barankovics István;1946;1970;1999;SC;Man of the People;High;MBarankovics_Istvan;X
+9508420;Head of Government;Teleki Pál;1936;1949;1999;PA;Flamboyant Tough Guy;High;kaiserreich Teleki;X
+9508421;Foreign Minister;Teleki Pál;1920;1949;1999;PA;Biased Intellectual;High;kaiserreich Teleki;X
+9508422;Head of Government;Varga Béla;1947;1970;1999;PA;Pragmatic Statesman;High;MVarga_Bela;X
+9508423;Foreign Minister;Varga Béla;1943;1970;1999;PA;Ideological Crusader;High;MVarga_Bela;X
+9508424;Head of Government;Sigray Antal;1934;1947;1999;FA;Political Protege;High;MSigray_Antal;X
+9508425;Head of Government;Jaross Andor;1940;1970;1999;NS;Local Tyrant;High;M21025;X
+9508426;Minister of Security;Jaross Andor;1938;1966;1999;NS;Prince of Terror;High;M21025;X
+9508427;Foreign Minister;Münnich Ferenc;1936;1961;1999;ST;General Staffer;High;MMunnich_Ferenc;X
+9508428;Minister of Security;Münnich Ferenc;1936;1951;1999;ST;Secret Police Chief;High;MMunnich_Ferenc;X
+9508429;Foreign Minister;Horváth Imre;1949;1958;1999;LE;Apologetic Clerk;High;MHorvath_Imre;X
+9508430;Foreign Minister;Szántó Béla;1919;1951;1999;LWR;Ideological Crusader;High;MSzanto_Bela;X
+9508431;Head of Military Intelligence;Szántó Béla;1919;1951;1999;LWR;Dismal Enigma;High;MSzanto_Bela;X
+9508432;Foreign Minister;Alpári Gyula;1920;1952;1999;LWR;The Cloak N Dagger Schemer;High;MAlpari_Gyula;X
+9508433;Head of Military Intelligence;Alpári Gyula;1920;1952;1999;LWR;Political Specialist;High;MAlpari_Gyula;X
+9508434;Foreign Minister;Czóbel Erno;1920;1953;1999;LWR;Biased Intellectual;High;MCzobel_Erno;X
+9508435;Foreign Minister;Pogány József;1919;1956;1999;LWR;Ideological Crusader;High;MPogany_Jozsef;X
+9508436;Foreign Minister;Sík Endre;1940;1961;1999;LWR;Great Compromiser;High;MSik_Endre;X
+9508437;Foreign Minister;Magyar Lajos;1940;1961;1999;LWR;Great Compromiser;High;MMagyar_Lajos;X
+9508438;Head of Military Intelligence;Magyar Lajos;1936;1961;1999;LWR;Political Specialist;High;MMagyar_Lajos;X
+9508439;Foreign Minister;Molnár Erik;1947;1964;1999;LWR;Great Compromiser;High;M21079;X
+9508440;Minister of Security;Molnár Erik;1945;1964;1999;LWR;Man of the People;High;M21079;X
+9508441;Foreign Minister;Szobek András;1947;1964;1999;LWR;Apologetic Clerk;High;MSzobek_Andras;X
+9508442;Foreign Minister;Nógrádi Sándor;1948;1964;1999;LWR;The Cloak N Dagger Schemer;High;MNogradi_Sandor;X
+9508443;Minister of Security;Nógrádi Sándor;1948;1964;1999;LWR;Efficient Sociopath;High;MNogradi_Sandor;X
+9508444;Foreign Minister;Szilágyi Dezso;1949;1967;1999;LWR;Ideological Crusader;High;MSzilagyi_Dezso;X
+9508445;Foreign Minister;Berei Andor;1948;1970;1999;LWR;Biased Intellectual;High;MBerei_Andor;X
+9508446;Minister of Armament;Berei Andor;1947;1970;1999;LWR;Planned Economy Proponent;High;MBerei_Andor;X
+9508447;Foreign Minister;Kállai Gyula;1949;1970;1999;LWR;Ideological Crusader;High;MKallai_Gyula;X
+9508448;Minister of Security;Kállai Gyula;1954;1970;1999;LWR;Efficient Sociopath;High;MKallai_Gyula;X
+9508449;Foreign Minister;Donáth Ferenc;1951;1970;1999;LWR;Biased Intellectual;High;MDonath_Ferenc;X
+9508450;Foreign Minister;Haubrich József;1936;1948;1999;SD;Apologetic Clerk;High;MHaubrich_Jozsef;X
+9508451;Foreign Minister;Róth Ottó;1936;1954;1999;SD;Ideological Crusader;High;MRoth_Otto;X
+9508452;Foreign Minister;Bibó István;1947;1970;1999;SD;Great Compromiser;High;MBibo_Istvan;X
+9508453;Minister of Security;Bibó István;1947;1970;1999;SD;Silent Lawyer;High;MBibo_Istvan;X
+9508454;Foreign Minister;Szélig Imre;1950;1970;1999;SD;Ideological Crusader;High;MSzelig_Imre;X
+9508455;Head of Military Intelligence;Szélig Imre;1948;1970;1999;SD;Political Specialist;High;MSzelig_Imre;X
+9508456;Foreign Minister;Incze Jeno;1951;1970;1999;SD;Apologetic Clerk;High;MIncze_Jeno;X
+9508457;Foreign Minister;Vámbéry Rusztem;1923;1948;1999;SL;Biased Intellectual;High;MVambery_Rusztem;X
+9508458;Minister of Security;Vámbéry Rusztem;1923;1948;1999;SL;Crime Fighter;High;MVambery_Rusztem;X
+9508459;Foreign Minister;Szmazsenka Jeno;1925;1950;1999;SL;The Cloak N Dagger Schemer;High;MNandor_Taroczy;X
+9508460;Head of Military Intelligence;Szmazsenka Jeno;1925;1950;1999;SL;Dismal Enigma;High;MNandor_Taroczy;X
+9508461;Foreign Minister;Jakabffy Elemér;1936;1951;1999;SL;Great Compromiser;High;MJakabffy_Elemer;X
+9508462;Foreign Minister;Csécsy Imre;1936;1961;1999;SL;Biased Intellectual;High;MCsecsy_Imre;X
+9508463;Foreign Minister;Mihályfi Erno;1947;1970;1999;SL;The Cloak N Dagger Schemer;High;MMihalyfi_Erno;X
+9508464;Minister of Security;Mihályfi Erno;1947;1970;1999;SL;Media Magnate;High;MMihalyfi_Erno;X
+9508465;Foreign Minister;Khuen-Héderváry Sándor;1925;1951;1999;ML;Great Compromiser;High;MKhuen-Hedervary_Sandor;X
+9508466;Foreign Minister;Gyöngyösi János;1939;1951;1999;ML;Ideological Crusader;High;M21013;X
+9508467;Foreign Minister;Gajzágó László;1927;1953;1999;ML;Biased Intellectual;High;MGajzago_Laszlo;X
+9508468;Minister of Security;Gajzágó László;1927;1953;1999;ML;Silent Lawyer;High;MGajzago_Laszlo;X
+9508469;Foreign Minister;Rudolf Andorka (Rezso);1938;1956;1999;ML;The Cloak N Dagger Schemer;High;MRudolf_Andorka_Rezso;X
+9508470;Head of Military Intelligence;Rudolf Andorka (Rezso);1938;1956;1999;ML;Dismal Enigma;High;MRudolf_Andorka_Rezso;X
+9508471;Foreign Minister;Zsedényi Béla;1942;1959;1999;ML;Ideological Crusader;High;M21031;X
+9508472;Minister of Security;Zsedényi Béla;1942;1959;1999;ML;Silent Lawyer;High;M21031;X
+9508473;Foreign Minister;Kertész István;1951;1970;1999;ML;Great Compromiser;High;MKertesz_Istvan;X
+9508474;Foreign Minister;Hantos Elemér;1918;1942;1999;SC;Ideological Crusader;High;MElemer_Hantos;X
+9508475;Minister of Armament;Hantos Elemér;1918;1942;1999;SC;Administrative Genius;High;MElemer_Hantos;X
+9508476;Foreign Minister;Szüllo Géza;1925;1944;1999;SC;Biased Intellectual;High;MSzullo_Geza;X
+9508477;Foreign Minister;Bánffy Miklós;1922;1950;1999;SC;Biased Intellectual;High;banffy_miklos;X
+9508478;Foreign Minister;Csáky Imre;1920;1952;1999;SC;Apologetic Clerk;High;MCsaky_Imre;X
+9508479;Foreign Minister;Jungerth-Arnóthy Mihály;1933;1953;1999;SC;Biased Intellectual;High;MJungerth-Arnothy_Mihaly;X
+9508480;Foreign Minister;Hory András;1934;1953;1999;SC;The Cloak N Dagger Schemer;High;MHory_Andras;X
+9508481;Foreign Minister;Németh Imre;1940;1954;1999;SC;General Staffer;High;Nemeth_Imre_hun;X
+9508482;Foreign Minister;Turchányi Imre;1938;1955;1999;SC;Apologetic Clerk;High;MTurchanyi_Imre;X
+9508483;Head of Military Intelligence;Turchányi Imre;1935;1955;1999;SC;Political Specialist;High;MTurchanyi_Imre;X
+9508484;Foreign Minister;Ullein-Reviczky Antal;1941;1955;1999;SC;Biased Intellectual;High;MUllein-Reviczky_Antal;X
+9508485;Foreign Minister;Bajcsy-Zsilinszky Endre;1936;1956;1999;SC;Ideological Crusader;High;M21074;X
+9508486;Foreign Minister;Barcza György;1925;1958;1999;SC;Biased Intellectual;High;MBarcza_Gyorgy;X
+9508487;Foreign Minister;Miklóssi Ferdinánd Leó;1936;1959;1999;SC;Great Compromiser;High;MMiklossi_Ferdinand_Leo;X
+9508488;Minister of Armament;Miklóssi Ferdinánd Leó;1940;1959;1999;SC;Laissez-Faire Capitalist;High;MMiklossi_Ferdinand_Leo;X
+9508489;Foreign Minister;Bakách-Bessenyey György;1944;1959;1999;SC;Ideological Crusader;High;MBakach-Bessenyey_Gyorgy;X
+9508490;Foreign Minister;Utassy Lorand;1944;1962;1999;SC;Ideological Crusader;High;MUtassy_Lorand;X
+9508491;Foreign Minister;Auer Pál;1924;1965;1999;SC;Great Compromiser;High;MAuer_Pal;X
+9508492;Minister of Security;Auer Pál;1924;1955;1999;SC;Crime Fighter;High;MAuer_Pal;X
+9508493;Foreign Minister;Hátszegi Ottó;1944;1967;1999;SC;The Cloak N Dagger Schemer;High;LHatszegi_Otto;X
+9508494;Head of Military Intelligence;Hátszegi Ottó;1944;1967;1999;SC;Dismal Enigma;High;LHatszegi_Otto;X
+9508495;Foreign Minister;Mester Miklós;1944;1970;1999;SC;Great Compromiser;High;MMester_Miklos;X
+9508496;Minister of Security;Mester Miklós;1944;1970;1999;SC;Man of the People;High;MMester_Miklos;X
+9508497;Foreign Minister;Czupy Bálint;1948;1970;1999;SC;Great Compromiser;High;MCzupy_Balint;X
+9508498;Foreign Minister;Palágyi Natália;1949;1970;1999;SC;Ideological Crusader;High;MPalagyi_Natalia;X
+9508499;Foreign Minister;Dessewffy Gyula;1949;1970;1999;SC;Biased Intellectual;High;MDessewffy_Gyula;X
+9508500;Foreign Minister;Albrecht Dezso;1951;1970;1999;SC;Apologetic Clerk;High;MAlbrecht_Dezso;X
+9508501;Head of Military Intelligence;Albrecht Dezso;1944;1970;1999;SC;Political Specialist;High;MAlbrecht_Dezso;X
+9508502;Foreign Minister;Drasche-Lázár Alfréd;1920;1940;1999;PA;Apologetic Clerk;High;MDrasche-Lazar_Alfred;X
+9508503;Foreign Minister;Tánczos Gábor;1919;1942;1999;PA;Great Compromiser;High;MTanczos_Gabor;X
+9508504;Foreign Minister;Álgya-Pap Sándor;1925;1942;1999;PA;General Staffer;High;MAlgya-Pap_Sandor;X
+9508505;Foreign Minister;Práznovszky Iván;1930;1953;1999;PA;Biased Intellectual;High;MPraznovszky_Ivan;X
+9508506;Foreign Minister;Szekfu Gyula;1939;1953;1999;PA;Apologetic Clerk;High;MSzekfu_Gyula;X
+9508507;Foreign Minister;Nemeskéri-Kiss Sándor;1936;1954;1999;PA;Great Compromiser;High;MNemeskeri-Kiss_Sandor;X
+9508508;Foreign Minister;Wettstein János;1941;1957;1999;PA;Apologetic Clerk;High;MWettstein_Janos;X
+9508509;Foreign Minister;Bárdossy László;1941;1960;1999;PA;Iron Fisted Brute;High;M21056;X
+9508510;Foreign Minister;Szent-Iványi Domokos;1945;1968;1999;PA;The Cloak N Dagger Schemer;High;MSzent-Ivanyi_Domokos;X
+9508511;Foreign Minister;Takách-Tolvay József;1925;1941;1999;FA;General Staffer;High;LTakach-Tolvay_Jozsef;X
+9508512;Head of Military Intelligence;Takách-Tolvay József;1925;1941;1999;FA;Dismal Enigma;High;LTakach-Tolvay_Jozsef;X
+9508513;Foreign Minister;Csáky István;1935;1941;1999;FA;The Cloak N Dagger Schemer;High;M21070;X
+9508514;Foreign Minister;Kánya Kálmán;1933;1944;1999;FA;Great Compromiser;High;M21003;X
+9508515;Foreign Minister;Csekonics Iván;1922;1946;1999;FA;Biased Intellectual;High;MCsekonics_Ivan;X
+9508516;Foreign Minister;Walko Lajos;1925;1950;1999;FA;Apologetic Clerk;High;MWalko_Lajos;X
+9508517;Minister of Armament;Walko Lajos;1925;1950;1999;FA;Bank President;High;MWalko_Lajos;X
+9508518;Foreign Minister;Apor Gábor;1943;1959;1999;FA;Biased Intellectual;High;MApor_Gabor;X
+9508519;Foreign Minister;Ghyczy Jeno;1943;1963;1999;FA;Apologetic Clerk;High;M21179;X
+9508520;Foreign Minister;Pehm József;1946;1980;1999;FA;Ideological Crusader;High;MMindszenty_Jozsef;X
+9508521;Foreign Minister;Sztójay Döme;1936;1948;1999;NS;Iron Fisted Brute;High;Sztojay_Dome_hun;X
+9508522;Head of Military Intelligence;Sztójay Döme;1921;1948;1999;NS;Counterintelligence Specialist;High;Sztojay_Dome_hun;X
+9508523;Foreign Minister;Milotay István;1936;1953;1999;NS;Ideological Crusader;High;MMilotay_Istvan;X
+9508524;Foreign Minister;Vay László;1938;1960;1999;NS;The Cloak N Dagger Schemer;High;MBaro_Vay_Laszlo;X
+9508525;Minister of Armament;Friss István;1952;1970;1999;ST;Industrialiser;High;MFriss_Istvan;X
+9508526;Minister of Armament;Chlepkó Ede;1936;1953;1999;LE;Steel Magnate;High;MChlepko_Ede;X
+9508527;Minister of Armament;Hevesi Gyula;1936;1960;1999;LE;Theoretical Scientist;High;MHevesi_Gyula;X
+9508528;Head of Military Intelligence;Hevesi Gyula;1919;1960;1999;LE;Industrial Specialist;High;MHevesi_Gyula;X
+9508529;Minister of Armament;Bebrits Lajos;1939;1962;1999;LE;Construction Magnate;High;MBebrits_Lajos;X
+9508530;Minister of Armament;Zoltán Vas;1949;1970;1999;LE;Administrative Genius;High;M21034;X
+9508531;Minister of Armament;Zsofinyecz Mihály;1950;1970;1999;LE;Steel Magnate;High;MZsofinyecz_Mihaly;X
+9508532;Minister of Armament;Dovcsák Antal;1919;1949;1999;LWR;Industrialiser;High;MDovcsak_Antal;X
+9508533;Minister of Armament;Lengyel Gyula;1919;1958;1999;LWR;Planned Economy Proponent;High;MLengyel_Gyula;X
+9508534;Minister of Armament;Székely Béla;1919;1959;1999;LWR;Bank President;High;MSzekely_Bela;X
+9508535;Minister of Armament;Varga Jeno;1919;1962;1999;LWR;Administrative Genius;High;MJeno_Varga;X
+9508536;Head of Military Intelligence;Varga Jeno;1918;1962;1999;LWR;Industrial Specialist;High;MJeno_Varga;X
+9508537;Minister of Armament;Szíjártó Lajos;1948;1966;1999;LWR;Construction Magnate;High;MSzijarto_Lajos;X
+9508538;Minister of Armament;Háy László;1939;1970;1999;LWR;Bank President;High;MHay_Laszlo;X
+9508539;Minister of Armament;Alexits György;1949;1970;1999;LWR;Theoretical Scientist;High;MAlexits_Gyorgy;X
+9508540;Minister of Armament;Szerényi Sándor;1955;1970;1999;LWR;Mixed Economy;High;MSzerenyi_Sandor;X
+9508541;Minister of Armament;Propper Sándor;1920;1952;1999;SD;Planned Economy Proponent;High;MPropper_Sandor;X
+9508542;Minister of Armament;Takács József;1920;1954;1999;SD;Mixed Economy;High;MTakacs_Jozsef;X
+9508543;Minister of Armament;Millok Sándor;1936;1957;1999;SD;Construction Magnate;High;MMillok_Sandor;X
+9508544;Minister of Armament;Harustyák József;1944;1964;1999;SD;Industrial Chemist;High;MHarustyak_Jozsef;X
+9508545;Minister of Armament;Kossa István;1948;1965;1999;SD;Construction Magnate;High;MKossa_Istvan;X
+9508546;Minister of Armament;Novobátzky Károly;1940;1967;1999;SD;Theoretical Scientist;High;MNovobatzky_Karoly;X
+9508547;Minister of Armament;Kelemen Gyula;1945;1967;1999;SD;Industrialiser;High;MKelemen_Gyula;X
+9508548;Minister of Armament;B. Farkas Ferenc;1945;1968;1999;SD;Bank President;High;MFarkas_Ferenc_Bisztrai;X
+9508549;Minister of Armament;Vajda Imre;1947;1969;1999;SD;Planned Economy Proponent;High;MVajda_Imre;X
+9508550;Head of Military Intelligence;Vajda Imre;1945;1969;1999;SD;Industrial Specialist;High;MVajda_Imre;X
+9508551;Minister of Armament;Fischer József;1948;1970;1999;SD;Construction Magnate;High;MFischer_Jozsef;X
+9508552;Minister of Armament;Káldor Miklós;1949;1970;1999;SD;Keynesian Economy;High;MNicholas_Kaldor;X
+9508553;Minister of Armament;Jócsik Lajos;1949;1970;1999;SD;Mixed Economy;High;MJocsik_Lajos;X
+9508554;Minister of Armament;Balogh Tamás;1950;1970;1999;SD;Pioneer Of Econometrics;High;MThomas_Balogh;X
+9508555;Minister of Armament;Czottner Sándor;1950;1970;1999;SD;Steel Magnate;High;MCzottner_Sandor;X
+9508556;Minister of Armament;Ajtay Zoltán;1951;1970;1999;SD;Resource Industrialist;High;MAjtay_Zoltan;X
+9508557;Minister of Armament;Kádas Kálmán;1953;1970;1999;SD;Construction Magnate;High;MKalman_Kadas;X
+9508558;Head of Military Intelligence;Kádas Kálmán;1949;1970;1999;SD;Industrial Specialist;High;MKalman_Kadas;X
+9508559;Minister of Armament;Tausz János;1956;1970;1999;SD;Planned Economy Proponent;High;MTausz_Janos;X
+9508560;Minister of Armament;Fenyo Miksa;1930;1952;1999;SL;Laissez-Faire Capitalist;High;MFenyo_Miksa;X
+9508561;Minister of Security;Fenyo Miksa;1930;1952;1999;SL;Compassionate Gentleman;High;MFenyo_Miksa;X
+9508562;Minister of Armament;Pethe Lajos;1921;1955;1999;SL;Steel Magnate;High;MPethe_Lajos;X
+9508563;Minister of Armament;Vendl Aladár;1934;1962;1999;SL;Industrial Chemist;High;MVendl_Aladar;X
+9508564;Minister of Armament;Varga István;1945;1962;1999;SL;Administrative Genius;High;MIstvan_Varga;X
+9508565;Head of Military Intelligence;Varga István;1927;1962;1999;SL;Industrial Specialist;High;MIstvan_Varga;X
+9508566;Minister of Armament;Szilárd Leó;1945;1964;1999;SL;Theoretical Scientist;High;MSzilard_Leo;X
+9508567;Minister of Armament;Almásy Pál;1946;1967;1999;SL;Military Entrepreneur;High;Almasy_Pal_hun;X
+9508568;Minister of Armament;Csala István;1948;1969;1999;SL;Mixed Economy;High;MCsala_Istvan;X
+9508569;Minister of Armament;Polányi Mihály;1940;1970;1999;SL;Keynesian Economy;High;MMichael_Polanyi;X
+9508570;Minister of Security;Polányi Mihály;1940;1970;1999;SL;Health and Safety;High;MMichael_Polanyi;X
+9508571;Minister of Armament;Vendl Miklós;1945;1970;1999;SL;Resource Industrialist;High;MVendl_Miklos;X
+9508572;Minister of Armament;Gyulay Zoltán;1948;1970;1999;SL;Oil Baron;High;MGyulay_Zoltan;X
+9508573;Minister of Armament;Winkler Dezso;1950;1970;1999;SL;Motorisation Proponent;High;MWinkler_Dezso;X
+9508574;Minister of Armament;Gillemot László;1951;1970;1999;SL;Steel Magnate;High;MGillemot_Laszlo;X
+9508575;Minister of Armament;Korán Imre;1953;1970;1999;SL;Administrative Genius;High;MKoran_Imre;X
+9508576;Minister of Armament;Haltenberger Samu;1920;1945;1999;ML;Motorisation Proponent;High;MHaltenberger_Samu;X
+9508577;Minister of Armament;Nagy Béla;1936;1947;1999;ML;Infantry Proponent;High;LNagy_Bela;X
+9508578;Minister of Armament;Balás Jeno;1936;1948;1999;ML;Resource Industrialist;High;MJeno_Balas;X
+9508579;Minister of Armament;Chorin Ferenc;1928;1954;1999;ML;Industrialiser;High;MFerenc_Chorin;X
+9508580;Minister of Armament;Varga József;1939;1956;1999;ML;Resource Industrialist;High;MVarga_Jozsef;X
+9508581;Minister of Armament;Meixner Erno;1944;1957;1999;ML;Bank President;High;MMeixner_Csejkey_Erno;X
+9508582;Minister of Armament;Mazalán Pál;1938;1959;1999;ML;Oil Baron;High;MMazalan_Pal;X
+9508583;Minister of Armament;Papp Simon;1937;1962;1999;ML;Oil Baron;High;MPapp_Simon;X
+9508584;Minister of Armament;Surányi-Unger Tivadar;1945;1966;1999;ML;Pioneer Of Econometrics;High;MSuranyi-Unger_Tivadar;X
+9508585;Minister of Armament;Geleji Sándor;1949;1966;1999;ML;Steel Magnate;High;MGeleji_Sandor;X
+9508586;Minister of Armament;Dékány Sándor;1952;1969;1999;ML;Artillery Proponent;High;LDekany_Sandor;X
+9508587;Minister of Armament;Baranyai Lipót;1943;1970;1999;ML;Bank President;High;MBaranyai_Lipot;X
+9508588;Minister of Armament;Scheidl Miklós;1947;1970;1999;ML;Bank President;High;MScheidl_Nyaradi_Miklos;X
+9508589;Minister of Armament;Rácz Jeno;1949;1970;1999;ML;Mixed Economy;High;MRacz_Jeno;X
+9508590;Minister of Armament;Wigner Jeno;1951;1970;1999;ML;Theoretical Scientist;High;MWigner_Jeno;X
+9508591;Minister of Armament;Jeszenszky Ferenc;1952;1970;1999;ML;Bank President;High;MJeszenszky_Ferenc;X
+9508592;Minister of Armament;Bud János;1924;1945;1999;SC;Balanced Budget Economy;High;MBud_Janos;X
+9508593;Minister of Armament;Gyárfás Elemér;1932;1946;1999;SC;Bank President;High;MGyarfas_Elemer;X
+9508594;Minister of Security;Gyárfás Elemér;1932;1946;1999;SC;Compassionate Gentleman;High;MGyarfas_Elemer;X
+9508595;Minister of Armament;Bangha Imre;1936;1948;1999;SC;Artillery Proponent;High;Bangha_Imre_hun;X
+9508596;Minister of Armament;Markó Árpád;1936;1950;1999;SC;Reformer;High;MMarko_Arpad;X
+9508597;Minister of Armament;Cotel Erno;1923;1953;1999;SC;Steel Magnate;High;MCotel_Erno;X
+9508598;Minister of Armament;Heller Farkas;1918;1955;1999;SC;Mixed Economy;High;MFarkas_Heller;X
+9508599;Minister of Armament;Kornis Gyula;1936;1955;1999;SC;Theoretical Scientist;High;MKornis_Gyula;X
+9508600;Minister of Armament;Bárányos Károly;1944;1956;1999;SC;Mixed Economy;High;MBaranyos_Karoly;X
+9508601;Minister of Armament;Laky Dezso;1940;1957;1999;SC;Pioneer Of Econometrics;High;MLaky_Dezso;X
+9508602;Head of Military Intelligence;Laky Dezso;1936;1957;1999;SC;Industrial Specialist;High;MLaky_Dezso;X
+9508603;Minister of Armament;Náray Antal;1940;1958;1999;SC;Motorisation Proponent;High;Naray_Antal_hun;X
+9508604;Minister of Armament;Harmos Zoltán;1943;1958;1999;SC;Military Entrepreneur;High;Harmos_Zoltan_hun;X
+9508605;Minister of Armament;Lamotte Károly;1938;1963;1999;SC;Bank President;High;MLamotte_Karoly;X
+9508606;Minister of Armament;Zsindely Ferenc;1943;1963;1999;SC;Mixed Economy;High;MZsindely_Ferenc;X
+9508607;Minister of Armament;Bornemisza Géza;1935;1965;1999;SC;Construction Magnate;High;MGeza_Bornemisza;X
+9508608;Head of Military Intelligence;Bornemisza Géza;1935;1965;1999;SC;Industrial Specialist;High;MGeza_Bornemisza;X
+9508609;Minister of Armament;Korbuly János;1945;1966;1999;SC;Motorisation Proponent;High;MKorbuly_Janos;X
+9508610;Minister of Armament;Abay Gyula;1946;1966;1999;SC;Pioneer Of Econometrics;High;MAbay_Gyula;X
+9508611;Minister of Armament;Faller Jeno;1948;1966;1999;SC;Resource Industrialist;High;MFaller_Jeno;X
+9508612;Minister of Armament;Teller Ede;1954;1970;1999;SC;Theoretical Scientist;High;MTeller_Ede;X
+9508613;Minister of Armament;Gratz Gusztáv;1917;1945;1999;PA;Laissez-Faire Capitalist;High;MGratz_Gusztav;X
+9508614;Head of Military Intelligence;Gratz Gusztáv;1917;1945;1999;PA;Industrial Specialist;High;MGratz_Gusztav;X
+9508615;Minister of Armament;Scitovszky Tibor;1925;1947;1999;PA;Bank President;High;MScitovszky_Tibor;X
+9508616;Minister of Armament;Petrovácz Gyula;1927;1947;1999;PA;Construction Magnate;High;MPetrovacz_Gyula;X
+9508617;Minister of Armament;Cziegler Gusztáv;1935;1950;1999;PA;Military Entrepreneur;High;LCziegler_Gusztav;X
+9508618;Minister of Armament;Decleva Zoltán;1936;1950;1999;PA;Infantry Proponent;High;Decleva_Zoltan_hun;X
+9508619;Minister of Armament;Kállay Tibor;1921;1951;1999;PA;Balanced Budget Economy;High;MKallay_Tibor;X
+9508620;Minister of Armament;Lázár Andor;1932;1952;1999;PA;Industrialiser;High;MLazar_Andor;X
+9508621;Minister of Security;Lázár Andor;1932;1952;1999;PA;Silent Lawyer;High;MLazar_Andor;X
+9508622;Minister of Armament;Stirling László;1942;1954;1999;PA;Military Entrepreneur;High;Stirling_Laszlo_hun;X
+9508623;Minister of Armament;Homonnay Tivadar;1936;1958;1999;PA;Industrialiser;High;MHomonnay_Tivadar;X
+9508624;Minister of Armament;Teleki Géza;1949;1970;1999;PA;Resource Industrialist;High;MTeleki_Geza;X
+9508625;Minister of Armament;Barabás Emil;1936;1948;1999;FA;Infantry Proponent;High;Barabas_Emil_hun;X
+9508626;Minister of Armament;Németh József;1943;1953;1999;FA;Infantry Proponent;High;Nemeth_Jozsef2_hun;X
+9508627;Minister of Armament;Czettler Jeno;1927;1954;1999;FA;Mixed Economy;High;MCzettler_Jeno;X
+9508628;Minister of Armament;Farkas Ferenc;1943;1957;1999;FA;Infantry Proponent;High;Farkas_Ferenc_K_hun;X
+9508629;Minister of Armament;Szász Lajos;1942;1958;1999;FA;Balanced Budget Economy;High;MSzasz_Lajos;X
+9508630;Minister of Armament;Reményi-Schneller Lajos;1938;1962;1999;FA;Bank President;High;M21084;X
+9508631;Minister of Armament;Kunder Antal;1939;1968;1999;FA;Resource Industrialist;High;MKunder_Antal;X
+9508632;Chief of Navy;Kunder Antal;1939;1968;1999;FA;Merchant Navy Focus;High;MKunder_Antal;X
+9508633;Minister of Armament;Grassy József;1943;1959;1999;NS;Infantry Proponent;High;Grassy_Jozsef_hun;X
+9508634;Minister of Armament;Hellebronth Vilmos;1944;1960;1999;NS;Military Entrepreneur;High;Hellebronth_Vilmos_hun;X
+9508635;Minister of Security;Révai József;1948;1959;1999;ST;Media Magnate;High;M21107;X
+9508636;Minister of Security;Szamuely Tibor;1936;1960;1999;ST;Prince of Terror;High;MSzamuely_Tibor;X
+9508637;Minister of Security;Lukács György;1936;1965;1999;ST;Prince of Terror;High;MLukacs_Gyorgy;X
+9508638;Minister of Security;Lowy Hermann;1948;1965;1999;ST;Back Stabber;High;MFarkas_Mihaly;X
+9508639;Minister of Security;Eisenberger Benjámin;1951;1970;1999;ST;Secret Police Chief;High;MPeter_Gabor;X
+9508640;Minister of Security;Nezvál Ferenc;1957;1970;1999;LE;Prince of Terror;High;MNezval_Ferenc;X
+9508641;Minister of Security;Madzsar József;1936;1946;1999;LWR;Health and Safety;High;MMadzsar_Jozsef;X
+9508642;Minister of Security;Landler Erno;1936;1947;1999;LWR;Silent Lawyer;High;MLandler_Erno;X
+9508643;Minister of Security;Balázs Béla;1936;1949;1999;LWR;Media Magnate;High;MBalazs_Bela;X
+9508644;Minister of Security;Vágó Béla;1936;1951;1999;LWR;Efficient Sociopath;High;MVago_Bela1881;X
+9508645;Minister of Security;Steiner Gábor;1936;1957;1999;LWR;Compassionate Gentleman;High;MSteiner_Gabor;X
+9508646;Minister of Security;Bauer Ervin;1940;1960;1999;LWR;Health and Safety;High;MBauer_Ervin;X
+9508647;Minister of Security;Domokos József;1944;1960;1999;LWR;Crime Fighter;High;MDomokos_Jozsef;X
+9508648;Minister of Security;Sarlós Márton;1936;1963;1999;LWR;Crime Fighter;High;MSarlos_Marton;X
+9508649;Minister of Security;Erdei Ferenc;1943;1970;1999;LWR;Compassionate Gentleman;High;M21114;X
+9508650;Minister of Security;Olt Károly;1947;1970;1999;LWR;Compassionate Gentleman;High;MOlt_Karoly;X
+9508651;Minister of Security;Darvas József;1949;1970;1999;LWR;Media Magnate;High;MDarvas_Jozsef;X
+9508652;Minister of Security;Hoffmann Tibor;1949;1970;1999;LWR;Health and Safety;High;MSzonyi_Tibor;X
+9508653;Minister of Security;Orbán László;1956;1970;1999;LWR;Media Magnate;High;MOrban_Laszlo;X
+9508654;Minister of Security;Tömpe András;1959;1970;1999;LWR;Secret Police Chief;High;MTompe_Andras;X
+9508655;Head of Military Intelligence;Tömpe András;1947;1970;1999;LWR;Dismal Enigma;High;MTompe_Andras;X
+9508656;Minister of Security;Zsolt Béla;1936;1949;1999;SD;Media Magnate;High;MZsolt_Bela;X
+9508657;Minister of Security;Rónai Zoltán;1919;1950;1999;SD;Crime Fighter;High;MRonai_Zoltan;X
+9508658;Minister of Security;Ries István;1936;1955;1999;SD;Silent Lawyer;High;MRies_Istvan;X
+9508659;Minister of Security;Hebelt Ede;1922;1956;1999;SD;Silent Lawyer;High;MHebelt_Ede;X
+9508660;Minister of Security;Györki Imre;1936;1956;1999;SD;Compassionate Gentleman;High;MGyorki_Imre;X
+9508661;Minister of Security;Valentiny Ágoston;1936;1956;1999;SD;Man of the People;High;MValentiny_Agoston;X
+9508662;Minister of Security;Braun Soma;1936;1960;1999;SD;Media Magnate;High;MBraun_Soma;X
+9508663;Minister of Security;Grünberger Emil;1936;1961;1999;SD;Health and Safety;High;MGrunberger_Arato_Emil;X
+9508664;Minister of Security;Rónai Sándor;1944;1962;1999;SD;Back Stabber;High;MRonai_Sandor;X
+9508665;Minister of Security;Somogyi Imre;1942;1970;1999;SD;Man of the People;High;MSomogyi_Imre;X
+9508666;Minister of Security;Csogör Lajos;1949;1970;1999;SD;Health and Safety;High;MCsogor_Lajos;X
+9508667;Minister of Security;Erdodi Lajos;1950;1970;1999;SD;Man of the People;High;MErdodi_Lajos;X
+9508668;Minister of Security;Keresztes Mihály;1950;1970;1999;SD;Compassionate Gentleman;High;MKeresztes_Mihaly;X
+9508669;Minister of Security;Mikó Imre;1952;1970;1999;SD;Silent Lawyer;High;MMiko_Imre;X
+9508670;Minister of Security;Györe József;1952;1970;1999;SD;Efficient Sociopath;High;MGyore_Jozsef;X
+9508671;Minister of Security;Földes Mihály;1953;1970;1999;SD;Media Magnate;High;MFoldes_Mihaly;X
+9508672;Minister of Security;Juhász Nagy Sándor;1919;1946;1999;SL;Man of the People;High;MJuhasz_Nagy_Sandor;X
+9508673;Minister of Security;Faluhelyi Ferenc;1936;1946;1999;SL;Silent Lawyer;High;MFaluhelyi_Ferenc;X
+9508674;Minister of Security;Könyves-Kolonics József;1936;1954;1999;SL;Silent Lawyer;High;MKonyves-Kolonics_Jozsef;X
+9508675;Minister of Security;Kende Zsigmond;1936;1958;1999;SL;Health and Safety;High;MKende_Zsigmond;X
+9508676;Minister of Security;Hatvany Lajos;1927;1961;1999;SL;Media Magnate;High;MHatvany_Lajos;X
+9508677;Minister of Security;Dinnyés Lajos;1947;1961;1999;SL;Back Stabber;High;MDinnyes_Lajos;X
+9508678;Minister of Security;Halász Aladár;1944;1962;1999;SL;Silent Lawyer;High;MHalasz_Aladar;X
+9508679;Minister of Security;Rusznyák István;1945;1963;1999;SL;Health and Safety;High;MRusznyak_Istvan;X
+9508680;Minister of Security;Tamási Áron;1943;1966;1999;SL;Media Magnate;High;MTamasi_Aron;X
+9508681;Minister of Security;Barcs Sándor;1950;1970;1999;SL;Media Magnate;High;MBarcs_Sandor;X
+9508682;Minister of Security;Ortutay Gyula;1950;1970;1999;SL;Man of the People;High;MOrtutay_Gyula;X
+9508683;Minister of Security;Demeter János;1952;1970;1999;SL;Silent Lawyer;High;MDemeter_Janos;X
+9508684;Minister of Security;Bródy Erno;1926;1949;1999;ML;Man of the People;High;MBrody_Erno;X
+9508685;Minister of Security;Paál Árpád;1936;1950;1999;ML;Media Magnate;High;MPaal_Arpad;X
+9508686;Minister of Security;Horváth Zoltán;1936;1950;1999;ML;Silent Lawyer;High;MHorvath_Zoltan;X
+9508687;Minister of Security;Csekey István;1940;1954;1999;ML;Silent Lawyer;High;MCsekey_Istvan;X
+9508688;Minister of Security;Usetty Béla;1936;1957;1999;ML;Compassionate Gentleman;High;MUsetty_Bela;X
+9508689;Minister of Security;Bethlen György;1936;1958;1999;ML;Silent Lawyer;High;MBethlen_Gyorgy;X
+9508690;Minister of Security;Fábián Béla;1936;1964;1999;ML;Back Stabber;High;MFabian_Bela;X
+9508691;Minister of Security;Csorba János;1948;1967;1999;ML;Silent Lawyer;High;MCsorba_Janos;X
+9508692;Minister of Security;Z. Nagy Ferenc;1949;1969;1999;ML;Efficient Sociopath;High;MNagy_Ferenc_Zadori;X
+9508693;Minister of Security;Széll József;1937;1950;1999;SC;Efficient Sociopath;High;M21108;X
+9508694;Minister of Security;Moór Gyula;1937;1950;1999;SC;Silent Lawyer;High;MMoor_Gyula;X
+9508695;Minister of Security;Vladár Gábor;1936;1951;1999;SC;Silent Lawyer;High;MVladar_Gabor;X
+9508696;Minister of Security;Gróh József;1936;1953;1999;SC;Silent Lawyer;High;MGroh_Jozsef;X
+9508697;Minister of Security;Zsitvay Tibor;1929;1954;1999;SC;Crime Fighter;High;MZsitvay_Tibor;X
+9508698;Minister of Security;Szilassy Béla;1929;1955;1999;SC;Man of the People;High;MSzilassy_Bela;X
+9508699;Minister of Security;Vásáry István;1936;1955;1999;SC;Compassionate Gentleman;High;MVasary_Istvan;X
+9508700;Minister of Security;Slachta Margit;1936;1959;1999;SC;Man of the People;High;MSlachta_Margit;X
+9508701;Minister of Security;Eross János;1936;1959;1999;SC;Compassionate Gentleman;High;MEross_Janos;X
+9508702;Minister of Security;Olchváry-Milvius Attila;1944;1959;1999;SC;Crime Fighter;High;Olchvary-Milviusz_Attila_hun;X
+9508703;Minister of Security;Kovrig Béla;1945;1962;1999;SC;Compassionate Gentleman;High;MKovrig_Bela;X
+9508704;Minister of Security;B. Szabó István;1944;1963;1999;SC;Man of the People;High;MIstvan_B_Szabo;X
+9508705;Head of Military Intelligence;B. Szabó István;1941;1963;1999;SC;Political Specialist;High;MIstvan_B_Szabo;X
+9508706;Minister of Security;Weis István;1940;1964;1999;SC;Man of the People;High;MWeis_Istvan;X
+9508707;Minister of Security;Cseh-Szombathy László;1944;1964;1999;SC;Health and Safety;High;MCseh-Szombathy_Laszlo;X
+9508708;Minister of Security;Antall József;1944;1966;1999;SC;Compassionate Gentleman;High;MAntall_Jozsef;X
+9508709;Minister of Security;Pfeiffer Zoltán;1950;1970;1999;SC;Silent Lawyer;High;MPfeiffer_Zoltan;X
+9508710;Head of Military Intelligence;Pfeiffer Zoltán;1947;1970;1999;SC;Political Specialist;High;MPfeiffer_Zoltan;X
+9508711;Minister of Security;Sztranyavszky Sándor;1927;1940;1999;PA;Man of the People;High;MSztranyavszky_Sandor;X
+9508712;Minister of Security;Pesthy Pál;1924;1943;1999;PA;Crime Fighter;High;MPesthy_Pal;X
+9508713;Minister of Security;Bedo Sándor;1931;1944;1999;PA;Silent Lawyer;High;MBedo_Sandor;X
+9508714;Minister of Security;Keresztes-Fischer Ferenc;1931;1946;1999;PA;Efficient Sociopath;High;M21100;X
+9508715;Minister of Security;Karafiáth Jeno;1931;1948;1999;PA;Health and Safety;High;MKarafiath_Jeno;X
+9508716;Minister of Security;Benárd Ágost;1936;1950;1999;PA;Health and Safety;High;MBenard_Agost;X
+9508717;Minister of Security;Esterházy Móric;1917;1951;1999;PA;Compassionate Gentleman;High;esterhazy_moric;X
+9508718;Minister of Security;Radocsay László;1939;1953;1999;PA;Silent Lawyer;High;MRadocsay_Laszlo;X
+9508719;Minister of Security;Rakovszky Iván;1922;1955;1999;PA;Crime Fighter;High;MRakovszky_Ivan;X
+9508720;Minister of Security;Faragho Gábor;1943;1955;1999;PA;Back Stabber;High;Faragho_Gabor_hun;X
+9508721;Minister of Security;Mikecz Ödön;1938;1965;1999;PA;Silent Lawyer;High;MMikecz_Odon;X
+9508722;Minister of Security;Somogyváry Gyula;1939;1965;1999;PA;Media Magnate;High;MSomogyvary_Gyula;X
+9508723;Minister of Security;Esterházy János;1938;1970;1999;PA;Back Stabber;High;janos_esterhazy;X
+9508724;Minister of Security;Kozma Miklós;1934;1941;1999;FA;Prince of Terror;High;M21005;X
+9508725;Minister of Security;Tarányi Ferenc;1922;1945;1999;FA;Man of the People;High;MTaranyi_Ferenc;X
+9508726;Minister of Security;Haller István;1920;1950;1999;FA;Crooked Kleptocrat;High;MHaller_Istvan;X
+9508727;Minister of Security;Tasnádi Nagy András;1936;1952;1999;FA;Prince of Terror;High;MTasnadi_Nagy_Andras;X
+9508728;Minister of Security;Csilléry András;1919;1953;1999;FA;Health and Safety;High;MCsillery_Andras;X
+9508729;Minister of Security;Nemerey Márton;1939;1953;1999;FA;Efficient Sociopath;High;Nemerey_Marton_hun;X
+9508730;Minister of Security;Finta József;1944;1954;1999;FA;Crime Fighter;High;Finta_Jozsef_hun;X
+9508731;Minister of Security;Hóman Bálint;1932;1955;1999;FA;Efficient Sociopath;High;MHoman_Balint;X
+9508732;Minister of Security;Pálffy Fidél;1939;1965;1999;FA;Back Stabber;High;MPalffy_Fidel;X
+9508733;Minister of Security;Bonczos Miklós;1944;1967;1999;FA;Compassionate Gentleman;High;M21109;X
+9508734;Minister of Security;Matolcsy Mátyás;1940;1970;1999;FA;Efficient Sociopath;High;MMatolcsy_Matyas;X
+9508735;Minister of Security;Hódosy Pál;1945;1960;1999;NS;Prince of Terror;High;Hodosy_Pal_hun;X
+9508736;Minister of Security;Kolosváry-Borcsa Mihály;1944;1961;1999;NS;Media Magnate;High;MKolosvary-Borcsa_Mihaly;X
+9508737;Minister of Security;Jurcsek Béla;1944;1963;1999;NS;Efficient Sociopath;High;MJurcsek_Bela;X
+9508738;Minister of Security;Hain Péter;1944;1964;1999;NS;Secret Police Chief;High;MHain_Peter;X
+9508739;Minister of Security;Antal István;1944;1966;1999;NS;Prince of Terror;High;MAntal_Istvan;X
+9508740;Head of Military Intelligence;Ottó Steinbrück;1936;1957;1999;LWR;Counterintelligence Specialist;High;MOtto_Steinbrick;X
+9508741;Head of Military Intelligence;Fried Jeno;1938;1970;1999;LWR;Dismal Enigma;High;MEugen_Fried;X
+9508742;Head of Military Intelligence;Radó Sándor;1948;1970;1999;LWR;Technical Specialist;High;MRado_Sandor;X
+9508743;Head of Military Intelligence;Kiss Károly;1951;1970;1999;LWR;Political Specialist;High;MKiss_Karoly;X
+9508744;Head of Military Intelligence;Urbán Lajos;1936;1951;1999;SD;Political Specialist;High;MUrban_Lajos;X
+9508745;Head of Military Intelligence;Büchler József;1922;1956;1999;SD;Dismal Enigma;High;MBuchler_Jozsef;X
+9508746;Head of Military Intelligence;Illyés Gyula;1945;1970;1999;SD;Political Specialist;High;MIllyes_Gyula;X
+9508747;Head of Military Intelligence;Balla Antal;1936;1953;1999;ML;Industrial Specialist;High;MBalla_Antal;X
+9508748;Head of Military Intelligence;Kuthy László;1944;1961;1999;ML;Counterintelligence Specialist;High;Kuthy_Laszlo_hun;X
+9508749;Head of Military Intelligence;Jáky József;1944;1962;1999;ML;Technical Specialist;High;MJaky_Jozsef;X
+9508750;Head of Military Intelligence;Pokorny Hermann;1920;1947;1999;SC;Technical Specialist;High;Pokorny_Hermann_hun;X
+9508751;Head of Military Intelligence;Bakay Szilárd;1940;1957;1999;SC;Logistics Specialist;High;Bakay_Szilard_hun;X
+9508752;Head of Military Intelligence;Vasváry József;1942;1963;1999;SC;Logistics Specialist;High;Vasvary_Jozsef_hun;X
+9508753;Head of Military Intelligence;Arany Bálint;1948;1970;1999;SC;Industrial Specialist;High;MArany_Balint;X
+9508754;Head of Military Intelligence;Kenéz Béla;1931;1944;1999;PA;Industrial Specialist;High;MKenez_Bela;X
+9508755;Head of Military Intelligence;Hennyey Gusztáv;1933;1953;1999;PA;Logistics Specialist;High;Hennyey_Gusztav_hun;X
+9508756;Head of Military Intelligence;Vasady Erno;1943;1954;1999;PA;Technical Specialist;High;Vasady_Erno_hun;X
+9508757;Head of Military Intelligence;Merse Jeno;1936;1957;1999;PA;Political Specialist;High;MMerse_Jeno;X
+9508758;Head of Military Intelligence;Ujszászy István;1939;1959;1999;PA;Logistics Specialist;High;Ujszaszy_Istvan_hun;X
+9508759;Head of Military Intelligence;Kádár Gyula;1943;1963;1999;PA;Counterintelligence Specialist;High;LKadar_Gyula;X
+9508760;Head of Military Intelligence;Pallavicini György;1918;1946;1999;FA;Political Specialist;High;MPallavicini_Gyorgy;X
+9508761;Head of Military Intelligence;Balás Károly;1939;1947;1999;FA;Industrial Specialist;High;MBalas_Karoly;X
+9508762;Head of Military Intelligence;Kray István;1926;1957;1999;FA;Political Specialist;High;MKray_Istvan;X
+9508763;Head of Military Intelligence;Homlok Sándor;1942;1957;1999;FA;Dismal Enigma;High;Homlok_Sandor_hun;X
+9508764;Head of Military Intelligence;Zákó András;1944;1963;1999;FA;Logistics Specialist;High;Zako_Andras_hun;X
+9508765;Head of Military Intelligence;Donáth György;1943;1970;1999;NS;Dismal Enigma;High;MDonath_Gyorgy;X
+9508766;Chief of Staff;Stromfeld Aurél;1936;1943;1999;LWR;School of Psychology;High;LStromfeld_Aurel;X
+9508767;Chief of Army;Stromfeld Aurél;1933;1943;1999;LWR;Doctrine of Autonomy;High;LStromfeld_Aurel;X
+9508768;Chief of Staff;Szalvay Mihály;1948;1964;1999;LWR;Commando Doctrine Staff;High;Szalvay_Mihaly_hun;X
+9508769;Chief of Army;Szalvay Mihály;1954;1964;1999;LWR;Commando Doctrine Army;High;Szalvay_Mihaly_hun;X
+9508770;Chief of Staff;Silley Antal;1939;1952;1999;SD;School of Defence;High;Silley_Antal_hun;X
+9508771;Chief of Army;Silley Antal;1942;1952;1999;SD;Elastic Defence Doctrine;High;Silley_Antal_hun;X
+9508772;Head of Military Intelligence;Silley Antal;1936;1952;1999;SD;Logistics Specialist;High;Silley_Antal_hun;X
+9508773;Chief of Staff;Sólyom László;1952;1970;1999;SD;School of Fire Support;High;LSolyom_Laszlo;X
+9508774;Chief of Army;Sólyom László;1956;1970;1999;SD;Guns and Butter Doctrine;High;LSolyom_Laszlo;X
+9508775;Chief of Staff;Linder Béla;1930;1941;1999;SL;School of Fire Support;High;LLinder_Bela;X
+9508776;Chief of Staff;Tombor Jeno;1936;1945;1999;SL;School of Mass Combat;High;LTombor_Jeno;X
+9508777;Chief of Army;Tombor Jeno;1938;1945;1999;SL;Guns and Butter Doctrine;High;LTombor_Jeno;X
+9508778;Chief of Staff;Szombathelyi Ferenc;1939;1952;1999;SL;School of Psychology;High;Szombathelyi_Ferenc_hun;X
+9508779;Chief of Army;Szombathelyi Ferenc;1941;1952;1999;SL;Doctrine of Autonomy;High;Szombathelyi_Ferenc_hun;X
+9508780;Chief of Staff;Molnár Pál;1945;1957;1999;SL;School of Defence;High;LMolnar_Pal;X
+9508781;Chief of Staff;Beleznay István;1952;1970;1999;SL;School of Manoeuvre;High;LBeleznay_Istvan;X
+9508782;Chief of Staff;Illy Gusztáv;1955;1970;1999;SL;School of Mass Combat;High;LIlly_Gusztav;X
+9508783;Chief of Staff;Nagy Vilmos;1937;1949;1999;ML;School of Manoeuvre;High;Nagy_Vilmos_hun;X
+9508784;Chief of Army;Nagy Vilmos;1940;1949;1999;ML;Decisive Battle Doctrine;High;Nagy_Vilmos_hun;X
+9508785;Chief of Staff;Hárosy Teofil;1942;1958;1999;ML;School of Defence;High;LHarosy_Teofil;X
+9508786;Chief of Staff;Schmoll Endre;1944;1959;1999;ML;School of Manoeuvre;High;LSchmoll_Endre;X
+9508787;Chief of Army;Schmoll Endre;1944;1959;1999;ML;Combat Engineering Doctrine;High;LSchmoll_Endre;X
+9508788;Minister of Armament;Schmoll Endre;1942;1959;1999;ML;Reformer;High;LSchmoll_Endre;X
+9508789;Chief of Staff;Kozma István;1945;1961;1999;ML;School of Mass Combat;High;Kozma_Istvan_F_hun;X
+9508790;Chief of Staff;Zelenka Zoltán;1936;1942;1999;SC;School of Defence;High;Zelenka_Zoltan_hun;X
+9508791;Chief of Army;Zelenka Zoltán;1936;1942;1999;SC;Combat Engineering Doctrine;High;Zelenka_Zoltan_hun;X
+9508792;Chief of Staff;Röder Vilmos;1930;1946;1999;SC;School of Psychology;High;L31164;X
+9508793;Chief of Staff;Béldy Alajos;1941;1954;1999;SC;School of Psychology;High;Beldy_Alajos_hun;X
+9508794;Chief of Army;Béldy Alajos;1944;1954;1999;SC;Doctrine of Autonomy;High;Beldy_Alajos_hun;X
+9508795;Chief of Staff;Ruszkiczay-Rüdiger Imre;1942;1954;1999;SC;School of Fire Support;High;Ruszkiczay-Rudiger_Imre_hun;X
+9508796;Chief of Staff;Lengyel Béla;1944;1962;1999;SC;School of Manoeuvre;High;LLengyel_Bela;X
+9508797;Chief of Staff;Kéri Kálmán;1949;1966;1999;SC;School of Fire Support;High;Keri_Kalman_hun;X
+9508798;Chief of Army;Kéri Kálmán;1954;1966;1999;SC;Decisive Battle Doctrine;High;Keri_Kalman_hun;X
+9508799;Chief of Staff;Zsigmondy László;1954;1966;1999;SC;School of Psychology;High;LZsigmondy_Laszlo;X
+9508800;Chief of Staff;Denk Gusztáv;1936;1947;1999;PA;School of Manoeuvre;High;Denk_Gusztav_hun;X
+9508801;Chief of Staff;Littay András;1938;1949;1999;PA;School of Mass Combat;High;Littay_Andras_hun;X
+9508802;Chief of Staff;Csatay Lajos;1940;1951;1999;PA;School of Fire Support;High;Csatay_Lajos_hun;X
+9508803;Chief of Army;Csatay Lajos;1943;1951;1999;PA;Decisive Battle Doctrine;High;Csatay_Lajos_hun;X
+9508804;Chief of Staff;Ternegg Kálmán;1942;1952;1999;PA;School of Fire Support;High;Ternegg_Kalman_hun;X
+9508805;Chief of Army;Ternegg Kálmán;1942;1952;1999;PA;Innovative Artillery Officer;High;Ternegg_Kalman_hun;X
+9508806;Minister of Armament;Ternegg Kálmán;1939;1952;1999;PA;Artillery Proponent;High;Ternegg_Kalman_hun;X
+9508807;Chief of Staff;Vörös János;1942;1956;1999;PA;School of Manoeuvre;High;Voros_Janos_hun;X
+9508808;Chief of Army;Vörös János;1944;1956;1999;PA;Decisive Battle Doctrine;High;Voros_Janos_hun;X
+9508809;Chief of Staff;Bertalan Árpád;1945;1963;1999;PA;Commando Doctrine Staff;High;649;X
+9508810;Chief of Air Force;Bertalan Árpád;1941;1963;1999;PA;Vertical Envelopment Doctrine;High;649;X
+9508811;Chief of Staff;Kárpáthy Kamilló;1930;1941;1999;FA;School of Defence;High;LKarpathy_Kamillo;X
+9508812;Chief of Army;Kárpáthy Kamilló;1930;1941;1999;FA;Elastic Defence Doctrine;High;LKarpathy_Kamillo;X
+9508813;Chief of Staff;Werth Henrik;1936;1946;1999;FA;School of Psychology;High;Werth_Henrik_hun;X
+9508814;Chief of Staff;Somkuthy József;1936;1948;1999;FA;School of Fire Support;High;LSomkuthy_Jozsef;X
+9508815;Chief of Staff;Gorondy-Novák Elemér;1938;1950;1999;FA;School of Manoeuvre;High;Gorondy-Novak_Elemer_hun;X
+9508816;Chief of Army;Gorondy-Novák Elemér;1941;1950;1999;FA;Old Cavalry General;High;Gorondy-Novak_Elemer_hun;X
+9508817;Chief of Staff;Ruszkay Jeno;1940;1952;1999;FA;School of Fire Support;High;Ruszkay_Jeno_hun;X
+9508818;Chief of Air Force;Ruszkay Jeno;1936;1952;1999;FA;Air Defence Doctrine;High;Ruszkay_Jeno_hun;X
+9508819;Head of Military Intelligence;Ruszkay Jeno;1928;1952;1999;FA;Logistics Specialist;High;Ruszkay_Jeno_hun;X
+9508820;Chief of Staff;Vattay Antal;1943;1956;1999;FA;School of Manoeuvre;High;Vattay_Antal_hun;X
+9508821;Chief of Army;Vattay Antal;1943;1956;1999;FA;Old Cavalry General;High;Vattay_Antal_hun;X
+9508822;Chief of Staff;László Dezso;1944;1958;1999;FA;School of Psychology;High;Laszlo_Dezso_hun;X
+9508823;Chief of Army;László Dezso;1945;1958;1999;FA;Doctrine of Autonomy;High;Laszlo_Dezso_hun;X
+9508824;Chief of Staff;Bardóczy Ferenc;1945;1960;1999;FA;School of Mass Combat;High;Bardoczy_Ferenc_hun;X
+9508825;Chief of Staff;Osztovics Ferenc;1950;1964;1999;FA;School of Manoeuvre;High;Osztovics_Ferenc_hun;X
+9508826;Chief of Army;Osztovics Ferenc;1952;1964;1999;FA;Armoured Spearhead Doctrine;High;Osztovics_Ferenc_hun;X
+9508827;Minister of Armament;Osztovics Ferenc;1944;1964;1999;FA;Tank Proponent;High;Osztovics_Ferenc_hun;X
+9508828;Chief of Staff;Rátz Jeno;1936;1947;1999;NS;School of Mass Combat;High;Ratz_Jeno_hun;X
+9508829;Chief of Staff;Feketehalmy-Czeydner Ferenc;1943;1955;1999;NS;School of Fire Support;High;Feketehalmy-Czeydner_Ferenc_hun;X
+9508830;Chief of Army;Gavró Lajos;1945;1959;1999;LWR;Elastic Defence Doctrine;High;LGavro_Lajos;X
+9508831;Head of Military Intelligence;Gavró Lajos;1936;1959;1999;LWR;Logistics Specialist;High;LGavro_Lajos;X
+9508832;Chief of Army;Zalka Máté;1949;1961;1999;LWR;Doctrine of Autonomy;High;LBela_Frankl;X
+9508833;Chief of Army;Révész Géza;1951;1967;1999;LWR;Decisive Battle Doctrine;High;Revesz_Geza_hun;X
+9508834;Foreign Minister;Révész Géza;1947;1967;1999;LWR;General Staffer;High;Revesz_Geza_hun;X
+9508835;Minister of Armament;Révész Géza;1951;1967;1999;LWR;Reformer;High;Revesz_Geza_hun;X
+9508836;Chief of Army;Uszta Gyula;1952;1970;1999;LWR;Armoured Spearhead Doctrine;High;LUszta_Gyula;X
+9508837;Chief of Army;Pálffy György;1955;1970;1999;SD;Innovative Artillery Officer;High;Palffy_Gyorgy_hun;X
+9508838;Head of Military Intelligence;Pálffy György;1947;1970;1999;SD;Logistics Specialist;High;Palffy_Gyorgy_hun;X
+9508839;Chief of Army;Révay Kálmán;1954;1970;1999;SD;Armoured Spearhead Doctrine;High;Revay_Kalman_hun;X
+9508840;Chief of Army;Bajnóczy József;1942;1953;1999;ML;Guns and Butter Doctrine;High;Bajnoczy_Jozsef_hun;X
+9508841;Foreign Minister;Bajnóczy József;1933;1953;1999;ML;General Staffer;High;Bajnoczy_Jozsef_hun;X
+9508842;Head of Military Intelligence;Bajnóczy József;1933;1953;1999;ML;Logistics Specialist;High;Bajnoczy_Jozsef_hun;X
+9508843;Chief of Army;Gyorffy-Bengyel Sándor;1936;1942;1999;SC;Guns and Butter Doctrine;High;Gyorffy-Bengyel_Sandor_hun;X
+9508844;Chief of Army;Kiss János;1942;1953;1999;SC;Elastic Defence Doctrine;High;Kiss_Janos_hun;X
+9508845;Chief of Army;Veress Lajos;1944;1954;1999;SC;Armoured Spearhead Doctrine;High;Veress_Lajos_hun;X
+9508846;Chief of Army;Billnitzer Erno;1945;1954;1999;SC;Decisive Battle Doctrine;High;Billinitzer_Erno_hun;X
+9508847;Chief of Army;Denk Árpád;1944;1961;1999;SC;Guns and Butter Doctrine;High;LDenk-Doroszlay_Arpad;X
+9508848;Minister of Armament;Denk Árpád;1939;1961;1999;SC;Tank Proponent;High;LDenk-Doroszlay_Arpad;X
+9508849;Chief of Army;Rapaich Richárd;1936;1947;1999;PA;Old Cavalry General;High;Rapaich_Richard_hun;X
+9508850;Chief of Army;Miklós Béla;1943;1949;1999;PA;Doctrine of Autonomy;High;Miklos_Bela_hun;X
+9508851;Chief of Army;Major Jeno;1942;1956;1999;PA;Armoured Spearhead Doctrine;High;Major_Jeno_hun;X
+9508852;Chief of Army;Ibrányi Mihály;1944;1960;1999;PA;Old Cavalry General;High;Ibranyi_Mihaly_hun;X
+9508853;Head of Military Intelligence;Ibrányi Mihály;1934;1960;1999;PA;Counterintelligence Specialist;High;Ibranyi_Mihaly_hun;X
+9508854;Chief of Army;Hollósy-Kuthy László;1944;1961;1999;PA;Combat Engineering Doctrine;High;Hollosy-Kuthy_Laszlo_G_hun;X
+9508855;Chief of Army;Szügyi Zoltán;1945;1961;1999;PA;Commando Doctrine Army;High;Szugyi_Zoltan_hun;X
+9508856;Chief of Army;Csáky Károly;1927;1938;1999;FA;Old Cavalry General;High;LCsaky_Karoly;X
+9508857;Chief of Army;Lehár Antal;1927;1941;1999;FA;Doctrine of Autonomy;High;lehar_antal;X
+9508858;Chief of Army;Sónyi Hugó;1936;1948;1999;FA;Decisive Battle Doctrine;High;Sonyi_Hugo_hun;X
+9508859;Chief of Army;Heszlényi József;1944;1955;1999;FA;Elastic Defence Doctrine;High;Heszlenyi_Jozsef_hun;X
+9508860;Chief of Army;Bisza Ferenc;1945;1955;1999;FA;Armoured Spearhead Doctrine;High;Bisza_Ferenc_hun;X
+9508861;Chief of Army;Nagyoszy Miklós;1944;1961;1999;FA;Guns and Butter Doctrine;High;Nagyoszy_Miklos_hun;X
+9508862;Chief of Army;Barankay József;1955;1970;1999;FA;Decisive Battle Doctrine;High;LBarankay_Jozsef;X
+9508863;Chief of Army;Beregfy Károly;1942;1953;1999;NS;Elastic Defence Doctrine;High;Beregffy_Karoly_hun;X
+9508864;Chief of Staff;Beregfy Károly;1942;1953;1999;NS;School of Defence;High;Beregffy_Karoly_hun;X
+9508865;Chief of Navy;Janza Károly;1951;1970;1999;LE;Merchant Navy Focus;High;Janza_Karoly_hun;X
+9508866;Chief of Navy;Fried Dezso;1936;1960;1999;LWR;Riverine Warfare Doctrine;High;LFried_Dezso;X
+9508867;Chief of Navy;Bornemisza Félix;1944;1960;1999;SL;Merchant Navy Focus;High;LBornemisza_Felix;X
+9508868;Chief of Air Force;Bornemisza Félix;1944;1960;1999;SL;Naval Aviation Doctrine;High;LBornemisza_Felix;X
+9508869;Chief of Navy;Roediger-Schluga Miklós;1942;1959;1999;ML;Coastal Defence Doctrine;High;LRoediger-Schluga_Miklos;X
+9508870;Chief of Navy;Hild Ferenc;1930;1940;1999;SC;Decisive Naval Battle Doctrine;High;LHild_Ferenc;X
+9508871;Chief of Navy;Fabinyi Tihamér;1932;1953;1999;SC;Merchant Navy Focus;High;M21004;X
+9508872;Minister of Armament;Fabinyi Tihamér;1935;1953;1999;SC;Balanced Budget Economy;High;M21004;X
+9508873;Chief of Navy;Nagy Erno;1945;1963;1999;SC;Base Control Doctrine;High;LNagy_Erno;X
+9508874;Chief of Navy;Winchkler István;1935;1940;1999;PA;Merchant Navy Focus;High;M21088;X
+9508875;Chief of Navy;Bausznern Ármin;1933;1946;1999;PA;Coastal Defence Doctrine;High;LBausznern_Armin;X
+9508876;Chief of Navy;Hardy Kálmán;1942;1957;1999;PA;Riverine Warfare Doctrine;High;Hardy_Kalman_hun;X
+9508877;Head of Military Intelligence;Hardy Kálmán;1940;1957;1999;PA;Naval Intelligence Specialist;High;Hardy_Kalman_hun;X
+9508878;Chief of Navy;Wulff Olaf Richárd;1920;1942;1999;FA;Riverine Warfare Doctrine;High;6661;X
+9508879;Chief of Navy;Trunkwalter Ödön;1944;1957;1999;FA;Riverine Warfare Doctrine;High;unknown;X
+9508880;Chief of Air Force;Fehérvári Miklós;1941;1968;1999;LWR;Air Superiority Doctrine;High;LFehervari_Miklos;X
+9508881;Chief of Air Force;Sárközi Sándor;1955;1970;1999;LWR;Air Defence Doctrine;High;LSarkozi_Sandor;X
+9508882;Chief of Air Force;Fábry Dániel;1938;1954;1999;ML;Air Defence Doctrine;High;Fabry_Daniel_hun;X
+9508883;Chief of Air Force;Háry László;1938;1955;1999;ML;Aviation Organizer;High;Hary_Laszlo_hun;X
+9508884;Chief of Air Force;Hefty Frigyes;1940;1959;1999;ML;Air Superiority Doctrine;High;7554;X
+9508885;Chief of Air Force;Bánfalvy István;1943;1962;1999;ML;Army Aviation Doctrine;High;Banfalvy_Istvan_hun;X
+9508886;Chief of Air Force;Haris Béla;1950;1966;1999;ML;Air Defence Doctrine;High;LHaris_Bela;X
+9508887;Chief of Air Force;Heppes Aladár;1949;1969;1999;ML;Tactical Aviation Doctrine;High;Heppes_Aladar_hun;X
+9508888;Chief of Air Force;Mikuleczky Ferenc;1936;1949;1999;SC;Naval Aviation Doctrine;High;LMikuleczky_Ferenc;X
+9508889;Minister of Armament;Mikuleczky Ferenc;1936;1949;1999;SC;Air to Sea Proponent;High;LMikuleczky_Ferenc;X
+9508890;Chief of Air Force;Csukás Kálmán;1946;1966;1999;SC;Air Superiority Doctrine;High;LCsukas_Kalman;X
+9508891;Chief of Air Force;Szentnémedy Ferenc;1944;1961;1999;PA;Carpet Bombing Doctrine;High;LSzentnemedy_Ferenc;X
+9508892;Chief of Air Force;Poppe Kornél;1931;1941;1999;PA;Vertical Envelopment Doctrine;High;MPoppe_Kornel;X
+9508893;Chief of Air Force;Fráter Tibor;1941;1954;1999;PA;Army Aviation Doctrine;High;Frater_Tibor_hun;X
+9508894;Chief of Air Force;András Sándor;1945;1964;1999;PA;Army Aviation Doctrine;High;Andras_Sandor_hun;X
+9508895;Chief of Air Force;Petróczy István;1920;1939;1999;FA;Aviation Organizer;High;MPetroczy_Istvan;X
+9508896;Chief of Air Force;Szentkeresztessy Henrik;1936;1951;1999;FA;Army Aviation Doctrine;High;LSzentkeresztessy_Reisner_Henrik;X
+9508897;Chief of Air Force;Justy Emil;1940;1955;1999;FA;Air Defence Doctrine;High;Juszty_Emil_hun;X
+9508898;Chief of Air Force;Kaszala Károly;1938;1959;1999;FA;Air Superiority Doctrine;High;6547;X
+9508899;Chief of Navy;Bogdan Pecotic;1950;1970;1999;LWR;Decisive Naval Battle Doctrine;High;CRO-KR_Bogdan_Pecotic;X
+9508900;Chief of Navy;Bozo Banac;1936;1945;1999;ML;Merchant Navy Focus;High;MBozo_Banac;X
+9508901;Chief of Navy;Miroslav Stumberger;1937;1958;1999;ML;Indirect Approach Doctrine;High;LMiroslav_Stumberger;X
+9508902;Chief of Navy;Petar Mardesic;1947;1970;1999;ML;Hydrographic Service Proponent;High;LPetar_Mardesic;X
+9508903;Chief of Navy;Vladimir Mariasevic;1936;1951;1999;SC;Coastal Defence Doctrine;High;LVladimir_Pavao_Mariasevic;X
+9508904;Head of Military Intelligence;Vladimir Mariasevic;1927;1951;1999;SC;Naval Intelligence Specialist;High;LVladimir_Pavao_Mariasevic;X
+9508905;Chief of Navy;Emil Domainko;1936;1954;1999;SC;Riverine Warfare Doctrine;High;LEmil_Dure_Domainko;X
+9508906;Chief of Navy;Vladimir Saskijevic;1943;1963;1999;SC;Open Seas Doctrine;High;L46048;X
+9508907;Chief of Navy;Tomo Tijanic;1936;1952;1999;PA;Decisive Naval Battle Doctrine;High;L46051;X
+9508908;Chief of Navy;Armin Pavic;1936;1953;1999;PA;Hydrographic Service Proponent;High;LArmin_Armina_Pavic;X
+9508909;Chief of Navy;Edgar Angeli;1941;1957;1999;PA;Riverine Warfare Doctrine;High;L46042;X
+9508910;Chief of Navy;Andro Vrkljan;1947;1968;1999;PA;Indirect Approach Doctrine;High;LAndro_Vrkljan;X
+9508911;Head of Military Intelligence;Andro Vrkljan;1941;1968;1999;PA;Naval Intelligence Specialist;High;LAndro_Vrkljan;X
+9508912;Chief of Air Force;Viktor Bubanj;1950;1970;1999;LE;Army Aviation Doctrine;High;CRO-KR_Viktor_Bubanj;X
+9508913;Head of Military Intelligence;Viktor Bubanj;1946;1970;1999;LE;Logistics Specialist;High;CRO-KR_Viktor_Bubanj;X
+9508914;Chief of Air Force;Zlatko Rendulic;1954;1970;1999;ML;Tactical Aviation Doctrine;High;LZlatko_Rendulic;X
+9508915;Minister of Armament;Zlatko Rendulic;1954;1970;1999;ML;Air to Ground Proponent;High;LZlatko_Rendulic;X
+9508916;Chief of Air Force;Adalbert Rogulja;1941;1963;1999;PA;Aviation Organizer;High;L44629;X
+9508917;Chief of Air Force;Franjo Dzal;1945;1970;1999;FA;Air Superiority Doctrine;High;BOS-KR_Franjo_Dzal;X
+9599014;Minister of Armament;Kalman Daranyi;1938;1964;1999;FA;rearmament industrialist;High;M21053;X

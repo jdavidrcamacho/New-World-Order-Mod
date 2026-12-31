@@ -114,7 +114,7 @@ technology =
     name      = TECH_APP_ARMOR_146_NAME
     position  = { x = 24 y = 105 }
     picture   = "DH2650"
-    year      = 1928
+    year      = 1929
     # Armor Plating
     component = { id = 21461 name = TECH_CMP_ARMOR_146_1_NAME type = mechanics difficulty = 5 }
     # Basic Tank Gun
@@ -1633,7 +1633,7 @@ technology =
     component = { id = 21042 name = TECH_CMP_ARMOR_301_2_NAME type = mechanics difficulty = 5 }
     # Heavy HEAT Ammo
     component = { id = 21043 name = TECH_CMP_ARMOR_301_3_NAME type = munitions difficulty = 5 }
-    # 360º Traverse
+    # 360 Traverse
     component = { id = 21044 name = TECH_CMP_ARMOR_301_4_NAME type = mechanics difficulty = 5 }
     # Fast Deployment Training
     component = { id = 21045 name = TECH_CMP_ARMOR_301_5_NAME type = training difficulty = 5 }
@@ -2472,7 +2472,7 @@ technology =
     component = { id = 2814 name = TECH_CMP_ARMOR_81_4_NAME type = electronics difficulty = 2 }
     # Readiness Training
     component = { id = 2815 name = TECH_CMP_ARMOR_81_5_NAME type = training difficulty = 2 }
-    required  = { 2450 }
+    required  = { 2800 }
     effects =
     { command = { type = activate_unit_type which = anti_air }
       command = { type = new_model which = anti_air value = 0 }
@@ -2964,7 +2964,7 @@ technology =
     name      = TECH_APP_ARMOR_304_NAME
     position  = { x = 160 y = 435 }
     picture   = "21070"
-    year      = 1943
+    year      = 1944
     # Glider Capable Armor Design
     component = { id = 21071 name = TECH_CMP_ARMOR_304_1_NAME type = vehicle_engineering difficulty = 4 double_time = yes }
     # 37mm Tank Gun
@@ -3025,6 +3025,80 @@ technology =
     effects =
     { command = { type = new_model which = glider_armor value = 3 }
       command = { type = scrap_model which = glider_armor value = 2 }
+    }
+  }
+  # Digital Fire-Control Armor
+  application =
+  { id        = 22970
+    name      = TECH_APP_ARMOR_320_NAME
+    position  = { x = 296 y = 461 }
+    picture   = "21160"
+    year      = 1991
+    # Thermal Sights
+    component = { id = 22971 name = TECH_CMP_ARMOR_320_1_NAME type = electronics difficulty = 12 }
+    # Laser Rangefinders
+    component = { id = 22972 name = TECH_CMP_ARMOR_320_2_NAME type = technical_efficiency difficulty = 12 }
+    # Stabilized Main Guns
+    component = { id = 22973 name = TECH_CMP_ARMOR_320_3_NAME type = artillery difficulty = 12 }
+    # Digital Ballistic Computers
+    component = { id = 22974 name = TECH_CMP_ARMOR_320_4_NAME type = mathematics difficulty = 12 }
+    # Crew Interface Testing
+    component = { id = 22975 name = TECH_CMP_ARMOR_320_5_NAME type = vehicle_engineering difficulty = 12 double_time = yes }
+    required  = { 21160 53110 }
+    effects =
+    { command = { type = hard_attack which = armor value = 1 }
+      command = { type = hard_attack which = mechanized value = 1 }
+      command = { type = night_attack which = armor value = 5 }
+      command = { type = night_defense which = armor value = 5 }
+    }
+  }
+  # Modular Composite Protection
+  application =
+  { id        = 22980
+    name      = TECH_APP_ARMOR_321_NAME
+    position  = { x = 296 y = 479 }
+    picture   = "21160"
+    year      = 1996
+    # Ceramic Composite Arrays
+    component = { id = 22981 name = TECH_CMP_ARMOR_321_1_NAME type = chemistry difficulty = 13 }
+    # Explosive Reactive Armor Packages
+    component = { id = 22982 name = TECH_CMP_ARMOR_321_2_NAME type = munitions difficulty = 13 }
+    # Spall Liners
+    component = { id = 22983 name = TECH_CMP_ARMOR_321_3_NAME type = mechanics difficulty = 13 }
+    # Modular Field Replacement
+    component = { id = 22984 name = TECH_CMP_ARMOR_321_4_NAME type = technical_efficiency difficulty = 13 }
+    # Protection Trials
+    component = { id = 22985 name = TECH_CMP_ARMOR_321_5_NAME type = vehicle_engineering difficulty = 13 double_time = yes }
+    required  = { 22970 21250 }
+    effects =
+    { command = { type = defensiveness which = armor value = 2 }
+      command = { type = toughness which = armor value = 2 }
+      command = { type = defensiveness which = mechanized value = 1 }
+      command = { type = softness which = armor value = -1 }
+    }
+  }
+  # Unmanned Ground Reconnaissance
+  application =
+  { id        = 22990
+    name      = TECH_APP_ARMOR_322_NAME
+    position  = { x = 296 y = 497 }
+    picture   = "21250"
+    year      = 1999
+    # Remote Control Links
+    component = { id = 22991 name = TECH_CMP_ARMOR_322_1_NAME type = electronics difficulty = 14 }
+    # Compact Diesel-Electric Drives
+    component = { id = 22992 name = TECH_CMP_ARMOR_322_2_NAME type = mechanics difficulty = 14 }
+    # Stabilized Sensor Masts
+    component = { id = 22993 name = TECH_CMP_ARMOR_322_3_NAME type = technical_efficiency difficulty = 14 }
+    # Tactical Data Relay
+    component = { id = 22994 name = TECH_CMP_ARMOR_322_4_NAME type = mathematics difficulty = 14 }
+    # Field Prototype Trials
+    component = { id = 22995 name = TECH_CMP_ARMOR_322_5_NAME type = vehicle_engineering difficulty = 14 double_time = yes }
+    required  = { 22980 30060 }
+    effects =
+    { command = { type = intelligence which = us value = 2 }
+      command = { type = army_detection which = us value = 2 }
+      command = { type = surprise which = land value = 2 }
     }
   }
 }

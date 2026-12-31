@@ -75,7 +75,7 @@ deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/CGX_CHI_Ally.ai" }
-		command = { type = ai which = "Air_Ground.ai" }
+		command = { type = ai which = "air_ground.ai" }
 		command = { type = local_clrflag which = CGXInvadeCHI }
 		command = { type = relation which = CHI value = 100 }
 		command = { type = relation which = JAP value = -50 }
@@ -168,7 +168,7 @@ deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/WAR_Backoff.ai" }
-		command = { type = ai which = "Air_Ground.ai" }
+		command = { type = ai which = "air_ground.ai" }
 	}
 }
 ################
@@ -193,6 +193,6 @@ event = {
 deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
-		command = { type = ai which = "switch/Ferocity_Yes.ai" }
+		command = { type = ai which = "switch/ferocity_yes.ai" }
 	}
 }

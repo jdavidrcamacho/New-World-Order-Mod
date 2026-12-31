@@ -86,3 +86,11 @@ POL;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 60165;Stanislaw Skalski;TPL2770;8;1940;2000;aeronautics;fighter_tactics;individual_courage;training;centralized_execution;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 60166;Stanislaw Sosabowski;TPL2762;6;1941;1967;aeronautics;combined_arms_focus;small_unit_tactics;airborne_training;general_equipment;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 600190;Oddzial II Sztabu Generalnego Wojska Polskiego;T600190;5;1918;1945;small_unit_tactics;rt_user_2;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000856;Lubelska Wytwornia Samolotow;T_POL_LWS;4;1920;1944;aeronautics;fighter_design;bomber_design;mechanics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000857;Stocznia Gdanska;T_POL_Stocznia_Gdanska;4;1890;2000;naval_engineering;naval_artillery;submarine_design;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000858;Panstwowe Wytwornie Uzbrojenia;T2703;6;1922;2000;artillery;general_equipment;munitions;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000859;Tadeusz Kossakowski;T_POL_Tadeusz_Kossakowski;5;1930;1946;small_unit_tactics;maneuver_tactics;general_equipment;training;vehicle_engineering;management;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000860;Ludwik Spiess i Syn;T_POL_Ludwik_Spiess;5;1823;2000;medicine;chemistry;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000861;Wilhelm Orlik-Rückemann;T_POL_Wilhelm_Orlik-Ruckemann;5;1927;1960;small_unit_tactics;decentralized_execution;combined_arms_focus;maneuver_tactics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000862;Jozef Szydlowski;T_POL_Joseph_Szydlowski;4;1938;2000;rocketry;aeronautics;mechanics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000863;Podlaska Wytwornia Samolotow;T_POL_PWS;5;1923;1944;aeronautics;fighter_design;general_equipment;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

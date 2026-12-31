@@ -7,3 +7,13 @@ GEO;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 475006;Military School in Tbilisi;100422;1;1890;2000;small_unit_tactics;centralized_execution;infantry_focus;training;general_equipment;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 475007;Central Scientific Archive of Georgia;100423;1;1890;2000;management;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 475008;Physical Obervatory in Tbilisi;100424;2;1890;2000;mathematics;electronics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000531;Tbilisi Aircraft State Association;GEO_TbilisiAircraftStateAssociation;3;1930;1946;aeronautics;fighter_design;bomber_design;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000532;Poti Shipyard;T10401;2;1930;2000;naval_engineering;naval_artillery;general_equipment;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000533;Chiatura Mining Complexes;GEO_Chiatura;4;1930;2000;chemistry;general_equipment;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000534;Armavirzavod;T10401;3;1969;2000;mechanics;chemistry;general_equipment;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000535;Khram Hydroelectric Construction Trust;T_GEO_Khram_Hydroelectric;4;1930;2000;electronics;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000536;Giorgi N. Khimshiashvili;T_GEO_Giorgi_Khimshiashvili;4;1936;1946;small_unit_tactics;decentralized_execution;combined_arms_focus;maneuver_tactics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000537;Aleksandr Nadiradze;T_GEO_Aleksandr_Nadiradze;5;1945;2000;rocketry;aeronautics;artillery;mechanics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000538;Beriashvili Aircraft Company;T_GEO_Giorgi_Beriashvili;4;1938;2000;aeronautics;fighter_design;mechanics;munitions;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000539;Novorossijsk Shipyards;T88893;2;1969;2000;naval_engineering;naval_artillery;mechanics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000540;Junker Military School;GEO_JunkerSchool;3;1930;2000;small_unit_tactics;centralized_execution;infantry_focus;artillery;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

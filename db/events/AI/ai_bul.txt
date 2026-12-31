@@ -35,7 +35,7 @@ deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		#command = { type = ai which = "switch/EXP_Russia.ai" }
-		command = { type = ai which = "Air_Ground.ai" }
+		command = { type = ai which = "air_ground.ai" }
 	}
 }
 ################

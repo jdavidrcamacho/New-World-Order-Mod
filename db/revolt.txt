@@ -2682,14 +2682,14 @@ U22 = { # DEN
  } 
  
 U23 = { # Saarprotektorat 
- date = { day = 0 month = january year = 1965 } 
- expirydate = { day = 29 month = december year = 1966 } 
- minimum = { 127 } 
+ date = { day = 0 month = january year = 1933 } 
+ expirydate = { day = 29 month = december year = 1999 } 
+ minimum = { 127 131 } 
  min = 1
  extra = { } 
  capital = 127 
  revolt = no 
- Country = { FRA U01 ENG USA CAN NZL AST }
+ Country = { GER FRA U01 ENG USA CAN NZL AST }
  } 
  
 U24 = { # Allied occ ger 
@@ -3055,7 +3055,7 @@ U49 = { # AOI
 
 U50 = { #Hejaz #added a revolt-tag for U50 # Hejaz, to allow Saudi-Arabia to properly form and wage war
 	date = { day = 0 month = january year = 1914 }
-	expirydate = { day = 29 month = december year = 1963 }
+	expirydate = { day = 29 month = december year = 1999 }
 	minimum = {
 		1048 1049
 	}
@@ -3068,22 +3068,20 @@ U50 = { #Hejaz #added a revolt-tag for U50 # Hejaz, to allow Saudi-Arabia to pro
 	}
 	capital = 1048
 	regular_id = SAU
-	liberate = no
 }
 
 UTC = { # Volunteers army by Rhysaxiel
 	date = { day = 0 month = january year = 1914 } 
-	expirydate = { day = 29 month = december year = 1930 } 
+	expirydate = { day = 29 month = december year = 1999 } 
 	minimum = {	644 } 
 	extra = {} 
-	liberate = no
 	revolt = no
 	capital = 644 
 } 
 
 UER = { # Ufa Directorate
 	date = { day = 0 month = january year = 1914 } 
-	expirydate = { day = 29 month = december year = 1930 } 
+	expirydate = { day = 29 month = december year = 1999 } 
 	minimum = { 
 		1131 #Ufa
 		1138 #Omsk
@@ -3159,7 +3157,6 @@ UER = { # Ufa Directorate
 		1195 #Tetyukhe
 		1196 #Nikolsk-Ussuriysky
 	} 
-	liberate = no
 	revolt = no
 	capital = 1138  #Omsk
 } 
@@ -3174,11 +3171,10 @@ UPE = { # East Turkestan
 
 UGS = { # Arkhangelsk Government
 	date = { day = 0 month = january year = 1914 } 
-	expirydate = { day = 29 month = december year = 1930 } 
+	expirydate = { day = 29 month = december year = 1999 } 
 	minimum = { 542  } 
 	extra = { 688 545 546 541 538 540 537 } 
 	capital = 542 
-	liberate = no
 	revolt = no
 } 
 # New World Order
@@ -3189,7 +3185,6 @@ UPS = { # Dem. Rep. of Afghanistan
  minimum = { 2168 2172 } 
  extra = { } 
  capital = 2172 
- liberate = no
  } 
  
 UIR = { # Bangladesh
@@ -3198,16 +3193,14 @@ UIR = { # Bangladesh
  minimum = { 1449 1439 1445 1444 1450 } 
  extra = { 1440 1441 1447 } 
  capital = 1445 
- liberate = no
  } 
  
 UAP = { # Biafra
  date = { day = 0 month = january year = 1960 } 
  expirydate = { day = 29 month = december year = 1999 } 
  minimum = { 930 } 
- extra = { } 
+ extra = { 931 935 } 
  capital = 930 
- liberate = no
  } 
  
 UTL = { # Zambia
@@ -3322,7 +3315,7 @@ U60 = { # Newfoundland
 
 U37 = { # United Baltic Duchy
 	date = { day = 0 month = january year = 1914 } 
-	expirydate = { day = 29 month = december year = 1929 } 
+	expirydate = { day = 29 month = december year = 1999 } 
 	minimum = { 264 }
 	extra = { 265 266 267 268 269 270 271 272 273 274 275 }
 	capital = 264 #Riga
@@ -3336,10 +3329,23 @@ U38 = { # Free Territory of Trieste
  capital = 404 
  } 
 
+U64 = { # Bavarian Nazi Germany staging tag
+ date = { day = 0 month = january year = 1933 }
+ expirydate = { day = 29 month = december year = 1999 }
+ minimum = { 176 177 179 }
+ min = 1
+ extra = { }
+ capital = 179
+ revolt = no
+ regular_id = GER
+ intrinsic_gov_type = nazi
+ country = { DFR }
+}
+
 
 U62 = { # Far Eastern Host
 	date = { day = 0 month = january year = 1914 }
-	expirydate = { day = 29 month = december year = 1929 }
+	expirydate = { day = 29 month = december year = 1999 }
 	minimum = { 1169 }
 	extra = {
 		#Zabaikalye area
@@ -3362,14 +3368,276 @@ U62 = { # Far Eastern Host
 	}
 	capital = 1169 #Chita
 	revolt = no
-	liberate = no
 }
 
 U74 = { # East Hebei/Imperial China
 	date = { day = 0 month = january year = 1914 } 
-	expirydate = { day = 29 month = december year = 1964 } 
+	expirydate = { day = 29 month = december year = 1999 } 
 	minimum = { 1247 }
 	capital = 1247 #Beijing
 	revolt = no
-	liberate = no
+}
+
+#########################################################################
+# NWO3 releasable legacy and alternate countries
+#########################################################################
+
+U36 = { # Zhili Clique
+	date = { day = 0 month = january year = 1914 }
+	expirydate = { day = 29 month = december year = 1999 }
+	minimum = { 1241 }
+	extra = { 1236 1242 1243 1245 1246 1247 }
+	capital = 1241 # Tianjin
+	regular_id = CHI
+}
+
+U52 = { # Jebel Shammar
+	date = { day = 0 month = january year = 1914 }
+	expirydate = { day = 29 month = december year = 1999 }
+	minimum = { 1044 }
+	extra = { 1045 1046 1048 }
+	capital = 1044 # Hayel
+	regular_id = SAU
+}
+
+U57 = { # Constitucionalistas
+	date = { day = 0 month = january year = 1914 }
+	expirydate = { day = 29 month = december year = 1999 }
+	minimum = { 1974 }
+	extra = { 1966 1967 1968 1969 1970 1971 1972 1973 1975 1976 1977 1978 1979 1980 1981 1982 }
+	capital = 1974 # Mexico City
+	regular_id = MEX
+}
+
+U58 = { # Villistas
+	date = { day = 0 month = january year = 1914 }
+	expirydate = { day = 29 month = december year = 1999 }
+	minimum = { 1977 }
+	extra = { 1967 1975 1976 1978 1979 1980 1981 }
+	capital = 1977 # Ciudad Juarez
+	regular_id = MEX
+}
+
+U59 = { # Zapatistas
+	date = { day = 0 month = january year = 1914 }
+	expirydate = { day = 29 month = december year = 1999 }
+	minimum = { 1972 }
+	extra = { 1965 1969 1970 1971 1974 }
+	capital = 1972 # Acapulco
+	regular_id = MEX
+}
+
+U61 = { # Don Republic
+	date = { day = 0 month = january year = 1914 }
+	expirydate = { day = 29 month = december year = 1999 }
+	minimum = { 644 }
+	extra = { 642 643 645 649 659 661 662 663 697 }
+	capital = 644 # Rostov-on-Don
+	regular_id = RUS
+}
+
+U63 = { # Czechoslovak Legion
+	date = { day = 0 month = january year = 1914 }
+	expirydate = { day = 29 month = december year = 1999 }
+	minimum = { 668 }
+	extra = { 656 664 665 669 670 674 675 }
+	capital = 668 # Samara
+}
+
+U66 = { # Principality of the Pindus
+	date = { day = 0 month = january year = 1933 }
+	expirydate = { day = 29 month = december year = 1999 }
+	minimum = { 369 }
+	extra = { }
+	capital = 369 # Metsovo
+	intrinsic_gov_type = fascist
+}
+
+U67 = { # Fengtian Clique
+	date = { day = 0 month = january year = 1914 }
+	expirydate = { day = 29 month = december year = 1999 }
+	minimum = { 1214 }
+	extra = { 1197 1198 1199 1200 1201 1202 1203 1204 1205 1206 1207 1208 1209 1210 1211 1212 1213 1215 1216 1217 1218 1220 1235 1236 1237 }
+	capital = 1214 # Shenyang
+	regular_id = CHI
+}
+
+UCH = { # Republic of China
+	date = { day = 0 month = january year = 1914 }
+	expirydate = { day = 29 month = december year = 1999 }
+	minimum = { 1337 }
+	extra = { 1241 1247 1243 1245 1246 1251 1252 1253 1254 1299 1303 1316 1317 1318 1319 1320 1321 1322 1323 1324 1325 1326 1331 1332 1333 1334 1336 1338 1339 1340 1341 1342 1343 1344 1345 1346 1347 1348 }
+	capital = 1337 # Nanjing
+	regular_id = CHI
+}
+
+UCS = { # The Confederates
+	date = { day = 0 month = january year = 1933 }
+	expirydate = { day = 29 month = december year = 1999 }
+	minimum = { 1813 }
+	extra = { 1810 1811 1812 1814 1815 1816 1817 1818 1915 1918 1929 1930 1931 1932 1934 1935 1936 1937 1939 1940 1942 1943 1944 1945 1947 1948 1949 1950 1951 1952 1953 1954 1955 1956 1957 1958 1960 1961 1962 1963 1964 }
+	capital = 1813 # Richmond
+	regular_id = USA
+	intrinsic_gov_type = paternal_autocrat
+}
+
+UES = { # European Union
+	date = { day = 0 month = january year = 1950 }
+	expirydate = { day = 29 month = december year = 1999 }
+	minimum = { 107 }
+	extra = {
+		37 38 39 40 41 42 43 44 45 46 47 48
+		49 50 51 52 53 54 55 56 57 58 59 60
+		61 62 63 64 65 66 67 68 69 70 71 72
+		73 74 75 76 77 78 79 80 81 82 83 84
+		85 86 87 88 89 90 91 92 93 94 95 96
+		97 98 99 100 101 102 103 104 105 106 108 109
+		110 111 112 113 114 115 116 117 118 119 120 121
+		122 123 124 125 126 127 128 129 130 131 132 133
+		134 135 136 137 138 139 140 141 142 143 144 145
+		146 147 148 149 150 151 152 153 154 156 157 160
+		162 163 169 170 171 172 173 174 175 176 177 178
+		179 180 393 394 395 396 398 399 400 401 402 404
+		405 407 408 410 411 412 413 414 415 416 417 418
+		419 420 421 422 423 424 425 426 427 428 430 431
+		432 433 434 435
+	}
+	capital = 107 # Strasbourg
+	intrinsic_gov_type = social_liberal
+}
+
+UIC = { # Indo China
+	date = { day = 0 month = january year = 1933 }
+	expirydate = { day = 29 month = december year = 1999 }
+	minimum = { 1395 }
+	extra = { 1391 1392 1393 1394 1396 1397 1398 1399 1400 1401 1402 1403 1404 1405 }
+	capital = 1395 # Hanoi
+	regular_id = IDC
+}
+
+UPR = { # Prussia
+	date = { day = 0 month = january year = 1933 }
+	expirydate = { day = 29 month = december year = 1999 }
+	minimum = { 184 }
+	extra = {
+		126 127 128 129 130 131
+		137 138 139 140
+		141 142 143 144 145
+		146 147 148 149
+		150 151
+		155 156 157 158 159 160 161 162 163
+		164 165 166 167 168
+		181 182 183 185
+	}
+	claims = { 221 222 223 224 225 226 227 }
+	capital = 184 # Koenigsberg
+	regular_id = GER
+	intrinsic_gov_type = paternal_autocrat
+}
+
+USN = { # United States of North America
+	date = { day = 0 month = january year = 1933 }
+	expirydate = { day = 29 month = december year = 1999 }
+	minimum = { 1809 }
+	extra = {
+		1784 1785 1786 1787 1788 1789 1790 1791 1792 1793
+		1794 1795 1796 1797 1798 1799 1800 1801 1802 1803
+		1804 1805 1806 1807 1808 1810 1811 1812 1813 1814
+		1815 1816 1817 1818 1819 1820 1821 1822 1823 1824
+		1825 1826 1827 1828 1829 1830 1831 1832 1833 1834
+		1835 1836 1837 1838 1839 1840 1841 1842 1843 1844
+		1845 1846 1847 1848 1849 1850 1851 1852 1853 1854
+		1855 1856 1857 1858 1859 1860 1861 1862 1863 1864
+		1865 1866 1867 1868 1869 1870 1871 1872 1873 1874
+		1875 1876 1877 1878 1879 1880 1881 1882 1883 1884
+		1885 1886 1887 1888 1889 1890 1891 1892 1893 1894
+		1895 1896 1897 1898 1899 1900 1901 1902 1903 1904
+		1905 1906 1907 1908 1909 1910 1911 1912 1913 1914
+		1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+		1925 1926 1927 1928 1929 1930 1931 1932 1933 1934
+		1935 1936 1937 1938 1939 1940 1941 1942 1943 1944
+		1945 1946 1947 1948 1949 1950 1951 1952 1953 1954
+		1955 1956 1957 1958 1959 1960 1961 1962 1963 1964
+	}
+	capital = 1809 # Washington
+	regular_id = USA
+	intrinsic_gov_type = social_liberal
+}
+
+VIC = { # Vichy France
+	date = { day = 0 month = january year = 1933 }
+	expirydate = { day = 29 month = december year = 1999 }
+	minimum = { 74 }
+	extra = { 64 71 72 73 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 }
+	capital = 74 # Vichy
+	regular_id = FRA
+	intrinsic_gov_type = fascist
+}
+
+U54 = { # West Ukrainian People's Republic
+	date = { day = 0 month = january year = 1914 }
+	expirydate = { day = 29 month = december year = 1999 }
+	minimum = { 242 }
+	extra = { 238 239 240 241 }
+	capital = 242
+	intrinsic_gov_type = social_liberal
+}
+
+U55 = { # Mountain Republic
+	date = { day = 0 month = january year = 1914 }
+	expirydate = { day = 29 month = december year = 1999 }
+	minimum = { 702 }
+	extra = { 696 698 700 701 703 704 705 707 }
+	claims = { 693 694 695 }
+	capital = 702
+	intrinsic_gov_type = paternal_autocrat
+}
+
+U56 = { # Free Territory
+	date = { day = 0 month = january year = 1914 }
+	expirydate = { day = 29 month = december year = 1999 }
+	minimum = { 630 }
+	extra = { 623 624 627 631 }
+	capital = 630
+	intrinsic_gov_type = leninist
+}
+
+U65 = { # Crimea
+	date = { day = 0 month = january year = 1914 }
+	expirydate = { day = 29 month = december year = 1999 }
+	minimum = { 638 }
+	extra = { 637 639 640 641 }
+	capital = 638
+	intrinsic_gov_type = social_liberal
+}
+
+U68 = { # Khiva
+	date = { day = 0 month = january year = 1914 }
+	expirydate = { day = 29 month = december year = 1999 }
+	minimum = { 1102 }
+	extra = { 1097 1098 1101 }
+	capital = 1102
+	intrinsic_gov_type = paternal_autocrat
+}
+
+U69 = { # Bukhara
+	date = { day = 0 month = january year = 1914 }
+	expirydate = { day = 29 month = december year = 1999 }
+	minimum = { 1100 }
+	extra = { 1099 1101 1103 }
+	capital = 1100
+	intrinsic_gov_type = paternal_autocrat
+}
+
+U00 = { # Polish-Lithuanian Commonwealth
+	date = { day = 1 month = january year = 1933 }
+	expirydate = { day = 29 month = december year = 1999 }
+	minimum = { 232 262 }
+	extra = {
+		221 222 223 224 225 226 227 228 229 230 231
+		233 234 235 236 237 238 239 240 241 242 243
+		244 245 246 247 248 249 250 251 252 253 254
+		255 256 257 258 259 260 261 263
+	}
+	capital = 232
 }

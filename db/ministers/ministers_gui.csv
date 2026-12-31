@@ -45,3 +45,312 @@ GUI;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 665121;Chief of Army;Lansana Conté;1984;2012;2012;PA;Decisive Battle Doctrine;High;GUI1;X
 665122;Chief of Navy;Lansana Conté;1984;2012;2012;PA;Open Seas Doctrine;High;GUI1;X
 665123;Chief of Air Force;Lansana Conté;1984;2012;2012;PA;Vertical Envelopment Doctrine;High;GUI1;X
+9507607;Head of State;Albert Liurette;1936;1964;1999;LE;Insignificant Layman;Very High;AFR_albert_liurette;X
+9507608;Head of State;Felix Houphouet-Boigny;1936;1964;1999;LWR;Popular Figurehead;High;unknownminister;X
+9507609;Head of State;Milton Margai;1936;1964;1999;LWR;Weary Stiffneck;High;unknownminister;X
+9507610;Head of Government;Albert Liurette;1936;1964;1999;LE;Happy Amateur;Very High;AFR_albert_liurette;X
+9507611;Head of Government;Felix Houphouet-Boigny;1936;1964;1999;LWR;Corporate Suit;High;unknownminister;X
+9507612;Head of Government;Albert Margai;1936;1964;1999;LWR;Political Protege;High;unknownminister;X
+9507613;Foreign Minister;Amílcar Lopes da Costa Cabral;1944;1964;1999;LWR;Apologetic Clerk;Very High;Costa Cabral;X
+9507614;Foreign Minister;Albert Margai;1936;1964;1999;LWR;The Cloak N Dagger Schemer;Very High;unknownminister;X
+9507615;Foreign Minister;Eustace Taylor Cummings;1936;1964;1999;LWR;Ideological Crusader;High;unknownminister;X
+9507616;Foreign Minister;Albert Liurette;1936;1964;1999;LE;Biased Intellectual;Very High;AFR_albert_liurette;X
+9507617;Foreign Minister;Lamina Sankoh;1936;1964;1999;LWR;General Staffer;Very High;unknownminister;X
+9507618;Foreign Minister;Felix Houphouet-Boigny;1936;1964;1999;LWR;Great Compromiser;High;unknownminister;X
+9507619;Foreign Minister;Milton Margai;1936;1964;1999;LWR;Iron Fisted Brute;Very High;unknownminister;X
+9507620;Minister of Armament;Fode Mamadou Toure;1936;1964;1999;LWR;Administrative Genius;Very High;Toure;X
+9507621;Minister of Armament;Albert Liurette;1936;1964;1999;LE;Theoretical Scientist;Very High;AFR_albert_liurette;X
+9507622;Minister of Armament;Lamina Sankoh;1936;1964;1999;LWR;Military Entrepreneur;Medium;unknownminister;X
+9507623;Minister of Armament;Loffo Camara;1945;1964;1999;LWR;Tank Proponent;Very High;Camara;X
+9507624;Minister of Armament;Auguste Denise;1936;1964;1999;LWR;Air Superiority Proponent;Very High;unknownminister;X
+9507625;Minister of Armament;Kande Bureh;1936;1964;1999;LWR;Infantry Proponent;Very High;unknownminister;X
+9507626;Minister of Armament;Diawadou Barry;1936;1964;1999;LWR;Strategic Air Proponent;Very High;Barry1;X
+9507627;Minister of Armament;Felix Houphouet-Boigny;1936;1964;1999;LWR;Resource Industrialist;Very High;unknownminister;X
+9507628;Minister of Armament;Étienne Djaument;1936;1964;1999;LE;Battle Fleet Proponent;Very High;Djaument;X
+9507629;Minister of Armament;Albert Margai;1936;1964;1999;LWR;Corrupt Kleptocrat;Very High;unknownminister;X
+9507630;Minister of Armament;Ahmad Sekou Toure;1942;1964;1999;LWR;Laissez-Faire Capitalist;Very High;unknownminister;X
+9507631;Minister of Armament;Victor Biaka Boda;1936;1964;1999;LWR;Submarine Proponent;Very High;Boda;X
+9507632;Minister of Armament;Sanak Stephens;1936;1964;1999;LWR;Air to Ground Proponent;Very High;unknownminister;X
+9507633;Minister of Armament;Isaac Theophilus Akunna Wallace-Johnson;1936;1964;1999;LE;Air to Sea Proponent;Very High;Wallace-Johnson;X
+9507634;Minister of Security;Ahmad Sekou Toure;1942;1964;1999;LWR;Crime Fighter;Medium;unknownminister;X
+9507635;Minister of Security;Philippe Grégoire Yacé;1940;1964;1999;LWR;Man of the People;Very High;Yacé;X
+9507636;Minister of Security;Eustace Taylor Cummings;1936;1964;1999;LWR;Efficient Sociopath;Very High;unknownminister;X
+9507637;Minister of Security;Milton Margai;1936;1964;1999;LWR;Prince of Terror;Very High;unknownminister;X
+9507638;Minister of Security;Albert Liurette;1936;1964;1999;LE;Silent Lawyer;Very High;AFR_albert_liurette;X
+9507639;Minister of Security;Albert Margai;1936;1964;1999;LWR;Crooked Kleptocrat;Very High;unknownminister;X
+9507640;Minister of Security;Fode Mamadou Toure;1936;1964;1999;LWR;Compassionate Gentleman;Very High;Toure;X
+9507641;Minister of Security;Amílcar Lopes da Costa Cabral;1944;1964;1999;LWR;Back Stabber;Very High;Costa Cabral;X
+9507642;Head of Military Intelligence;Eustace Taylor Cummings;1936;1964;1999;LWR;Political Specialist;Very High;unknownminister;X
+9507643;Head of Military Intelligence;Albert Liurette;1936;1964;1999;LE;Technical Specialist;Very High;AFR_albert_liurette;X
+9507644;Head of Military Intelligence;Albert Margai;1936;1964;1999;LWR;Dismal Enigma;Very High;unknownminister;X
+9507645;Head of Military Intelligence;Kande Bureh;1936;1964;1999;LWR;Logistics Specialist;Medium;unknownminister;X
+9507646;Head of Military Intelligence;Felix Houphouet-Boigny;1936;1964;1999;LWR;Industrial Specialist;Very High;unknownminister;X
+9507647;Head of Military Intelligence;Boubacar Diallo Telli;1945;1964;1999;LWR;Naval Intelligence Specialist;Very High;Telli;X
+9507648;Chief of Staff;Kande Bureh;1936;1964;1999;LWR;School of Mass Combat;Very High;unknownminister;X
+9507649;Chief of Staff;Loffo Camara;1945;1964;1999;LWR;School of Fire Support;Medium;Camara;X
+9507650;Chief of Staff;Lamina Sankoh;1936;1964;1999;LWR;School of Defence;Very High;unknownminister;X
+9507651;Chief of Staff;Emmanuel Cummings;1936;1964;1999;LWR;School of Manoeuvre;Very High;unknown;X
+9507652;Chief of Staff;Sanak Stephens;1936;1964;1999;LWR;School of Psychology;Very High;unknownminister;X
+9507653;Chief of Army;Kande Bureh;1936;1964;1999;LWR;Decisive Battle Doctrine;Very High;unknownminister;X
+9507654;Chief of Army;Loffo Camara;1945;1964;1999;LWR;Armoured Spearhead Doctrine;Very High;Camara;X
+9507655;Chief of Army;Lamina Sankoh;1936;1964;1999;LWR;Static Defence Doctrine;Very High;unknownminister;X
+9507656;Chief of Army;Emmanuel Cummings;1936;1964;1999;LWR;Elastic Defence Doctrine;Very High;unknown;X
+9507657;Chief of Army;Sanak Stephens;1936;1964;1999;LWR;Guns and Butter Doctrine;Medium;unknownminister;X
+9507658;Chief of Navy;Victor Biaka Boda;1936;1964;1999;LWR;Indirect Approach Doctrine;Very High;Boda;X
+9507659;Chief of Navy;Raymond Sarif Easmon;1936;1964;1999;LWR;Base Control Doctrine;Medium;unknown;X
+9507660;Chief of Navy;Étienne Djaument;1936;1964;1999;LE;Decisive Naval Battle Doctrine;Very High;Djaument;X
+9507661;Chief of Navy;Boubacar Diallo Telli;1945;1964;1999;LWR;Open Seas Doctrine;Very High;Telli;X
+9507662;Chief of Navy;Isaac Theophilus Akunna Wallace-Johnson;1936;1964;1999;LE;Power Projection Doctrine;Very High;Wallace-Johnson;X
+9507663;Chief of Air Force;Sanak Stephens;1936;1964;1999;LWR;Army Aviation Doctrine;Very High;unknownminister;X
+9507664;Chief of Air Force;Isaac Theophilus Akunna Wallace-Johnson;1936;1964;1999;LE;Naval Aviation Doctrine;Very High;Wallace-Johnson;X
+9507665;Chief of Air Force;Auguste Denise;1936;1964;1999;LWR;Air Superiority Doctrine;Medium;unknownminister;X
+9507666;Chief of Air Force;Diawadou Barry;1936;1964;1999;LWR;Carpet Bombing Doctrine;Very High;Barry1;X
+9507667;Chief of Air Force;Raymond Sarif Easmon;1936;1964;1999;LWR;Vertical Envelopment Doctrine;Very High;unknown;X
+9507668;Head of State;Ernest Samuel Beoku-Betts;1936;1964;1999;ML;Benevolent Gentleman;Very High;Beoku-Betts;X
+9507669;Head of Government;Ernest Samuel Beoku-Betts;1936;1964;1999;ML;Flamboyant Tough Guy;Very High;Beoku-Betts;X
+9507670;Foreign Minister;Humonya;1936;1964;1999;ML;Ideological Crusader;Very High;Madam_Humonya;X
+9507671;Foreign Minister;Comigna Sano;1936;1964;1999;ML;General Staffer;Very High;unknown;X
+9507672;Foreign Minister;Ernest Samuel Beoku-Betts;1936;1964;1999;ML;Apologetic Clerk;Very High;Beoku-Betts;X
+9507673;Foreign Minister;John Karefa Smart;1936;1964;1999;ML;Great Compromiser;Very High;unknownminister;X
+9507674;Minister of Armament;John Karefa Smart;1936;1964;1999;ML;Resource Industrialist;Very High;unknownminister;X
+9507675;Minister of Armament;Comigna Sano;1936;1964;1999;ML;Military Entrepreneur;Very High;unknown;X
+9507676;Minister of Armament;François-Joseph Amon d'Aby;1939;1964;1999;ML;Infantry Proponent;Very High;d'Aby;X
+9507677;Minister of Armament;Mamba Sano;1945;1964;1999;ML;Tank Proponent;Very High;Sano;X
+9507678;Minister of Armament;Keita Fodiba;1941;1964;1999;ML;Air to Sea Proponent;Very High;unknownminister;X
+9507679;Minister of Armament;Christian Lattier;1945;1964;1999;ML;Submarine Proponent;Very High;Lattier;X
+9507680;Minister of Armament;Louis Lansana Beavogui;1943;1964;1999;ML;Strategic Air Proponent;Very High;Beavogui;X
+9507681;Minister of Armament;Humonya;1936;1964;1999;ML;Corrupt Kleptocrat;Very High;Madam_Humonya;X
+9507682;Minister of Security;Comigna Sano;1936;1964;1999;ML;Back Stabber;Very High;unknown;X
+9507683;Minister of Security;Ernest Samuel Beoku-Betts;1936;1964;1999;ML;Man of the People;Very High;Beoku-Betts;X
+9507684;Minister of Security;John Karefa Smart;1936;1964;1999;ML;Crime Fighter;Medium;unknownminister;X
+9507685;Minister of Security;Humonya;1936;1964;1999;ML;Crooked Kleptocrat;Very High;Madam_Humonya;X
+9507686;Head of Military Intelligence;John Karefa Smart;1936;1964;1999;ML;Industrial Specialist;Very High;unknownminister;X
+9507687;Head of Military Intelligence;Comigna Sano;1936;1964;1999;ML;Logistics Specialist;Very High;unknown;X
+9507688;Head of Military Intelligence;Frédéric Bruly Bouabré;1943;1964;1999;ML;Naval Intelligence Specialist;Very High;Bouabré;X
+9507689;Chief of Staff;Comigna Sano;1936;1964;1999;ML;School of Psychology;Very High;unknown;X
+9507690;Chief of Staff;François-Joseph Amon d'Aby;1939;1964;1999;ML;School of Mass Combat;Very High;d'Aby;X
+9507691;Chief of Staff;Mamba Sano;1945;1964;1999;ML;School of Fire Support;Very High;Sano;X
+9507692;Chief of Army;Comigna Sano;1936;1964;1999;ML;Guns and Butter Doctrine;Very High;unknown;X
+9507693;Chief of Army;François-Joseph Amon d'Aby;1939;1964;1999;ML;Decisive Battle Doctrine;Very High;d'Aby;X
+9507694;Chief of Army;Mamba Sano;1945;1964;1999;ML;Armoured Spearhead Doctrine;Very High;Sano;X
+9507695;Chief of Navy;Keita Fodiba;1941;1964;1999;ML;Power Projection Doctrine;Very High;unknownminister;X
+9507696;Chief of Navy;Christian Lattier;1945;1964;1999;ML;Indirect Approach Doctrine;Very High;Lattier;X
+9507697;Chief of Navy;Frédéric Bruly Bouabré;1943;1964;1999;ML;Open Seas Doctrine;Very High;Bouabré;X
+9507698;Chief of Air Force;Keita Fodiba;1941;1964;1999;ML;Naval Aviation Doctrine;Very High;unknownminister;X
+9507699;Chief of Air Force;Louis Lansana Beavogui;1943;1964;1999;ML;Carpet Bombing Doctrine;Very High;Beavogui;X
+9507700;Head of State;Herbert Christian Bankole-Bright;1936;1964;1999;SL;Die-hard Reformer;Very High;unknown;X
+9507701;Head of Government;Herbert Christian Bankole-Bright;1936;1964;1999;SL;Ambitious Union Boss;Very High;unknown;X
+9507702;Foreign Minister;Henry Josiah Lightfoot Boston;1936;1964;1999;SL;Biased Intellectual;Very High;Boston;X
+9507703;Foreign Minister;Bernard Binlin Dadié;1936;1964;1999;SL;Iron Fisted Brute;Very High;Dadié;X
+9507704;Foreign Minister;Herbert Christian Bankole-Bright;1936;1964;1999;SL;The Cloak N Dagger Schemer;Very High;unknown;X
+9507705;Minister of Armament;Herbert Christian Bankole-Bright;1936;1964;1999;SL;Administrative Genius;Very High;unknown;X
+9507706;Minister of Armament;Ella Koblo Gulama;1941;1964;1999;SL;Air to Ground Proponent;Very High;unknownminister;X
+9507707;Minister of Armament;John William Campbell;1936;1964;1999;SL;Air Superiority Proponent;Very High;unknown;X
+9507708;Minister of Armament;William John Campbell;1936;1964;1999;SL;Battle Fleet Proponent;Very High;unknown;X
+9507709;Minister of Armament;Henry Josiah Lightfoot Boston;1936;1964;1999;SL;Theoretical Scientist;Very High;Boston;X
+9507710;Minister of Armament;Noah Arthur William Cox-George;1936;1964;1999;SL;Laissez-Faire Capitalist;Very High;Cox-George;X
+9507711;Minister of Security;Henry Josiah Lightfoot Boston;1936;1964;1999;SL;Silent Lawyer;Very High;Boston;X
+9507712;Minister of Security;Herbert Christian Bankole-Bright;1936;1964;1999;SL;Efficient Sociopath;Very High;unknown;X
+9507713;Minister of Security;Bernard Binlin Dadié;1936;1964;1999;SL;Prince of Terror;Very High;Dadié;X
+9507714;Minister of Security;Noah Arthur William Cox-George;1936;1964;1999;SL;Compassionate Gentleman;Very High;Cox-George;X
+9507715;Head of Military Intelligence;Bernard Binlin Dadié;1936;1964;1999;SL;Political Specialist;Very High;Dadié;X
+9507716;Head of Military Intelligence;Henry Josiah Lightfoot Boston;1936;1964;1999;SL;Technical Specialist;Very High;Boston;X
+9507717;Head of Military Intelligence;Herbert Christian Bankole-Bright;1936;1964;1999;SL;Dismal Enigma;Very High;unknown;X
+9507718;Chief of Staff;Jean-Baptiste Mockey;1936;1964;1999;SL;School of Defence;Very High;Mockey;X
+9507719;Chief of Staff;Ella Koblo Gulama;1941;1964;1999;SL;School of Manoeuvre;Very High;unknownminister;X
+9507720;Chief of Army;Jean-Baptiste Mockey;1936;1964;1999;SL;Static Defence Doctrine;Very High;Mockey;X
+9507721;Chief of Army;Ella Koblo Gulama;1941;1964;1999;SL;Elastic Defence Doctrine;Very High;unknownminister;X
+9507722;Chief of Navy;William John Campbell;1936;1964;1999;SL;Decisive Naval Battle Doctrine;Very High;unknown;X
+9507723;Chief of Navy;Loubo Augustin Djessou;1937;1964;1999;SL;Base Control Doctrine;Very High;Djessou;X
+9507724;Chief of Air Force;Ella Koblo Gulama;1941;1964;1999;SL;Army Aviation Doctrine;Medium;unknownminister;X
+9507725;Chief of Air Force;Loubo Augustin Djessou;1937;1964;1999;SL;Vertical Envelopment Doctrine;Very High;Djessou;X
+9507726;Chief of Air Force;John William Campbell;1936;1964;1999;SL;Air Superiority Doctrine;Very High;unknown;X
+9507727;Head of State;H.R.M. Usman IV;1936;1964;1999;PA;Powerhungry Demagogue;High;unknown;X
+9507728;Head of State;H.R.M. Sewa Saio;1936;1964;1999;PA;Ruthless Powermonger;High;unknown;X
+9507729;Head of State;McCormack Charles Farrell Easmon;1936;1964;1999;PA;Weary Stiffneck;Very High;unknown;X
+9507730;Head of Government;Haidara Kontorfilli;1936;1964;1999;PA;Spiritual Leader;High;Kontorfilli;X
+9507731;Head of Government;Tamba Songu M'briwa;1936;1964;1999;PA;Corporate Suit;High;M'briwa;X
+9507732;Head of Government;McCormack Charles Farrell Easmon;1936;1964;1999;PA;Backroom Backstabber;Very High;unknown;X
+9507733;Foreign Minister;Mohammed Sanusi Mustapha;1941;1964;1999;PA;Apologetic Clerk;Very High;unknownminister;X
+9507734;Foreign Minister;McCormack Charles Farrell Easmon;1936;1964;1999;PA;The Cloak N Dagger Schemer;Very High;unknown;X
+9507735;Foreign Minister;Soulemayne Kante;1942;1964;1999;PA;Ideological Crusader;Very High;Kante;X
+9507736;Foreign Minister;Haidara Kontorfilli;1936;1964;1999;PA;Biased Intellectual;Very High;Kontorfilli;X
+9507737;Foreign Minister;Abdul Injai;1936;1964;1999;PA;General Staffer;Very High;Injai;X
+9507738;Foreign Minister;Banja Tejan-sie;1937;1964;1999;PA;Great Compromiser;Very High;unknownminister;X
+9507739;Foreign Minister;Christian Alusine Kamara-Taylor;1937;1964;1999;PA;Iron Fisted Brute;Very High;Kamara-Taylor;X
+9507740;Minister of Armament;Mohammed Sanusi Mustapha;1941;1964;1999;PA;Administrative Genius;Very High;unknownminister;X
+9507741;Minister of Armament;Haidara Kontorfilli;1936;1964;1999;PA;Theoretical Scientist;Very High;Kontorfilli;X
+9507742;Minister of Armament;Abdul Injai;1936;1964;1999;PA;Military Entrepreneur;Very High;Injai;X
+9507743;Minister of Armament;Rafiji Manareh;1936;1964;1999;PA;Tank Proponent;Very High;unknownminister;X
+9507744;Minister of Armament;Abdoulaye Touré;1940;1964;1999;PA;Air Superiority Proponent;Very High;Touré;X
+9507745;Minister of Armament;Sékou Sanogo;1941;1964;1999;PA;Infantry Proponent;Very High;Sanogo;X
+9507746;Minister of Armament;Alioune Dramé;1941;1964;1999;PA;Strategic Air Proponent;Very High;unknown;X
+9507747;Minister of Armament;Banja Tejan-sie;1937;1964;1999;PA;Resource Industrialist;Medium;unknownminister;X
+9507748;Minister of Armament;Alpha Oumar Barry;1942;1964;1999;PA;Battle Fleet Proponent;Very High;Barry;X
+9507749;Minister of Armament;Ali Dausy Wurie;1936;1964;1999;PA;Corrupt Kleptocrat;Very High;Wurie;X
+9507750;Minister of Armament;Edward Wilmot Blyden III;1938;1964;1999;PA;Laissez-Faire Capitalist;Very High;Blyden;X
+9507751;Minister of Armament;Ibrahima Barry;1943;1964;1999;PA;Submarine Proponent;Very High;Barry2;X
+9507752;Minister of Armament;N'Famara Keïta;1944;1964;1999;PA;Air to Ground Proponent;Very High;unknown;X
+9507753;Minister of Armament;Saifoulaye Diallo;1943;1964;1999;PA;Air to Sea Proponent;Very High;Diallo1;X
+9507754;Minister of Security;Banja Tejan-sie;1937;1964;1999;PA;Crime Fighter;Very High;unknownminister;X
+9507755;Minister of Security;Soulemayne Kante;1942;1964;1999;PA;Man of the People;Very High;Kante;X
+9507756;Minister of Security;Edward Wilmot Blyden III;1938;1964;1999;PA;Efficient Sociopath;Very High;Blyden;X
+9507757;Minister of Security;Christian Alusine Kamara-Taylor;1937;1964;1999;PA;Prince of Terror;Very High;Kamara-Taylor;X
+9507758;Minister of Security;Haidara Kontorfilli;1936;1964;1999;PA;Silent Lawyer;Very High;Kontorfilli;X
+9507759;Minister of Security;Ali Dausy Wurie;1936;1964;1999;PA;Crooked Kleptocrat;Very High;Wurie;X
+9507760;Minister of Security;Mohammed Sanusi Mustapha;1941;1964;1999;PA;Compassionate Gentleman;Very High;unknownminister;X
+9507761;Minister of Security;McCormack Charles Farrell Easmon;1936;1964;1999;PA;Back Stabber;Very High;unknown;X
+9507762;Head of Military Intelligence;McCormack Charles Farrell Easmon;1936;1964;1999;PA;Political Specialist;Very High;unknown;X
+9507763;Head of Military Intelligence;Haidara Kontorfilli;1936;1964;1999;PA;Technical Specialist;Very High;Kontorfilli;X
+9507764;Head of Military Intelligence;Ali Dausy Wurie;1936;1964;1999;PA;Dismal Enigma;Very High;Wurie;X
+9507765;Head of Military Intelligence;Abdul Injai;1936;1964;1999;PA;Logistics Specialist;Very High;Injai;X
+9507766;Head of Military Intelligence;Banja Tejan-sie;1937;1964;1999;PA;Industrial Specialist;Very High;unknownminister;X
+9507767;Head of Military Intelligence;Yacine Diallo;1936;1964;1999;PA;Naval Intelligence Specialist;Very High;Diallo2;X
+9507768;Chief of Staff;Abdul Injai;1936;1964;1999;PA;School of Psychology;Very High;Injai;X
+9507769;Chief of Staff;Sékou Sanogo;1941;1964;1999;PA;School of Mass Combat;Very High;Sanogo;X
+9507770;Chief of Staff;Rafiji Manareh;1936;1964;1999;PA;School of Fire Support;Medium;unknownminister;X
+9507771;Chief of Staff;David Lansana;1942;1964;1999;PA;School of Defence;Very High;Lansana;X
+9507772;Chief of Staff;N'Famara Keïta;1944;1964;1999;PA;School of Manoeuvre;Very High;unknown;X
+9507773;Chief of Army;Abdul Injai;1936;1964;1999;PA;Guns and Butter Doctrine;Very High;Injai;X
+9507774;Chief of Army;Sékou Sanogo;1941;1964;1999;PA;Decisive Battle Doctrine;Very High;Sanogo;X
+9507775;Chief of Army;Rafiji Manareh;1936;1964;1999;PA;Armoured Spearhead Doctrine;Very High;unknownminister;X
+9507776;Chief of Army;David Lansana;1942;1964;1999;PA;Static Defence Doctrine;Very High;Lansana;X
+9507777;Chief of Army;N'Famara Keïta;1944;1964;1999;PA;Elastic Defence Doctrine;Very High;unknown;X
+9507778;Chief of Navy;Ibrahima Barry;1943;1964;1999;PA;Indirect Approach Doctrine;Very High;Barry2;X
+9507779;Chief of Navy;Amadu Wurie;1936;1964;1999;PA;Base Control Doctrine;Medium;unknownminister;X
+9507780;Chief of Navy;Alpha Oumar Barry;1942;1964;1999;PA;Decisive Naval Battle Doctrine;Very High;Barry;X
+9507781;Chief of Navy;Yacine Diallo;1936;1964;1999;PA;Open Seas Doctrine;Very High;Diallo2;X
+9507782;Chief of Navy;Saifoulaye Diallo;1943;1964;1999;PA;Power Projection Doctrine;Very High;Diallo1;X
+9507783;Chief of Air Force;N'Famara Keïta;1944;1964;1999;PA;Army Aviation Doctrine;Very High;unknown;X
+9507784;Chief of Air Force;Saifoulaye Diallo;1943;1964;1999;PA;Naval Aviation Doctrine;Very High;Diallo1;X
+9507785;Chief of Air Force;Abdoulaye Touré;1940;1964;1999;PA;Air Superiority Doctrine;Very High;Touré;X
+9507786;Chief of Air Force;Alioune Dramé;1941;1964;1999;PA;Carpet Bombing Doctrine;Very High;unknown;X
+9507787;Chief of Air Force;Amadu Wurie;1936;1964;1999;PA;Vertical Envelopment Doctrine;Very High;unknownminister;X
+9507788;Head of State;Edwin James Barclay;1936;1964;1999;SC;Barking Buffoon;High;M69001;X
+9507789;Head of State;William Vacanarat Shadrach Tubman;1940;1964;1999;SC;Ruthless Powermonger;High;unknownminister;X
+9507790;Head of State;Alford Russ;1936;1964;1999;SC;Ruthless Powermonger;Medium;LIB_alford_russ;X
+9507791;Head of Government;Edwin James Barclay;1936;1964;1999;SC;Happy Amateur;High;M69001;X
+9507792;Head of Government;William Vacanarat Shadrach Tubman;1940;1964;1999;SC;Silent Workhorse;High;unknownminister;X
+9507793;Head of Government;Alford Russ;1936;1964;1999;SC;Old General;Medium;LIB_alford_russ;X
+9507794;Foreign Minister;Frank Emmanuel Tolbert;1936;1964;1999;SC;Apologetic Clerk;Very High;unknown;X
+9507795;Foreign Minister;William Vacanarat Shadrach Tubman;1936;1964;1999;SC;The Cloak N Dagger Schemer;Very High;unknownminister;X
+9507796;Foreign Minister;Lawrence Mitchell;1936;1964;1999;SC;Great Compromiser;Very High;unknown;X
+9507797;Foreign Minister;Gabriel Lafayette Dennis;1936;1964;1999;SC;Iron Fisted Brute;Medium;unknownminister;X
+9507798;Minister of Armament;George S. Padmore;1936;1964;1999;SC;Tank Proponent;Very High;GeorgeSPadmore;X
+9507799;Minister of Armament;F. E. R. Johnson;1936;1964;1999;SC;Air Superiority Proponent;Very High;FERJohnson;X
+9507800;Minister of Armament;Alford Russ;1936;1964;1999;SC;Infantry Proponent;Very High;LIB_alford_russ;X
+9507801;Minister of Armament;J. A. Railey;1936;1964;1999;SC;Strategic Air Proponent;Very High;JARailey;X
+9507802;Minister of Armament;Van Gibson;1936;1964;1999;SC;Battle Fleet Proponent;Very High;VanGibson;X
+9507803;Minister of Armament;William Vacanarat Shadrach Tubman;1936;1964;1999;SC;Corrupt Kleptocrat;Medium;unknownminister;X
+9507804;Minister of Armament;James F. Cooper;1936;1964;1999;SC;Submarine Proponent;Very High;JamesFCooper;X
+9507805;Minister of Armament;Ashford Sims;1936;1964;1999;SC;Air to Ground Proponent;Very High;AshfordSims;X
+9507806;Minister of Armament;James D. Jones;1936;1964;1999;SC;Air to Sea Proponent;Very High;JamesDJones;X
+9507807;Minister of Security;Frank Emmanuel Tolbert;1936;1964;1999;SC;Efficient Sociopath;Very High;unknown;X
+9507808;Minister of Security;Gabriel Lafayette Dennis;1936;1964;1999;SC;Prince of Terror;Medium;unknownminister;X
+9507809;Minister of Security;William Vacanarat Shadrach Tubman;1936;1964;1999;SC;Silent Lawyer;Very High;unknownminister;X
+9507810;Minister of Security;Lawrence Mitchell;1936;1964;1999;SC;Compassionate Gentleman;Very High;unknown;X
+9507811;Minister of Security;Edwin James Barclay;1936;1964;1999;SC;Back Stabber;Medium;M69001;X
+9507812;Head of Military Intelligence;William Richard Tolbert, Jr.;1936;1964;1999;SC;Technical Specialist;Medium;unknownminister;X
+9507813;Head of Military Intelligence;William Vacanarat Shadrach Tubman;1936;1964;1999;SC;Dismal Enigma;Very High;unknownminister;X
+9507814;Head of Military Intelligence;Frank Emmanuel Tolbert;1936;1964;1999;SC;Naval Intelligence Specialist;Very High;unknown;X
+9507815;Chief of Staff;Alford Russ;1936;1964;1999;SC;School of Mass Combat;Medium;LIB_alford_russ;X
+9507816;Chief of Staff;George S. Padmore;1936;1964;1999;SC;School of Fire Support;Very High;GeorgeSPadmore;X
+9507817;Chief of Staff;Ashford Sims;1936;1964;1999;SC;School of Psychology;Very High;AshfordSims;X
+9507818;Chief of Army;Alford Russ;1936;1964;1999;SC;Decisive Battle Doctrine;Medium;LIB_alford_russ;X
+9507819;Chief of Army;George S. Padmore;1936;1964;1999;SC;Armoured Spearhead Doctrine;Very High;GeorgeSPadmore;X
+9507820;Chief of Army;Ashford Sims;1936;1964;1999;SC;Guns and Butter Doctrine;Very High;AshfordSims;X
+9507821;Chief of Navy;James F. Cooper;1936;1964;1999;SC;Indirect Approach Doctrine;Very High;JamesFCooper;X
+9507822;Chief of Navy;William H. Carter;1936;1964;1999;SC;Base Control Doctrine;Very High;WilliamHCarter;X
+9507823;Chief of Navy;Van Gibson;1936;1964;1999;SC;Decisive Naval Battle Doctrine;Very High;VanGibson;X
+9507824;Chief of Navy;Frank Emmanuel Tolbert;1936;1964;1999;SC;Open Seas Doctrine;Very High;unknown;X
+9507825;Chief of Navy;James D. Jones;1936;1964;1999;SC;Power Projection Doctrine;Very High;JamesDJones;X
+9507826;Chief of Air Force;Ashford Sims;1936;1964;1999;SC;Army Aviation Doctrine;Very High;AshfordSims;X
+9507827;Chief of Air Force;James D. Jones;1936;1964;1999;SC;Naval Aviation Doctrine;Very High;JamesDJones;X
+9507828;Chief of Air Force;F. E. R. Johnson;1936;1964;1999;SC;Air Superiority Doctrine;Very High;FERJohnson;X
+9507829;Chief of Air Force;J. A. Railey;1936;1964;1999;SC;Carpet Bombing Doctrine;Very High;JARailey;X
+9507830;Chief of Air Force;William H. Carter;1936;1964;1999;SC;Vertical Envelopment Doctrine;Very High;WilliamHCarter;X
+9507831;Head of State;Momolu Massaquoi;1936;1964;1999;PA;Stern Imperialist;Low;LIB_momolu_massaquoi;X
+9507832;Head of State;Louis Arthur Grimes;1936;1964;1999;PA;Die-hard Reformer;Low;LIB_louis_arthur_grimes;X
+9507833;Head of State;Al-Haj Massaquoi;1936;1964;1999;PA;Ruthless Powermonger;Low;LIB_alhaj_massaquoi;X
+9507834;Head of State;James Alexander Adolphus Pierre;1936;1964;1999;PA;Barking Buffoon;Medium;LIB_james_pierre;X
+9507835;Head of Government;Momolu Massaquoi;1936;1964;1999;PA;Flamboyant Tough Guy;Low;LIB_momolu_massaquoi;X
+9507836;Head of Government;Louis Arthur Grimes;1936;1964;1999;PA;Silent Workhorse;Low;LIB_louis_arthur_grimes;X
+9507837;Head of Government;Al-Haj Massaquoi;1936;1964;1999;PA;Political Protege;Low;LIB_alhaj_massaquoi;X
+9507838;Head of Government;James Alexander Adolphus Pierre;1936;1964;1999;PA;Backroom Backstabber;Medium;LIB_james_pierre;X
+9507839;Foreign Minister;Momolu Massaquoi;1936;1964;1999;PA;Ideological Crusader;Low;LIB_momolu_massaquoi;X
+9507840;Foreign Minister;Joseph Rudolph Grimes;1945;1964;1999;PA;Biased Intellectual;Medium;unknownminister;X
+9507841;Foreign Minister;Momolu Dukuly;1936;1964;1999;PA;General Staffer;Low;LIB_momolu_dukuly;X
+9507842;Minister of Armament;Solomon Carter Fuller;1936;1964;1999;PA;Military Entrepreneur;Medium;LIB_solomon_carter_fuller;X
+9507843;Minister of Armament;Momolu Dukuly;1936;1964;1999;PA;Laissez-Faire Capitalist;Medium;LIB_momolu_dukuly;X
+9507844;Minister of Armament;Joseph Rudolph Grimes;1945;1964;1999;PA;Theoretical Scientist;Medium;unknownminister;X
+9507845;Minister of Armament;Louis Arthur Grimes;1936;1964;1999;PA;Administrative Genius;Low;LIB_louis_arthur_grimes;X
+9507846;Minister of Armament;Henry W. Grimes;1940;1964;1999;PA;Resource Industrialist;Very High;unknown;X
+9507847;Minister of Security;William Wadé Harris;1936;1964;1999;PA;Man of the People;Medium;LIB_william_wade_harris;X
+9507848;Minister of Security;Joseph Rudolph Grimes;1945;1964;1999;PA;Crooked Kleptocrat;Medium;unknownminister;X
+9507849;Minister of Security;Al-Haj Massaquoi;1936;1964;1999;PA;Crime Fighter;Low;LIB_alhaj_massaquoi;X
+9507850;Head of Military Intelligence;William Wadé Harris;1936;1964;1999;PA;Political Specialist;Medium;LIB_william_wade_harris;X
+9507851;Head of Military Intelligence;Momolu Dukuly;1936;1964;1999;PA;Logistics Specialist;Very High;LIB_momolu_dukuly;X
+9507852;Head of Military Intelligence;Henry W. Grimes;1940;1964;1999;PA;Industrial Specialist;Very High;unknown;X
+9507853;Chief of Staff;Momolu Dukuly;1936;1964;1999;PA;School of Defence;Medium;LIB_momolu_dukuly;X
+9507854;Chief of Staff;Solomon Carter Fuller;1936;1964;1999;PA;School of Manoeuvre;Medium;LIB_solomon_carter_fuller;X
+9507855;Chief of Army;Momolu Dukuly;1936;1964;1999;PA;Static Defence Doctrine;Medium;LIB_momolu_dukuly;X
+9507856;Chief of Army;Solomon Carter Fuller;1936;1964;1999;PA;Elastic Defence Doctrine;Medium;LIB_solomon_carter_fuller;X
+9507857;Head of State;Clarence Lorenzo Simpson;1936;1964;1999;ML;Popular Figurehead;Medium;unknownminister;X
+9507858;Head of State;William Oliver Davies-Bright;1936;1964;1999;ML;Popular Figurehead;Medium;unknown;X
+9507859;Head of Government;Clarence Lorenzo Simpson;1936;1964;1999;ML;Corporate Suit;Medium;unknownminister;X
+9507860;Head of Government;William Oliver Davies-Bright;1936;1964;1999;ML;Corporate Suit;Medium;unknown;X
+9507861;Foreign Minister;Clarence Lorenzo Simpson;1936;1964;1999;ML;Ideological Crusader;Medium;unknownminister;X
+9507862;Foreign Minister;J. Max Bond, Sr.;1936;1964;1999;ML;Biased Intellectual;Medium;unknown;X
+9507863;Foreign Minister;Isaac Moart;1936;1964;1999;ML;General Staffer;Very High;unknown;X
+9507864;Minister of Armament;Isaac Moart;1936;1964;1999;ML;Military Entrepreneur;Medium;unknown;X
+9507865;Minister of Armament;Nete Sie Brownell;1936;1964;1999;ML;Laissez-Faire Capitalist;Medium;unknown;X
+9507866;Minister of Armament;J. Max Bond, Sr.;1936;1964;1999;ML;Theoretical Scientist;Medium;unknown;X
+9507867;Minister of Armament;Clarence Lorenzo Simpson;1936;1964;1999;ML;Administrative Genius;Medium;unknownminister;X
+9507868;Minister of Armament;William Oliver Davies-Bright;1936;1964;1999;ML;Resource Industrialist;Medium;unknown;X
+9507869;Minister of Security;Samuel David Coleman;1936;1964;1999;ML;Man of the People;Medium;unknown;X
+9507870;Minister of Security;Joseph Dennis;1936;1964;1999;ML;Crooked Kleptocrat;Very High;unknown;X
+9507871;Minister of Security;Nete Sie Brownell;1936;1964;1999;ML;Crime Fighter;Medium;unknown;X
+9507872;Head of Military Intelligence;Samuel David Coleman;1936;1964;1999;ML;Political Specialist;Medium;unknown;X
+9507873;Head of Military Intelligence;Isaac Moart;1936;1964;1999;ML;Logistics Specialist;Very High;unknown;X
+9507874;Head of Military Intelligence;William Oliver Davies-Bright;1936;1964;1999;ML;Industrial Specialist;Medium;unknown;X
+9507875;Chief of Staff;Isaac Moart;1936;1964;1999;ML;School of Defence;Very High;unknown;X
+9507876;Chief of Staff;Joseph Dennis;1936;1964;1999;ML;School of Manoeuvre;Very High;unknown;X
+9507877;Chief of Army;Isaac Moart;1936;1964;1999;ML;Static Defence Doctrine;Very High;unknown;X
+9507878;Chief of Army;Joseph Dennis;1936;1964;1999;ML;Elastic Defence Doctrine;Very High;unknown;X
+9507879;Head of State;Anthony Dash Wilson;1936;1964;1999;SL;Weary Stiffneck;Low;LIB_anthony_dash_wilson;X
+9507880;Head of Government;Anthony Dash Wilson;1936;1964;1999;SL;Happy Amateur;Low;LIB_anthony_dash_wilson;X
+9507881;Foreign Minister;Cornelius Bosman van Oudkarspel;1936;1964;1999;SL;Apologetic Clerk;Very High;unknown;X
+9507882;Foreign Minister;Fretus Africanus Russell;1937;1964;1999;SL;The Cloak N Dagger Schemer;Very High;unknown;X
+9507883;Foreign Minister;Charles Dunbar Burgess King;1936;1964;1999;SL;Great Compromiser;Very High;CharlesDunbarBurgessKing;X
+9507884;Foreign Minister;McKinley Alfred DeShield;1936;1964;1999;SL;Iron Fisted Brute;Medium;unknownminister;X
+9507885;Minister of Armament;George Toe Washington;1936;1964;1999;SL;Tank Proponent;Very High;GeorgeTWashington;X
+9507886;Minister of Armament;Thomas Nimene Botoe;1936;1964;1999;SL;Strategic Air Proponent;Very High;ThomasNimeneBotoe;X
+9507887;Minister of Armament;Joseph Nargba Cooper;1938;1964;1999;SL;Battle Fleet Proponent;Very High;unknown;X
+9507888;Minister of Armament;McKinley Alfred DeShield;1936;1964;1999;SL;Corrupt Kleptocrat;Medium;unknownminister;X
+9507889;Minister of Armament;Francis M. Dean;1936;1964;1999;SL;Submarine Proponent;Very High;unknown;X
+9507890;Minister of Armament;Daniel B. Warner;1936;1964;1999;SL;Air to Ground Proponent;Very High;DanielBWarner;X
+9507891;Minister of Armament;Harry A. Greaves Sr;1945;1964;1999;SL;Air to Sea Proponent;Very High;HarryAGreavesSr;X
+9507892;Minister of Security;Fretus Africanus Russell;1937;1964;1999;SL;Efficient Sociopath;Medium;unknown;X
+9507893;Minister of Security;McKinley Alfred DeShield;1936;1964;1999;SL;Prince of Terror;Medium;unknownminister;X
+9507894;Minister of Security;Charles Dunbar Burgess King;1936;1964;1999;SL;Silent Lawyer;Very High;CharlesDunbarBurgessKing;X
+9507895;Minister of Security;Cornelius Bosman van Oudkarspel;1936;1964;1999;SL;Compassionate Gentleman;Medium;unknown;X
+9507896;Minister of Security;Anthony Dash Wilson;1936;1964;1999;SL;Back Stabber;Medium;LIB_anthony_dash_wilson;X
+9507897;Head of Military Intelligence;Fretus Africanus Russell;1937;1964;1999;SL;Technical Specialist;Medium;unknown;X
+9507898;Head of Military Intelligence;Cornelius Bosman van Oudkarspel;1936;1964;1999;SL;Dismal Enigma;Medium;unknown;X
+9507899;Head of Military Intelligence;Sam Johnson;1936;1964;1999;SL;Naval Intelligence Specialist;Very High;SamJohnson;X
+9507900;Chief of Staff;George Toe Washington;1936;1964;1999;SL;School of Fire Support;Very High;GeorgeTWashington;X
+9507901;Chief of Staff;Daniel B. Warner;1936;1964;1999;SL;School of Psychology;Very High;DanielBWarner;X
+9507902;Chief of Army;George Toe Washington;1936;1964;1999;SL;Armoured Spearhead Doctrine;Very High;GeorgeTWashington;X
+9507903;Chief of Army;Daniel B. Warner;1936;1964;1999;SL;Guns and Butter Doctrine;Very High;DanielBWarner;X
+9507904;Chief of Navy;Francis M. Dean;1936;1964;1999;SL;Indirect Approach Doctrine;Very High;unknown;X
+9507905;Chief of Navy;Leroy Gibson, Sr.;1936;1964;1999;SL;Base Control Doctrine;Very High;LeroyGibsonSr;X
+9507906;Chief of Navy;Joseph Nargba Cooper;1938;1964;1999;SL;Decisive Naval Battle Doctrine;Very High;unknown;X
+9507907;Chief of Navy;Sam Johnson;1936;1964;1999;SL;Open Seas Doctrine;Very High;SamJohnson;X
+9507908;Chief of Navy;Harry A. Greaves Sr;1945;1964;1999;SL;Power Projection Doctrine;Very High;HarryAGreavesSr;X
+9507909;Chief of Air Force;Daniel B. Warner;1936;1964;1999;SL;Army Aviation Doctrine;Very High;DanielBWarner;X
+9507910;Chief of Air Force;Harry A. Greaves Sr;1945;1964;1999;SL;Naval Aviation Doctrine;Very High;HarryAGreavesSr;X
+9507911;Chief of Air Force;Thomas Nimene Botoe;1936;1964;1999;SL;Carpet Bombing Doctrine;Very High;ThomasNimeneBotoe;X
+9507912;Chief of Air Force;Leroy Gibson, Sr.;1936;1964;1999;SL;Vertical Envelopment Doctrine;Very High;LeroyGibsonSr;X
+9507913;Head of State;Albert Porte;1936;1964;1999;LWR;Benevolent Gentleman;High;unknownminister;X
+9507914;Head of Government;Albert Porte;1936;1964;1999;LWR;Ambitious Union Boss;High;unknownminister;X
+9507915;Foreign Minister;Albert Porte;1936;1964;1999;LWR;Great Compromiser;Medium;unknownminister;X

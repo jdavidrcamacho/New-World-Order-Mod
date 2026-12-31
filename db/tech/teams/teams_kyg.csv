@@ -2,3 +2,13 @@ KYG;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 490001;Frunze Arsenal;T9800;3;1900;2000;mechanics;artillery;general_equipment;munitions;rt_user_3;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 490002;Kyrgyz State National University;T11701;3;1900;2000;management;mechanics;chemistry;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 490003;Frunze Military Academy;T11702;7;1900;2000;large_unit_tactics;centralized_execution;infantry_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000706;Tashkent Aviation Association;T14200;2;1932;2000;aeronautics;fighter_design;bomber_design;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000707;Georgiy Rybin;T_KAZ_Georgy_Nikolaevich_Rybin;3;1936;1966;small_taskforce_tactics;seamanship;naval_training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000708;Tashkent Arsenal;T9800;3;1936;2000;artillery;general_equipment;munitions;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000709;Tashkent Railway Workshops;T_KYG_Uztemiryulmashtamir;3;1900;2000;mechanics;management;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000710;Turkmenbashi Oil Refinery;T9800;4;1942;2000;chemistry;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000711;Yakov Melkumov;T_KYG_Yakov_Arkadievich_Melkumov;4;1928;1950;mountain_training;small_unit_tactics;decentralized_execution;cavalry_tactics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000712;Turkestan Aviation Company;T14200;3;1969;2000;aeronautics;fighter_design;bomber_design;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000713;Shakir Zheksenbayev;T_KAZ_Shakir_Dzheksenbaev;4;1944;1966;small_unit_tactics;chemistry;general_equipment;training;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000714;Alim Truck Company;KYG_altrcmp;3;1969;2000;combined_arms_focus;general_equipment;training;vehicle_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000715;Turkestan State University;T9800;3;1918;2000;mathematics;chemistry;management;medicine;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

@@ -50,3 +50,104 @@ OMN;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 400049;Chief of Army;Qaboos bin Said Al Said;1970;2020;2020;PA;Static Defence Doctrine;Very High;OMN1;X
 400050;Chief of Navy;Qaboos bin Said Al Said;1970;2020;2020;PA;Open Seas Doctrine;Very High;OMN1;X
 400051;Chief of Air Force;Qaboos bin Said Al Said;1970;2020;2020;PA;Air Superiority Doctrine;Very High;OMN1;X
+9512451;Head of State;H.R.M. Said ibn Timur;1936;1964;1999;PA;Ruthless Powermonger;Very High;M92001;X
+9512452;Head of State;H.R.M. Thabit bin ‘Abdu’llah;1936;1964;1999;FA;Ruthless Dictator;Very High;unknown;X
+9512453;Foreign Minister;Thabit bin ‘Abdu’llah;1936;1964;1999;FA;General Staffer;Very High;unknown;X
+9512454;Foreign Minister;Gharib bin Thabit;1936;1964;1999;FA;The Cloak N Dagger Schemer;Very High;unknown;X
+9512455;Foreign Minister;Abbas bin Muhammad;1936;1964;1999;PA;Ideological Crusader;Very High;unknown;X
+9512456;Foreign Minister;Mahmud bin Muhammad;1936;1964;1999;PA;Apologetic Clerk;Very High;unknown;X
+9512457;Minister of Armament;Said ibn Timur;1936;1964;1999;PA;Military Entrepreneur;Very High;M92001;X
+9512458;Minister of Armament;Thabit bin ‘Abdu’llah;1936;1964;1999;FA;Military Entrepreneur;Very High;unknown;X
+9512459;Minister of Armament;Salim bin Faisal;1936;1964;1999;PA;Infantry Proponent;Very High;unknown;X
+9512460;Minister of Armament;Fawzi ibn Timur;1945;1964;1999;PA;Strategic Air Proponent;Very High;unknownminister;X
+9512461;Minister of Armament;Zahir ibn Timur;1945;1964;1999;PA;Tank Proponent;Very High;unknownminister;X
+9512462;Minister of Armament;Hamad bin Faisal;1936;1964;1999;PA;Battle Fleet Proponent;Very High;unknown;X
+9512463;Minister of Armament;Ali bin Serhan;1936;1964;1999;FA;Submarine Proponent;Very High;unknown;X
+9512464;Minister of Armament;Sa’id bin Kindeh;1936;1964;1999;FA;Air to Sea Proponent;Very High;unknown;X
+9512465;Minister of Armament;Thanaiyan bin Hamad;1936;1964;1999;FA;Air to Ground Proponent;Very High;unknown;X
+9512466;Minister of Armament;Ali bin Faisal;1936;1964;1999;PA;Resource Industrialist;Very High;unknown;X
+9512467;Minister of Armament;Salim bin Kindeh;1936;1964;1999;FA;Theoretical Scientist;Very High;unknown;X
+9512468;Minister of Security;Ali ibn Timur;1945;1964;1999;PA;Crooked Kleptocrat;Very High;unknownminister;X
+9512469;Minister of Security;Thabit bin ‘Abdu’llah;1936;1964;1999;FA;Efficient Sociopath;Very High;unknown;X
+9512470;Minister of Security;Malik bin Faisal;1936;1964;1999;PA;Silent Lawyer;Very High;unknown;X
+9512471;Minister of Security;Shihab bin Faisal;1936;1964;1999;PA;Compassionate Gentleman;Very High;unknown;X
+9512472;Minister of Security;Mahmud bin Muhammad;1936;1964;1999;PA;Back Stabber;Very High;unknown;X
+9512473;Head of Military Intelligence;Ali bin Faisal;1936;1964;1999;PA;Industrial Specialist;Very High;unknown;X
+9512474;Head of Military Intelligence;Gharib bin Thabit;1936;1964;1999;FA;Dismal Enigma;Very High;unknown;X
+9512475;Head of Military Intelligence;Abbas bin Muhammad;1936;1964;1999;PA;Political Specialist;Very High;unknown;X
+9512476;Head of Military Intelligence;Salim bin Kindeh;1936;1964;1999;FA;Technical Specialist;Very High;unknown;X
+9512477;Head of Military Intelligence;Salim bin Faisal;1936;1964;1999;PA;Logistics Specialist;Very High;unknown;X
+9512478;Chief of Staff;Salim bin Faisal;1936;1964;1999;PA;School of Mass Combat;Very High;unknown;X
+9512479;Chief of Staff;Thanaiyan bin Hamad;1936;1964;1999;FA;School of Psychology;Very High;unknown;X
+9512480;Chief of Army;Jamil ibn Timur;1945;1964;1999;PA;Elastic Defence Doctrine;Very High;unknownminister;X
+9512481;Chief of Army;Salim bin Faisal;1936;1964;1999;PA;Decisive Battle Doctrine;Very High;unknown;X
+9512482;Chief of Army;Thabit bin ‘Abdu’llah;1936;1964;1999;FA;Static Defence Doctrine;Very High;unknown;X
+9512483;Chief of Navy;Nadir bin Faisal;1936;1964;1999;PA;Base Control Doctrine;Very High;unknown;X
+9512484;Chief of Navy;Hamad bin Faisal;1936;1964;1999;PA;Decisive Naval Battle Doctrine;Very High;unknown;X
+9512485;Chief of Navy;Hamud bin Faisal;1936;1964;1999;PA;Open Seas Doctrine;Very High;unknown;X
+9512486;Chief of Navy;Sa’id bin Kindeh;1936;1964;1999;FA;Power Projection Doctrine;Very High;unknown;X
+9512487;Chief of Navy;Ali bin Serhan;1936;1964;1999;FA;Indirect Approach Doctrine;Very High;unknown;X
+9512488;Chief of Air Force;Sa’id bin Kindeh;1936;1964;1999;FA;Naval Aviation Doctrine;Very High;unknown;X
+9512489;Chief of Air Force;Thanaiyan bin Hamad;1936;1964;1999;FA;Army Aviation Doctrine;Very High;unknown;X
+9512490;Foreign Minister;al-Husayn ibn Ali;1946;1964;1999;FA;General Staffer;High;kaiserreich al-Husayn;X
+9512491;Head of Military Intelligence;Saleh al Qu'aiti;1938;1964;1999;FA;Industrial Specialist;High;kaiserreich Saleh;X
+9512492;Head of State;H.R.M. Said ibn Timur;1936;1964;1999;FA;Ruthless Powermonger;Very High;M92001;X
+9512493;Head of Government;Thabit bin ‘Abdu’llah;1936;1964;1999;FA;Silent Workhorse;Very High;unknown;X
+9512494;Head of Government;Ghalib II al-Qu'aiti;1936;1964;1999;SL;Backroom Backstabber;Very High;OMA_Ghalib_Al_Quaiti;X
+9512495;Foreign Minister;Ghalib II al-Qu'aiti;1936;1964;1999;SL;Iron Fisted Brute;Very High;OMA_Ghalib_Al_Quaiti;X
+9512496;Minister of Security;Ghalib II al-Qu'aiti;1936;1964;1999;SL;Silent Lawyer;Very High;OMA_Ghalib_Al_Quaiti;X
+9512497;Foreign Minister;Said bin Kindeh Al Busadi;1936;1964;1999;ML;Biased Intellectual;Very High;OMA_Said_Al_Busaidi;X
+9512498;Minister of Armament;Suleiman bin Himayer al Ryami;1936;1964;1999;FA;Infantry Proponent;Very High;OMA_Sulieman_Al_Ryami;X
+9512499;Head of State;Suleiman bin Himayer al Ryami;1936;1964;1999;FA;Resigned Generalissimo;Very High;OMA_Sulieman_Al_Ryami;X
+9512500;Head of Military Intelligence;Suleiman bin Himayer al Ryami;1936;1964;1999;FA;Logistics Specialist;Very High;OMA_Sulieman_Al_Ryami;X
+9512501;Chief of Navy;Said bin Kindeh Al Busadi;1936;1964;1999;ML;Coastal Defence Doctrine;Very High;OMA_Said_Al_Busaidi;X
+9512502;Foreign Minister;Dhiyab bin Fahad;1936;1964;1999;FA;Great Compromiser;Very High;OMA_Dhiyab_Al_Fahad;X
+9512503;Head of Government;Dhiyab bin Fahad;1936;1964;1999;FA;Political Protege;Very High;OMA_Dhiyab_Al_Fahad;X
+9512504;Minister of Armament;Ali ibn Timur;1945;1964;1999;PA;Corrupt Kleptocrat;Very High;unknownminister;X
+9512505;Minister of Armament;Abdallah ibn Timur;1936;1964;1999;PA;Air Superiority Proponent;Very High;unknownminister;X
+9512506;Minister of Armament;Salem bin Rashid Al Kharousi;1936;1964;1999;PA;Balanced Budget Economy;Very High;OMA_Salem_Al_Kharousi;X
+9512507;Chief of Staff;Salem bin Rashid Al Kharousi;1936;1964;1999;PA;School of Manoeuvre;Very High;OMA_Salem_Al_Kharousi;X
+9512508;Chief of Air Force;Salem bin Rashid Al Kharousi;1936;1964;1999;PA;Aviation Organizer;Very High;OMA_Salem_Al_Kharousi;X
+9512509;Minister of Armament;Muhammad bin Muhammad;1936;1964;1999;PA;Administrative Genius;Very High;unknown;X
+9512510;Minister of Armament;Ahmad bin Muhammad;1936;1964;1999;PA;Laissez-Faire Capitalist;Very High;unknown;X
+9512511;Foreign Minister;Sayyid Fahr bin Taimur Al-Said;1936;1964;1999;SC;The Cloak N Dagger Schemer;Very High;OMA_Sayyid_Fahr_Al_Said;X
+9512512;Foreign Minister;Sayyid Majid bin Taimur Al-Said;1936;1964;1999;NS;Ideological Crusader;Very High;OMA_Sayyid_Majid_Al_Said;X
+9512513;Minister of Armament;Sayyid Majid bin Taimur Al-Said;1936;1964;1999;NS;Resource Industrialist;Very High;OMA_Sayyid_Majid_Al_Said;X
+9512514;Chief of Navy;Sayyid Majid bin Taimur Al-Said;1936;1964;1999;NS;Merchant Navy Focus;Very High;OMA_Sayyid_Majid_Al_Said;X
+9512515;Minister of Armament;Sayyid Fahr bin Taimur Al-Said;1936;1964;1999;SC;Resource Industrialist;Very High;OMA_Sayyid_Fahr_Al_Said;X
+9512516;Chief of Staff;Sheik Isa bin Salih;1936;1964;1999;SC;School of Fire Support;Very High;OMA_Sheikh_Isa_Salih;X
+9512517;Minister of Armament;Sheik Isa bin Salih;1936;1964;1999;PA;Oil Baron;Very High;OMA_Sheikh_Isa_Salih;X
+9512518;Minister of Security;Salim bin Faisal;1936;1964;1999;PA;Back Stabber;Very High;OMA_Salim_bin_Faisal;X
+9512519;Foreign Minister;Salim bin Faisal;1936;1964;1999;PA;Ideological Crusader;Very High;OMA_Salim_bin_Faisal;X
+9512520;Head of Government;Awad bin Saleh;1936;1964;1999;FA;Naive Optimist;Very High;OMA_Awadh_bin_Saleh;X
+9512521;Minister of Security;Ibrahim ibn Timur;1944;1964;1999;PA;Prince of Terror;Very High;unknownminister;X
+9512522;Minister of Security;Dhiyab bin Fahad;1936;1964;1999;FA;Man of the People;Very High;OMA_Dhiyab_Al_Fahad;X
+9512523;Head of Government;Sheikh Mohammed bin Ali Al Khater;1936;1964;1999;SC;Ambitious Union Boss;Very High;OMA_Sheikh_Al_Khater;X
+9512524;Foreign Minister;Sheikh Mohammed bin Ali Al Khater;1936;1964;1999;SC;Great Compromiser;Very High;OMA_Sheikh_Al_Khater;X
+9512525;Minister of Security;Hilal bin Muhammad;1936;1964;1999;PA;Crime Fighter;Very High;unknown;X
+9512526;Chief of Army;Ghalib bin Ali al-Hinai;1936;1964;1999;FA;Decisive Battle Doctrine;Very High;OMA_Ghalib_Ali_Hinai;X
+9512527;Chief of Army;Talib bin Ali al-Hinai;1936;1964;1999;SL;Doctrine of Autonomy;Very High;OMA_Talib_bin_Hinai;X
+9512528;Head of State;Talib bin Ali al-Hinai;1936;1964;1999;SL;Powerhungry Demagogue;Very High;OMA_Talib_bin_Hinai;X
+9512529;Minister of Armament;Hajj Moosa Abdulrahman Hassan;1936;1964;1999;SL;Laissez-Faire Capitalist;Very High;OMA_Hajj_Moosa_Hassan;X
+9512530;Head of Military Intelligence;Hajj Moosa Abdulrahman Hassan;1936;1964;1999;SL;Dismal Enigma;Very High;OMA_Hajj_Moosa_Hassan;X
+9512531;Head of Military Intelligence;Hamud bin Faisal;1936;1964;1999;PA;Naval Intelligence Specialist;Very High;unknown;X
+9512532;Head of Military Intelligence;Sayyid Abbas Bin Muhammad Al Said;1936;1964;1999;FA;Technical Specialist;Very High;OMA_Sayyid_Abbas_Al_Said;X
+9512533;Foreign Minister;Sayyid Abbas Bin Muhammad Al Said;1936;1964;1999;FA;Iron Fisted Brute;Very High;OMA_Sayyid_Abbas_Al_Said;X
+9512534;Chief of Staff;Sayyid Abbas Bin Muhammad Al Said;1936;1964;1999;FA;School of Defence;Very High;OMA_Sayyid_Abbas_Al_Said;X
+9512535;Foreign Minister;Saif bin Ali;1936;1964;1999;FA;Great Compromiser;Very High;OMA_Saif_bin_Ali;X
+9512536;Chief of Staff;Zahir ibn Timur;1945;1964;1999;PA;School of Fire Support;Very High;unknownminister;X
+9512537;Chief of Staff;Thabit bin ‘Abdu’llah;1936;1964;1999;FA;School of Defence;Very High;unknown;X
+9512538;Chief of Army;Thanaiyan bin Hamad;1936;1964;1999;FA;Guns and Butter Doctrine;Very High;unknown;X
+9512539;Chief of Air Force;Nadir bin Faisal;1936;1964;1999;PA;Vertical Envelopment Doctrine;Very High;unknown;X
+9512540;Head of Government;Sayyid Ahmad bin Thabit al-Busaidi;1936;1964;1999;ML;Corporate Suit;Very High;OMA_Sayyid_bin_Hammad_Al_Busaidi;X
+9512541;Head of Government;Sayyid Mahmud bin Muhammed Al-Said;1936;1964;1999;FA;Flamboyant Tough Guy;Very High;OMA_Sayyid_Mahmud_Al_Said;X
+9512542;Chief of Air Force;Sayyid Ahmad bin Thabit al-Busaidi;1936;1964;1999;ML;Air Superiority Doctrine;Very High;OMA_Sayyid_bin_Hammad_Al_Busaidi;X
+9512543;Foreign Minister;Sayyid Ahmad bin Thabit al-Busaidi;1936;1964;1999;ML;Biased Intellectual;Very High;OMA_Sayyid_bin_Hammad_Al_Busaidi;X
+9512544;Minister of Security;Sayyid Thanaiyan bin Hamad Al-Busaidi;1936;1964;1999;ML;Efficient Sociopath;Very High;OMA_Sayyid_Hamad_Al_Busaidi;X
+9512545;Head of Military Intelligence;Sayyid Thanaiyan bin Hamad Al-Busaidi;1936;1964;1999;ML;Political Specialist;Very High;OMA_Sayyid_Hamad_Al_Busaidi;X
+9512546;Chief of Army;Sayyid Thanaiyan bin Hamad Al-Busaidi;1936;1964;1999;ML;Guerilla Warfare Doctrine;Very High;OMA_Sayyid_Hamad_Al_Busaidi;X
+9512547;Foreign Minister;Kiyoko Oyama;1936;1964;1999;FA;Iron Fisted Brute;Very High;OMA_Kyoko_Oyama;X
+9512548;Foreign Minister;Djaffar ibn al-Mansur;1938;1964;1999;FA;General Staffer;High;kaiserreich Djaffar;X
+9512549;Minister of Armament;Djaffar ibn al-Mansur;1938;1964;1999;FA;Resource Industrialist;High;kaiserreich Djaffar;X
+9512550;Minister of Armament;al-Husayn ibn Ali;1946;1964;1999;FA;Resource Industrialist;High;kaiserreich al-Husayn;X
+9512551;Minister of Security;Saleh al Qu'aiti;1938;1964;1999;FA;Man of the People;High;kaiserreich Saleh;X

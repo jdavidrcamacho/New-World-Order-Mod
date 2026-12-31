@@ -147,3 +147,97 @@ NZL;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 215215;Head of Government;Geoffrey Palmer;1989;2020;2020;SL;Silent Workhorse;Medium;M215215;X
 215216;Head of State;Catherine Tizard;1990;2020;2020;SC;Autocratic Charmer;Medium;M215216;X
 215217;Head of Government;Mike Moore;1990;2020;2020;SL;Naive Optimist;Medium;M215217;X
+9512357;Head of State;Edward VIII;1936;1964;1999;PA;Revanchist Monarch;High;M1011;X
+9512358;Head of State;Edward VIII;1936;1964;1999;SC;Revanchist Monarch;High;M1011;X
+9512359;Head of State;Edward VIII;1936;1964;1999;ML;Revanchist Monarch;High;M1011;X
+9512360;Head of State;Edward VIII;1936;1964;1999;SL;Revanchist Monarch;High;M1011;X
+9512361;Head of State;Edward VIII;1936;1964;1999;SD;Revanchist Monarch;High;M1011;X
+9512362;Foreign Minister;Moses Ayrton;1936;1964;1999;LWR;Apologetic Clerk;High;Moses_Ayrton;X
+9512363;Head of Government;Wilfrid Barry Owen;1945;1970;1999;SC;Corporate Suit;High;;X
+9512364;Chief of Staff;William N. Pharazyn;1936;1964;1999;SL;School of Defence;High;William_N_Pharazyn;X
+9512365;Chief of Navy;E.R. Drummond;1936;1964;1999;SC;Base Control Doctrine;High;unknownminister;X
+9512366;Chief of Air Force;R.A. Cochrane;1936;1964;1999;SC;Air Superiority Doctrine;High;M55010;X
+9512367;Chief of Air Force;A. de Terrotte Neville;1945;1964;1999;SC;Carpet Bombing Doctrine;High;unknownminister;X
+9512368;Minister of Armament;Oriwa Tahupotiki;1936;1964;1999;SL;Industrial Chemist;High;Oriwa_Tahupotiki;X
+9512369;Chief of Staff;Bernhard Baron Freyberg;1936;1964;1999;FA;School of Fire Support;High;unknownminister;X
+9512370;Foreign Minister;Carl A. Berendsen;1936;1964;1999;FA;Biased Intellectual;High;Carl_A_Berendsen;X
+9512371;Minister of Armament;Constance A. Rawcliffe;1936;1964;1999;LE;Motorisation Proponent;High;Constance_A_Rawcliffe;X
+9512372;Head of State;Bernhard Baron Freyberg;1936;1964;1999;FA;Resigned Generalissimo;High;unknownminister;X
+9512373;Head of Government;Adam Hamilton;1938;1964;1999;ML;Corporate Suit;High;unknownminister;X
+9512374;Minister of Security;Paraire K. Paikea;1936;1964;1999;SL;Crime Fighter;High;Paraire_K_Paikea;X
+9512375;Head of Government;Sydney Holland;1936;1964;1999;ML;Smiling Oilman;High;unknownminister;X
+9512376;Head of Government;Pressly Hemingway Matthews;1945;1964;1999;SC;Ambitious Union Boss;Very High;;X
+9512377;Foreign Minister;Pressly Hemingway Matthews;1950;1964;1999;SC;Biased Intellectual;Very High;;X
+9512378;Foreign Minister;Adam Hamilton;1936;1964;1999;ML;Apologetic Clerk;Very High;unknownminister;X
+9512379;Foreign Minister;Sydney Holland;1936;1964;1999;ML;Great Compromiser;Very High;unknownminister;X
+9512380;Foreign Minister;Douglas W. Jolly;1936;1964;1999;LE;Great Compromiser;High;Douglas_W_Jolly;X
+9512381;Foreign Minister;Douglas W. Jolly;1950;1964;1999;SD;Great Compromiser;High;Douglas_W_Jolly;X
+9512382;Minister of Armament;L.M. Isitt;1936;1964;1999;SD;Air to Sea Proponent;High;L58058;X
+9512383;Minister of Armament;Keith J. Holyoake;1944;1964;1999;SC;Military Entrepreneur;High;unknownminister;X
+9512384;Foreign Minister;Keith J. Holyoake;1944;1964;1999;SC;Ideological Crusader;High;unknownminister;X
+9512385;Head of Government;Keith J. Holyoake;1944;1964;1999;SC;Silent Workhorse;High;unknownminister;X
+9512386;Chief of Staff;Keith L. Stewart;1936;1964;1999;SC;School of Defence;High;unknownminister;X
+9512387;Chief of Air Force;Keith L. Caldwell;1936;1964;1999;SD;Naval Aviation Doctrine;High;LKeith_Logan_Caldwell;X
+9512388;Minister of Armament;R.A. Cochrane;1936;1964;1999;SC;Air Superiority Proponent;High;M55010;X
+9512389;Chief of Army;Harold E. Barrowclough;1936;1964;1999;SC;Static Defence Doctrine;High;Harold_E_Barrowclough;X
+9512390;Minister of Armament;Sydney Holland;1936;1964;1999;ML;Laissez-Faire Capitalist;High;unknownminister;X
+9512391;Minister of Armament;A. de Terrotte Neville;1939;1964;1999;SC;Strategic Air Proponent;High;unknownminister;X
+9512392;Minister of Armament;Edward Puttick;1936;1964;1999;FA;Infantry Proponent;High;unknownminister;X
+9512393;Minister of Security;Edward Puttick;1936;1964;1999;FA;Man of the People;High;unknownminister;X
+9512394;Foreign Minister;Eruera Tirikatene;1936;1964;1999;SL;Ideological Crusader;High;Eruera_Tirikatene;X
+9512395;Minister of Armament;Evan Parry;1936;1964;1999;NS;Planned Economy Proponent;High;Evan_Parry;X
+9512396;Chief of Army;Robert Semple;1936;1964;1999;SD;Decisive Battle Doctrine;High;unknownminister;X
+9512397;Chief of Staff;Robert Semple;1936;1964;1999;SD;School of Defence;High;unknownminister;X
+9512398;Head of Government;Robert C. Begg;1936;1964;1999;NS;Happy Amateur;High;Robert_C_Begg;X
+9512399;Head of Government;Sidney W. Scott;1936;1964;1999;LE;Backroom Backstabber;High;Sidney_Scott;X
+9512400;Head of Government;Stephen C.E. Weir;1936;1964;1999;FA;Reformist Soldierhog;High;unknownminister;X
+9512401;Head of Military Intelligence;James Allen;1936;1964;1999;ML;Dismal Enigma;Very High;unknownminister;X
+9512402;Minister of Armament;John T. Paul;1936;1964;1999;ST;Artillery Proponent;Very High;unknown;X
+9512403;Chief of Air Force;John G. Pattison;1936;1964;1999;SC;Army Aviation Doctrine;Very High;John_G_Pattison;X
+9512404;Minister of Security;Sydney Holland;1936;1964;1999;ML;Prince of Terror;Very High;unknownminister;X
+9512405;Minister of Security;Leonard De Caux;1936;1964;1999;LWR;Media Magnate;High;NZL Len De Caux;X
+9512406;Minister of Security;James O'Brien;1936;1964;1999;LWR;Compassionate Gentleman;High;James_OBrien;X
+9512407;Head of Government;John A. Lee;1936;1970;1999;SD;Ambitious Union Boss;High;;X
+9512408;Chief of Staff;James L. Findlay;1936;1964;1999;LWR;School of Fire Support;High;James_L_Findlay;X
+9512409;Foreign Minister;Herbert W. Lloyd;1936;1964;1999;NS;Great Compromiser;High;L54031;X
+9512410;Chief of Army;Herbert W. Lloyd;1936;1964;1999;NS;Decisive Battle Doctrine;High;L54031;X
+9512411;Chief of Staff;Tom Spiller;1936;1964;1999;LWR;School of Mass Combat;Low;Tom_Spiller;X
+9512412;Head of Military Intelligence;Adam Hamilton;1937;1964;1999;ML;Dismal Enigma;High;unknownminister;X
+9512413;Chief of Air Force;Robert V. Goddard;1936;1964;1999;FA;Air Superiority Doctrine;High;Robert_V_Goddard;X
+9512414;Chief of Army;Reginald Miles;1935;1964;1999;ML;Combat Engineering Doctrine;High;Reginald_Miles;X
+9512415;Chief of Army;William Stevens;1936;1964;1999;ML;Doctrine of Autonomy;High;unknownminister;X
+9512416;Chief of Staff;Norman W. M. Weir;1936;1964;1999;PA;School of Psychology;High;LNorman_WD_Weir;X
+9512417;Chief of Army;Edward Puttick;1936;1964;1999;FA;Decisive Battle Doctrine;High;unknownminister;X
+9512418;Chief of Army;Norman W. M. Weir;1936;1964;1999;PA;Guns and Butter Doctrine;High;LNorman_WD_Weir;X
+9512419;Chief of Navy;Henry E. Horan;1936;1964;1999;PA;Open Seas Doctrine;High;unknownminister;X
+9512420;Chief of Navy;W.H. Stratton;1939;1964;1999;SD;Power Projection Doctrine;High;unknownminister;X
+9512421;Chief of Navy;George W.G. Simpson;1945;1964;1999;ML;Indirect Approach Doctrine;High;L58051;X
+9512422;Chief of Air Force;George B. Bolt;1936;1964;1999;NS;Vertical Envelopment Doctrine;High;George_B_Bolt;X
+9512423;Chief of Air Force;L.M. Isitt;1936;1964;1999;ML;Naval Aviation Doctrine;High;L58058;X
+9512424;Head of Government;Alexander Galbraith;1936;1959;1999;ST;Silent Workhorse;High;Alexander_Galbraith;X
+9512425;Head of State;Alexander Galbraith;1936;1959;1999;ST;Totalist President;High;Alexander_Galbraith;X
+9512426;Head of Government;A.E. Davy;1936;1964;1999;ML;Happy Amateur;NA;unknownminister;X
+9512427;Foreign Minister;A.E. Davy;1936;1964;1999;ML;Ideological Crusader;Very High;unknownminister;X
+9512428;Foreign Minister;Arthur R.D. Fairburn;1936;1964;1999;ST;Biased Intellectual;High;Arthur_RD_Fairburn;X
+9512429;Minister of Armament;Arthur Rosser;1936;1964;1999;LWR;Industrialiser;High;Arthur_Rosser;X
+9512430;Chief of Army;Arapeta M. Pitapitanuiarangi;1946;1964;1999;LWR;Decisive Battle Doctrine;High;Arapeta_M_Pitapitanuiarangi;X
+9512431;Minister of Security;Arthur J. Stallworthy;1936;1964;1999;ML;Health and Safety;High;Arthur_J_Stallworthy;X
+9512432;Minister of Security;Apirana T. Ngata;1936;1964;1999;SC;Compassionate Gentleman;High;apirana_t_ngata;X
+9512433;Minister of Security;Arthur Cook;1936;1964;1999;ST;Media Magnate;High;Arthur_Cook;X
+9512434;Foreign Minister;Arthur C.A.Sexton;1936;1964;1999;ML;Apologetic Clerk;High;Arthur_CA_Sexton;X
+9512435;Chief of Navy;Trevor Handley;1936;1964;1999;FA;Base Control Doctrine;High;unknownminister;X
+9512436;Head of Government;Vernon Cracknell;1950;1975;1999;SC;Flamboyant Tough Guy;High;;X
+9512437;Minister of Armament;Matthew H. Oram;1936;1964;1999;ML;Industrial Chemist;High;Matthew_H_Oram;X
+9512438;Minister of Armament;Sid Scott;1950;1964;1999;SD;Theoretical Scientist;High;unknownminister;X
+9512439;Minister of Security;Griff Maclaurin;1936;1964;1999;LE;Compassionate Gentleman;High;Griff_Maclaurin;X
+9512440;Chief of Staff;Howard K. Kippenberger;1936;1964;1999;SD;School of Manoeuvre;High;L58019;X
+9512441;Minister of Security;Henry G.R. Mason;1936;1964;1999;SD;Man of the People;High;unknown;X
+9512442;Head of Government;Fintan P. Walsh;1936;1964;1999;LWR;Flamboyant Tough Guy;High;Fintan_P_Walsh;X
+9512443;Head of Government;Haami T. Ratana;1936;1970;1999;SL;Silent Workhorse;High;Haami_T_Ratana;X
+9512444;Minister of Armament;Haami T. Ratana;1936;1970;1999;SL;Laissez-Faire Capitalist;High;Haami_T_Ratana;X
+9512445;Chief of Army;Lindsay M. Inglis;1936;1964;1999;ST;Static Defence Doctrine;High;Lindsay_M_Inglis;X
+9512446;Chief of Army;Leslie Wilton Andrew;1936;1964;1999;ML;Counter-Insurgency Doctrine;High;Leslie_Wilton_Andrew;X
+9512447;Chief of Air Force;William V. Crawford;1936;1964;1999;SL;Tactical Aviation Doctrine;High;William_V_Crawford;X
+9512448;Chief of Army;Fredrick Baker;1936;1964;1999;SC;Commando Doctrine Army;Very High;unknown;X
+9512449;Minister of Armament;Arnold H. Nordmeyer;1936;1964;1999;SD;Mixed Economy;Very High;unknownminister;X
+9512450;Chief of Army;Thomas J. King;1936;1964;1999;PA;Guns and Butter Doctrine;Medium;Thomas_J_King;X

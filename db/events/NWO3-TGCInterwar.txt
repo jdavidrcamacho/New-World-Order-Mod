@@ -1,0 +1,383 @@
+# NWO3 - TGC-inspired interwar events
+# Adapted from The Grand Campaign concepts for the 1933-1999 NWO3 timeline.
+# Uses new NWO3 IDs and self-contained flags; does not depend on TGC setup events.
+
+#############################
+# Great Depression pressure #
+#############################
+
+event = {
+	id = 9350000
+	random = no
+	persistent = yes
+	TAG = { AFG ALB ARG AST AUS BEL BHU BOL BRA BUL CAN CGX CHC CHI CHL COL COS CSX CUB CXB CYN CZE DEN DOM ECU EGY ENG EST ETH FIN FRA GER GRE GUA HAI HOL HON HUN IRE IRQ ITA JAP LAT LIB LIT LUX MAN MEX MON NEP NIC NOR NZL OMN PAN PAR PER PHI POL POR PRU ROM SAF SAL SAU SCH SIA SIK SOV SPA SPR SWE TAN TIB TUR URU USA VEN YEM YUG U01 U02 U03 U04 U05 U06 U08 U09 U10 U11 U12 U13 U14 U15 U16 U17 U18 U19 U20 U21 U22 U23 U24 U25 U26 U27 U28 U29 U30 U31 U32 U33 U34 U35 U36 U39 U40 U41 U42 U43 U44 U45 U46 U47 U48 U49 U50 U51 U52 U57 U58 U59 U60 U67 U70 U71 U72 U73 U74 U75 U76 U77 U78 U79 U80 U81 U82 U83 U84 U85 U86 U87 U88 U89 U90 U91 U92 U93 U94 U95 U96 U97 U98 U99 UCH UER UGS UPE UTC DFR DDR CAL CSA TEX }
+
+	trigger = {
+		atwar = no
+		NOT = { local_flag = nwo3_tgc_depression_started }
+		NOT = { local_flag = nwo3_tgc_depression_recovered }
+		NOT = { ideology = leninist }
+		NOT = { ideology = stalinist }
+		OR = {
+			policy = { type = free_market value = 3 }
+			ideology = social_democrat
+			ideology = social_liberal
+			ideology = market_liberal
+			ideology = social_conservative
+		}
+	}
+
+	name = NWO3_TGC_0001
+	desc = NWO3_TGC_0002
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 45
+	deathdate = { day = 29 month = december year = 1938 }
+
+	action = {
+		name = NWO3_TGC_0003
+		ai_chance = 100
+		command = { type = dissent value = 6 }
+		command = { type = money value = -300 }
+		command = { type = supplies value = -500 }
+		command = { type = resource which = energy value = -1000 }
+		command = { type = resource which = metal value = -500 }
+		command = { type = resource which = rare_materials value = -250 }
+		command = { type = industrial_modifier which = total value = -3 }
+		command = { type = local_setflag which = nwo3_tgc_depression_started }
+		command = { type = event which = 9350001 where = -1 when = 180 }
+	}
+}
+
+event = {
+	id = 9350001
+	random = no
+	persistent = yes
+	TAG = { AFG ALB ARG AST AUS BEL BHU BOL BRA BUL CAN CGX CHC CHI CHL COL COS CSX CUB CXB CYN CZE DEN DOM ECU EGY ENG EST ETH FIN FRA GER GRE GUA HAI HOL HON HUN IRE IRQ ITA JAP LAT LIB LIT LUX MAN MEX MON NEP NIC NOR NZL OMN PAN PAR PER PHI POL POR PRU ROM SAF SAL SAU SCH SIA SIK SOV SPA SPR SWE TAN TIB TUR URU USA VEN YEM YUG U01 U02 U03 U04 U05 U06 U08 U09 U10 U11 U12 U13 U14 U15 U16 U17 U18 U19 U20 U21 U22 U23 U24 U25 U26 U27 U28 U29 U30 U31 U32 U33 U34 U35 U36 U39 U40 U41 U42 U43 U44 U45 U46 U47 U48 U49 U50 U51 U52 U57 U58 U59 U60 U67 U70 U71 U72 U73 U74 U75 U76 U77 U78 U79 U80 U81 U82 U83 U84 U85 U86 U87 U88 U89 U90 U91 U92 U93 U94 U95 U96 U97 U98 U99 UCH UER UGS UPE UTC DFR DDR CAL CSA TEX }
+
+	trigger = {
+		local_flag = nwo3_tgc_depression_started
+		NOT = { local_flag = nwo3_tgc_depression_recovered }
+		atwar = no
+	}
+
+	name = NWO3_TGC_0004
+	desc = NWO3_TGC_0005
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1933 }
+	offset = 180
+	deathdate = { day = 29 month = december year = 1938 }
+
+	action = {
+		name = NWO3_TGC_0006
+		ai_chance = 70
+		command = { type = money value = -400 }
+		command = { type = dissent value = -2 }
+		command = { type = construct which = infrastructure where = -1 value = 10 }
+		command = { type = domestic which = free_market value = -1 }
+		command = { type = event which = 9350002 where = -1 when = 360 }
+	}
+	action = {
+		name = NWO3_TGC_0007
+		ai_chance = 30
+		command = { type = dissent value = 3 }
+		command = { type = domestic which = political_left value = 1 }
+		command = { type = event which = 9350002 where = -1 when = 360 }
+	}
+}
+
+event = {
+	id = 9350002
+	random = no
+	persistent = yes
+	TAG = { AFG ALB ARG AST AUS BEL BHU BOL BRA BUL CAN CGX CHC CHI CHL COL COS CSX CUB CXB CYN CZE DEN DOM ECU EGY ENG EST ETH FIN FRA GER GRE GUA HAI HOL HON HUN IRE IRQ ITA JAP LAT LIB LIT LUX MAN MEX MON NEP NIC NOR NZL OMN PAN PAR PER PHI POL POR PRU ROM SAF SAL SAU SCH SIA SIK SOV SPA SPR SWE TAN TIB TUR URU USA VEN YEM YUG U01 U02 U03 U04 U05 U06 U08 U09 U10 U11 U12 U13 U14 U15 U16 U17 U18 U19 U20 U21 U22 U23 U24 U25 U26 U27 U28 U29 U30 U31 U32 U33 U34 U35 U36 U39 U40 U41 U42 U43 U44 U45 U46 U47 U48 U49 U50 U51 U52 U57 U58 U59 U60 U67 U70 U71 U72 U73 U74 U75 U76 U77 U78 U79 U80 U81 U82 U83 U84 U85 U86 U87 U88 U89 U90 U91 U92 U93 U94 U95 U96 U97 U98 U99 UCH UER UGS UPE UTC DFR DDR CAL CSA TEX }
+
+	trigger = {
+		local_flag = nwo3_tgc_depression_started
+		NOT = { local_flag = nwo3_tgc_depression_recovered }
+		OR = {
+			year = 1936
+			atwar = yes
+			NOT = { dissent = 8 }
+			NOT = { policy = { type = free_market value = 4 } }
+			ideology = leninist
+			ideology = stalinist
+		}
+	}
+
+	name = NWO3_TGC_0008
+	desc = NWO3_TGC_0009
+	style = 2
+	picture = "nwo\economic_development"
+
+	date = { day = 0 month = january year = 1935 }
+	offset = 120
+	deathdate = { day = 29 month = december year = 1940 }
+
+	action = {
+		name = NWO3_TGC_0010
+		command = { type = industrial_modifier which = total value = 3 }
+		command = { type = dissent value = -4 }
+		command = { type = money value = 300 }
+		command = { type = local_clrflag which = nwo3_tgc_depression_started }
+		command = { type = local_setflag which = nwo3_tgc_depression_recovered }
+	}
+}
+
+#####################
+# League of Nations #
+#####################
+
+event = {
+	id = 9350100
+	random = no
+	persistent = yes
+	TAG = { ENG FRA AST BEL BOL BRA CAN CHI CHL COL CZE DEN EST ETH FIN GRE GUA HAI HOL HON IRE ITA LAT LIB LIT LUX MEX NIC NOR NZL PAN PAR PER POL POR PRU ROM SAF SAL SCH SIA SPA SWE TUR URU VEN YUG }
+
+	trigger = {
+		atwar = no
+		NOT = { local_flag = nwo3_tgc_league_member }
+		NOT = { local_flag = nwo3_tgc_league_left }
+	}
+
+	name = NWO3_TGC_0011
+	desc = NWO3_TGC_0012
+	style = 2
+	picture = "decision_league_of_nations"
+
+	date = { day = 5 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1939 }
+
+	action = {
+		name = NWO3_TGC_0013
+		ai_chance = 95
+		command = { type = local_setflag which = nwo3_tgc_league_member }
+		command = { type = dissent value = -1 }
+		command = { type = belligerence value = -2 }
+		command = { type = relation which = ENG value = 10 }
+		command = { type = relation which = FRA value = 10 }
+		command = { type = relation which = USA value = 5 }
+		command = { type = event which = 9350101 where = -1 when = 360 }
+	}
+	action = {
+		name = NWO3_TGC_0014
+		ai_chance = 5
+		command = { type = local_setflag which = nwo3_tgc_league_left }
+		command = { type = dissent value = 2 }
+		command = { type = belligerence value = 5 }
+		command = { type = relation which = ENG value = -10 }
+		command = { type = relation which = FRA value = -10 }
+	}
+}
+
+event = {
+	id = 9350101
+	random = no
+	persistent = yes
+	TAG = { ENG FRA AST BEL BOL BRA CAN CHI CHL COL CZE DEN EST ETH FIN GRE GUA HAI HOL HON IRE ITA LAT LIB LIT LUX MEX NIC NOR NZL PAN PAR PER POL POR PRU ROM SAF SAL SCH SIA SPA SWE TUR URU VEN YUG }
+
+	trigger = {
+		local_flag = nwo3_tgc_league_member
+		atwar = no
+		NOT = { local_flag = nwo3_tgc_league_left }
+	}
+
+	name = NWO3_TGC_0015
+	desc = NWO3_TGC_0016
+	style = 2
+	picture = "decision_league_of_nations"
+
+	date = { day = 0 month = january year = 1934 }
+	offset = 180
+	deathdate = { day = 29 month = december year = 1939 }
+
+	action = {
+		name = NWO3_TGC_0017
+		command = { type = dissent value = -1 }
+		command = { type = belligerence value = -1 }
+		command = { type = money value = -50 }
+		command = { type = event which = 9350101 where = -1 when = 360 }
+	}
+}
+
+event = {
+	id = 9350102
+	random = no
+	persistent = yes
+	TAG = { GER JAP ITA }
+
+	trigger = {
+		atwar = no
+		NOT = { local_flag = nwo3_tgc_league_left }
+	}
+
+	name = NWO3_TGC_0018
+	desc = NWO3_TGC_0019
+	style = 2
+	picture = "decision_league_of_nations"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 90
+	deathdate = { day = 29 month = december year = 1937 }
+
+	action = {
+		name = NWO3_TGC_0020
+		ai_chance = 80
+		command = { type = local_clrflag which = nwo3_tgc_league_member }
+		command = { type = local_setflag which = nwo3_tgc_league_left }
+		command = { type = dissent value = -1 }
+		command = { type = belligerence value = 8 }
+		command = { type = relation which = ENG value = -15 }
+		command = { type = relation which = FRA value = -15 }
+		command = { type = relation which = USA value = -10 }
+	}
+	action = {
+		name = NWO3_TGC_0021
+		ai_chance = 20
+		command = { type = dissent value = 1 }
+		command = { type = local_setflag which = nwo3_tgc_league_member }
+	}
+}
+
+##################
+# Naval treaties #
+##################
+
+event = {
+	id = 9350200
+	random = no
+	persistent = yes
+	TAG = { USA ENG FRA ITA JAP GER DFR DDR SOV }
+
+	trigger = {
+		atwar = no
+		NOT = { local_flag = nwo3_tgc_naval_treaty_signed }
+		NOT = { local_flag = nwo3_tgc_naval_treaty_void }
+	}
+
+	name = NWO3_TGC_0022
+	desc = NWO3_TGC_0023
+	style = 2
+	picture = "British_Navy"
+
+	date = { day = 0 month = february year = 1933 }
+	offset = 60
+	deathdate = { day = 29 month = december year = 1936 }
+
+	action = {
+		name = NWO3_TGC_0024
+		ai_chance = 80
+		command = { type = local_setflag which = nwo3_tgc_naval_treaty_signed }
+		command = { type = dissent value = -1 }
+		command = { type = belligerence value = -3 }
+		command = { type = money value = 150 }
+		command = { type = relation which = USA value = 10 }
+		command = { type = relation which = ENG value = 10 }
+		command = { type = relation which = FRA value = 5 }
+		command = { type = event which = 9350201 where = -1 when = 720 }
+	}
+	action = {
+		name = NWO3_TGC_0025
+		ai_chance = 20
+		command = { type = local_setflag which = nwo3_tgc_naval_treaty_void }
+		command = { type = dissent value = 2 }
+		command = { type = belligerence value = 7 }
+		command = { type = domestic which = defense_lobby value = 1 }
+		command = { type = money value = -200 }
+		command = { type = relation which = USA value = -10 }
+		command = { type = relation which = ENG value = -10 }
+	}
+}
+
+event = {
+	id = 9350201
+	random = no
+	persistent = yes
+	TAG = { USA ENG FRA ITA JAP GER DFR DDR SOV }
+
+	trigger = {
+		atwar = no
+		local_flag = nwo3_tgc_naval_treaty_signed
+		NOT = { local_flag = nwo3_tgc_second_london_signed }
+		NOT = { local_flag = nwo3_tgc_naval_treaty_void }
+	}
+
+	name = NWO3_TGC_0026
+	desc = NWO3_TGC_0027
+	style = 2
+	picture = "Peace_conference"
+
+	date = { day = 0 month = january year = 1935 }
+	offset = 120
+	deathdate = { day = 29 month = december year = 1937 }
+
+	action = {
+		name = NWO3_TGC_0028
+		ai_chance = 65
+		command = { type = local_setflag which = nwo3_tgc_second_london_signed }
+		command = { type = dissent value = -1 }
+		command = { type = belligerence value = -2 }
+		command = { type = money value = 100 }
+		command = { type = relation which = USA value = 5 }
+		command = { type = relation which = ENG value = 5 }
+		command = { type = event which = 9350202 where = -1 when = 540 }
+	}
+	action = {
+		name = NWO3_TGC_0029
+		ai_chance = 35
+		command = { type = local_setflag which = nwo3_tgc_naval_treaty_void }
+		command = { type = dissent value = 1 }
+		command = { type = belligerence value = 6 }
+		command = { type = domestic which = defense_lobby value = 1 }
+		command = { type = money value = -250 }
+	}
+}
+
+event = {
+	id = 9350202
+	random = no
+	persistent = yes
+	TAG = { USA ENG FRA ITA JAP GER DFR DDR SOV }
+
+	trigger = {
+		local_flag = nwo3_tgc_second_london_signed
+		NOT = { local_flag = nwo3_tgc_naval_escalator_used }
+		OR = {
+			year = 1937
+			atwar = yes
+			local_flag = nwo3_tgc_naval_treaty_void
+		}
+	}
+
+	name = NWO3_TGC_0030
+	desc = NWO3_TGC_0031
+	style = 2
+	picture = "naval_blockade"
+
+	date = { day = 0 month = january year = 1937 }
+	offset = 120
+	deathdate = { day = 29 month = december year = 1942 }
+
+	action = {
+		name = NWO3_TGC_0032
+		ai_chance = 85
+		command = { type = local_setflag which = nwo3_tgc_naval_escalator_used }
+		command = { type = domestic which = defense_lobby value = 1 }
+		command = { type = money value = -300 }
+		command = { type = supplies value = 500 }
+		command = { type = belligerence value = 2 }
+	}
+	action = {
+		name = NWO3_TGC_0033
+		ai_chance = 15
+		command = { type = local_setflag which = nwo3_tgc_naval_escalator_used }
+		command = { type = dissent value = 1 }
+		command = { type = belligerence value = -1 }
+		command = { type = money value = 150 }
+	}
+}

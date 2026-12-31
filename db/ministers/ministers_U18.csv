@@ -39,3 +39,52 @@ U18;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 905037;Chief of Army;DZGV Shtab;1945;2020;2020;ST;Armoured Spearhead Doctrine;Very High;M_SOV;X
 905038;Chief of Navy;N/A;1945;2020;2020;ST;Generic;Very High;M_SOV;X
 905039;Chief of Air Force;DZGV Shtab;1945;2020;2020;ST;Army Aviation Doctrine;Very High;M_SOV;X
+9518000;Minister of Security;Ludwig Kaas;1936;1964;1999;PA;Man of the People;Medium;Ludwig_Kaas;x
+9518001;Head of Government;Oswald von Nell-Breuning;1936;1964;1999;PA;Backroom Backstabber;Medium;Oswald_von_Nell-Breuning;x
+9518002;Minister of Security;Klaus Barbie;1942;1964;1999;FA;Prince of Terror;Medium;Klaus_Barbie;x
+9518003;Head of State;Rudolf Amelunxen;1940;1964;1999;SD;Weary Stiffneck;Medium;Rudolf_Amelunxen;x
+9518004;Head of State;Konrad Adenauer;1946;1964;1999;SD;Die-hard Reformer;Medium;Konrad_Adenauer;x
+9518005;Chief of Air Force;Günther Korten;1936;1964;1999;NS;vertical envelopment doctrine;Medium;Gunther_Korten;x
+9518006;Foreign Minister;Walther Hewel;1936;1964;1999;NS;General Staffer;Medium;Walther_Hewel;x
+9518007;Minister of Armament;E.F. Schumacher;1948;1964;1999;SD;laissez-faire capitalist;Medium;EF_Schumacher;x
+9518008;Minister of Security;Wilhelm Rombach;1945;1964;1999;SD;Crime Fighter;Medium;Wilhelm_Rombach;x
+9518009;Head of State;Johaness Fuchs;1936;1964;1999;ML;Ruthless Powermonger;Medium;Johaness_Fuchs;x
+9518010;Head of Government;Hermann Freiherr von Lüninck;1936;1964;1999;ML;Corporate Suit;Medium;Hermann_Freiherr_von_Lüninck;x
+9518011;Head of State;Hermann Freiherr von Lüninck;1948;1964;1999;ML;Autocratic Charmer;Medium;Hermann_Freiherr_von_Lüninck;x
+9518012;Head of State;Josef Terboven;1936;1964;1999;FA;Stern Imperialist;Medium;Josef_Terboven;x
+9518013;Minister of Security;Josef Terboven;1936;1964;1999;NS;Prince of Terror;Medium;Josef_Terboven;x
+9518014;Foreign Minister;Josef Terboven;1936;1964;1999;NS;the cloak n dagger schemer;Medium;Josef_Terboven;x
+9518015;Head of Government;Ernst Fraenkel;1936;1964;1999;SD;Political Protege;Medium;Ernst_Fraenkel;x
+9518016;Foreign Minister;Rudolf Amelunxen;1936;1964;1999;SD;General Staffer;Medium;Rudolf_Amelunxen;x
+9518017;Minister of Security;Franz Oppenhoff;1939;1964;1999;SD;Efficient Sociopath;Medium;Franz_Oppenhoff;x
+9518018;Head of Government;Albert Speer;1936;1964;1999;NS;Corporate Suit;Medium;Albert_Speer;x
+9518019;Head of Military Intelligence;Günter Korten;1936;1964;1999;NS;Naval Intelligence Specialist;Medium;Gunther_Korten;x
+9518020;Minister of Security;Wilhelm Marx;1936;1964;1999;ML;Silent Lawyer;Medium;Wilhelm_Marx;x
+9518021;Foreign Minister;Gunter d'Alquen;1936;1964;1999;NS;the cloak n dagger schemer;Medium;Gunter_dAlquen;x
+9518022;Chief of Staff;Gunter d'Alquen;1936;1964;1999;NS;School of Psychology;Medium;Gunter_dAlquen;x
+9518023;Minister of Armament;Albert Speer;1936;1964;1999;NS;Administrative Genius;Medium;Albert_Speer;x
+9518024;Head of State;Ludwig Kaas;1936;1964;1999;PA;Die-hard Reformer;Medium;Ludwig_Kaas;x
+9518025;Foreign Minister;Ludwig Kaas;1936;1964;1999;PA;Great Compromiser;Medium;Ludwig_Kaas;x
+9518026;Head of Government;Heinrich Class;1936;1964;1999;FA;Backroom Backstabber;Medium;Heinrich_Class;x
+9518027;Minister of Security;Artur Axmann;1936;1964;1999;FA;Man of the People;Medium;Artur_Axmann;x
+9518028;Minister of Armament;Heinrich Class;1936;1964;1999;FA;Infantry Proponent;Medium;Heinrich_Class;x
+9518029;Minister of Security;Heinrich Class;1936;1964;1999;FA;Silent Lawyer;Medium;Heinrich_Class;x
+9518030;Head of Military Intelligence;Heinrich Class;1936;1964;1999;FA;Political Specialist;Medium;Heinrich_Class;x
+9518031;Chief of Staff;Friedrich Paulus;1936;1964;1999;NS;school of defence;Medium;Friedrich_Paulus;x
+9518032;Chief of Army;Heinrich Class;1936;1964;1999;FA;Armoured Spearhead Doctrine;Medium;Heinrich_Class;x
+9518033;Chief of Army;Friedrich Paulus;1936;1964;1999;NS;static defence doctrine;Medium;Friedrich_Paulus;x
+9518034;Chief of Air Force;Walter Dahl;1945;1964;1999;FA;vertical envelopment doctrine;Medium;Walter_Dahl;x
+9518035;Minister of Security;Adolf Eichmann;1936;1964;1999;NS;Prince of Terror;Medium;Adolf_Eichmann;x
+9518036;Foreign Minister;Josef Frings;1936;1964;1999;PA;the cloak n dagger schemer;Medium;Josef_Frings;x
+9518037;Head of State;Joseph Goebbels;1936;1964;1999;NS;Powerhungry Demagogue;Medium;Joseph_Goebbels;x
+9518038;Minister of Security;Joseph Goebbels;1936;1964;1999;NS;Man of the People;Medium;Joseph_Goebbels;x
+9518039;Foreign Minister;Joseph Goebbels;1936;1964;1999;NS;the cloak n dagger schemer;Medium;Joseph_Goebbels;x
+9518040;Chief of Navy;Günter Korten;1936;1964;1999;NS;Base Control Doctrine;Medium;Gunther_Korten;x
+9518041;Head of State;Paul Frölich;1936;1964;1999;LE;Die-hard Reformer;Medium;Paul Frölich;x
+9518042;Head of State;Pierrepont B. Noyes;1936;1964;1999;LE;Benevolent Gentleman;Medium;Pierrepont_B_Noyes;x
+9518043;Foreign Minister;Maria Terwiel;1936;1964;1999;LE;Ideological Crusader;Medium;Maria_Terwiel;x
+9518044;Minister of Security;Fritz Kraemer;1936;1964;1999;LE;Silent Lawyer;Medium;Fritz_Kraemer;x
+9518045;Head of Military Intelligence;Fritz Kraemer;1936;1964;1999;LE;Political Specialist;Medium;Fritz_Kraemer;x
+9518046;Minister of Armament;Franz Blücher;1936;1964;1999;LE;Administrative Genius;Medium;Franz_Blucher;x
+9518047;Chief of Air Force;Adolf Galland;1936;1964;1999;LE;Vertical Envelopment Doctrine;Medium;Adolf_Galland;x
+9518048;Chief of Navy;Fritz Scheelen;1936;1964;1999;LE;Base Control Doctrine;Very High;unknownminister;x

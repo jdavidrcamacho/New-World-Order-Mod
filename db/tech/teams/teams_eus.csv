@@ -9,3 +9,13 @@ EUS;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 645008;Ertzaña;100683;4;1936;2000;training;small_unit_tactics;infantry_focus;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 645009;Sondikako Aireportua;100684;3;1936;2000;Management;Aeronautics;Piloting;Training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 645010;Deustuko Unibertsitatea;100685;4;1886;2000;Management;mechanics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+9000505;Hispano Aviación;100106;5;1969;2000;aeronautics;fighter_design;artillery;technical_efficiency;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000506;Astilleros de Cádiz SA;T_SPA_Echevarrieta_Larrinaga;4;1969;2000;naval_engineering;naval_artillery;submarine_design;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000507;Esperanza y Unceta;100106;5;1930;1946;artillery;general_equipment;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000508;Fábrica de Armas de A Coruña;100106;4;1930;2000;artillery;mechanics;electronics;munitions;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000509;Zeltia;T_SPA_Zeltia;3;1939;2000;medicine;chemistry;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000510;Academia General Militar;Kaiserreich_EUS_Academia_Militar;5;1930;2000;large_unit_tactics;centralized_execution;individual_courage;infantry_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000511;Industria aeronáutica de Vitoria;Kaiserreich_EUS_Vitoria;3;1969;2000;aeronautics;fighter_design;munitions;rocketry;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000512;Ángel Salas Larrazábal;T_EUS_Angel_Salas_Larrazabal;4;1936;2000;fighter_tactics;centralized_execution;piloting;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000513;Naval de Sestao;100106;4;1930;2000;naval_engineering;naval_artillery;electronics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000514;ASTAR;T_SPA_Star;5;1946;2000;artillery;general_equipment;munitions;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

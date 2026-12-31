@@ -196,3 +196,227 @@ UKR;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 545234;Chief of Army;Mykola Plaviuk;1985;2012;2012;PA;Decisive Battle Doctrine;Very High;UKR15;X
 545235;Chief of Navy;Mykola Plaviuk;1985;2012;2012;PA;Indirect Approach Doctrine;Very High;UKR15;X
 545236;Chief of Air Force;Mykola Plaviuk;1985;2012;2012;PA;Army Aviation Doctrine;Very High;UKR15;X
+9521678;Head of State;E.K.S. Vasily I Vyshyvaniy;1936;1964;1999;PA;Autocratic Charmer;High;kaiserreich VasilyIVyshyvaniy;X
+9521679;Head of Government;Pavlo Skoropadsky;1936;1964;1999;FA;Flamboyant Tough Guy;High;kaiserreich Skoropadsky;X
+9521680;Minister of Armament;Saul Bron;1927;1957;1999;SD;Planned Economy Proponent;High;MSaul_Grigorievich_Bron;X
+9521681;Minister of Security;Khrystian G. Rakovsky;1936;1964;1999;LE;Back Stabber;Medium;unknownminister;X
+9521682;Head of Military Intelligence;Alexander Shumsky;1936;1964;1999;ST;Political Specialist;Medium;KR_Shumsky;X
+9521683;Chief of Staff;Pavlo Skoropadsky;1936;1945;1999;FA;School of Manoeuvre;Medium;kaiserreich Skoropadsky;X
+9521684;Chief of Army;Yan Gamarnik;1964;1964;1999;LWR;Elastic Defence Doctrine;Medium;KR_Gamarnik;X
+9521685;Chief of Air Force;Grigori Shtern;1936;1964;1999;ST;Aviation Organizer;Medium;KR_Shtern;X
+9521686;Head of State;Symon Petliura;1936;1964;1999;FA;Powerhungry Demagogue;High;KR_Petliura;X
+9521687;Head of Government;Mikhail Bulgakov;1936;1940;1999;PA;Flamboyant Tough Guy;High;KR_Bulgakov;X
+9521688;Head of Government;Vyacheslav Prokopovich;1936;1942;1999;PA;Political Protege;High;KR_Prokopovich;X
+9521689;Head of Government;Nikita Kruschev;1936;1964;1999;ST;Ambitious Union Boss;High;M518001;X
+9521690;Head of Government;Andrey Livytskyi;1936;1954;1999;SC;Corporate Suit;High;KR_Livytskyi;X
+9521691;Head of Government;Vladimir Vynnychenko;1936;1951;1999;SL;Naive Optimist;High;KR_Vynnychenko;X
+9521692;Head of Government;Borys Martos;1936;1970;1999;PA;Pragmatic Statesman;High;KR_Martos;X
+9521693;Foreign Minister;Nikolai Skrypnik;1936;1964;1999;SD;Ideological Crusader;High;unknownminister;X
+9521694;Foreign Minister;Konstantin Prisovsky;1936;1964;1999;FA;Iron Fisted Brute;High;KR_Prisovsky;X
+9521695;Foreign Minister;Grigori Sokolnikov;1936;1956;1999;LE;Great Compromiser;High;KR_Sokolnikov;X
+9521696;Foreign Minister;Mikola Lebed;1950;1964;1999;NS;The Cloak N Dagger Schemer;High;unknownminister;X
+9521697;Foreign Minister;Yuri Lipa;1944;1964;1999;FA;General Staffer;High;KR_Lipa;X
+9521698;Foreign Minister;Dmitri Doroshenko;1936;1964;1999;NS;Iron Fisted Brute;High;KR_Doroshenko;X
+9521699;Minister of Armament;Sergei Ostapenko;1936;1964;1999;PA;Laissez-Faire Capitalist;High;KR_Ostapenko;X
+9521700;Minister of Armament;Panas P. Lyubchenko;1936;1964;1999;LE;Resource Industrialist;Medium;unknownminister;X
+9521701;Minister of Armament;Mikola Stsiborsky;1938;1964;1999;FA;Military Entrepreneur;Medium;KR_Sciborsky;X
+9521702;Minister of Armament;Nikolai Shrag;1938;1964;1999;SC;Resource Industrialist;High;KR_Shrag;X
+9521703;Minister of Armament;Grigorij Petrovsky;1936;1954;1999;LE;Industrialiser;Medium;unknownminister;X
+9521704;Minister of Armament;Andrey Livytskyi;1936;1954;1999;SC;Infantry Proponent;Medium;KR_Livytskyi;X
+9521705;Minister of Armament;Kirill Osmak;1936;1964;1999;PA;Military Entrepreneur;Medium;KR_Osmak;X
+9521706;Minister of Security;Mikhaylo Kolodzinsky;1950;1964;1999;NS;Crooked Kleptocrat;Medium;unknownminister;X
+9521707;Minister of Security;Daniil Skoropadsky;1936;1957;1999;PA;Compassionate Gentleman;High;unknownminister;X
+9521708;Minister of Armament;Vladimir Tarnovsky;1936;1954;1999;SC;Resource Industrialist;Medium;KR_Tarnovsky;X
+9521709;Minister of Security;Sergei Kubiyovich;1950;1964;1999;FA;Prince of Terror;Medium;unknownminister;X
+9521710;Minister of Security;Vladimir Chekhovsky;1936;1949;1999;PA;Compassionate Gentleman;High;KR_Chekhovsky;X
+9521711;Minister of Security;Dmitri Dontsov;1936;1964;1999;NS;Prince of Terror;High;KR_Dontsov;X
+9521712;Minister of Security;Igor Kistyakovsky;1936;1940;1999;PA;Efficient Sociopath;Medium;KR_Kistyakovsky;X
+9521713;Minister of Security;Ivan Feshenko-Chopovsky;1936;1964;1999;SL;Silent Lawyer;Medium;KR_Feshenko;X
+9521714;Head of Military Intelligence;Ivan Poltavets-Ostryanitsa;1936;1957;1999;NS;Dismal Enigma;Medium;KR_Poltavets;X
+9521715;Head of Military Intelligence;Sidir Kovpak;1936;1967;1999;SD;Logistics Specialist;Medium;KR_Kovpak;X
+9521716;Head of Military Intelligence;Isaak Mazepa;1936;1952;1999;PA;Logistics Specialist;High;KR_Mazepa;X
+9521717;Head of Military Intelligence;Svyatoslav Shramchenko;1936;1964;1999;SC;Naval Intelligence Specialist;High;KR_Shramchenko;X
+9521718;Head of Military Intelligence;Mikhail Chubinski;1936;1943;1999;SC;Dismal Enigma;High;KR_Chubinski;X
+9521719;Chief of Staff;Emelian Volokh;1936;1950;1999;LWR;School of Mass Combat;High;KR_Volokh;X
+9521720;Chief of Staff;Vsevolod Petrov;1936;1948;1999;PA;School of Manoeuvre;High;unknownminister;X
+9521721;Chief of Staff;Mikhail Omelyanovych-Pavlenko;1936;1952;1999;PA;School of Mass Combat;High;KR_Pavlenko;X
+9521722;Chief of Staff;Vitaly Primakov;1936;1964;1999;LE;School of Manoeuvre;High;L10202;X
+9521723;Chief of Army;Taras Bulba-Borovets;1945;1970;1999;FA;Armoured Spearhead Doctrine;Medium;LTaras_Borovets;X
+9521724;Chief of Army;Vladimir Sikevich;1936;1952;1999;FA;Decisive Battle Doctrine;High;KR_Sikevich;X
+9521725;Chief of Army;Nikita Kruschev;1936;1964;1999;ST;Static Defence Doctrine;Medium;unknownminister;X
+9521726;Chief of Army;Roman Shukhevich;1942;1970;1999;NS;Doctrine of Autonomy;Medium;LRoman_Shukhevich;X
+9521727;Chief of Army;Veniamin Ruvinski;1950;1964;1999;SD;Decisive Battle Doctrine;Medium;unknownminister;X
+9521728;Chief of Army;Pavlo Shandruk;1936;1964;1999;PA;Elastic Defence Doctrine;Medium;KR_Shandruk;X
+9521729;Chief of Army;Alexander Dolgorukov;1936;1948;1999;PA;Old Cavalry General;Medium;KR_Dolgorukov;X
+9521730;Chief of Army;Vladislav Dashkevich-Gorbatsky;1936;1952;1999;SC;Old Cavalry General;Medium;KR_Dashkevich;X
+9521731;Chief of Army;Volodymyr Sinkler;1936;1946;1999;PA;Guns and Butter Doctrine;High;unknownminister;X
+9521732;Chief of Army;Volodymyr Salskiy;1936;1950;1999;SC;Guns and Butter Doctrine;High;KR_Salski;X
+9521733;Chief of Navy;Aleksandr Gadd;1919;1960;1999;PA;Indirect Approach Doctrine;High;LAlexander_Ottovich_Gadd;X
+9521734;Chief of Navy;Vladimir Pilipenko;1944;1964;1999;SD;Open Seas Doctrine;Medium;unknownminister;X
+9521735;Chief of Navy;Andriy Pokrovsky;1936;1944;1999;PA;Decisive Naval Battle Doctrine;High;KR_UKRPokrovsky;X
+9521736;Chief of Navy;Vladimir Savchenko-Belski;1936;1955;1999;PA;Base Control Doctrine;High;KR_Savchenko;X
+9521737;Chief of Navy;Mykola Maksymov;1936;1961;1999;PA;Decisive Naval Battle Doctrine;High;KR_Maximov;X
+9521738;Head of State;Metropolitan Dionisiy;1936;1964;1999;PA;Resigned Generalissimo;High;Metropolitan_dionisiy;X
+9521739;Head of Government;Patriarch Mstyslav;1936;1964;1999;PA;Political Protege;High;MstyslavI;X
+9521740;Head of State;Nikita Kruschev;1936;1964;1999;ST;Stern Imperialist;High;M518001;X
+9521741;Head of State;S.K.M. Vasily I Vyshyvaniy;1936;1964;1999;ML;Benevolent Gentleman;High;kaiserreich VasilyIVyshyvaniy;X
+9521742;Head of State;The Tsar Of All Russians;1936;1964;1999;SC;Popular Figurehead;High;unknownminister;X
+9521743;Head of State;The Tsar Of All Russians;1936;1964;1999;PA;Popular Figurehead;High;unknownminister;X
+9521744;Head of State;Under Russian protectorate;1936;1964;1999;PA;Weary Stiffneck;High;rusprotectorate;X
+9521745;Head of State;Under Russian protectorate;1936;1964;1999;SC;Weary Stiffneck;High;rusprotectorate;X
+9521746;Head of State;Nikolai Boretsky;1936;1964;1999;PA;Weary Stiffneck;High;UkrNikolai_Boretsky;X
+9521747;Head of Government;Nikolai Boretsky;1936;1964;1999;PA;Flamboyant Tough Guy;High;UkrNikolai_Boretsky;X
+9521748;Head of Government;Nikolai Boretsky;1936;1964;1999;SC;Flamboyant Tough Guy;High;UkrNikolai_Boretsky;X
+9521749;Foreign Minister;Alexander Shulgin;1936;1960;1999;SC;Ideological Crusader;High;KR_UKRShul;X
+9521750;Chief of Army;Sidir Kovpak;1936;1967;1999;SD;Commando Doctrine Army;Medium;KR_Kovpak;X
+9521751;Minister of Security;Vladimir Antonov-Ovseyenko;1936;1964;1999;LE;Efficient Sociopath;High;KR_Ovseyenko;X
+9521752;Head of Government;Dmitri Dontsov;1936;1964;1999;NS;Backroom Backstabber;High;KR_Dontsov;X
+9521753;Minister of Security;Vladimir Khitrovo;1936;1964;1999;PA;Silent Lawyer;Medium;KR_Khitrovo;X
+9521754;Head of State;E.K.S. Leo Stefan I Habsburg;1936;1964;1999;PA;Popular Figurehead;High;KR_LeoSt;X
+9521755;Head of State;E.K.S. Daniil I Skoropadsky;1936;1964;1999;PA;Popular Figurehead;High;unknownminister;X
+9521756;Chief of Staff;Roman Dashkevich;1918;1970;1999;NS;School of Fire Support;High;LRoman_Dashkevich;X
+9521757;Minister of Armament;Vsevolod Petrov;1920;1950;1999;PA;Strategic Air Proponent;Medium;unknownminister;X
+9521758;Minister of Armament;Volodymyr Salskiy;1920;1950;1999;SC;Administrative Genius;Medium;KR_Salski;X
+9521759;Minister of Armament;Vsevolod Holubovic;1917;1950;1999;LWR;Planned Economy Proponent;Medium;M518098;X
+9521760;Minister of Armament;Nikolai Maximov;1917;1961;1999;PA;Battle Fleet Proponent;Medium;KR_Maximov;X
+9521761;Chief of Navy;Mykhailo Bilinskyi;1918;1950;1999;SL;Power Projection Doctrine;High;L518060;X
+9521762;Chief of Air Force;Mikhail Pogorodko;1930;1960;1999;FA;Army Aviation Doctrine;Medium;LMikhail_Pogorodko;X
+9521763;Minister of Armament;Mikhail Pogorodko;1930;1960;1999;FA;Air to Ground Proponent;Medium;LMikhail_Pogorodko;X
+9521764;Minister of Armament;Viktor Pavlenko;1918;1952;1999;SC;Air Superiority Proponent;Medium;M518025;X
+9521765;Chief of Air Force;Alexander Egorov;1930;1961;1999;PA;Army Aviation Doctrine;High;L518079;X
+9521766;Chief of Air Force;Yuriy Arvatov;1930;1962;1999;SD;Vertical Envelopment Doctrine;High;LYuriy_Arvatov;X
+9521767;Chief of Air Force;Sergiy Rudenko;1942;1970;1999;LWR;Army Aviation Doctrine;High;L10495;X
+9521768;Minister of Armament;Sergiy Rudenko;1942;1970;1999;LWR;Air to Ground Proponent;High;L10495;X
+9521769;Chief of Air Force;Abdraim Reshidov;1946;1970;1999;SL;Carpet Bombing Doctrine;High;LAbdraim_Reshidov;X
+9521770;Chief of Air Force;Ivan Kozhedub;1946;1970;1999;LE;Air Superiority Doctrine;High;LIvan_Kozhedub;X
+9521771;Chief of Air Force;Mikhail Tsiselsky;1944;1970;1999;LE;Naval Aviation Doctrine;High;LMikhail_Tsiselsky;X
+9521772;Chief of Navy;Aleksandr Nemits;1936;1947;1999;LWR;Open Seas Doctrine;High;LAleksandr_Nemits;X
+9521773;Chief of Navy;Apollon Kuznetsov;1938;1961;1999;LWR;Base Control Doctrine;High;LApollon_Kuznetsov;X
+9521774;Chief of Navy;Vadim Ivanov;1939;1959;1999;LWR;Decisive Naval Battle Doctrine;High;LVadim_Ivanov;X
+9521775;Minister of Armament;Gordey Levchenko;1940;1970;1999;LE;Battle Fleet Proponent;High;LGordey_Levchenko;X
+9521776;Chief of Navy;Nikolai Basistiy;1943;1970;1999;SD;Decisive Naval Battle Doctrine;High;LNikolai_Basistiy;X
+9521777;Chief of Navy;Nikolai Yegipko;1936;1953;1999;LWR;Indirect Approach Doctrine;High;LNikolai_Yegipko;X
+9521778;Head of Military Intelligence;Nikolai Yegipko;1943;1970;1999;LWR;Naval Intelligence Specialist;High;LNikolai_Yegipko;X
+9521779;Minister of Armament;Nikolai Yegipko;1936;1953;1999;LWR;Submarine Proponent;High;LNikolai_Yegipko;X
+9521780;Chief of Navy;Andrei Chabanenko;1950;1970;1999;LWR;Indirect Approach Doctrine;High;LAndrei_Chabanenko;X
+9521781;Minister of Armament;Andrei Chabanenko;1950;1970;1999;LWR;Submarine Proponent;High;LAndrei_Chabanenko;X
+9521782;Chief of Army;Pavlo Rybalko;1936;1948;1999;LE;Armoured Spearhead Doctrine;High;unknownminister;X
+9521783;Head of Military Intelligence;Semyon Uritsky;1936;1964;1999;LWR;Technical Specialist;High;LSemyon_Uritsky;X
+9521784;Chief of Army;Mikhail Alafuzo;1936;1964;1999;SL;Guns and Butter Doctrine;High;LMikhail_Alafuzo;X
+9521785;Chief of Staff;Ivan Fedko;1936;1964;1999;LWR;School of Fire Support;High;LIvan_Fedko;X
+9521786;Chief of Army;Ivan Fedko;1936;1964;1999;LWR;Elastic Defence Doctrine;High;LIvan_Fedko;X
+9521787;Chief of Staff;Iona Yakir;1936;1964;1999;LWR;School of Psychology;High;LIona_Yakir;X
+9521788;Chief of Army;Iona Yakir;1936;1964;1999;LWR;Doctrine of Autonomy;High;LIona_Yakir;X
+9521789;Minister of Armament;Iona Yakir;1936;1964;1999;LWR;Reformer;High;LIona_Yakir;X
+9521790;Chief of Army;Pavlo Batitsky;1948;1970;1999;ST;Guns and Butter Doctrine;High;L9830;X
+9521791;Chief of Army;Ivan Chernyakhovsky;1948;1970;1999;LE;Armoured Spearhead Doctrine;High;unknownminister;X
+9521792;Chief of Staff;Ivan Chernyakhovsky;1948;1970;1999;LE;School of Manoeuvre;High;unknownminister;X
+9521793;Chief of Staff;Petro Koshoviy;1954;1970;1999;LE;School of Mass Combat;High;unknownminister;X
+9521794;Chief of Army;Petro Koshoviy;1954;1970;1999;LE;Decisive Battle Doctrine;High;unknownminister;X
+9521795;Chief of Staff;Roman Shukhevich;1942;1970;1999;NS;School of Psychology;Medium;LRoman_Shukhevich;X
+9521796;Minister of Armament;Stepan Tymoshenko;1936;1970;1999;ML;Construction Magnate;High;MStepan_Tymoshenko;X
+9521797;Minister of Security;Sidir Kovpak;1946;1967;1999;SD;Crime Fighter;Medium;KR_Kovpak;X
+9521798;Minister of Armament;Kirill Sinelnikov;1936;1967;1999;SL;Theoretical Scientist;Medium;MKirill_Sinelnikov;X
+9521799;Foreign Minister;Yuri Kotsiubinsky;1936;1964;1999;LE;Biased Intellectual;Medium;KR_Kotsiubinsky;X
+9521800;Minister of Armament;Yuri Kotsiubinsky;1936;1964;1999;LE;Planned Economy Proponent;Medium;KR_Kotsiubinsky;X
+9521801;Head of State;Vladimir Vynnychenko;1936;1951;1999;SL;Benevolent Gentleman;High;KR_Vynnychenko;X
+9521802;Minister of Security;Valentin Sadovsky;1936;1956;1999;SD;Compassionate Gentleman;High;MValentin_Sadovsky;X
+9521803;Minister of Armament;Valentin Sadovsky;1936;1956;1999;SD;Keynesian Economy;High;MValentin_Sadovsky;X
+9521804;Minister of Security;Stanislaw Stempowski;1936;1952;1999;SD;Health and Safety;High;MStanislaw_Stempowski;X
+9521805;Minister of Security;Fedir Hlukh;1940;1970;1999;ST;Silent Lawyer;High;MFedir_Hlukh;X
+9521806;Chief of Staff;Oleksandr Zhukovsky;1936;1949;1999;LWR;School of Defence;High;MOleksandr_Zhukovsky;X
+9521807;Minister of Armament;Oleksandr Zhukovsky;1936;1949;1999;LWR;Military Entrepreneur;High;MOleksandr_Zhukovsky;X
+9521808;Minister of Security;Bogdan-Olexandr Zarudny;1936;1964;1999;SD;Man of the People;High;MBogdan-Olexandr_Zarudny;X
+9521809;Head of State;Andrey Livytskyi;1936;1954;1999;SC;Insignificant Layman;High;KR_Livytskyi;X
+9521810;Head of State;Stepan Vytvytskyi;1936;1965;1999;SD;Die-hard Reformer;High;MStepan_Vytvytskyi;X
+9521811;Head of Government;Stepan Vytvytskyi;1936;1965;1999;SD;Silent Workhorse;High;MStepan_Vytvytskyi;X
+9521812;Foreign Minister;Stepan Vytvytskyi;1936;1965;1999;SD;General Staffer;High;MStepan_Vytvytskyi;X
+9521813;Minister of Armament;Emmanuil Chekaliuk;1946;1970;1999;SL;Industrial Chemist;High;MEmmanuil_Chekaliuk;X
+9521814;Chief of Air Force;Yevgeny Ptukhin;1936;1964;1999;LE;Air Superiority Doctrine;High;LYevgeny_Ptukhin;X
+9521815;Minister of Armament;Yevgeny Ptukhin;1936;1964;1999;LE;Air Superiority Proponent;High;LYevgeny_Ptukhin;X
+9521816;Chief of Air Force;Andrey Vitruk;1938;1950;1999;ST;Army Aviation Doctrine;High;LAndrey_Vitruk;X
+9521817;Minister of Armament;Mikhail Khrunichev;1942;1962;1999;ST;Military Entrepreneur;High;MMikhail_Khrunichev;X
+9521818;Head of Military Intelligence;Ilya Lindov-Livshits;1937;1970;1999;LE;Technical Specialist;High;MIlya_Lindov-Livshits;X
+9521819;Chief of Staff;Stanislav Poplavskiy;1947;1970;1999;SL;School of Fire Support;High;unknownminister;X
+9521820;Chief of Army;Stanislav Poplavskiy;1947;1970;1999;SL;Elastic Defence Doctrine;High;unknownminister;X
+9521821;Chief of Air Force;Aleksandr Utvenko;1944;1964;1999;SL;Vertical Envelopment Doctrine;High;LAleksandr_Utvenko;X
+9521822;Minister of Armament;Mykhailo Kravchuk;1936;1955;1999;SC;Theoretical Scientist;High;MMikhail_Kravchuk;X
+9521823;Minister of Armament;Serhiy Korolyov;1946;1970;1999;ML;Theoretical Scientist;High;MSergei_Korolev;X
+9521824;Minister of Armament;Iosif Rudnitskiy;1936;1970;1999;SD;Resource Industrialist;High;MJoseph_Leontievich_Rudnitsky;X
+9521825;Minister of Armament;David M. Chizhikov;1941;1970;1999;LWR;Resource Industrialist;High;MDavid_Mikhailovich_Chizhikov;X
+9521826;Minister of Armament;Isaak Zaltsman;1941;1970;1999;SC;Administrative Genius;High;MIsaak_Moiseevich_Zaltsman;X
+9521827;Minister of Armament;Sergey Frankfurt;1936;1964;1999;LWR;Steel Magnate;High;MSergey_Mironovich_Frankfurt;X
+9521828;Minister of Armament;Belan Vasilyevich;1947;1970;1999;LE;Steel Magnate;High;MBelan_Roman_Vasilievich;X
+9521829;Minister of Armament;Zot Nekrasov;1950;1970;1999;ML;Steel Magnate;High;MZot_Ilyich_Nekrasov;X
+9521830;Minister of Armament;Samuil Guz;1942;1969;1999;SL;Industrial Chemist;High;MSamuil_Yurievich_Guz;X
+9521831;Minister of Armament;Artemiy Serdiy;1947;1970;1999;LWR;Oil Baron;High;MArtemy_Gavrilovich_Serdy;X
+9521832;Minister of Armament;Adolf Yakovlevich Dik;1937;1970;1999;SC;Motorisation Proponent;High;MAdolf_Yakovlevich_Dick;X
+9521833;Minister of Armament;Grigoriy M. Vasserman;1944;1970;1999;SD;Motorisation Proponent;High;MGrigory_Moiseevich_Wasserman;X
+9521834;Minister of Armament;Zhozef Kotin;1941;1970;1999;SD;Tank Proponent;High;MJoseph_Yakovlevich_Kotin;X
+9521835;Minister of Armament;Boris Vershinin;1936;1964;1999;LE;Tank Proponent;High;unknownminister;X
+9521836;Minister of Armament;Nikolay Kucherenko;1940;1970;1999;SC;Tank Proponent;High;MNikolay_Alekseevich_Kucherenko;X
+9521837;Minister of Armament;Naum E. Nosovskiy;1940;1970;1999;SD;Artillery Proponent;High;MNaum_Emmanuilovich_Nosovsky;X
+9521838;Minister of Armament;Lev Abramovich Loktev;1940;1970;1999;SC;Artillery Proponent;High;MLev_Abramovich_Loktev;X
+9521839;Minister of Armament;Vladimir Kostenko;1936;1956;1999;LWR;Battle Fleet Proponent;High;MVladimir_Polievktovich_Kostenko;X
+9521840;Minister of Armament;Anatoliy I. Maslov;1936;1969;1999;SL;Battle Fleet Proponent;High;MAnatoliy_Ioasafovich_Maslov;X
+9521841;Minister of Armament;Sergey Y. Kiverov;1936;1942;1999;ML;Submarine Proponent;High;MSergey_Yakovlevich_Kiverov;X
+9521842;Minister of Armament;Boris Butoma;1948;1970;1999;SD;Brilliant Marine Engineer;High;MBoris_Evstafievich_Butoma;X
+9521843;Minister of Armament;Borys Martos;1936;1970;1999;PA;Mixed Economy;High;KR_Martos;X
+9521844;Minister of Armament;Ivan Glebov;1945;1970;1999;LWR;Reformer;High;L9945;X
+9521845;Minister of Armament;Valeriy Mezhlauk;1934;1964;1999;LE;Industrialiser;High;MValery_Ivanovich_Mezhlauk;X
+9521846;Minister of Armament;Sergey Y. Zhuk;1939;1957;1999;LE;Construction Magnate;High;LSergey_Yakovlevich_Zhuk;X
+9521847;Head of Military Intelligence;Valeriy Mezhlauk;1934;1964;1999;LE;Industrial Specialist;High;MValery_Ivanovich_Mezhlauk;X
+9521848;Head of Military Intelligence;Vitaliy Nikitchenko;1948;1970;1999;LWR;Industrial Specialist;High;MVitaly_Fedotovich_Nikitchenko;X
+9521849;Head of Military Intelligence;Pavel Sudoplatov;1941;1970;1999;ST;Technical Specialist;High;MPavel_Anatolievich_Sudoplatov;X
+9521850;Head of Military Intelligence;Sergey R. Savchenko;1943;1970;1999;LE;Political Specialist;High;MSergey_Romanovich_Savchenko;X
+9521851;Head of Military Intelligence;Semyon Yukhimovich;1942;1970;1999;LWR;Counterintelligence Specialist;High;MSemyon_Petrovich_Yukhimovich;X
+9521852;Head of Military Intelligence;Mikhail Alafuzo;1936;1964;1999;SL;Logistics Specialist;High;LMikhail_Alafuzo;X
+9521853;Head of Military Intelligence;Vsevolod Balytskiy;1936;1964;1999;LWR;Counterintelligence Specialist;High;MVsevolod_Apollonovich_Balitsky;X
+9521854;Minister of Security;Vsevolod Balytskiy;1936;1964;1999;LWR;Secret Police Chief;High;MVsevolod_Apollonovich_Balitsky;X
+9521855;Head of Military Intelligence;Nikolay Bystrykh;1936;1964;1999;ST;Counterintelligence Specialist;High;MNikolay_Mikhailovich_Bystrykh;X
+9521856;Minister of Security;Nikolay Bystrykh;1936;1964;1999;ST;Prince of Terror;High;MNikolay_Mikhailovich_Bystrykh;X
+9521857;Head of Military Intelligence;Vasily Tyutyunnik;1936;1964;1999;ML;Logistics Specialist;High;LVasily_Tyutyunnik;X
+9521858;Chief of Staff;Vasily Tyutyunnik;1936;1964;1999;ML;School of Psychology;High;LVasily_Tyutyunnik;X
+9521859;Chief of Army;Vasily Tyutyunnik;1936;1964;1999;ML;Doctrine of Autonomy;High;LVasily_Tyutyunnik;X
+9521860;Foreign Minister;Andrij Melnyk;1936;1964;1999;SC;Apologetic Clerk;High;M518013;X
+9521861;Head of Military Intelligence;Andrij Melnyk;1936;1964;1999;SC;Political Specialist;High;M518013;X
+9521862;Chief of Staff;Andrij Melnyk;1936;1964;1999;SC;School of Defence;High;M518013;X
+9521863;Chief of Staff;Oleksandr Hrekov;1936;1959;1999;SD;School of Mass Combat;High;LOleksandr_Petrovych_Hrekov;X
+9521864;Chief of Army;Oleksandr Hrekov;1936;1959;1999;SD;Decisive Battle Doctrine;High;LOleksandr_Petrovych_Hrekov;X
+9521865;Chief of Staff;Taras Bulba-Borovets;1945;1970;1999;FA;School of Manoeuvre;Medium;LTaras_Borovets;X
+9521866;Foreign Minister;Volodymyr Sinkler;1936;1946;1999;PA;General Staffer;High;unknownminister;X
+9521867;Head of Military Intelligence;Volodymyr Sinkler;1936;1946;1999;PA;Logistics Specialist;High;unknownminister;X
+9521868;Chief of Staff;Volodymyr Sinkler;1936;1946;1999;PA;School of Fire Support;High;unknownminister;X
+9521869;Foreign Minister;Mykola Kapustyanskiy;1936;1969;1999;FA;General Staffer;High;LMykola_Kapustyanskiy;X
+9521870;Head of Military Intelligence;Mykola Kapustyanskiy;1936;1969;1999;FA;Logistics Specialist;High;LMykola_Kapustyanskiy;X
+9521871;Chief of Staff;Mykola Kapustyanskiy;1936;1969;1999;FA;School of Defence;High;LMykola_Kapustyanskiy;X
+9521872;Chief of Army;Mykola Kapustyanskiy;1936;1969;1999;FA;Guns and Butter Doctrine;High;LMykola_Kapustyanskiy;X
+9521873;Foreign Minister;Yevhen Konovalets;1936;1964;1999;NS;Ideological Crusader;High;LYevhen_Konovalets;X
+9521874;Head of Military Intelligence;Yevhen Konovalets;1936;1964;1999;NS;Political Specialist;High;LYevhen_Konovalets;X
+9521875;Chief of Army;Yevhen Konovalets;1936;1964;1999;NS;Guerilla Warfare Doctrine;High;LYevhen_Konovalets;X
+9521876;Head of Military Intelligence;Volodymyr Salskiy;1920;1950;1999;SC;Logistics Specialist;High;KR_Salski;X
+9521877;Chief of Staff;Volodymyr Salskiy;1920;1950;1999;SC;School of Mass Combat;High;KR_Salski;X
+9521878;Chief of Army;Ivan Omelyanovych-Pavlenko;1936;1963;1999;PA;Old Cavalry General;High;LIvan_Omelyanovych-Pavlenko;X
+9521879;Chief of Staff;Oleksa D. Almaziv;1936;1956;1999;SC;School of Fire Support;High;LAlexey_Dmitrovich_Almaziv;X
+9521880;Chief of Army;Oleksa D. Almaziv;1936;1956;1999;SC;Decisive Battle Doctrine;High;LAlexey_Dmitrovich_Almaziv;X
+9521881;Chief of Staff;Leonid Kozhukhov;1947;1970;1999;LWR;School of Fire Support;High;L10044;X
+9521882;Chief of Army;Leonid Kozhukhov;1947;1970;1999;LWR;Decisive Battle Doctrine;High;L10044;X
+9521883;Chief of Staff;Mikhail Grigorenko;1950;1970;1999;LWR;Strategic Missile Focus;High;LMikhail_Georgievich_Grigorenko;X
+9521884;Chief of Staff;Vasiliy Voznyuk;1946;1970;1999;ML;Strategic Missile Focus;High;LVasily_Ivanovich_Voznyuk;X
+9521885;Chief of Army;Pyotr Fetisov;1936;1952;1999;PA;Combat Engineering Doctrine;High;LPyotr_Emelyanovich_Fetisov;X
+9521886;Chief of Army;Aleksandr Tsirlin;1944;1970;1999;ML;Combat Engineering Doctrine;High;LAleksandr_Danilovich_Tsirlin;X
+9521887;Chief of Army;Pavel Shvydkoy;1945;1970;1999;SL;Combat Engineering Doctrine;High;unknownminister;X
+9521888;Chief of Staff;Pavel Shvydkoy;1945;1970;1999;SL;School of Defence;High;unknownminister;X
+9521889;Chief of Army;Viktor Kharchenko;1948;1970;1999;LE;Combat Engineering Doctrine;High;LViktor_Kondratievich_Kharchenko;X
+9521890;Chief of Staff;Viktor Kharchenko;1948;1970;1999;LE;Commando Doctrine Staff;High;LViktor_Kondratievich_Kharchenko;X
+9521891;Chief of Air Force;Yakov Tabunchenko;1946;1970;1999;LWR;Air Defence Doctrine;High;LYakov_Mitrofanovich_Tabunchenko;X
+9521892;Minister of Armament;Oleksandr Bogomolets;1930;1951;1999;LWR;Theoretical Scientist;High;MOleksandr_Oleksandrovich_Bogomolets;X
+9521893;Minister of Security;Oleksandr Bogomolets;1930;1951;1999;LWR;Health and Safety;High;MOleksandr_Oleksandrovich_Bogomolets;X
+9521894;Minister of Armament;Aleksandr Gadd;1919;1960;1999;PA;Submarine Proponent;High;LAlexander_Ottovich_Gadd;X
+9521895;Chief of Navy;Oleksiy Danchenko;1945;1970;1999;LE;Merchant Navy Focus;High;MAlexey_Evgenievich_Danchenko;X
+9521896;Chief of Navy;Andrian Goncharov;1929;1970;1999;LWR;Merchant Navy Focus;High;MAndrian_Artamonovich_Goncharov;X
+9521897;Chief of Navy;Georgiy Mezentsev;1939;1970;1999;ML;Merchant Navy Focus;High;MGeorgy_Afanasevich_Mezentsev;X
+9521898;Chief of Navy;Yevgeniy Glinkov;1944;1970;1999;LWR;Hydrographic Service Proponent;High;LEvgeny_Georgievich_Glinkov;X
+9521899;Chief of Navy;Nikolay Zubov;1935;1961;1999;SC;Hydrographic Service Proponent;High;LNikolay_Nikolaevich_Zubov;X
+9521900;Chief of Staff;Ilya Dubinskiy;1938;1970;1999;SL;School of Manoeuvre;High;LIlya_Vladimirovich_Dubinsky;X
+9521901;Chief of Army;Ilya Dubinskiy;1937;1970;1999;SL;Armoured Spearhead Doctrine;High;LIlya_Vladimirovich_Dubinsky;X

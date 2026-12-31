@@ -34,3 +34,11 @@ OTT;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 720033;Hans Humann;team_noimage;6;1914;1933;large_taskforce_tactics;small_taskforce_tactics;naval_training;seamanship;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 720034;Georg Mayer;100703;7;1914;1933;medicine;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 7200340;Special Organization;T7200340;3;1913;2000;rt_user_2;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+9000829;Nuri Demirag Aircraft Works;100256;4;1937;2000;aeronautics;fighter_design;bomber_design;mechanics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000830;Istinye Shipyard;T_OTT_Istinye_Shipyard;4;1912;2000;naval_engineering;naval_artillery;mechanics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000831;Ankara Arms Factory;T_OTT_Ankara_Arms;5;1924;2000;artillery;general_equipment;munitions;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000832;Zeytinburnu Munitions Factory;OTT_Tech_Zeytinburnu;4;1914;2000;mechanics;chemistry;general_equipment;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000833;Nejat Ferit Eczacibasi;T_TUR_Nejat_Ferit_Eczacibasi;4;1944;2000;medicine;chemistry;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000834;Kazim Karabekir Pasha;OTT_Tech_Karabekir;5;1936;1949;small_unit_tactics;decentralized_execution;combined_arms_focus;maneuver_tactics;blitzkrieg_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000835;TOMTAS;TOMTAS;5;1925;1945;aeronautics;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000836;Gölcük Naval Shipyard;T_TUR_Golcuk_Tersanesi;4;1926;1942;naval_engineering;naval_artillery;general_equipment;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

@@ -8,3 +8,13 @@ BUR;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 465007;Burma Army;T10010;4;1900;2000;large_unit_tactics;combined_arms_focus;training;individual_courage;centralized_execution;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 465008;Burma Navy;T10011;2;1940;2000;small_taskforce_tactics;naval_training;centralized_execution;seamanship;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 4650000;Bureau of Special Investigation;T4650000;1;1951;2013;rt_user_2;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000316;Hmu Aung;Hhmutech;4;1936;2000;fighter_tactics;centralized_execution;piloting;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000317;Irrawaddy Flotilla Company;Irrawaddytech;3;1930;2000;naval_engineering;general_equipment;technical_efficiency;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000318;Indo-Burma Petroleum Co.;Burmasugartech;3;1930;2000;chemistry;general_equipment;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000319;Burma Railways;T4650000;3;1930;2000;mechanics;general_equipment;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000320;Rangoon University;T4650000;3;1930;2000;mathematics;chemistry;management;medicine;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000321;Saya San;Sayatech;4;1930;1941;large_unit_tactics;centralized_execution;individual_courage;infantry_focus;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000322;Taik Thun;T4650000;4;1942;2000;bomber_tactics;centralized_execution;piloting;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000323;Sao Shwe Thaik;Thaiktech;3;1930;2000;small_taskforce_tactics;centralized_execution;naval_training;seamanship;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000324;The Burma Rifles;Burmariflestech;3;1890;2000;mountain_training;small_unit_tactics;artillery;general_equipment;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000325;Burmah Oil Company;Burmahtech;5;1930;2000;chemistry;management;industrial_engineering;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

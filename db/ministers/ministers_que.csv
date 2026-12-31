@@ -10,3 +10,28 @@ QUE;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 740008;Chief of Army;Pierre Leclerc;1933;1964;1999;PA;Guns and Butter Doctrine;Medium;L52035;X
 740009;Chief of Navy;Antoine Powell;1933;1964;1999;PA;Open Seas Doctrine;Medium;M582009;X
 740010;Chief of Air Force;Jean Gabriel Fultz;1933;1964;1999;PA;Naval Aviation Doctrine;Medium;L52103;X
+9513871;Head of State;H.R.M. Louis Napoleon;1963;1964;1999;PA;Autocratic Charmer;High;M582001;X
+9513872;Chief of Army;Pierre-Édouard Leclerc;1936;1964;1999;PA;Guns and Butter Doctrine;Medium;L52035;X
+9513873;Head of State;David Côté;1936;1964;1999;LE;Benevolent Gentleman;High;unknown;X
+9513874;Head of Government;David Côté;1936;1964;1999;LE;Ambitious Union Boss;High;unknown;X
+9513875;Foreign Minister;Thérèse Casgrain;1936;1964;1999;LWR;Ideological Crusader;High;Kaiserreich_QUE_Therese_Casgrain;X
+9513876;Minister of Armament;Adelard Laurendeau;1936;1964;1999;LWR;Resource Industrialist;High;unknown;X
+9513877;Minister of Security;Aurèle Lacombe;1936;1964;1999;LWR;Man of the People;High;unknown;X
+9513878;Head of Military Intelligence;Joseph Gauthier;1936;1964;1999;LWR;Political Specialist;High;kaiserreich_QUE_Gauthier;X
+9513879;Chief of Staff;Paul Gouin;1936;1964;1999;SD;School of Manoeuvre;High;Kaiserreich_QUE_Paul_Gouin;X
+9513880;Chief of Army;Paul Gouin;1936;1964;1999;SD;Armoured Spearhead Doctrine;High;Kaiserreich_QUE_Paul_Gouin;X
+9513881;Foreign Minister;Aurèle Lacombe;1936;1964;1999;LWR;Biased Intellectual;High;unknown;X
+9513882;Head of State;Maurice Duplessis;1936;1964;1999;SC;Stern Imperialist;High;Maurice_Duplessis;X
+9513883;Head of Government;Maurice Duplessis;1936;1964;1999;SC;Silent Workhorse;High;Maurice_Duplessis;X
+9513884;Foreign Minister;Antonio Barrette;1936;1964;1999;SC;Ideological Crusader;High;Kaiserreich_QUE_Antonio_Barrette;X
+9513885;Minister of Armament;Jean-Paul Beaulieu;1936;1964;1999;SC;Resource Industrialist;High;MJean-Paul_Beaulieu;X
+9513886;Minister of Security;Onesime Gagnon;1936;1964;1999;SC;Crime Fighter;High;MOnesime_Gagnon;X
+9513887;Head of Military Intelligence;Maurice Duplessis;1936;1964;1999;SC;Technical Specialist;High;Maurice_Duplessis;X
+9513888;Chief of Staff;Paul Sauvé;1936;1964;1999;SC;School of Mass Combat;High;Kaiserreich_QUE_Paul_Sauve;X
+9513889;Chief of Army;Paul Sauvé;1936;1964;1999;SC;Static Defence Doctrine;High;Kaiserreich_QUE_Paul_Sauve;X
+9513890;Head of State;Adélard Godbout;1936;1964;1999;ML;Benevolent Gentleman;High;unknownminister;X
+9513891;Head of Government;Adélard Godbout;1936;1964;1999;ML;Naive Optimist;High;unknownminister;X
+9513892;Foreign Minister;Telesphore-Damien Bouchard;1936;1964;1999;ML;Apologetic Clerk;High;Kaiserreich_QUE_Telesphore_Damien_Bouchard;X
+9513893;Minister of Armament;Oscar Drouin;1936;1964;1999;ML;Laissez-Faire Capitalist;High;MOscar_Drouin;X
+9513894;Minister of Security;James Arthur Mathewson;1936;1964;1999;ML;Silent Lawyer;High;MJames_Arthur_Mathewson;X
+9513895;Head of Military Intelligence;Leon Casgrain;1936;1964;1999;ML;Political Specialist;High;Kaiserreich_QUE_Leon_Casgrain;X

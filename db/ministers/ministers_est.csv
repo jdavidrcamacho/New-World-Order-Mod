@@ -115,3 +115,73 @@ EST;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 130135;Chief of Army;Ants Laaneots;1985;2013;2013;ML;Guns and Butter Doctrine;Very High;EST6;X
 130136;Chief of Navy;Ants Laaneots;1985;2013;2013;ML;Indirect Approach Doctrine;Very High;EST6;X
 130137;Chief of Air Force;Ants Laaneots;1985;2013;2013;ML;Army Aviation Doctrine;Very High;EST6;X
+9505993;Chief of Navy;Valev Mere;1938;1964;1999;PA;Open Seas Doctrine;High;L4925;X
+9505994;Chief of Air Force;Richard Tomberg;1936;1970;1999;ML;Army Aviation Doctrine;Medium;L4930;X
+9505995;Minister of Armament;Johan Holberg;1936;1970;1999;ML;Resource Industrialist;Medium;unknownminister;X
+9505996;Chief of Staff;Paul Lill;1936;1947;1999;SC;School of Psychology;High;LPaul_Lill;X
+9505997;Head of Government;Nikolay G. Karotamm;1936;1970;1999;ST;Political Protege;Medium;unknownminister;X
+9505998;Chief of Army;Voldemar Rieberg;1936;1952;1999;PA;Static Defence Doctrine;High;LVoldemar_Rieberg;X
+9505999;Chief of Army;Herbert Brede;1936;1953;1999;SC;Decisive Battle Doctrine;High;LHerbert_Brede;X
+9506000;Chief of Army;Harald Tummeltau;1942;1964;1999;LWR;Decisive Battle Doctrine;High;LHarald_Tummeltau;X
+9506001;Chief of Navy;Rudolf Linnuste;1936;1950;1999;ML;Riverine Warfare Doctrine;High;LRudolf_Linnuste;X
+9506002;Head of Military Intelligence;Alfred Vendt;1936;1964;1999;FA;Industrial Specialist;Medium;unknownminister;X
+9506003;Foreign Minister;Johannes Vares-Barbaruse;1936;1964;1999;ST;Biased Intellectual;Medium;unknownminister;X
+9506004;Head of Government;Leo Sepp;1936;1964;1999;ML;Corporate Suit;Medium;M26056;X
+9506005;Chief of Navy;August Hansen;1936;1964;1999;LE;Merchant Navy Focus;High;MAugust_Hansen;X
+9506006;Chief of Navy;Hermann Salza;1936;1952;1999;FA;Decisive Naval Battle Doctrine;High;Kaiserreich von Salza;X
+9506007;Chief of Navy;Karl Freimann;1939;1964;1999;SC;Base Control Doctrine;High;LKarl_Aleksander_Freimann;X
+9506008;Chief of Navy;Ferdinand Schmiedehelm;1936;1965;1999;ML;Indirect Approach Doctrine;High;LFerdinand_Schmiedehelm;X
+9506009;Chief of Navy;Johannes Herm;1936;1964;1999;SC;Indirect Approach Doctrine;High;LJohannes_Herm;X
+9506010;Minister of Armament;Johannes Herm;1936;1964;1999;SC;Submarine Proponent;High;LJohannes_Herm;X
+9506011;Chief of Navy;Johannes Santpank;1944;1970;1999;SL;Decisive Naval Battle Doctrine;High;LJohannes_Santpank;X
+9506012;Chief of Air Force;Valfried Gutmann;1940;1970;1999;PA;Army Aviation Doctrine;High;LValfried_Gutmann;X
+9506013;Chief of Air Force;Juhan Fischer;1936;1964;1999;ML;Naval Aviation Doctrine;High;LJuhan_Karl_Fischer;X
+9506014;Minister of Armament;Teodor Kalberg;1939;1969;1999;ML;Air Superiority Proponent;High;LTeodor_Kalberg;X
+9506015;Chief of Air Force;Hans Kitvel;1940;1970;1999;LWR;Army Aviation Doctrine;High;LHans_Kitvel;X
+9506016;Chief of Air Force;Aleksander Vernik;1936;1964;1999;SC;Air Superiority Doctrine;High;LAleksander_Vernik;X
+9506017;Chief of Air Force;Ain-Ervin Mere;1940;1969;1999;NS;Carpet Bombing Doctrine;High;LAin-Ervin_Mere;X
+9506018;Minister of Security;Ain-Ervin Mere;1940;1969;1999;NS;Secret Police Chief;High;LAin-Ervin_Mere;X
+9506019;Chief of Staff;Johan Laidoner;1936;1954;1999;PA;School of Manoeuvre;Medium;L4911;X
+9506020;Minister of Security;Martin-Volmer Jervan;1936;1964;1999;SC;Health and Safety;High;L4904;X
+9506021;Chief of Army;Gustav Jonson;1936;1945;1999;SL;Old Cavalry General;High;L4905;X
+9506022;Chief of Staff;Hugo Kauler;1936;1958;1999;SD;School of Fire Support;High;L4908;X
+9506023;Head of Military Intelligence;Richard Maasing;1936;1970;1999;SC;Logistics Specialist;High;MRichard_Maasing;X
+9506024;Chief of Army;Rudolf Reimann;1936;1947;1999;SC;Guns and Butter Doctrine;High;MRudolf_Reimann;X
+9506025;Chief of Army;Tõnis Rotberg;1936;1953;1999;SD;Guns and Butter Doctrine;High;MTonis_Rotberg;X
+9506026;Minister of Armament;Jaan Soots;1936;1945;1999;PA;Infantry Proponent;High;MJaan_Soots;X
+9506027;Chief of Army;Nikolai Reek;1936;1955;1999;PA;Elastic Defence Doctrine;High;L4914;X
+9506028;Head of Military Intelligence;Villem Saarsen;1939;1964;1999;SC;Dismal Enigma;High;MVillem_Saarsen;X
+9506029;Chief of Staff;Herbert Brede;1936;1953;1999;SC;School of Fire Support;High;LHerbert_Brede;X
+9506030;Chief of Staff;Johan Lombak;1940;1970;1999;ST;School of Mass Combat;High;LJohan_Lombak;X
+9506031;Chief of Army;Johan Lombak;1940;1970;1999;ST;Decisive Battle Doctrine;High;LJohan_Lombak;X
+9506032;Minister of Security;Johan Lombak;1940;1970;1999;ST;Secret Police Chief;High;LJohan_Lombak;X
+9506033;Chief of Staff;Jaan Lukas;1936;1964;1999;LE;School of Defence;High;LJaan_Lukas;X
+9506034;Chief of Army;Jaan Lukas;1936;1964;1999;LE;Guns and Butter Doctrine;High;LJaan_Lukas;X
+9506035;Chief of Staff;Lembit Pärn;1945;1970;1999;ST;School of Manoeuvre;High;LLembit_Parn;X
+9506036;Chief of Army;Lembit Pärn;1945;1970;1999;ST;Elastic Defence Doctrine;High;LLembit_Parn;X
+9506037;Minister of Armament;Lembit Pärn;1945;1970;1999;ST;Reformer;High;LLembit_Parn;X
+9506038;Chief of Staff;Friedrich-Karl Pinka;1938;1964;1999;PA;Commando Doctrine Staff;High;LFriedrich-Karl_Pinka;X
+9506039;Chief of Army;Johannes Remmel;1938;1962;1999;ML;Armoured Spearhead Doctrine;High;LJohannes_Remmel;X
+9506040;Chief of Army;Jaan Tuhkru;1954;1970;1999;ST;Armoured Spearhead Doctrine;High;LJaan_Tuhkru;X
+9506041;Chief of Navy;Moritz Knüpffer;1936;1954;1999;SC;Coastal Defence Doctrine;High;LMoritz_Georgievich_Knupffer;X
+9506042;Chief of Navy;Georg August von Hennings;1941;1970;1999;PA;Hydrographic Service Proponent;High;LGeorg_August_vonHennings;X
+9506043;Chief of Navy;Adam von Gernet;1936;1945;1999;PA;Hydrographic Service Proponent;High;MAdam_Richard_Ernst_vonGernet;X
+9506044;Minister of Security;Nigul Reimo;1936;1952;1999;ML;Crime Fighter;High;MNigul_Reimo;X
+9506045;Minister of Security;Johan Sooman;1938;1954;1999;SC;Crime Fighter;High;MJohan_Sooman;X
+9506046;Head of Military Intelligence;Karl-Johann Laurits;1928;1957;1999;ML;Logistics Specialist;High;LKarl-Johann_Laurits;X
+9506047;Head of Military Intelligence;Juhan Toomsar;1936;1958;1999;ML;Counterintelligence Specialist;High;L4918;X
+9506048;Head of Military Intelligence;Andres Kalmus;1940;1967;1999;ML;Technical Specialist;High;MAndres_Kalmus;X
+9506049;Head of Military Intelligence;Paul Villemi;1939;1962;1999;SC;Counterintelligence Specialist;High;LPaul_Villemi;X
+9506050;Chief of Staff;Harald Tummeltau;1938;1964;1999;LWR;School of Fire Support;High;LHarald_Tummeltau;X
+9506051;Head of Military Intelligence;Harald Tummeltau;1936;1964;1999;LWR;Logistics Specialist;High;LHarald_Tummeltau;X
+9506052;Chief of Staff;Gustav Jonson;1936;1945;1999;SL;School of Manoeuvre;High;L4905;X
+9506053;Chief of Staff;Eduard Ahman;1941;1954;1999;ML;School of Manoeuvre;High;LEduard_Ahman;X
+9506054;Chief of Staff;Georg Leets;1945;1961;1999;ML;School of Fire Support;High;LGeorg_Leets;X
+9506055;Chief of Staff;Herbert Grabbi;1942;1961;1999;SC;School of Psychology;High;LHerbert_Felix_Grabbi;X
+9506056;Chief of Army;Herbert Grabbi;1945;1961;1999;SC;Doctrine of Autonomy;High;LHerbert_Felix_Grabbi;X
+9506057;Chief of Army;Paul Lill;1936;1947;1999;SC;Doctrine of Autonomy;High;LPaul_Lill;X
+9506058;Chief of Army;Artur Normak;1939;1960;1999;SC;Combat Engineering Doctrine;High;LArtur_Normak;X
+9506059;Head of Military Intelligence;Artur Normak;1935;1960;1999;SC;Technical Specialist;High;LArtur_Normak;X
+9506060;Foreign Minister;Artur Normak;1935;1960;1999;SC;General Staffer;High;LArtur_Normak;X
+9506061;Chief of Navy;Paul Gerretz;1936;1960;1999;ML;Merchant Navy Focus;High;MPaul_Gerretz;X
+9506062;Chief of Air Force;Hugo Kauler;1936;1958;1999;SD;Air Defence Doctrine;High;L4908;X

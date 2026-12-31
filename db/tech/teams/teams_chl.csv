@@ -28,3 +28,10 @@ CHL;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 2100000;Ministerio de Defensa Nacional;T2100000;5;1932;1973;rt_user_2;training;individual_courage;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 2100001;Dirección de Inteligencia Nacional;T2100001;5;1973;1977;rt_user_2;training;individual_courage;small_unit_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 2100002;Central Nacional de Informaciones;T2100001;6;1977;2013;rt_user_2;training;individual_courage;small_unit_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000090;Chile Copper Company;T5100;5;1930;2000;industrial_engineering;chemistry;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000091;EFE;T5100;4;1939;2000;industrial_engineering;mechanics;general_equipment;management;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000092;Universidad de Chile;100671;5;1950;2000;management;training;chemistry;medicine;individual_courage;mechanics;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000093;UTFSM;100671;4;1938;2000;technical_efficiency;mechanics;general_equipment;chemistry;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000094;PUCV;100671;4;1946;2000;technical_efficiency;mechanics;electronics;management;nuclear_physics;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000095;Compania Sud-Americana de Explosivos;100670;3;1930;2000;munitions;general_equipment;training;chemistry;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000096;ENAER;100666;5;1969;2000;fighter_design;mechanics;aeronautics;avionics;general_equipment;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

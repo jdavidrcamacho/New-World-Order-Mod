@@ -1,3 +1,13 @@
 GUY;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;Speciality4;Speciality5;Speciality6;Speciality7;Speciality8;Speciality9;Speciality10;Speciality11;Speciality12;Speciality13;Speciality14;Speciality15;Speciality16;Speciality17;Speciality18;Speciality19;Speciality20;Speciality21;Speciality22;Speciality23;Speciality24;Speciality25;Speciality26;Speciality27;Speciality28;Speciality29;Speciality30;Speciality31;Speciality32;x
 670001;University of Guyana;T15200;1;1900;2000;management;mechanics;chemistry;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 670002;Army of Guyana;team_noimage;1;1900;2000;large_unit_tactics;centralized_execution;combined_arms_focus;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+9000584;RNAS Boaz Island;T_GUY_Boaz_Island;3;1936;2000;aeronautics;fighter_design;mechanics;munitions;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000585;Astillero La Habana;1;3;1969;2000;naval_engineering;naval_artillery;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000586;Armeria San Cristóbal F.A.;T_DOM_Armeria_San_Cristobal;4;1969;2000;artillery;general_equipment;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000587;Royal Ordnance Factory Kingston;1;3;1936;2000;artillery;mechanics;general_equipment;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000588;Apex Oil Co.;1;3;1930;1942;chemistry;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000589;George William Grogan;1;4;1930;1946;small_unit_tactics;decentralized_execution;individual_courage;maneuver_tactics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000590;Royal Atlantic Aeronautics Corp.;1;4;1969;2000;aeronautics;bomber_design;general_equipment;naval_artillery;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000591;Sprostons Limited;1;3;1930;1948;naval_engineering;mechanics;electronics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000592;University of the West Indies;1;2;1930;1945;mathematics;chemistry;general_equipment;management;medicine;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000593;Demerara Electric Company;T_GUY_Demerara_Electric;3;1930;2000;mechanics;electronics;management;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

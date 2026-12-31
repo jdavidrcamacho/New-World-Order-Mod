@@ -129,3 +129,66 @@ DDR;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 507128;Chief of Army;Horst Stechbarth;1972;2016;2017;ST;Decisive Battle Doctrine;Very High;DDR8;X
 507129;Chief of Navy;Wilhelm Ehm;1959;2009;2010;ST;Base Control Doctrine;Very High;DDR9;X
 507130;Chief of Air Force;Wolfgang Reinhold;1972;2012;2013;ST;Carpet Bombing Doctrine;Very High;DDR10;X
+9505086;Head of State;Karl Kautsky;1936;1964;1999;LWR;Popular Figurehead;High;kaiserreich karlkautsky;x
+9505087;Head of Government;Karl Kautsky;1936;1964;1999;LWR;Naive Optimist;High;kaiserreich karlkautsky;x
+9505088;Head of Military Intelligence;Karl Kautsky;1936;1964;1999;LWR;Political Specialist;High;kaiserreich karlkautsky;x
+9505089;Head of State;Otto Wels;1936;1964;1999;SD;Pig-headed Isolationist;High;kaiserreich ottowells;x
+9505090;Head of Government;Otto Wels;1936;1964;1999;SD;Corporate Suit;High;kaiserreich ottowells;x
+9505091;Minister of Armament;Otto Wels;1936;1964;1999;SD;Resource Industrialist;High;kaiserreich ottowells;x
+9505092;Head of Government;Arthur Crispien;1936;1964;1999;SD;Political Protege;High;kaiserreich arthurchrispian;x
+9505093;Minister of Security;Arthur Crispien;1936;1964;1999;SD;Silent Lawyer;High;kaiserreich arthurchrispian;x
+9505094;Head of State;Hans Vogel;1936;1964;1999;SD;Benevolent Gentleman;High;kaiserreich hansvogel;x
+9505095;Head of Government;Hans Vogel;1936;1964;1999;SD;Ambitious Union Boss;High;kaiserreich hansvogel;x
+9505096;Foreign Minister;Hans Vogel;1936;1964;1999;SD;Great Compromiser;High;kaiserreich hansvogel;x #
+9505097;Minister of Armament;Gustav Bauer;1936;1964;1999;SD;Corrupt Kleptocrat;High;kaiserreich gustavbauer;x
+9505098;Minister of Security;Gustav Bauer;1936;1964;1999;SD;Man of the People;High;kaiserreich gustavbauer;x
+9505099;Head of Government;Kurt Schumacher;1936;1964;1999;SD;Ambitious Union Boss;High;M506011;x
+9505100;Minister of Armament;Kurt Schumacher;1936;1964;1999;SD;laissez-faire capitalist;High;M506011;x
+9505101;Minister of Security;Gustav Noske;1936;1964;1999;SD;Crime Fighter;High;kaiserreich gustavnoske;x #
+9505102;Head of Military Intelligence;Gustav Noske;1936;1964;1999;SD;Logistics Specialist;High;kaiserreich gustavnoske;x #
+9505103;Foreign Minister;Erich Ollenhauer;1936;1964;1999;SD;Iron Fisted Brute;Very High;M506014;x
+9505104;Minister of Security;Georg August Zinn;1936;1964;1999;SD;Prince of Terror;High;M506023;x
+9505105;Head of Military Intelligence;Eugen Gerstenmaier;1936;1964;1999;SD;Technical Specialist;High;M506028;x
+9505106;Chief of Staff;Hans Speidel;1936;1964;1999;SD;School of Fire Support;Medium;L506191;x
+9505107;Chief of Army;Oskar Hansen;1936;1964;1999;SD;Decisive Battle Doctrine;Medium;L118;x
+9505108;Chief of Navy;Conrad Patzig;1936;1964;1999;SD;Decisive Naval Battle Doctrine;Medium;L506300;x #
+9505109;Chief of Air Force;Josef Kammhuber;1936;1964;1999;SD;Army Aviation Doctrine;Medium;L448;x
+9505110;Head of State;Karl Liebknecht;1936;1964;1999;LE;Die-hard Reformer;High;kaiserreich karlliebknecht;x
+9505111;Head of Government;Karl Liebknecht;1936;1964;1999;LE;Flamboyant Tough Guy;High;kaiserreich karlliebknecht;x
+9505112;Foreign Minister;Karl Liebknecht;1936;1964;1999;LE;Ideological Crusader;High;kaiserreich karlliebknecht;x
+9505113;Head of State;Kurt Eisner;1936;1964;1999;LE;Barking Buffoon;High;kaiserreich kurteisner;x
+9505114;Head of Government;Kurt Eisner;1936;1964;1999;LE;Happy Amateur;High;kaiserreich kurteisner;x
+9505115;Minister of Security;Kurt Eisner;1936;1964;1999;LE;Compassionate Gentleman;High;kaiserreich kurteisner;x
+9505116;Foreign Minister;Paul Levi;1936;1964;1999;LE;Apologetic Clerk;High;kaiserreich paullevi;x
+9505117;Minister of Armament;Andres Hermes;1936;1964;1999;LE;Administrative Genius;High;M507015;x
+9505118;Minister of Security;Wilhelm Külz;1936;1964;1999;LE;Crime Fighter;High;unknownminister;x
+9505119;Head of State;Ludwig Renn;1936;1964;1999;ST;Popular Figurehead;High;M21;x
+9505120;Minister of Security;Ludwig Renn;1936;1964;1999;ST;Efficient Sociopath;Very High;M21;x
+9505121;Head of State;Ernst Thalmann;1936;1964;1999;ST;Stern Imperialist;High;M22;x
+9505122;Head of Government;Ernst Thalmann;1936;1964;1999;ST;Backroom Backstabber;High;M22;x
+9505123;Head of Military Intelligence;Ernst Thalmann;1936;1964;1999;ST;Industrial Specialist;High;M22;x #
+9505124;Head of Government;Ernst Toller;1939;1964;1999;ST;Ambitious Union Boss;High;M25;x
+9505125;Minister of Security;Ernst Toller;1936;1964;1999;ST;Man of the People;Low;M25;x
+9505126;Minister of Armament;Bertolt Brecht;1936;1964;1999;LE;Infantry Proponent;High;kaiserreich bertoltbrecht;x #
+9505127;Chief of Army;Bertolt Brecht;1936;1964;1999;LE;Guns and Butter Doctrine;Medium;kaiserreich bertoltbrecht;x
+9505128;Foreign Minister;Helmet Herzfelde;1936;1964;1999;ST;Ideological Crusader;High;M23;x
+9505129;Minister of Security;Julius Leber;1936;1964;1999;ST;Compassionate Gentleman;High;M133;x
+9505130;Head of Military Intelligence;Ernst Wollweber;1936;1964;1999;ST;Industrial Specialist;Very High;M27;x
+9505131;Head of Military Intelligence;Erich Weinert;1938;1964;1999;ST;Logistics Specialist;High;M152;x
+9505132;Minister of Armament;Albert Kuntz;1936;1964;1999;ST;Resource Industrialist;High;unknownminister;x
+9505133;Minister of Armament;Willie Munzenberg;1936;1964;1999;ST;Administrative Genius;High;M24;x
+9505134;Foreign Minister;Georg Derlinger;1936;1964;1999;ST;Ideological Crusader;High;unknownminister;x
+9505135;Minister of Security;Otto Grotewohl;1936;1964;1999;ST;Efficient Sociopath;High;unknownminister;x
+9505136;Head of Military Intelligence;Erich Mielke;1936;1964;1999;ST;Logistics Specialist;Very High;unknownminister;x
+9505137;Chief of Staff;Ernst Wollweber;1936;1964;1999;ST;School of Mass Combat;Very High;M27;x
+9505138;Head of Military Intelligence;Heinrich Müller;1936;1964;1999;ST;Dismal Enigma;Very High;M26;x
+9505139;Head of Military Intelligence;Fritz Scheelen;1936;1964;1999;ST;Naval Intelligence Specialist;Very High;unknownminister;x
+9505140;Chief of Navy;Fritz Scheelen;1936;1964;1999;ST;Base Control Doctrine;Very High;unknownminister;x
+9505141;Chief of Staff;Erwin Jollasse;1936;1964;1999;ST;School of Manoeuvre;High;unknownminister;x #
+9505142;Chief of Staff;Xaver Sattler;1936;1964;1999;ST;School of Fire Support;High;unknownminister;x #
+9505143;Chief of Air Force;Wilhelm Speidel;1936;1964;1999;ST;Vertical Envelopment Doctrine;Very High;unknownminister;x
+9505144;Chief of Air Force;Willi Bredel;1936;1964;1999;ST;Carpet Bombing Doctrine;Very High;unknownminister;x #
+9505145;Chief of Army;Otto Korfes;1936;1964;1999;LE;Elastic Defence Doctrine;Very High;unknownminister;x
+9505146;Chief of Army;Walter Freytag;1936;1964;1999;LE;Armoured Spearhead Doctrine;Very High;unknownminister;x
+9505147;Chief of Navy;Otto Groos;1936;1964;1999;ST;Open Seas Doctrine;Very High;unknownminister;x #
+9505148;Chief of Air Force;Franz Nowak;1936;1964;1999;LE;Air Superiority Doctrine;Very High;unknownminister;x #

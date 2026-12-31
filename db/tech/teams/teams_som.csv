@@ -2,3 +2,9 @@ SOM;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 770001;AMB;T10504;2;1900;2000;management;general_equipment;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 770002;Mogadishu Military School;T10401;1;1900;2000;centralized_execution;decentralized_execution;large_unit_tactics;infantry_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 7700020;NSS;T7700020;1;1970;2000;rt_user_2;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001011;State Aircraft Factory;som_aircraft_factory;1;1930;2000;aeronautics;aircraft_testing;avionics;fighter_design;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001012;Mogadishu Naval Yard;T10401;1;1930;2000;electronics;naval_engineering;naval_artillery;naval_training;small_taskforce_tactics;submarine_design;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001013;Royal Armory of Warsangali;T10401;3;1930;2000;artillery;mechanics;general_equipment;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001014;University of Mogadishu;UoM;3;1930;2000;electronics;chemistry;mathematics;medicine;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001015;Korna Isletmeleri;korna_isletmeleri;3;1930;2000;management;industrial_engineering;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001016;Königliche Somalische Eisenbahngesellchaft;someisenbahn;2;1930;2000;industrial_engineering;technical_efficiency;vehicle_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

@@ -488,7 +488,7 @@ deathdate = { day = 29 month = december year = 1999 }
 		ai_chance = 95
 		command = { type = end_non_aggression which = SOV where = JAP }
 		# Switch AI file
-		command = { type = ai which = "switch/sov_japan.ai" }
+		command = { type = ai which = "switch/SOV_Japan.ai" }
 	}	
 	
 	action = {
@@ -839,6 +839,15 @@ deathdate = { day = 29 month = december year = 1999 }
 		command = { type = peace which = U27 value = 0 } 
 		command = { type = peace which = POL value = 0 } 
 		command = { type = peace which = PHI value = 0 }
+		command = { trigger = { exists = USA } type = event which = 9310099 where = USA when = 7 }
+		command = { trigger = { exists = ENG } type = event which = 9310099 where = ENG when = 7 }
+		command = { trigger = { exists = FRA } type = event which = 9310099 where = FRA when = 7 }
+		command = { trigger = { exists = HOL } type = event which = 9310099 where = HOL when = 7 }
+		command = { trigger = { exists = AST } type = event which = 9310099 where = AST when = 7 }
+		command = { trigger = { exists = NZL } type = event which = 9310099 where = NZL when = 7 }
+		command = { trigger = { exists = CHI } type = event which = 9310099 where = CHI when = 7 }
+		command = { trigger = { exists = CHC } type = event which = 9310099 where = CHC when = 7 }
+		command = { trigger = { exists = SOV } type = event which = 9310099 where = SOV when = 7 }
 		
 		# Generals commit suicide
 		# Anami Korechika
@@ -937,6 +946,15 @@ deathdate = { day = 29 month = december year = 1999 }
 		command = { type = peace which = U27 value = 0 } 
 		command = { type = peace which = POL value = 0 } 
 		command = { type = peace which = PHI value = 0 }
+		command = { trigger = { exists = SOV } type = event which = 9310099 where = SOV when = 7 }
+		command = { trigger = { exists = USA } type = event which = 9310099 where = USA when = 7 }
+		command = { trigger = { exists = ENG } type = event which = 9310099 where = ENG when = 7 }
+		command = { trigger = { exists = FRA } type = event which = 9310099 where = FRA when = 7 }
+		command = { trigger = { exists = HOL } type = event which = 9310099 where = HOL when = 7 }
+		command = { trigger = { exists = AST } type = event which = 9310099 where = AST when = 7 }
+		command = { trigger = { exists = NZL } type = event which = 9310099 where = NZL when = 7 }
+		command = { trigger = { exists = CHI } type = event which = 9310099 where = CHI when = 7 }
+		command = { trigger = { exists = CHC } type = event which = 9310099 where = CHC when = 7 }
 		
 		# Generals commit suicide
 		# Anami Korechika
@@ -1020,6 +1038,15 @@ deathdate = { day = 29 month = december year = 1999 }
 		command = { type = peace which = U27 value = 0 } 
 		command = { type = peace which = POL value = 0 } 
 		command = { type = peace which = PHI value = 0 }
+		command = { trigger = { exists = CHI } type = event which = 9310099 where = CHI when = 7 }
+		command = { trigger = { exists = CHC } type = event which = 9310099 where = CHC when = 7 }
+		command = { trigger = { exists = USA } type = event which = 9310099 where = USA when = 7 }
+		command = { trigger = { exists = ENG } type = event which = 9310099 where = ENG when = 7 }
+		command = { trigger = { exists = FRA } type = event which = 9310099 where = FRA when = 7 }
+		command = { trigger = { exists = HOL } type = event which = 9310099 where = HOL when = 7 }
+		command = { trigger = { exists = AST } type = event which = 9310099 where = AST when = 7 }
+		command = { trigger = { exists = NZL } type = event which = 9310099 where = NZL when = 7 }
+		command = { trigger = { exists = SOV } type = event which = 9310099 where = SOV when = 7 }
 		
 		# Generals commit suicide
 		# Anami Korechika

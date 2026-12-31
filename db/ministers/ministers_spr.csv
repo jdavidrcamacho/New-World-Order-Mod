@@ -271,3 +271,71 @@ SPR;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 255269;Chief of Air Force;Alfredo Kindelán y Duany;1933;1964;1999;SC;Carpet Bombing Doctrine;High;7768;X
 255270;Chief of Air Force;Emilio Herrera;1933;1964;1999;PA;Army Aviation Doctrine;Medium;M11145;X
 255271;Chief of Air Force;Diego Hidalgo y Durán;1938;1964;1999;PA;Air Superiority Doctrine;High;M11101;X
+9516110;Foreign Minister;Diego Hidalgo Dúran;1939;1964;1999;SL;General Staffer;High;unknownminister;x
+9516111;Minister of Armament;Manuel Carrasco i Formiguera;1938;1964;1999;PA;laissez-faire capitalist;High;unknownminister;x
+9516112;Minister of Armament;Diego Hidalgo Dúran;1939;1964;1999;SC;Military Entrepreneur;High;unknownminister;x
+9516113;Minister of Armament;Joaquín Chapaprieta Torregosa;1945;1964;1999;SC;Resource Industrialist;High;unknownminister;x
+9516114;Head of Military Intelligence;Diego Hidalgo Dúran;1939;1964;1999;SC;Technical Specialist;High;unknownminister;x
+9516115;Head of Military Intelligence;Joaquín Chapaprieta Torregosa;1945;1964;1999;SC;Industrial Specialist;High;unknownminister;x
+9516116;Chief of Air Force;Diego Hidalgo Dúran;1938;1964;1999;PA;Air Superiority Doctrine;High;unknownminister;x
+9516117;Head of Government;Juan García Oliver;1936;1964;1999;LWR;Ambitious Union Boss;High;kap2lm4;x
+9516118;Foreign Minister;Ángel Pestaña;1936;1964;1999;LWR;Apologetic Clerk;Low;unknownminister;x
+9516119;Minister of Armament;Joan Peiró;1936;1964;1999;LWR;Infantry Proponent;Medium;kaiserreich_SPR_Peiro;x
+9516120;Minister of Security;Joaquín Ascaso Budriá;1936;1964;1999;LWR;Silent Lawyer;High;unknownminister;x
+9516121;Head of Military Intelligence;Francisco Ascaso Budría;1936;1964;1999;LWR;Technical Specialist;Medium;unknownminister;x
+9516122;Chief of Army;Gregorio Jover;1936;1964;1999;LWR;Static Defence Doctrine;Very High;kaiserreich_SPR_Jover;x
+9516123;Foreign Minister;Eugeni d'Ors;1936;1964;1999;PA;Great Compromiser;Low;CAT_eugeni_dors;x
+9516124;Head of State;Francesc Cambó i Batlle;1936;1964;1999;PA;Weary Stiffneck;Low;CAT_francesc_cambo;x
+9516125;Head of Government;Manuel Carrasco i Formiguera;1938;1964;1999;PA;Naive Optimist;High;unknownminister;x
+9516126;Head of State;Pompeu Fabra i Poch;1936;1964;1999;SC;Popular Figurehead;Low;CAT_pompeu_fabra;x
+9516127;Head of Government;Josep Carner i Puig-Oriol;1936;1964;1999;SC;Political Protege;Low;CAT_josep_carner;x
+9516128;Foreign Minister;Francesc Cambo i Batlle;1936;1964;1999;SD;Biased Intellectual;High;M512;x
+9516129;Minister of Armament;Josep Tarradellas;1936;1964;1999;ML;Resource Industrialist;High;M513;x
+9516130;Head of Military Intelligence;Mariano Anso Zungarren;1936;1964;1999;ML;Naval Intelligence Specialist;High;M515;x
+9516131;Chief of Staff;Enrique Perez Farras;1936;1964;1999;SD;School of Defence;High;M516;x
+9516132;Chief of Army;Domenech Batet Mestre;1936;1964;1999;SL;Decisive Battle Doctrine;High;M517;x
+9516133;Chief of Air Force;Felip Díaz i Sandino;1936;1964;1999;SD;Air Superiority Doctrine;High;M519;x
+9516134;Head of State;Josep Tarradellas;1936;1964;1999;ML;Popular Figurehead;High;M513;x
+9516135;Head of Government;Carles Pi Sunyer;1936;1964;1999;SL;Silent Workhorse;High;M521;x
+9516136;Head of Military Intelligence;Vicent Guarner Vivancos;1936;1964;1999;SD;Logistics Specialist;High;M525;x
+9516137;Chief of Navy;Josep Tarradellas;1936;1964;1999;ML;Base Control Doctrine;High;M513;x
+9516138;Minister of Security;Jose Maria Benet Capará i Rotés;1936;1964;1999;SL;Prince of Terror;High;M533;x
+9516139;Chief of Army;Jaume Bosch i Grassi;1936;1964;1999;SD;Guns and Butter Doctrine;High;M536;x
+9516140;Chief of Air Force;Luis Rambaud Gomá;1936;1964;1999;FA;Carpet Bombing Doctrine;High;M551;x
+9516141;Minister of Security;José María Albiñana y Sanz;1936;1964;1999;FA;Prince of Terror;High;M552;x
+9516142;Head of Government;Miguel Serra Sucarrats;1936;1964;1999;FA;Political Protege;High;M553;x
+9516143;Foreign Minister;Salvio Huix Miralpeix;1936;1964;1999;PA;Apologetic Clerk;High;M554;x
+9516144;Head of Military Intelligence;Josep Bertran i Musitu;1936;1964;1999;FA;Political Specialist;High;M558;x
+9516145;Chief of Staff;Juan Moles Ormella;1936;1964;1999;SC;School of Psychology;High;M575;x
+9516146;Minister of Armament;Ramon Iglesias Navarri;1936;1964;1999;PA;Administrative Genius;High;M576;x
+9516147;Head of State;Isidro Gomá;1936;1964;1999;PA;Autocratic Charmer;High;M582;x
+9516148;Minister of Armament;Josep Puig i Cadafalch;1936;1964;1999;SL;Resource Industrialist;High;M583;x
+9516149;Head of State;Doménec Latorre Solé;1936;1964;1999;SD;Die-hard Reformer;High;M585;x
+9516150;Chief of Staff;Manuel Goded Llopis;1936;1964;1999;FA;School of Mass Combat;High;M588;x
+9516151;Chief of Army;Vicente Llano De La Encomienda;1936;1964;1999;ML;Static Defence Doctrine;High;M589;x
+9516152;Head of Military Intelligence;José Prat García;1936;1964;1999;SL;Political Specialist;High;M595;x
+9516153;Chief of Staff;Rodolfo Llopis;1936;1964;1999;SL;School of Psychology;High;M596;x
+9516154;Chief of Army;Manuel Eixea;1936;1964;1999;SL;Armoured Spearhead Doctrine;High;M597;x
+9516155;Chief of Air Force;Ángel Pastor Velasco;1936;1964;1999;SL;Air Superiority Doctrine;High;M598;x
+9516156;Head of State;Angel Pascual Devesa;1936;1964;1999;SL;Weary Stiffneck;High;M599;x
+9516157;Head of Government;Lorenzo Carbonell;1936;1964;1999;SL;Political Protege;High;M600;x
+9516158;Foreign Minister;Rafael Menacho;1936;1964;1999;SL;General Staffer;High;M601;x
+9516159;Minister of Armament;Lorenzo Carbonell;1936;1964;1999;SL;Administrative Genius;High;M600;x
+9516160;Minister of Security;Rafael Altamira;1936;1964;1999;SD;Silent Lawyer;High;M603;x
+9516161;Head of Military Intelligence;Juan Botella;1936;1964;1999;SD;Political Specialist;High;M604;x
+9516162;Chief of Navy;Constante Alona;1936;1964;1999;SD;Base Control Doctrine;High;M607;x
+9516163;Minister of Armament;Franklin Albricias Goetz;1936;1964;1999;SD;Theoretical Scientist;High;M608;x
+9516164;Head of State;Francesc Sureda i Blanes;1936;1964;1999;FA;Barking Buffoon;High;M618;x
+9516165;Head of Government;Mateo Torres Bestard;1936;1964;1999;FA;Ambitious Union Boss;High;M619;x
+9516166;Foreign Minister;Jeroni Alomar;1936;1964;1999;PA;General Staffer;High;M620;x
+9516167;Minister of Security;Trinidad Benjumea;1936;1964;1999;FA;Crooked kleptocrat;High;M622;x
+9516168;Head of Military Intelligence;Victor Ensenat Martinez;1936;1964;1999;FA;Political Specialist;High;M623;x
+9516169;Chief of Army;Luis Garcia Ruíz;1936;1964;1999;FA;Elastic Defence Doctrine;High;M624;x
+9516170;Foreign Minister;Llorenç Vilallonga;1936;1964;1999;FA;Biased Intellectual;High;M629;x
+9516171;Head of Military Intelligence;Juan Pujol i Garcia;1940;1964;1999;ML;Dismal Enigma;High;M630;x
+9516172;Minister of Armament;Fidel Dávila;1936;1964;1999;FA;Infantry Proponent;High;M631;x
+9516173;Chief of Staff;Fidel Dávila;1936;1964;1999;FA;School of Defence;High;M631;x
+9516174;Chief of Army;Fidel Dávila;1936;1964;1999;FA;Static Defence Doctrine;High;M631;x
+9516175;Minister of Armament;Enrique Fontana i Codina;1936;1964;1999;FA;Administrative Genius;High;M634;x
+9516176;Minister of Armament;Antoni Goicoechea i Coscullela;1936;1964;1999;PA;Laissez-faire capitalist;High;M635;x
+9516177;Head of Government;António Pinto Quartim;1936;1964;1999;LE;Silent Workhorse;Low;POR_pinto_quartim;x

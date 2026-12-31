@@ -1,0 +1,2346 @@
+#########################################################################
+# NWO3 Natural Disasters
+# Generated from info/Natural-disasters.xlsx: 100 historical disasters, 1933-1999.
+# Effects are country-level because this mod does not include a reliable province-name lookup.
+#########################################################################
+
+event = {
+	id = 2090000
+	random = no
+	country = CHC
+
+	name = NWO3_STR_00673
+	desc = NWO3_STR_00674
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1959 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1959 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 10 }
+		command = { type = manpowerpool value = -60 }
+		command = { type = supplies value = -5000 }
+		command = { type = money value = -300 }
+	}
+}
+
+event = {
+	id = 2090001
+	random = no
+	country = SOV
+
+	name = NWO3_STR_00676
+	desc = NWO3_STR_00677
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1933 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 10 }
+		command = { type = manpowerpool value = -60 }
+		command = { type = supplies value = -5000 }
+		command = { type = money value = -300 }
+	}
+}
+
+event = {
+	id = 2090002
+	random = no
+	country = U02
+
+	name = NWO3_STR_00678
+	desc = NWO3_STR_00679
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1943 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1943 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 8 }
+		command = { type = manpowerpool value = -45 }
+		command = { type = supplies value = -3500 }
+		command = { type = money value = -250 }
+	}
+}
+
+event = {
+	id = 2090003
+	random = no
+	country = U02
+
+	name = NWO3_STR_00680
+	desc = NWO3_STR_00681
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1942 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1942 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 8 }
+		command = { type = manpowerpool value = -45 }
+		command = { type = supplies value = -3500 }
+		command = { type = money value = -250 }
+	}
+}
+
+event = {
+	id = 2090004
+	random = no
+	country = CHI
+
+	name = NWO3_STR_00682
+	desc = NWO3_STR_00683
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1939 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1939 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 6 }
+		command = { type = manpowerpool value = -25 }
+		command = { type = supplies value = -2200 }
+		command = { type = money value = -180 }
+		command = { type = construct which = ic where = -1 value = -2 }
+	}
+}
+
+event = {
+	id = 2090005
+	random = no
+	country = IND
+
+	name = NWO3_STR_00684
+	desc = NWO3_STR_00685
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1965 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1965 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 6 }
+		command = { type = manpowerpool value = -25 }
+		command = { type = supplies value = -2200 }
+		command = { type = money value = -180 }
+	}
+}
+
+event = {
+	id = 2090006
+	random = no
+	country = IND
+
+	name = NWO3_STR_00684
+	desc = NWO3_STR_00686
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1966 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1966 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 6 }
+		command = { type = manpowerpool value = -25 }
+		command = { type = supplies value = -2200 }
+		command = { type = money value = -180 }
+	}
+}
+
+event = {
+	id = 2090007
+	random = no
+	country = IND
+
+	name = NWO3_STR_00684
+	desc = NWO3_STR_00687
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1967 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1967 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 6 }
+		command = { type = manpowerpool value = -25 }
+		command = { type = supplies value = -2200 }
+		command = { type = money value = -180 }
+	}
+}
+
+event = {
+	id = 2090008
+	random = no
+	country = PAK
+
+	name = NWO3_STR_00688
+	desc = NWO3_STR_00689
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1970 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1970 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 6 }
+		command = { type = manpowerpool value = -25 }
+		command = { type = supplies value = -2200 }
+		command = { type = money value = -180 }
+		command = { type = construct which = ic where = -1 value = -2 }
+	}
+}
+
+event = {
+	id = 2090009
+	random = no
+	country = ETH
+
+	name = NWO3_STR_00690
+	desc = NWO3_STR_00691
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1984 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1984 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 6 }
+		command = { type = manpowerpool value = -25 }
+		command = { type = supplies value = -2200 }
+		command = { type = money value = -180 }
+	}
+}
+
+event = {
+	id = 2090010
+	random = no
+	country = CHC
+
+	name = NWO3_STR_00692
+	desc = NWO3_STR_00693
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1976 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1976 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 6 }
+		command = { type = manpowerpool value = -25 }
+		command = { type = supplies value = -2200 }
+		command = { type = money value = -180 }
+		command = { type = construct which = ic where = -1 value = -2 }
+	}
+}
+
+event = {
+	id = 2090011
+	random = no
+	country = CHC
+
+	name = NWO3_STR_00694
+	desc = NWO3_STR_00695
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1975 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1975 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 5 }
+		command = { type = manpowerpool value = -18 }
+		command = { type = supplies value = -1500 }
+		command = { type = money value = -120 }
+		command = { type = construct which = ic where = -1 value = -2 }
+	}
+}
+
+event = {
+	id = 2090012
+	random = no
+	country = ETH
+
+	name = NWO3_STR_00690
+	desc = NWO3_STR_00696
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1972 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1972 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 6 }
+		command = { type = manpowerpool value = -25 }
+		command = { type = supplies value = -2200 }
+		command = { type = money value = -180 }
+	}
+}
+
+event = {
+	id = 2090013
+	random = no
+	country = SUD
+
+	name = NWO3_STR_00697
+	desc = NWO3_STR_00698
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1984 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1984 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 5 }
+		command = { type = manpowerpool value = -18 }
+		command = { type = supplies value = -1500 }
+		command = { type = money value = -120 }
+	}
+}
+
+event = {
+	id = 2090014
+	random = no
+	country = CHI
+
+	name = NWO3_STR_00699
+	desc = NWO3_STR_00700
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1935 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1935 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 5 }
+		command = { type = manpowerpool value = -18 }
+		command = { type = supplies value = -1500 }
+		command = { type = money value = -120 }
+		command = { type = construct which = ic where = -1 value = -2 }
+	}
+}
+
+event = {
+	id = 2090015
+	random = no
+	country = UIR
+
+	name = NWO3_STR_00701
+	desc = NWO3_STR_00702
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1991 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1991 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 5 }
+		command = { type = manpowerpool value = -18 }
+		command = { type = supplies value = -1500 }
+		command = { type = money value = -120 }
+		command = { type = construct which = ic where = -1 value = -2 }
+	}
+}
+
+event = {
+	id = 2090016
+	random = no
+	country = SOV
+
+	name = NWO3_STR_00703
+	desc = NWO3_STR_00704
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1948 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1948 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 5 }
+		command = { type = manpowerpool value = -18 }
+		command = { type = supplies value = -1500 }
+		command = { type = money value = -120 }
+		command = { type = construct which = ic where = -1 value = -2 }
+	}
+}
+
+event = {
+	id = 2090017
+	random = no
+	country = U72
+
+	name = NWO3_STR_00705
+	desc = NWO3_STR_00706
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1971 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1971 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 5 }
+		command = { type = manpowerpool value = -18 }
+		command = { type = supplies value = -1500 }
+		command = { type = money value = -120 }
+		command = { type = construct which = ic where = -1 value = -2 }
+	}
+}
+
+event = {
+	id = 2090018
+	random = no
+	country = SUD
+
+	name = NWO3_STR_00707
+	desc = NWO3_STR_00708
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1968 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1968 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 5 }
+		command = { type = manpowerpool value = -18 }
+		command = { type = supplies value = -1500 }
+		command = { type = money value = -120 }
+	}
+}
+
+event = {
+	id = 2090019
+	random = no
+	country = MOZ
+
+	name = NWO3_STR_00709
+	desc = NWO3_STR_00710
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1985 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1985 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 5 }
+		command = { type = manpowerpool value = -18 }
+		command = { type = supplies value = -1500 }
+		command = { type = money value = -120 }
+	}
+}
+
+event = {
+	id = 2090020
+	random = no
+	country = PRU
+
+	name = NWO3_STR_00711
+	desc = NWO3_STR_00712
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1970 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1970 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 3 }
+		command = { type = manpowerpool value = -8 }
+		command = { type = supplies value = -800 }
+		command = { type = money value = -60 }
+		command = { type = construct which = ic where = -1 value = -1 }
+	}
+}
+
+event = {
+	id = 2090021
+	random = no
+	country = PAK
+
+	name = NWO3_STR_00713
+	desc = NWO3_STR_00714
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1962 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1962 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 3 }
+		command = { type = manpowerpool value = -8 }
+		command = { type = supplies value = -800 }
+		command = { type = money value = -60 }
+		command = { type = construct which = ic where = -1 value = -1 }
+	}
+}
+
+event = {
+	id = 2090022
+	random = no
+	country = PER
+
+	name = NWO3_STR_00715
+	desc = NWO3_STR_00716
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1990 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1990 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 3 }
+		command = { type = manpowerpool value = -8 }
+		command = { type = supplies value = -800 }
+		command = { type = money value = -60 }
+		command = { type = construct which = ic where = -1 value = -1 }
+	}
+}
+
+event = {
+	id = 2090023
+	random = no
+	country = CHC
+
+	name = NWO3_STR_00717
+	desc = NWO3_STR_00718
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1954 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1954 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 3 }
+		command = { type = manpowerpool value = -8 }
+		command = { type = supplies value = -800 }
+		command = { type = money value = -60 }
+		command = { type = construct which = ic where = -1 value = -1 }
+	}
+}
+
+event = {
+	id = 2090024
+	random = no
+	country = TUR
+
+	name = NWO3_STR_00719
+	desc = NWO3_STR_00720
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1939 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1939 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 3 }
+		command = { type = manpowerpool value = -8 }
+		command = { type = supplies value = -800 }
+		command = { type = money value = -60 }
+		command = { type = construct which = ic where = -1 value = -1 }
+	}
+}
+
+event = {
+	id = 2090025
+	random = no
+	country = CHL
+
+	name = NWO3_STR_00721
+	desc = NWO3_STR_00722
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1939 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1939 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 3 }
+		command = { type = manpowerpool value = -8 }
+		command = { type = supplies value = -800 }
+		command = { type = money value = -60 }
+		command = { type = construct which = ic where = -1 value = -1 }
+	}
+}
+
+event = {
+	id = 2090026
+	random = no
+	country = POR
+
+	name = NWO3_STR_00723
+	desc = NWO3_STR_00724
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1946 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1946 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 3 }
+		command = { type = manpowerpool value = -8 }
+		command = { type = supplies value = -800 }
+		command = { type = money value = -60 }
+	}
+}
+
+event = {
+	id = 2090027
+	random = no
+	country = UIR
+
+	name = NWO3_STR_00725
+	desc = NWO3_STR_00726
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1974 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1974 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 2 }
+		command = { type = manpowerpool value = -4 }
+		command = { type = supplies value = -400 }
+		command = { type = money value = -30 }
+		command = { type = construct which = ic where = -1 value = -1 }
+	}
+}
+
+event = {
+	id = 2090028
+	random = no
+	country = SOV
+
+	name = NWO3_STR_00727
+	desc = NWO3_STR_00728
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1988 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1988 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 3 }
+		command = { type = manpowerpool value = -8 }
+		command = { type = supplies value = -800 }
+		command = { type = money value = -60 }
+		command = { type = construct which = ic where = -1 value = -1 }
+	}
+}
+
+event = {
+	id = 2090029
+	random = no
+	country = MEX
+
+	name = NWO3_STR_00729
+	desc = NWO3_STR_00730
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1985 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1985 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 3 }
+		command = { type = manpowerpool value = -8 }
+		command = { type = supplies value = -800 }
+		command = { type = money value = -60 }
+		command = { type = construct which = ic where = -1 value = -1 }
+	}
+}
+
+event = {
+	id = 2090030
+	random = no
+	country = PER
+
+	name = NWO3_STR_00731
+	desc = NWO3_STR_00732
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1978 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1978 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 2 }
+		command = { type = manpowerpool value = -4 }
+		command = { type = supplies value = -400 }
+		command = { type = money value = -30 }
+		command = { type = construct which = ic where = -1 value = -1 }
+	}
+}
+
+event = {
+	id = 2090031
+	random = no
+	country = GUA
+
+	name = NWO3_STR_00733
+	desc = NWO3_STR_00734
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1976 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1976 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 2 }
+		command = { type = manpowerpool value = -4 }
+		command = { type = supplies value = -400 }
+		command = { type = money value = -30 }
+		command = { type = construct which = ic where = -1 value = -1 }
+	}
+}
+
+event = {
+	id = 2090032
+	random = no
+	country = COL
+
+	name = NWO3_STR_00735
+	desc = NWO3_STR_00736
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1985 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1985 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 2 }
+		command = { type = manpowerpool value = -4 }
+		command = { type = supplies value = -400 }
+		command = { type = money value = -30 }
+		command = { type = construct which = ic where = -1 value = -1 }
+	}
+}
+
+event = {
+	id = 2090033
+	random = no
+	country = PAK
+
+	name = NWO3_STR_00737
+	desc = NWO3_STR_00738
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1965 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1965 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 2 }
+		command = { type = manpowerpool value = -4 }
+		command = { type = supplies value = -400 }
+		command = { type = money value = -30 }
+		command = { type = construct which = ic where = -1 value = -1 }
+	}
+}
+
+event = {
+	id = 2090034
+	random = no
+	country = TUR
+
+	name = NWO3_STR_00739
+	desc = NWO3_STR_00740
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1999 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 2 }
+		command = { type = manpowerpool value = -4 }
+		command = { type = supplies value = -400 }
+		command = { type = money value = -30 }
+		command = { type = construct which = ic where = -1 value = -1 }
+	}
+}
+
+event = {
+	id = 2090035
+	random = no
+	country = CHI
+
+	name = NWO3_STR_00741
+	desc = NWO3_STR_00742
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1933 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 2 }
+		command = { type = manpowerpool value = -4 }
+		command = { type = supplies value = -400 }
+		command = { type = money value = -30 }
+		command = { type = construct which = ic where = -1 value = -1 }
+	}
+}
+
+event = {
+	id = 2090036
+	random = no
+	country = PER
+
+	name = NWO3_STR_00743
+	desc = NWO3_STR_00744
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1968 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1968 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 2 }
+		command = { type = manpowerpool value = -4 }
+		command = { type = supplies value = -400 }
+		command = { type = money value = -30 }
+		command = { type = construct which = ic where = -1 value = -1 }
+	}
+}
+
+event = {
+	id = 2090037
+	random = no
+	country = U02
+
+	name = NWO3_STR_00745
+	desc = NWO3_STR_00746
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1943 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1943 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 2 }
+		command = { type = manpowerpool value = -4 }
+		command = { type = supplies value = -400 }
+		command = { type = money value = -30 }
+		command = { type = construct which = ic where = -1 value = -1 }
+	}
+}
+
+event = {
+	id = 2090038
+	random = no
+	country = MOR
+
+	name = NWO3_STR_00747
+	desc = NWO3_STR_00748
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1960 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1960 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 2 }
+		command = { type = manpowerpool value = -4 }
+		command = { type = supplies value = -400 }
+		command = { type = money value = -30 }
+		command = { type = construct which = ic where = -1 value = -1 }
+	}
+}
+
+event = {
+	id = 2090039
+	random = no
+	country = IND
+
+	name = NWO3_STR_00749
+	desc = NWO3_STR_00750
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1977 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1977 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 2 }
+		command = { type = manpowerpool value = -4 }
+		command = { type = supplies value = -400 }
+		command = { type = money value = -30 }
+		command = { type = construct which = ic where = -1 value = -1 }
+	}
+}
+
+event = {
+	id = 2090040
+	random = no
+	country = CHI
+
+	name = NWO3_STR_00751
+	desc = NWO3_STR_00752
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1937 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1937 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 2 }
+		command = { type = manpowerpool value = -4 }
+		command = { type = supplies value = -400 }
+		command = { type = money value = -30 }
+		command = { type = construct which = ic where = -1 value = -1 }
+	}
+}
+
+event = {
+	id = 2090041
+	random = no
+	country = PER
+
+	name = NWO3_STR_00753
+	desc = NWO3_STR_00754
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1962 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1962 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 2 }
+		command = { type = manpowerpool value = -4 }
+		command = { type = supplies value = -400 }
+		command = { type = money value = -30 }
+		command = { type = construct which = ic where = -1 value = -1 }
+	}
+}
+
+event = {
+	id = 2090042
+	random = no
+	country = PAK
+
+	name = NWO3_STR_00755
+	desc = NWO3_STR_00756
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1965 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1965 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 2 }
+		command = { type = manpowerpool value = -4 }
+		command = { type = supplies value = -400 }
+		command = { type = money value = -30 }
+		command = { type = construct which = ic where = -1 value = -1 }
+	}
+}
+
+event = {
+	id = 2090043
+	random = no
+	country = PAK
+
+	name = NWO3_STR_00757
+	desc = NWO3_STR_00758
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1958 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1958 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 2 }
+		command = { type = manpowerpool value = -4 }
+		command = { type = supplies value = -400 }
+		command = { type = money value = -30 }
+		command = { type = construct which = ic where = -1 value = -1 }
+	}
+}
+
+event = {
+	id = 2090044
+	random = no
+	country = PAK
+
+	name = NWO3_STR_00759
+	desc = NWO3_STR_00760
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1963 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1963 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 2 }
+		command = { type = manpowerpool value = -4 }
+		command = { type = supplies value = -400 }
+		command = { type = money value = -30 }
+		command = { type = construct which = ic where = -1 value = -1 }
+	}
+}
+
+event = {
+	id = 2090045
+	random = no
+	country = PAK
+
+	name = NWO3_STR_00761
+	desc = NWO3_STR_00762
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1961 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1961 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 2 }
+		command = { type = manpowerpool value = -4 }
+		command = { type = supplies value = -400 }
+		command = { type = money value = -30 }
+		command = { type = construct which = ic where = -1 value = -1 }
+	}
+}
+
+event = {
+	id = 2090046
+	random = no
+	country = HON
+
+	name = NWO3_STR_00763
+	desc = NWO3_STR_00764
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1998 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1998 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 2 }
+		command = { type = manpowerpool value = -4 }
+		command = { type = supplies value = -400 }
+		command = { type = money value = -30 }
+		command = { type = construct which = ic where = -1 value = -1 }
+	}
+}
+
+event = {
+	id = 2090047
+	random = no
+	country = UIR
+
+	name = NWO3_STR_00701
+	desc = NWO3_STR_00765
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1985 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1985 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 2 }
+		command = { type = manpowerpool value = -4 }
+		command = { type = supplies value = -400 }
+		command = { type = money value = -30 }
+		command = { type = construct which = ic where = -1 value = -1 }
+	}
+}
+
+event = {
+	id = 2090048
+	random = no
+	country = UIR
+
+	name = NWO3_STR_00766
+	desc = NWO3_STR_00767
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1971 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1971 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 2 }
+		command = { type = manpowerpool value = -4 }
+		command = { type = supplies value = -400 }
+		command = { type = money value = -30 }
+		command = { type = construct which = ic where = -1 value = -1 }
+	}
+}
+
+event = {
+	id = 2090049
+	random = no
+	country = NEP
+
+	name = NWO3_STR_00768
+	desc = NWO3_STR_00769
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1934 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1934 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 2 }
+		command = { type = manpowerpool value = -4 }
+		command = { type = supplies value = -400 }
+		command = { type = money value = -30 }
+		command = { type = construct which = ic where = -1 value = -1 }
+	}
+}
+
+event = {
+	id = 2090050
+	random = no
+	country = PAK
+
+	name = NWO3_STR_00761
+	desc = NWO3_STR_00770
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1961 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1961 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 2 }
+		command = { type = manpowerpool value = -4 }
+		command = { type = supplies value = -400 }
+		command = { type = money value = -30 }
+		command = { type = construct which = ic where = -1 value = -1 }
+	}
+}
+
+event = {
+	id = 2090051
+	random = no
+	country = PAK
+
+	name = NWO3_STR_00771
+	desc = NWO3_STR_00772
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1965 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1965 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 2 }
+		command = { type = manpowerpool value = -4 }
+		command = { type = supplies value = -400 }
+		command = { type = money value = -30 }
+		command = { type = construct which = ic where = -1 value = -1 }
+	}
+}
+
+event = {
+	id = 2090052
+	random = no
+	country = ARG
+
+	name = NWO3_STR_00773
+	desc = NWO3_STR_00774
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1944 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1944 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 2 }
+		command = { type = manpowerpool value = -4 }
+		command = { type = supplies value = -400 }
+		command = { type = money value = -30 }
+		command = { type = construct which = ic where = -1 value = -1 }
+	}
+}
+
+event = {
+	id = 2090053
+	random = no
+	country = VEN
+
+	name = NWO3_STR_00775
+	desc = NWO3_STR_00776
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1999 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 3 }
+		command = { type = manpowerpool value = -8 }
+		command = { type = supplies value = -800 }
+		command = { type = money value = -60 }
+	}
+}
+
+event = {
+	id = 2090054
+	random = no
+	country = IND
+
+	name = NWO3_STR_00777
+	desc = NWO3_STR_00778
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1999 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 1 }
+		command = { type = manpowerpool value = -2 }
+		command = { type = supplies value = -200 }
+		command = { type = money value = -15 }
+	}
+}
+
+event = {
+	id = 2090055
+	random = no
+	country = IND
+
+	name = NWO3_STR_00779
+	desc = NWO3_STR_00780
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1993 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1993 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 1 }
+		command = { type = manpowerpool value = -2 }
+		command = { type = supplies value = -200 }
+		command = { type = money value = -15 }
+	}
+}
+
+event = {
+	id = 2090056
+	random = no
+	country = CHI
+
+	name = NWO3_STR_00781
+	desc = NWO3_STR_00782
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1933 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 1 }
+		command = { type = manpowerpool value = -2 }
+		command = { type = supplies value = -200 }
+		command = { type = money value = -15 }
+	}
+}
+
+event = {
+	id = 2090057
+	random = no
+	country = HON
+
+	name = NWO3_STR_00783
+	desc = NWO3_STR_00784
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1974 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1974 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 1 }
+		command = { type = manpowerpool value = -2 }
+		command = { type = supplies value = -200 }
+		command = { type = money value = -15 }
+	}
+}
+
+event = {
+	id = 2090058
+	random = no
+	country = PAK
+
+	name = NWO3_STR_00785
+	desc = NWO3_STR_00786
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1960 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1960 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 1 }
+		command = { type = manpowerpool value = -2 }
+		command = { type = supplies value = -200 }
+		command = { type = money value = -15 }
+	}
+}
+
+event = {
+	id = 2090059
+	random = no
+	country = CHC
+
+	name = NWO3_STR_00787
+	desc = NWO3_STR_00788
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1966 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1966 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 1 }
+		command = { type = manpowerpool value = -2 }
+		command = { type = supplies value = -200 }
+		command = { type = money value = -15 }
+	}
+}
+
+event = {
+	id = 2090060
+	random = no
+	country = PAK
+
+	name = NWO3_STR_00745
+	desc = NWO3_STR_00789
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1941 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1941 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 1 }
+		command = { type = manpowerpool value = -2 }
+		command = { type = supplies value = -200 }
+		command = { type = money value = -15 }
+	}
+}
+
+event = {
+	id = 2090061
+	random = no
+	country = SOV
+
+	name = NWO3_STR_00790
+	desc = NWO3_STR_00791
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1949 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1949 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 1 }
+		command = { type = manpowerpool value = -2 }
+		command = { type = supplies value = -200 }
+		command = { type = money value = -15 }
+	}
+}
+
+event = {
+	id = 2090062
+	random = no
+	country = HAI
+
+	name = NWO3_STR_00792
+	desc = NWO3_STR_00793
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1963 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1963 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 1 }
+		command = { type = manpowerpool value = -2 }
+		command = { type = supplies value = -200 }
+		command = { type = money value = -15 }
+	}
+}
+
+event = {
+	id = 2090063
+	random = no
+	country = UIR
+
+	name = NWO3_STR_00701
+	desc = NWO3_STR_00794
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1988 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1988 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 1 }
+		command = { type = manpowerpool value = -2 }
+		command = { type = supplies value = -200 }
+		command = { type = money value = -15 }
+	}
+}
+
+event = {
+	id = 2090064
+	random = no
+	country = PAK
+
+	name = NWO3_STR_00771
+	desc = NWO3_STR_00795
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1999 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 1 }
+		command = { type = manpowerpool value = -2 }
+		command = { type = supplies value = -200 }
+		command = { type = money value = -15 }
+	}
+}
+
+event = {
+	id = 2090065
+	random = no
+	country = CHC
+
+	name = NWO3_STR_00796
+	desc = NWO3_STR_00797
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1980 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1980 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 1 }
+		command = { type = manpowerpool value = -2 }
+		command = { type = supplies value = -200 }
+		command = { type = money value = -15 }
+	}
+}
+
+event = {
+	id = 2090066
+	random = no
+	country = PAK
+
+	name = NWO3_STR_00798
+	desc = NWO3_STR_00799
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1960 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1960 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 1 }
+		command = { type = manpowerpool value = -2 }
+		command = { type = supplies value = -200 }
+		command = { type = money value = -15 }
+	}
+}
+
+event = {
+	id = 2090067
+	random = no
+	country = JAP
+
+	name = NWO3_STR_00800
+	desc = NWO3_STR_00801
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1995 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1995 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 1 }
+		command = { type = manpowerpool value = -2 }
+		command = { type = supplies value = -200 }
+		command = { type = money value = -15 }
+	}
+}
+
+event = {
+	id = 2090068
+	random = no
+	country = PER
+
+	name = NWO3_STR_00802
+	desc = NWO3_STR_00803
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1972 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1972 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 1 }
+		command = { type = manpowerpool value = -2 }
+		command = { type = supplies value = -200 }
+		command = { type = money value = -15 }
+	}
+}
+
+event = {
+	id = 2090069
+	random = no
+	country = PHI
+
+	name = NWO3_STR_00804
+	desc = NWO3_STR_00805
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1991 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1991 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 1 }
+		command = { type = manpowerpool value = -2 }
+		command = { type = supplies value = -200 }
+		command = { type = money value = -15 }
+	}
+}
+
+event = {
+	id = 2090070
+	random = no
+	country = U02
+
+	name = NWO3_STR_00806
+	desc = NWO3_STR_00807
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1943 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1943 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 2 }
+		command = { type = manpowerpool value = -4 }
+		command = { type = supplies value = -400 }
+		command = { type = money value = -30 }
+		command = { type = construct which = ic where = -1 value = -1 }
+	}
+}
+
+event = {
+	id = 2090071
+	random = no
+	country = JAP
+
+	name = NWO3_STR_00808
+	desc = NWO3_STR_00809
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1959 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1959 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 1 }
+		command = { type = manpowerpool value = -2 }
+		command = { type = supplies value = -200 }
+		command = { type = money value = -15 }
+	}
+}
+
+event = {
+	id = 2090072
+	random = no
+	country = PRU
+
+	name = NWO3_STR_00810
+	desc = NWO3_STR_00811
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1941 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1941 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 1 }
+		command = { type = manpowerpool value = -2 }
+		command = { type = supplies value = -200 }
+		command = { type = money value = -15 }
+	}
+}
+
+event = {
+	id = 2090073
+	random = no
+	country = CHI
+
+	name = NWO3_STR_00812
+	desc = NWO3_STR_00813
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1956 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1956 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 1 }
+		command = { type = manpowerpool value = -2 }
+		command = { type = supplies value = -200 }
+		command = { type = money value = -15 }
+	}
+}
+
+event = {
+	id = 2090074
+	random = no
+	country = IND
+
+	name = NWO3_STR_00814
+	desc = NWO3_STR_00815
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1968 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1968 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 1 }
+		command = { type = manpowerpool value = -2 }
+		command = { type = supplies value = -200 }
+		command = { type = money value = -15 }
+	}
+}
+
+event = {
+	id = 2090075
+	random = no
+	country = CHC
+
+	name = NWO3_STR_00816
+	desc = NWO3_STR_00817
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1950 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1950 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 1 }
+		command = { type = manpowerpool value = -2 }
+		command = { type = supplies value = -200 }
+		command = { type = money value = -15 }
+	}
+}
+
+event = {
+	id = 2090076
+	random = no
+	country = CHC
+
+	name = NWO3_STR_00818
+	desc = NWO3_STR_00819
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1951 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1951 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 1 }
+		command = { type = manpowerpool value = -2 }
+		command = { type = supplies value = -200 }
+		command = { type = money value = -15 }
+	}
+}
+
+event = {
+	id = 2090077
+	random = no
+	country = AFG
+
+	name = NWO3_STR_00820
+	desc = NWO3_STR_00821
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1998 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1998 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 1 }
+		command = { type = manpowerpool value = -2 }
+		command = { type = supplies value = -200 }
+		command = { type = money value = -15 }
+	}
+}
+
+event = {
+	id = 2090078
+	random = no
+	country = U02
+
+	name = NWO3_STR_00822
+	desc = NWO3_STR_00823
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1945 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1945 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 1 }
+		command = { type = manpowerpool value = -2 }
+		command = { type = supplies value = -200 }
+		command = { type = money value = -15 }
+	}
+}
+
+event = {
+	id = 2090079
+	random = no
+	country = UIR
+
+	name = NWO3_STR_00824
+	desc = NWO3_STR_00825
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1998 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1998 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 1 }
+		command = { type = manpowerpool value = -2 }
+		command = { type = supplies value = -200 }
+		command = { type = money value = -15 }
+	}
+}
+
+event = {
+	id = 2090080
+	random = no
+	country = CHC
+
+	name = NWO3_STR_00826
+	desc = NWO3_STR_00827
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1989 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1989 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 1 }
+		command = { type = manpowerpool value = -2 }
+		command = { type = supplies value = -200 }
+		command = { type = money value = -15 }
+	}
+}
+
+event = {
+	id = 2090081
+	random = no
+	country = IND
+
+	name = NWO3_STR_00828
+	desc = NWO3_STR_00829
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1978 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1978 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 1 }
+		command = { type = manpowerpool value = -2 }
+		command = { type = supplies value = -200 }
+		command = { type = money value = -15 }
+	}
+}
+
+event = {
+	id = 2090082
+	random = no
+	country = CHC
+
+	name = NWO3_STR_00830
+	desc = NWO3_STR_00831
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1998 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1998 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 1 }
+		command = { type = manpowerpool value = -2 }
+		command = { type = supplies value = -200 }
+		command = { type = money value = -15 }
+	}
+}
+
+event = {
+	id = 2090083
+	random = no
+	country = CHI
+
+	name = NWO3_STR_00832
+	desc = NWO3_STR_00833
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1948 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1948 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 1 }
+		command = { type = manpowerpool value = -2 }
+		command = { type = supplies value = -200 }
+		command = { type = money value = -15 }
+	}
+}
+
+event = {
+	id = 2090084
+	random = no
+	country = SIA
+
+	name = NWO3_STR_00834
+	desc = NWO3_STR_00835
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1997 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1997 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 1 }
+		command = { type = manpowerpool value = -2 }
+		command = { type = supplies value = -200 }
+		command = { type = money value = -15 }
+	}
+}
+
+event = {
+	id = 2090085
+	random = no
+	country = CHI
+
+	name = NWO3_STR_00836
+	desc = NWO3_STR_00837
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1937 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1937 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 1 }
+		command = { type = manpowerpool value = -2 }
+		command = { type = supplies value = -200 }
+		command = { type = money value = -15 }
+	}
+}
+
+event = {
+	id = 2090086
+	random = no
+	country = IND
+
+	name = NWO3_STR_00838
+	desc = NWO3_STR_00839
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1993 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1993 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 1 }
+		command = { type = manpowerpool value = -2 }
+		command = { type = supplies value = -200 }
+		command = { type = money value = -15 }
+	}
+}
+
+event = {
+	id = 2090087
+	random = no
+	country = JAP
+
+	name = NWO3_STR_00840
+	desc = NWO3_STR_00841
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1934 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1934 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 1 }
+		command = { type = manpowerpool value = -2 }
+		command = { type = supplies value = -200 }
+		command = { type = money value = -15 }
+	}
+}
+
+event = {
+	id = 2090088
+	random = no
+	country = CHI
+
+	name = NWO3_STR_00842
+	desc = NWO3_STR_00843
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1994 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1994 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 1 }
+		command = { type = manpowerpool value = -2 }
+		command = { type = supplies value = -200 }
+		command = { type = money value = -15 }
+	}
+}
+
+event = {
+	id = 2090089
+	random = no
+	country = CHC
+
+	name = NWO3_STR_00844
+	desc = NWO3_STR_00845
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1969 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1969 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 1 }
+		command = { type = manpowerpool value = -2 }
+		command = { type = supplies value = -200 }
+		command = { type = money value = -15 }
+	}
+}
+
+event = {
+	id = 2090090
+	random = no
+	country = PER
+
+	name = NWO3_STR_00846
+	desc = NWO3_STR_00847
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1981 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1981 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 1 }
+		command = { type = manpowerpool value = -2 }
+		command = { type = supplies value = -200 }
+		command = { type = money value = -15 }
+	}
+}
+
+event = {
+	id = 2090091
+	random = no
+	country = AFG
+
+	name = NWO3_STR_00848
+	desc = NWO3_STR_00849
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1992 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1992 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 1 }
+		command = { type = manpowerpool value = -2 }
+		command = { type = supplies value = -200 }
+		command = { type = money value = -15 }
+	}
+}
+
+event = {
+	id = 2090092
+	random = no
+	country = TUR
+
+	name = NWO3_STR_00850
+	desc = NWO3_STR_00851
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1942 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1942 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 1 }
+		command = { type = manpowerpool value = -2 }
+		command = { type = supplies value = -200 }
+		command = { type = money value = -15 }
+	}
+}
+
+event = {
+	id = 2090093
+	random = no
+	country = YEM
+
+	name = NWO3_STR_00852
+	desc = NWO3_STR_00853
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1982 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1982 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 1 }
+		command = { type = manpowerpool value = -2 }
+		command = { type = supplies value = -200 }
+		command = { type = money value = -15 }
+	}
+}
+
+event = {
+	id = 2090094
+	random = no
+	country = CHC
+
+	name = NWO3_STR_00682
+	desc = NWO3_STR_00854
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1996 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1996 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 1 }
+		command = { type = manpowerpool value = -2 }
+		command = { type = supplies value = -200 }
+		command = { type = money value = -15 }
+	}
+}
+
+event = {
+	id = 2090095
+	random = no
+	country = ALG
+
+	name = NWO3_STR_00855
+	desc = NWO3_STR_00856
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1980 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1980 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 1 }
+		command = { type = manpowerpool value = -2 }
+		command = { type = supplies value = -200 }
+		command = { type = money value = -15 }
+	}
+}
+
+event = {
+	id = 2090096
+	random = no
+	country = JAP
+
+	name = NWO3_STR_00857
+	desc = NWO3_STR_00858
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1953 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1953 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 1 }
+		command = { type = manpowerpool value = -2 }
+		command = { type = supplies value = -200 }
+		command = { type = money value = -15 }
+	}
+}
+
+event = {
+	id = 2090097
+	random = no
+	country = DOM
+
+	name = NWO3_STR_00859
+	desc = NWO3_STR_00860
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1946 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1946 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 1 }
+		command = { type = manpowerpool value = -2 }
+		command = { type = supplies value = -200 }
+		command = { type = money value = -15 }
+	}
+}
+
+event = {
+	id = 2090098
+	random = no
+	country = INO
+
+	name = NWO3_STR_00861
+	desc = NWO3_STR_00862
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1992 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1992 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 1 }
+		command = { type = manpowerpool value = -2 }
+		command = { type = supplies value = -200 }
+		command = { type = money value = -15 }
+	}
+}
+
+event = {
+	id = 2090099
+	random = no
+	country = JAP
+
+	name = NWO3_STR_00863
+	desc = NWO3_STR_00864
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = july year = 1945 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1945 }
+
+	action = {
+		name = NWO3_STR_00675
+		command = { type = dissent value = 1 }
+		command = { type = manpowerpool value = -2 }
+		command = { type = supplies value = -200 }
+		command = { type = money value = -15 }
+	}
+}

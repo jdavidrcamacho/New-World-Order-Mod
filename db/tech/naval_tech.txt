@@ -3211,4 +3211,55 @@ technology =
       command = { type = new_model which = b_08 value = 0 }
     }
   }
+  # Vertical Launch Systems
+  application =
+  { id        = 15400
+    name      = TECH_APP_NAVAL_159_NAME
+    position  = { x = 576 y = 389 }
+    picture   = "12280"
+    year      = 1986
+    # Modular Launch Cells
+    component = { id = 15401 name = TECH_CMP_NAVAL_159_1_NAME type = naval_engineering difficulty = 12 }
+    # Cold Launch Safety Systems
+    component = { id = 15402 name = TECH_CMP_NAVAL_159_2_NAME type = mechanics difficulty = 12 }
+    # Missile Fire-Control Links
+    component = { id = 15403 name = TECH_CMP_NAVAL_159_3_NAME type = electronics difficulty = 12 }
+    # Deck Penetration Design
+    component = { id = 15404 name = TECH_CMP_NAVAL_159_4_NAME type = naval_engineering difficulty = 12 }
+    # Shipboard Magazine Safety
+    component = { id = 15405 name = TECH_CMP_NAVAL_159_5_NAME type = technical_efficiency difficulty = 12 double_time = yes }
+    required  = { 12280 15390 }
+    effects =
+    { command = { type = air_attack which = destroyer value = 2 }
+      command = { type = air_attack which = light_cruiser value = 2 }
+      command = { type = naval_attack which = destroyer value = 1 }
+      command = { type = naval_attack which = light_cruiser value = 1 }
+    }
+  }
+  # Integrated Combat Direction Systems
+  application =
+  { id        = 15410
+    name      = TECH_APP_NAVAL_160_NAME
+    position  = { x = 576 y = 407 }
+    picture   = "12280"
+    year      = 1994
+    # Phased Array Radar
+    component = { id = 15411 name = TECH_CMP_NAVAL_160_1_NAME type = electronics difficulty = 14 }
+    # Combat Direction Center Software
+    component = { id = 15412 name = TECH_CMP_NAVAL_160_2_NAME type = mathematics difficulty = 14 }
+    # Multi-Target Missile Control
+    component = { id = 15413 name = TECH_CMP_NAVAL_160_3_NAME type = technical_efficiency difficulty = 14 }
+    # Cooperative Engagement Links
+    component = { id = 15414 name = TECH_CMP_NAVAL_160_4_NAME type = electronics difficulty = 14 }
+    # Fleet Trials
+    component = { id = 15415 name = TECH_CMP_NAVAL_160_5_NAME type = naval_training difficulty = 14 double_time = yes }
+    required  = { 15400 82600 }
+    effects =
+    { command = { type = air_detection which = naval value = 8 }
+      command = { type = surface_detection which = naval value = 5 }
+      command = { type = air_attack which = destroyer value = 2 }
+      command = { type = air_attack which = light_cruiser value = 2 }
+      command = { type = air_attack which = heavy_cruiser value = 1 }
+    }
+  }
 }

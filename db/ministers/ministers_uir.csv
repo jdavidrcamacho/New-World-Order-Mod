@@ -37,3 +37,55 @@ UIR;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 65736;Head of State;Abdur Rahman Biswas;1991;2020;2020;SC;Benevolent Gentleman;High;UIR24;X
 65737;Head of Government;Abdur Rahman Biswas;1991;2020;2020;SC;Silent Workhorse;High;UIR24;X
 65738;Head of Government;Khaleda Zia;1991;2020;2020;SC;Flamboyant Tough Guy;High;UIR25;X
+9521626;Head of State;Sir Henry Duffield Craik;1933;1964;1999;FA;Stern Imperialist;High;unknownminister;X
+9521627;Head of Government;Sir John Anderson;1933;1964;1999;FA;Political Protege;High;unknownminister;X
+9521628;Foreign Minister;Sir Bertrand Glancy;1933;1964;1999;FA;Great Compromiser;High;unknownminister;X
+9521629;Minister of Armament;Albert E. Clutterbuck;1933;1964;1999;FA;Corrupt Kleptocrat;Medium;unknownminister;X
+9521630;Minister of Security;Herbert William Emerson;1933;1964;1999;FA;Prince of Terror;Medium;unknownminister;X
+9521631;Head of Military Intelligence;Frederick Gough-Calthorpe;1933;1964;1999;FA;Industrial Specialist;Medium;unknownminister;X
+9521632;Chief of Staff;Wallace Duffield Wright;1933;1964;1999;FA;School of Defence;Medium;unknownminister;X
+9521633;Chief of Army;B.G.E. Dyer;1933;1964;1999;FA;Static Defence Doctrine;Medium;unknownminister;X
+9521634;Chief of Navy;John Talbot Savignac Hall;1933;1964;1999;FA;Indirect Approach Doctrine;Medium;unknownminister;X
+9521635;Chief of Air Force;Gerald Hendrickson;1933;1964;1999;FA;Naval Aviation Doctrine;Medium;unknownminister;X
+9521636;Head of State;Iskander Mirza;1933;1964;1999;SD;Barking Buffoon;High;M59014;X
+9521637;Head of State;H.H. Muhammed Shuja ul-Mulk;1933;1964;1999;PA;Resigned Generalissimo;High;M564012;X
+9521638;Head of Government;Mohammad Ali Jinnah;1933;1964;1999;SD;Flamboyant Tough Guy;High;M59042;X
+9521639;Head of Government;Jamiat II Nawab of Manowar;1933;1964;1999;PA;old airmarshal;High;M564014;X
+9521640;Foreign Minister;Liaquat Ali Khan;1933;1964;1999;SD;The Cloak N Dagger Schemer;High;M59052;X
+9521641;Foreign Minister;Mohammed Ayub Khan;1946;1964;1999;SD;General Staffer;High;M59049;X
+9521642;Foreign Minister;H.H. Nwanm Khan Jorawar;1933;1964;1999;PA;Ideological Crusader;High;M564017;X
+9521643;Minister of Armament;Dr. Zakir Husain;1933;1964;1999;SD;Theoretical Scientist;Medium;unknownminister;X
+9521644;Minister of Armament;Zahid Hussain;1941;1964;1999;SD;Administrative Genius;Medium;M564019;X
+9521645;Minister of Armament;Francis Edgar Kearney;1940;1964;1999;ML;Military Entrepreneur;Medium;M564020;X
+9521646;Minister of Armament;Mehtar Saif ur-Rahman;1933;1964;1999;PA;Resource Industrialist;Medium;M564021;X
+9521647;Minister of Security;Liaquat Ali Khan;1933;1964;1999;SD;Efficient Sociopath;Very High;M59052;X
+9521648;Minister of Security;Abdul Badshah Khan;1944;1964;1999;SD;Man of the People;Very High;M59076;X
+9521649;Minister of Security;Evan Meredith Jenkins;1943;1964;1999;ML;Compassionate Gentleman;Medium;M564024;X
+9521650;Minister of Security;H.H. Muzaffar ul-Mulk;1933;1964;1999;PA;Back Stabber;Medium;M564025;X
+9521651;Head of Military Intelligence;Ifthqar Husain Memdoot;1933;1964;1999;SD;Industrial Specialist;Medium;M59085;X
+9521652;Head of Military Intelligence;Wilfred Hart-Sugden;1941;1964;1999;ML;Naval Intelligence Specialist;Medium;M564027;X
+9521653;Head of Military Intelligence;Lord Edward Gleichen;1933;1964;1999;PA;Dismal Enigma;Medium;M564028;X
+9521654;Chief of Staff;Sir Skindher Hitay Khan;1933;1964;1999;SD;School of Psychology;Very High;M59096;X
+9521655;Chief of Staff;Muhammad Yahya Khan;1945;1964;1999;SD;School of Fire Support;Low;M59098;X
+9521656;Chief of Staff;H.H. Shriman VIII Maharaja of Kashmir;1933;1964;1999;PA;School of Mass Combat;Low;M564031;X
+9521657;Chief of Army;Muhammad Ayub Khan;1933;1964;1999;SD;Elastic Defence Doctrine;Medium;unknownminister;X
+9521658;Chief of Army;Muhammad Yahya Khan;1945;1964;1999;SD;Armoured Spearhead Doctrine;Medium;M59098;X
+9521659;Chief of Army;Rukn Nawab ud-Duala;1933;1964;1999;PA;Decisive Battle Doctrine;Medium;M564034;X
+9521660;Chief of Navy;Ali Rehman Khan;1933;1964;1999;SD;Base Control Doctrine;Medium;L505113;X
+9521661;Chief of Navy;H.H. Diwan III Nawab Khanji;1933;1964;1999;SD;Open Seas Doctrine;Medium;M564036;X
+9521662;Chief of Air Force;Asghar Khan;1933;1964;1999;SD;Vertical Envelopment Doctrine;High;M59020;X
+9521663;Chief of Air Force;H.H. Ahmad ul-Mulk;1933;1964;1999;PA;Carpet Bombing Doctrine;High;M564038;X
+9521664;Head of State;Mohammad Ali Jinnah;1947;1964;1999;SD;Powerhungry Demagogue;High;M59042;X
+9521665;Head of State;Khwaja Nazimuddin;1948;1964;1999;SD;Barking Buffoon;High;M564040;X
+9521666;Head of State;Gholam Muhammad;1951;1964;1999;SD;Benevolent Gentleman;High;M564041;X
+9521667;Head of Government;Liaquat Ali Khan;1947;1964;1999;SD;Backroom Backstabber;High;M59052;X
+9521668;Head of Government;Khwaja Nazimuddin;1947;1964;1999;SD;Corporate Suit;High;M564040;X
+9521669;Head of Government;Mohammad Ali Bogra;1953;1964;1999;SD;Ambitious Union Boss;High;M564044;X
+9521670;Foreign Minister;Chaudry Mohammad Ali;1951;1964;1999;SD;Biased Intellectual;High;M564045;X
+9521671;Foreign Minister;Husain Suhrawandy;1953;1964;1999;SD;Apologetic Clerk;High;M564046;X
+9521672;Minister of Armament;Abdul Wahab Khan;1952;1964;1999;SD;Infantry Proponent;Medium;M564047;X
+9521673;Minister of Security;Moulvi Tamizaddin Khan;1951;1964;1999;SD;Silent Lawyer;Very High;M564048;X
+9521674;Head of Military Intelligence;Abdul Wahab Khan;1949;1964;1999;SD;Logistics Specialist;Medium;M564047;X
+9521675;Chief of Staff;Mirza Aslam Beg;1962;1964;1999;PA;School of Psychology;High;6091;x
+9521676;Chief of Staff;Mirza Aslam Beg;1962;1964;1999;SC;School of Psychology;High;6091;X
+9521677;Head of Military Intelligence;James Francis Robert Forman;1947;1948;1949;ML;Logistics Specialist;Medium;unknownminister;X

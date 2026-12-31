@@ -12,3 +12,13 @@ VEN;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 180011;Ejercito de Venezuela;100441;3;1890;2000;general_equipment;artillery;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 180012;Wolfgang Larrazábal;100606;3;1947;2000;centralized_execution;large_taskforce_tactics;seamanship;;management;naval_training;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 1800120;DISIP;T1800120;4;1969;2000;rt_user_2;individual_courage;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000000;DIANCA;T_VEN_DIANCA;3;1905;2000;naval_engineering;naval_artillery;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000001;CAVIM;T_VEN_CAVIM;3;1969;2000;artillery;mechanics;electronics;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000002;Electricidad de Caracas;T_VEN_Electricidad_Caracas;3;1895;2000;electronics;management;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000003;Siderurgica de Orinoco;T_VEN_SIDOR;5;1969;2000;mechanics;industrial_engineering;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000004;Universidad Central de Venezuela;T_VEN_UCV;3;1721;2000;mathematics;chemistry;management;medicine;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000005;Carlos Meyer Baldo;T_VEN_Carlos_Meyer_Baldo;4;1931;1960;fighter_tactics;piloting;individual_courage;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000006;Guillermo Pacanins Acevedo;T_VEN_Guillermo_Pacanins_Acevedo;4;1943;2000;bomber_tactics;centralized_execution;piloting;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000007;Academia Militar de Venezuela;T_VEN_AMEB;3;1821;2000;individual_courage;infantry_focus;cavalry_tactics;artillery;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000008;Eleazar Lopez Contreras;T_VEN_Eleazar_Lopez_Contreras;4;1930;1945;large_unit_tactics;combined_arms_focus;aeronautics;training;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000009;Infanteria de Marina Bolivariana;T_VEN_Infanteria_Marina_Bolivariana;3;1938;2000;small_unit_tactics;marine_training;general_equipment;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

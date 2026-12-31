@@ -51,3 +51,52 @@ MAD;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 690111;Head of Government;Guy Razanamasy;1991;2012;2012;PA;Naive Optimist;Medium;M690111;X
 690112;Head of State;Didier Ratsiraka;1975;2020;2020;PA;Autocratic Charmer;High;MAD1;X
 690113;Head of Government;Désiré Rakotoarijaona;1977;2020;2020;PA;Political Protege;High;MAD2;X
+9510917;Head of State;H.R.M. Marie-Louise Razafinandriamanitra;1936;1964;1999;FA;Insignificant Layman;Low;MAD_marie_louise_razafinandriamanitra;x
+9510918;Head of State;H.R.M. Andriamanantena Razafinkarefo;1936;1964;1999;PA;Popular Figurehead;Low;MAD_andriamanantena_paul_razafinkarefo;x
+9510919;Head of State;H.R.M. Ranavalona IV;1936;1964;1999;SC;Weary Stiffneck;Low;MAD_ranavalona_IV;x
+9510920;Head of State;Philibert Tsiranana;1936;1964;1999;SC;Insignificant Layman;High;MAD_philibert_tsiranana;x
+9510921;Head of State;Paul Le Gentilhomme;1940;1964;1999;SC;Pig-headed Isolationist;High;unknownminister;x
+9510922;Head of State;Michel Randria;1936;1964;1999;SL;Pig-headed Isolationist;Low;MAD_michel_randria;x
+9510923;Head of State;Joseph Ravoahangy-Andrianavalona;1936;1964;1999;SD;Powerhungry demagogue;High;MAD_joseph_ravoahangy_andrianavalona;x
+9510924;Head of State;Jacques Rabemananjara;1936;1964;1999;SD;Popular Figurehead;High;MAD_jacques_rabemananjara;x
+9510925;Head of State;Joseph Raseta;1936;1964;1999;LWR;Stern Imperialist;High;MAD_joseph_raseta;x
+9510926;Head of State;Monja Jaona;1936;1964;1999;LWR;Ruthless Powermonger;High;MAD_monja_jaona;x
+9510927;Head of State;Jean Ralaimongo;1936;1964;1999;LE;Die-hard Reformer;High;MAD_jean_ralaimongo;x
+9510928;Head of Government;Zanak'Itl Ratsimandrava;1936;1964;1999;FA;Old General;Low;MAD_zanakitl_ratsimandrava;x
+9510929;Head of Government;H.R.M. Ranavalona IV;1936;1964;1999;PA;Flamboyant Tough Guy;Low;MAD_ranavalona_IV;x
+9510930;Head of Government;H.R.M. Andriamanantena Razafinkarefo;1936;1964;1999;SC;Happy Amateur;Low;MAD_andriamanantena_paul_razafinkarefo;x
+9510931;Head of Government;Mahasumpo Raveloson;1936;1964;1999;PA;Naive Optimist;Low;MAD_mahasumpo_raveloson;x
+9510932;Head of Government;Philibert Tsiranana;1936;1964;1999;SC;Naive Optimist;High;MAD_philibert_tsiranana;x
+9510933;Head of Government;Paul Le Gentilhomme;1940;1964;1999;SC;Flamboyant Tough Guy;High;unknownminister;x
+9510934;Head of Government;Michel Randria;1936;1964;1999;SL;Naive Optimist;Low;MAD_michel_randria;x
+9510935;Head of Government;Stanislas Rakotonirina;1936;1964;1999;SL;Corporate Suit;High;MAD_stanislas_rakotonirina;x
+9510936;Head of Government;Jacques Rabemananjara;1936;1964;1999;SD;Political Protege;High;MAD_jacques_rabemananjara;x
+9510937;Head of Government;Joseph Ravoahangy-Andrianavalona;1936;1964;1999;SD;Silent Workhorse;High;MAD_joseph_ravoahangy_andrianavalona;x
+9510938;Head of Government;Monja Jaona;1936;1964;1999;LWR;Ambitious Union Boss;High;MAD_monja_jaona;x
+9510939;Head of Government;Joseph Raseta;1936;1964;1999;LWR;Flamboyant Tough Guy;High;MAD_joseph_raseta;x
+9510940;Head of Government;Jean Ralaimongo;1936;1964;1999;LE;Naive Optimist;High;MAD_jean_ralaimongo;x
+9510941;Foreign Minister;Ramamonjy Raherivelo;1936;1964;1999;PA;Ideological Crusader;Low;MAD_ramamonjy_raherivelo;x
+9510942;Foreign Minister;Félix Totolehibe;1936;1964;1999;SC;Great Compromiser;High;MAD_felix_totolehibe;x
+9510943;Foreign Minister;Joseph Jonah Ranaivo;1936;1964;1999;SC;General Staffer;High;MAD_joseph_jonah_ranaivo;x
+9510944;Foreign Minister;André Liotard;1936;1964;1999;SC;Great Compromiser;Low;MAD_andre_liotard;x
+9510945;Foreign Minister;Albert Sylla;1936;1964;1999;SL;Iron fisted brute;High;MAD_albert_sylla;x
+9510946;Foreign Minister;Jean Joseph Rabearivelo;1936;1964;1999;SD;Biased Intellectual;High;MAD_jean_joseph_rabearivelo;x
+9510947;Foreign Minister;Joseph Ravoahangy-Andrianavalona;1936;1964;1999;SD;Ideological Crusader;High;MAD_joseph_ravoahangy_andrianavalona;x
+9510948;Foreign Minister;Joseph Raseta;1936;1964;1999;LWR;Iron fisted brute;High;MAD_joseph_raseta;x
+9510949;Minister of Armament;Ramamonjy Raherivelo;1936;1964;1999;PA;Infantry Proponent;Low;MAD_ramamonjy_raherivelo;x
+9510950;Minister of Armament;Pierre Ramampy;1936;1964;1999;SC;Resource Industrialist;Low;MAD_pierre_ramampy;x
+9510951;Minister of Armament;Félix Totolehibe;1936;1964;1999;SC;Corrupt Kleptocrat;High;MAD_felix_totolehibe;x
+9510952;Minister of Armament;André Liotard;1936;1964;1999;SC;Administrative Genius;Low;MAD_andre_liotard;x
+9510953;Minister of Armament;Stanislas Rakotonirina;1936;1964;1999;SL;Laissez-Faire Capitalist;High;MAD_stanislas_rakotonirina;x
+9510954;Minister of Armament;Ralijaona Laingo;1936;1964;1999;SD;Administrative Genius;Low;MAD_ralijaona_laingo;x
+9510955;Minister of Security;Norbert Zafimahova;1936;1964;1999;SC;Silent Lawyer;Medium;MAD_norbert_zafimahova;x
+9510956;Minister of Security;Laurent Botokeky;1936;1964;1999;SD;Crime Fighter;Medium;MAD_laurent_botokeky;x
+9510957;Head of Military Intelligence;Ramilison Randriamampianina;1936;1964;1999;PA;Dismal Enigma;Medium;unknownminister;x
+9510958;Head of Military Intelligence;Norbert Zafimahova;1936;1964;1999;SC;Political Specialist;Medium;MAD_norbert_zafimahova;x
+9510959;Head of Military Intelligence;Albert Sylla;1936;1964;1999;SL;Logistics Specialist;High;MAD_albert_sylla;x
+9510960;Chief of Staff;Zanak'Itl Ratsimandrava;1936;1964;1999;FA;School of Defence;Low;MAD_zanakitl_ratsimandrava;x
+9510961;Chief of Staff;Paul Le Gentilhomme;1940;1964;1999;SC;School of Mass Combat;Medium;unknownminister;x
+9510962;Chief of Staff;Gabriel Ramanantsoa;1936;1964;1999;SL;School of Manoeuvre;Medium;MAD_gabriel_ramanantsoa;x
+9510963;Chief of Army;Gabriel Ramanantsoa;1936;1964;1999;SL;Decisive Battle Doctrine;Medium;MAD_gabriel_ramanantsoa;x
+9510964;Head of State;Under German administration;1963;1964;1999;PA;Weary Stiffneck;High;kai_gercoladmi;x
+9510965;Head of State;Under German administration;1963;1964;1999;SC;Weary Stiffneck;High;kai_gercoladmi;x

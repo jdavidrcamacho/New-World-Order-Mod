@@ -272,3 +272,30 @@ BEL;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 70356;Chief of Army;JosÈ Charlier;1988;2020;2020;ML;Guns and Butter Doctrine;Very High;Unknown;X
 70357;Chief of Navy;JosÈ Charlier;1988;2020;2020;ML;Indirect Approach Doctrine;Very High;Unknown;X
 70358;Chief of Air Force;JosÈ Charlier;1988;2020;2020;ML;Air Superiority Doctrine;Very High;Unknown;X
+9501033;Head of State;S.M.R. Leopold III;1936;1964;1999;ML;Benevolent Gentleman;Very High;M15001;X
+9501034;Head of Government;Paul Van Zeeland;1936;1964;1999;SC;Silent Workhorse;Very High;M15002;X
+9501035;Chief of Staff;Oscar Cumont;1936;1964;1999;SC;School of Defence;Very High;unknownminister;X
+9501036;Chief of Navy;G. Timmermans;1936;1964;1999;SC;Indirect Approach Doctrine;Very High;unknownminister;X
+9501037;Head of Government;Leon Degrelle;1936;1964;1999;FA;Naive Optimist;Very High;unknownminister;X
+9501038;Head of Military Intelligence;B.E.M. de Fraiteur;1946;1964;1999;SC;Dismal Enigma;Very High;unknownminister;X
+9501039;Head of Military Intelligence;Pierre Vermeylen;1947;1964;1999;SC;Technical Specialist;Very High;unknownminister;X
+9501040;Head of State;S.M.R. Baudouin I;1947;1964;1999;PA;Benevolent Gentleman;Very High;unknownminister;X
+9501041;Head of State;S.M.R. Leopold III;1936;1964;1999;PA;Benevolent Gentleman;Very High;M15001;X
+9501042;Minister of Security;Adhemar Henneaut;1936;1964;1999;LE;Crime Fighter;Very High;unknownminister;X
+9501043;Head of State;S.M.R. Leopold III;1936;1964;1999;SL;Benevolent Gentleman;Very High;M15001;X
+9501044;Head of State;S.M.R. Baudouin I;1947;1964;1999;ML;Benevolent Gentleman;Very High;unknownminister;X
+9501045;Head of State;S.K.M. Adalbert I von Preuﬂen;1936;1949;1950;PA;German Aristocrat;Very High;kaiserreich adalbertvH;X
+9501046;Head of State;Dr. August Borms;1936;1964;1999;FA;Powerhungry Demagogue;Very High;kaiserreich augustborms;X
+9501047;Head of Government;Dr. August Borms;1936;1964;1999;PA;Backroom Backstabber;Very High;kaiserreich augustborms;X
+9501048;Foreign Minister;Dr. August Borms;1936;1964;1999;FA;Biased Intellectual;Very High;kaiserreich augustborms;X
+9501049;Head of State;S.K.M. Adalbert I von Preuﬂen;1936;1949;1950;SC;German Aristocrat;Very High;kaiserreich adalbertvH;X
+9501050;Head of Government;Aloys Van de Vyvere;1936;1964;1999;SC;Silent Workhorse;High;kai_alsvdvr;X
+9501051;Head of Government;Staf De Clercq;1936;1964;1999;FA;Naive Optimist;High;kai_stfdclr;X
+9501052;Head of Government;Victor de Laveleye;1936;1964;1999;SL;Corporate Suit;Very High;M15084;X
+9501053;Head of State;S.K.M. Wilhelm I von Preuﬂen;1940;1964;1999;PA;German Aristocrat;Very High;;X
+9501054;Head of State;S.K.M. Wilhelm I von Preuﬂen;1940;1964;1999;SC;German Aristocrat;Very High;;X
+9501055;Head of Government;Hendrik Elias;1936;1964;1999;PA;Backroom Backstabber;Very High;kai_belhndrkels;X
+9501056;Head of Government;Roger Motz;1936;1964;1999;ML;Flamboyant Tough Guy;Very High;kai_belrgrmtz;X
+9501057;Minister of Armament;Auguste Piccard;1936;1970;1999;SD;Theoretical Scientist;Very High;Kaiserreich Tournesol;X
+9501058;Head of State;S.K.M. Wilhelm II von Preuﬂen;1919;1970;1999;PA;German Aristocrat;Very High;unknownminister;X
+9501059;Head of Government;Pieter Tack;1919;1970;1999;PA;Flamboyant Tough Guy;Medium;;X

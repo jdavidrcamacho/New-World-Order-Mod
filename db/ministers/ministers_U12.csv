@@ -67,3 +67,50 @@ U12;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 875065;Head of State;George VI;1933;1964;1999;LWR;Benevolent Gentleman;High;M1033;X
 875066;Head of State;Elizabeth II;1933;1964;1999;LWR;Popular Figurehead;High;M1182;X
 875067;Minister of Security;Arthur Horner;1933;1964;1999;ST;Health and safety;Medium;M1076;X
+9517655;Head of State;Osman Ali Khan;1936;1964;1999;PA;Powerhungry Demagogue;High;INDOsm;X
+9517656;Head of Government;Akbar Hydari;1936;1964;1999;SC;Corporate Suit;High;INDAkb;X
+9517657;Foreign Minister;Kazi Zainul Abedin;1936;1964;1999;SC;Great Compromiser;High;INDKaz;X
+9517658;Minister of Armament;Akbar Hydari;1936;1964;1999;SC;Bank President;High;INDAkb;X
+9517659;Minister of Security;Syed Kasim Razvi;1936;1964;1999;PA;Prince of Terror;Very High;INDKas;X
+9517660;Head of Military Intelligence;Azizul Haque;1936;1964;1999;PA;Political Specialist;High;INDHaq;X
+9517661;Chief of Staff;Muhammad Ahmad Said Khan Chhatari;1936;1964;1999;PA;School of Psychology;High;INDMuh;X
+9517662;Chief of Army;Azam Jah of Berar;1936;1964;1999;PA;Decisive Battle Doctrine;High;INDAza;X
+9517663;Chief of Navy;D. N. Mukerji;1936;1964;1999;PA;Base Control Doctrine;High;INDMuk;X
+9517664;Chief of Air Force;H.K Patel;1936;1964;1999;PA;Air Superiority Doctrine;High;INDPat;X
+9517665;Head of State;Chityala Ailamma;1936;1964;1999;LE;Barking Buffoon;High;PRKAil;X
+9517666;Head of Government;Rash Behari Bose;1936;1964;1999;LE;Old General;High;PRKReh;X
+9517667;Foreign Minister;Bhimreddy Narasimha Reddy;1936;1964;1999;LE;Ideological Crusader;High;PRKBhi;X
+9517668;Foreign Minister;Shri Khwaja Moin ud-din Khan;1936;1964;1999;ML;Great Compromiser;High;INDKwh;X
+9517669;Minister of Armament;Chandra Rajeswara Rao;1936;1964;1999;LE;Administrative Genius;Medium;PRKRaj;X
+9517670;Minister of Armament;Cattamanchi Ramalinga Reddy;1936;1964;1999;SC;Resource Industrialist;High;INDCat;X
+9517671;Minister of Armament;Muhammad Raziuddin Siddiqui;1936;1964;1999;SC;Laissez-Faire Capitalist;High;INDRaz;X
+9517672;Minister of Armament;Mehtar Saif ur-Rahman;1936;1964;1999;PA;Resource Industrialist;Medium;M564021;X
+9517673;Minister of Security;Chityala Ailamma;1936;1964;1999;LE;Man of the People;Very High;PRKAil;X
+9517674;Minister of Security;Burgula Ramakrishna Rao;1936;1964;1999;SL;Man of the People;Very High;INDBur;X
+9517675;Minister of Security;Evan Meredith Jenkins;1961;1964;1999;ML;Compassionate Gentleman;Medium;M564024;X
+9517676;Minister of Security;H.H. Muzaffar ul-Mulk;1945;1964;1999;PA;Back Stabber;Medium;M564025;X
+9517677;Head of Military Intelligence;Makhdoom Mohiuddin;1936;1964;1999;LE;Dismal Enigma;Medium;PRKMak;X
+9517678;Head of Military Intelligence;Wilfred Hart-Sugden;1941;1964;1999;ML;Naval Intelligence Specialist;Medium;M564027;X
+9517679;Head of Military Intelligence;Lord Edward Gleichen;1945;1964;1999;PA;Dismal Enigma;Medium;M564028;X
+9517680;Chief of Staff;Manabendra Nath Roy;1936;1964;1999;LE;School of Psychology;Very High;KRNath;X
+9517681;Chief of Staff;Muhammad Yahya Khan;1945;1964;1999;SD;School of Fire Support;Low;M59098;X
+9517682;Chief of Army;Manabendra Nath Roy;1936;1964;1999;LE;Elastic Defence Doctrine;Medium;KRNath;X
+9517683;Chief of Army;Muhammad Yahya Khan;1945;1964;1999;SD;Armoured Spearhead Doctrine;Medium;M59098;X
+9517684;Chief of Army;Rukn Nawab ud-Duala;1945;1964;1999;PA;Decisive Battle Doctrine;Medium;M564034;X
+9517685;Chief of Navy;Ali Rehman Khan;1945;1964;1999;SD;Base Control Doctrine;Medium;L505113;X
+9517686;Chief of Navy;H.H. Diwan III Nawab Khanji;1945;1964;1999;SD;Open Seas Doctrine;Medium;M564036;X
+9517687;Chief of Air Force;Asghar Khan;1945;1964;1999;SD;Vertical Envelopment Doctrine;High;M59020;X
+9517688;Head of State;Khwaja Nazimuddin;1945;1964;1999;SD;Barking Buffoon;High;M564040;X
+9517689;Head of State;Gholam Muhammad;1945;1964;1999;SD;Benevolent Gentleman;High;M564041;X
+9517690;Head of Government;Bhimreddy Narasimha Reddy;1936;1964;1999;LE;Ambitious Union Boss;High;PRKBhi;X
+9517691;Head of Government;Madapati Hanumantha Rao;1936;1964;1999;ML;Naive Optimist;High;INDMad;X
+9517692;Head of Government;Mohammad Ali Bogra;1941;1964;1999;SD;Ambitious Union Boss;High;M564044;X
+9517693;Foreign Minister;Chaudry Mohammad Ali;1941;1964;1999;SD;Biased Intellectual;High;M564045;X
+9517694;Foreign Minister;Husain Suhrawandy;1936;1964;1999;SD;Apologetic Clerk;High;M564046;X
+9517695;Minister of Armament;Abdul Wahab Khan;1936;1964;1999;SD;Infantry Proponent;Medium;M564047;X
+9517696;Minister of Security;Moulvi Tamizaddin Khan;1936;1964;1999;SD;Silent Lawyer;Very High;M564048;X
+9517697;Head of Military Intelligence;Abdul Wahab Khan;1936;1964;1999;SD;Logistics Specialist;Medium;M564047;X
+9517698;Chief of Staff;Mirza Aslam Beg;1936;1964;1999;PA;School of Psychology;High;6091;X
+9517699;Chief of Staff;Mirza Aslam Beg;1936;1964;1999;SC;School of Psychology;High;6091;X
+9517700;Head of State;Vallabhbhai Jhaverbhai Patel;1936;1964;1999;LE;Powerhungry Demagogue;High;PRKPat;X
+9517701;Head of State;Madapati Hanumantha Rao;1936;1964;1999;ML;Unpopular President;High;INDMad;X

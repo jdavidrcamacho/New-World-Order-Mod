@@ -256,3 +256,42 @@ ALB;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 285304;Head of State;Sali Berisha;1980;2013;2013;SC;Autocratic Charmer;Very High;ALB3;X
 285305;Head of State;H.M. Leka;1961;2011;2012;PA;Popular Figurehead;High;Leka_I;X
 285306;Head of Government;Abas Ermenji;1964;2003;2004;PA;Silent Workhorse;High;ALB_10;X
+9500071;Head of State;M.J. Wilhelm I;1936;1964;1999;PA;Insignificant Layman;High;Wied;x
+9500072;Head of Military Intelligence;M.J. Zog I;1936;1964;1999;PA;Logistics Specialist;Medium;M32006;x
+9500073;Head of State;Theofan Noli;1936;1964;1999;SC;Weary Stiffneck;High;M32011;x
+9500074;Head of State;Llazar Fundua;1941;1964;1999;SC;Popular Figurehead;High;unknownminister;x
+9500075;Head of State;Sejfulla Malëshova;1945;1964;1999;ST;Popular Figurehead;High;unknownminister;x
+9500076;Head of Government;Theofan Noli;1939;1964;1999;SC;Naive Optimist;High;M32011;x
+9500077;Head of Government;Sejfulla Malëshova;1942;1964;1999;ST;Naive Optimist;High;unknownminister;x
+9500078;Foreign Minister;Llazar Fundua;1936;1964;1999;SC;Great Compromiser;High;unknownminister;x
+9500079;Foreign Minister;Theofan S. Noli;1940;1964;1999;SC;Ideological Crusader;Very Low;unknownminister;x
+9500080;Foreign Minister;Ali Kelmendi;1942;1964;1999;SC;Iron Fisted Brute;Low;unknownminister;x
+9500081;Foreign Minister;Kol Bibë Mirakaj;1942;1964;1999;FA;General Staffer;High;unknownminister;x
+9500082;Foreign Minister;Essad Pacha;1944;1964;1999;ST;Apologetic Clerk;Medium;unknownminister;x
+9500083;Minister of Armament;Sejfulla Malëshova;1944;1964;1999;ST;Submarine Proponent;Low;unknownminister;x
+9500084;Minister of Security;Midhat Bej Frashëri;1940;1964;1999;PA;Compassionate Gentleman;Very High;unknownminister;x
+9500085;Minister of Security;Midhat Bej Frashëri;1942;1964;1999;SC;Compassionate Gentleman;Very High;unknownminister;x
+9500086;Minister of Security;Kol Bibë Mirakaj;1942;1964;1999;FA;Crooked Kleptocrat;High;unknownminister;x
+9500087;Head of Military Intelligence;Abaz Kupi;1942;1964;1999;ST;Industrial Specialist;Medium;unknownminister;x
+9500088;Chief of Staff;Kol Bibë Mirakaj;1941;1964;1999;FA;School of Manoeuvre;High;unknownminister;x
+9500089;Chief of Army;Kol Bibë Mirakaj;1942;1964;1999;FA;Elastic Defence Doctrine;High;unknownminister;x
+9500090;Head of Government;Ahmed bey Zogu;1936;1964;1999;PA;Backroom Backstabber;High;Kaiserreich_ALB_Zogu;x
+9500091;Foreign Minister;Münir Bey;1936;1964;1999;PA;Biased Intellectual;High;unknownminister;x
+9500092;Minister of Armament;Faik Bey;1936;1964;1999;PA;Resource Industrialist;High;unknownminister;x
+9500093;Minister of Security;Hamit Grëblleshi;1936;1964;1999;PA;Crime Fighter;High;unknownminister;x
+9500094;Head of Military Intelligence;Mehdi Bey;1936;1964;1999;PA;Dismal Enigma;High;unknownminister;x
+9500095;Chief of Staff;Shefqet Bey;1936;1964;1999;PA;School of Defence;High;unknownminister;x
+9500096;Chief of Army;Muharem Liku;1936;1964;1999;PA;Static Defence Doctrine;High;unknownminister;x
+9500097;Chief of Navy;August Ritter von Kral;1936;1964;1999;PA;Base Control Doctrine;High;unknownminister;x
+9500098;Chief of Air Force;Otto Witte;1936;1964;1999;PA;Naval Aviation Doctrine;High;unknownminister;x
+9500099;Minister of Armament;Jonuz Kaceli;1940;1964;1999;SC;Air to Sea Proponent;High;unknownminister;x
+9500100;Minister of Security;Koçi Xoxe;1940;1964;1999;LWR;Prince of Terror;High;unknownminister;x
+9500101;Head of Military Intelligence;Mustafa Gjinishi;1940;1964;1999;LE;Political Specialist;High;unknownminister;x
+9500102;Chief of Staff;Gjergj Kokoshi;1939;1964;1999;SL;School of Manoeuvre;High;unknownminister;x
+9500103;Chief of Staff;Sadik Djepi;1940;1964;1999;LE;School of Mass Combat;High;unknownminister;x
+9500104;Chief of Staff;Bahri Omari;1941;1964;1999;ML;School of Psychology;High;unknownminister;x
+9500105;Chief of Navy;Nako Spiru;1940;1964;1999;LWR;Base Control Doctrine;High;unknownminister;x
+9500106;Head of Government;Beqir Balluku;1941;1964;1999;LWR;Happy Amateur;High;unknownminister;x
+9500107;Chief of Air Force;Hysni Kapo;1941;1964;1999;ST;Army Aviation Doctrine;High;unknownminister;x
+9500108;Chief of Army;Petrit Dume;1941;1964;1999;LWR;Decisive Battle Doctrine;High;unknownminister;x
+9500109;Minister of Security;Josif Pashko;1939;1964;1999;SD;Back Stabber;High;unknownminister;x

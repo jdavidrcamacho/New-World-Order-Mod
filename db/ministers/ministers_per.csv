@@ -182,3 +182,165 @@ PER;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 150253;Chief of Army;Gholam-Reza Azhari;1980;2001;2002;SC;Armoured Spearhead Doctrine;Very High;PER22;X
 150254;Chief of Navy;Kamal Habibollahi;1980;2016;2017;SC;Power Projection Doctrine;Very High;PER23;X
 150255;Chief of Air Force;Gholam-Reza Azhari;1980;2001;2002;SC;Army Aviation Doctrine;Very High;PER22;X
+9513047;Chief of Staff;Mohammad Taqi-Khan Pessian;1936;1964;1999;PA;School of Manoeuvre;Very High;PERPess;X
+9513048;Chief of Army;Reza Pahlavi;1936;1945;1999;PA;Guns and Butter Doctrine;Very High;M53001;X
+9513049;Foreign Minister;Mohammad Khiabani;1936;1970;1999;SD;Ideological Crusader;Very High;PERKhi;X
+9513050;Head of Government;Mahmud Djam;1936;1969;1999;PA;Silent Workhorse;High;M53002;X
+9513051;Foreign Minister;Hassan Taqizadeh;1936;1964;1999;SC;Great Compromiser;Very High;PERTaq;X
+9513052;Minister of Armament;Mohammad-Taqi Bahar;1936;1964;1999;SC;Laissez-Faire Capitalist;Very High;PERBar;X
+9513053;Minister of Security;Seyyed Hassan Modarres;1936;1964;1999;SC;Man of the People;Very High;PERHas;X
+9513054;Chief of Army;Mahmoud Afshartous;1942;1970;1999;SD;Decisive Battle Doctrine;Medium;LMahmoud_Afshartous;X
+9513055;Chief of Navy;Abdollah Zelli;1943;1970;1999;ML;Decisive Naval Battle Doctrine;High;LAbdollah_Zelli;X
+9513056;Head of Government;Ali Khan Mansour;1940;1964;1999;PA;Old General;High;unknownminister;X
+9513057;Head of Government;Mohammad-Ali Foroughi;1941;1964;1999;ML;Political Protege;Very High;PERFor;X
+9513058;Head of Government;Mohammed Said Maraghei;1920;1964;1999;PA;Silent Workhorse;High;unknownminister;X
+9513059;Foreign Minister;Mohammed Mosaddegh;1938;1964;1999;SL;Great Compromiser;Very High;PERMos;X
+9513060;Minister of Armament;Hassan Taqizadeh;1936;1964;1999;SC;Bank President;Medium;PERTaq;X
+9513061;Foreign Minister;Mirza Riza Arfa Dowleh;1936;1940;1999;PA;Great Compromiser;Medium;unknownminister;X
+9513062;Minister of Armament;Mohammad Sadegh Kopal;1936;1956;1999;FA;Military Entrepreneur;Medium;unknownminister;X
+9513063;Minister of Security;Morteza Yazdi;1940;1970;1999;LWR;Health and Safety;Medium;unknownminister;X
+9513064;Foreign Minister;Zoka Dowleh;1936;1945;1999;SC;Ideological Crusader;Medium;unknownminister;X
+9513065;Minister of Security;Abbas Adham;1936;1969;1999;SC;Health and Safety;Medium;MAbbas_Adham;X
+9513066;Minister of Security;Zoka Dowleh;1936;1945;1999;SC;Compassionate Gentleman;Medium;unknownminister;X
+9513067;Minister of Armament;Ja'fer Pishevari;1945;1964;1999;LWR;Planned Economy Proponent;Medium;unknownminister;X
+9513068;Minister of Security;Ali Mansour;1938;1964;1999;PA;Man of the People;Medium;unknownminister;X
+9513069;Minister of Security;Edward G.V.S. Derby;1936;1948;1999;SC;Efficient Sociopath;Medium;unknownminister;X
+9513070;Minister of Security;Dinshah Irani;1936;1939;1999;SC;Silent Lawyer;Medium;unknownminister;X
+9513071;Head of Military Intelligence;Mohammed Mosaddegh;1937;1964;1999;SL;Logistics Specialist;Very High;PERMos;X
+9513072;Chief of Staff;Mohammad Taghi Riahi;1952;1970;1999;LWR;School of Defence;High;LMohammad_Taghi_Riahi;X
+9513073;Chief of Staff;Abdul Majid Firouz;1939;1959;1999;FA;School of Defence;Medium;unknownminister;X
+9513074;Chief of Staff;Fereydoun Djam;1952;1970;1999;SL;School of Manoeuvre;High;LFereydoun_Djam;X
+9513075;Chief of Staff;Hossein Manouchehri;1947;1970;1999;NS;School of Mass Combat;High;LHossein_Manouchehri;X
+9513076;Chief of Staff;Abdullah Hedayat;1953;1968;1999;SC;School of Fire Support;Medium;LAbdullah_Hedayat;X
+9513077;Chief of Army;Ahmad Amir-Ahmadi;1936;1964;1999;FA;Counter-Insurgency Doctrine;Medium;LAhmad_Amir-Ahmadi;X
+9513078;Chief of Army;Abdul Majid Firouz;1939;1959;1999;FA;Static Defence Doctrine;Medium;unknownminister;X
+9513079;Chief of Army;Haj Ali Razmara;1942;1970;1999;PA;Elastic Defence Doctrine;Medium;LHaj_Ali_Razmara;X
+9513080;Chief of Army;Fereydoun Djam;1952;1970;1999;SL;Guns and Butter Doctrine;Medium;LFereydoun_Djam;X
+9513081;Chief of Army;Hossein Jahanbani;1953;1970;1999;ML;Armoured Spearhead Doctrine;Medium;LHossein_Jahanbani;X
+9513082;Chief of Navy;Nakhoda Abbas;1936;1954;1999;SC;Merchant Navy Focus;Medium;LAbbas_the_Sailor;X
+9513083;Chief of Navy;Mahmoud Etemadzadeh;1941;1970;1999;LWR;Open Seas Doctrine;Medium;LMahmoud_Etemadzadeh;X
+9513084;Chief of Navy;Gholam Ali Bayandor;1936;1964;1999;PA;Open Seas Doctrine;Medium;LGholamali_Bayandor;X
+9513085;Chief of Navy;Nasrollah Naghdi;1941;1970;1999;PA;Coastal Defence Doctrine;Medium;LNasrollah_Naghdi;X
+9513086;Chief of Navy;Gholam-Hossein Bayandor;1945;1970;1999;ML;Indirect Approach Doctrine;Medium;LGholam-Hossein_Bayandor;X
+9513087;Chief of Air Force;Mohammad Sadegh Kopal;1936;1956;1999;FA;Army Aviation Doctrine;High;unknownminister;X
+9513088;Chief of Air Force;Ahmad Mira Khosravani;1936;1964;1999;PA;Vertical Envelopment Doctrine;Medium;unknownminister;X
+9513089;Chief of Air Force;Mir-Mohammed Mohanna;1943;1970;1999;SC;Naval Aviation Doctrine;Medium;unknownminister;X
+9513090;Chief of Air Force;Hedayat Gilanshah;1946;1970;1999;SC;Carpet Bombing Doctrine;Medium;unknownminister;X
+9513091;Minister of Security;Mohammad-Ali Foroughi;1936;1964;1999;ML;Crime Fighter;Very High;PERFor;X
+9513092;Head of Government;Ali Mansour;1950;1964;1999;SC;Political Protege;High;unknownminister;X
+9513093;Chief of Staff;Mohammed Mosaddegh;1939;1964;1999;SL;School of Mass Combat;High;PERMos;X
+9513094;Chief of Staff;Haj Ali Razmara;1942;1970;1999;PA;School of Psychology;Medium;LHaj_Ali_Razmara;X
+9513095;Chief of Air Force;Sharafaldin Ghahremani;1943;1970;1999;ML;Air Superiority Doctrine;Medium;LSharafaldin_Ghahremani;X
+9513096;Chief of Army;Abdullah Hedayat;1953;1968;1999;SC;Guns and Butter Doctrine;Medium;LAbdullah_Hedayat;X
+9513097;Head of State;Haydar Amuogly;1936;1964;1999;LE;Barking Buffoon;High;PER_haydar_amuogly;X
+9513098;Head of State;Ardeshir Ovanessian;1936;1964;1999;LE;Weary Stiffneck;High;PER_ardeshir_ovanessian;X
+9513099;Head of State;Mirza Kuchik Khan;1936;1964;1999;LWR;Die-hard Reformer;High;PER_mirza_kuchik_khan;X
+9513100;Head of State;Taqi Arani;1936;1964;1999;LWR;Benevolent Gentleman;High;PER_taqi_arani;X
+9513101;Head of Government;Ardeshir Ovanessian;1936;1964;1999;LE;Naive Optimist;High;PER_ardeshir_ovanessian;X
+9513102;Head of Government;Haydar Amuogly;1936;1964;1999;LE;Backroom Backstabber;High;PER_haydar_amuogly;X
+9513103;Head of Government;Soleiman Mirza Eskandari;1936;1964;1999;LWR;Happy Amateur;High;PER_soleiman;X
+9513104;Head of Government;Mirza Kuchik Khan;1936;1964;1999;LWR;Naive Optimist;High;PER_mirza_kuchik_khan;X
+9513105;Head of Government;Mohsen Sadr;1936;1964;1999;SD;Silent Workhorse;High;PER_mohsen_sadr;X
+9513106;Foreign Minister;Ardeshir Ovanessian;1936;1964;1999;LE;Ideological Crusader;High;PER_ardeshir_ovanessian;X
+9513107;Foreign Minister;Maryam Firouz;1944;1964;1999;LWR;Biased Intellectual;High;PER_maryam_firouz;X
+9513108;Foreign Minister;Mohammad Farrokhi Yazdi;1936;1964;1999;LWR;Apologetic Clerk;High;PER_mohammad_farrokhi_yazdi;X
+9513109;Foreign Minister;Bozorg Alavi;1936;1964;1999;LWR;Great Compromiser;High;PER_bozorg_alavi;X
+9513110;Minister of Armament;Haydar Amuogly;1936;1964;1999;LE;Resource Industrialist;High;PER_haydar_amuogly;X
+9513111;Minister of Armament;Noureddin Kianouri;1945;1964;1999;LWR;Laissez-Faire Capitalist;High;PER_noureddin_kianouri;X
+9513112;Minister of Armament;Taqi Arani;1936;1964;1999;LWR;Resource Industrialist;High;PER_taqi_arani;X
+9513113;Minister of Armament;Iraj Eskandari;1938;1970;1999;LWR;Administrative Genius;High;PER_iraj_eskandari;X
+9513114;Minister of Security;Haydar Amuogly;1936;1964;1999;LE;Prince of Terror;High;PER_haydar_amuogly;X
+9513115;Minister of Security;Ehsan Tabari;1937;1964;1999;LWR;Back Stabber;Medium;PER_ehsan_tabari;X
+9513116;Minister of Security;Sattar Khan;1936;1964;1999;LWR;Man of the People;Low;PER_sattar_khan;X
+9513117;Minister of Security;Maryam Firouz;1944;1964;1999;LWR;Crime Fighter;High;PER_maryam_firouz;X
+9513118;Head of Military Intelligence;Ja'fer Pishevari;1936;1964;1999;ST;Dismal Enigma;Medium;unknownminister;X
+9513119;Head of Military Intelligence;Khosro Roozbeh;1945;1970;1999;LE;Logistics Specialist;Medium;PER_khosro_roozbeh;X
+9513120;Head of Military Intelligence;Heshmat Taleqani;1936;1964;1999;LWR;Dismal Enigma;Medium;PER_heshmat_taleqani;X
+9513121;Head of Military Intelligence;Noureddin Kianouri;1945;1964;1999;LWR;Technical Specialist;High;PER_noureddin_kianouri;X
+9513122;Head of Military Intelligence;Taqi Arani;1936;1964;1999;LWR;Technical Specialist;High;PER_taqi_arani;X
+9513123;Head of Military Intelligence;Sattar Khan;1936;1964;1999;LWR;Logistics Specialist;Low;PER_sattar_khan;X
+9513124;Chief of Staff;Khosro Roozbeh;1945;1970;1999;LE;School of Fire Support;Medium;PER_khosro_roozbeh;X
+9513125;Chief of Staff;Sattar Khan;1936;1964;1999;LWR;School of Psychology;Low;PER_sattar_khan;X
+9513126;Chief of Staff;Mirza Kuchik Khan;1936;1964;1999;LWR;School of Defence;High;PER_mirza_kuchik_khan;X
+9513127;Chief of Army;Khosro Roozbeh;1945;1970;1999;LE;Decisive Battle Doctrine;Medium;PER_khosro_roozbeh;X
+9513128;Chief of Army;Mirza Kuchik Khan;1936;1964;1999;LWR;Guns and Butter Doctrine;High;PER_mirza_kuchik_khan;X
+9513129;Chief of Army;Sattar Khan;1936;1964;1999;LWR;Elastic Defence Doctrine;Low;PER_sattar_khan;X
+9513130;Chief of Navy;Fyodor Raskolnikov;1936;1964;1999;LE;Base Control Doctrine;Low;PER_fyodor_raskolnikov;X
+9513131;Minister of Armament;Mehdi Bazargan;1937;1970;1999;SD;Oil Baron;High;PER_mehdi_bazargan;X
+9513132;Head of State;Ayatollah Mahmoud Taleghani;1941;1964;1999;SD;Insignificant Layman;High;PER_mahmoud_taleghani;X
+9513133;Minister of Security;Ayatollah Mahmoud Taleghani;1941;1964;1999;SD;Man of the People;High;PER_mahmoud_taleghani;X
+9513134;Minister of Armament;Yadollah Sahabi;1936;1970;1999;SD;Industrial Chemist;High;PER_yadollah_sahabi;X
+9513135;Head of Military Intelligence;Yadollah Sahabi;1936;1964;1999;SD;Industrial Specialist;High;PER_yadollah_sahabi;X
+9513136;Head of Government;Abdul Husayn Farman Farma;1936;1964;1999;PA;Silent Workhorse;High;kai_abdhssfrm;X
+9513137;Head of State;Mahmud Djam;1936;1969;1999;PA;Benevolent Gentleman;High;M53002;X
+9513138;Head of State;Mohsen Sadr;1936;1964;1999;SD;Benevolent Gentleman;High;PER_mohsen_sadr;X
+9513139;Head of Government;Firouz M. Nosrat-ed-Dowleh Qajar;1936;1964;1999;SC;Naive Optimist;High;PERFir;X
+9513140;Foreign Minister;Abbas Mirza Farman Farmaian Qajar;1936;1964;1999;SC;Great Compromiser;High;PERAbb;X
+9513141;Minister of Armament;Mohammad Mosaddegh;1936;1964;1999;SL;Administrative Genius;High;PERMos;X
+9513142;Minister of Security;Mohammad Hassan Mirza Qajar;1936;1964;1999;SC;Crooked Kleptocrat;High;PERMoh;X
+9513143;Head of Military Intelligence;Mohammad Taqi-Khan Pessian;1936;1964;1999;PA;Logistics Specialist;High;PERPess;X
+9513144;Chief of Staff;Mahmoud Afshartous;1942;1970;1999;SD;School of Fire Support;High;LMahmoud_Afshartous;X
+9513145;Chief of Navy;Yadollah Bayandor;1938;1970;1999;SC;Base Control Doctrine;High;LYadollah_Bayandor;X
+9513146;Chief of Air Force;Mohammad Amir Khatami;1946;1970;1999;SC;Vertical Envelopment Doctrine;High;LMohammad_Amir_Khatami;X
+9513147;Chief of Air Force;Yadollah Azam Zangeneh;1936;1964;1999;SC;Army Aviation Doctrine;High;PERAza;X
+9513148;Minister of Security;Abdol-Hossein Mirza Qajar;1936;1964;1999;SC;Man of the People;High;PERMir;X
+9513149;Minister of Security;Vosough od-Dowleh;1936;1964;1999;SC;Crime Fighter;High;PERVos;X
+9513150;Foreign Minister;Samad Khan Momtaz os-Saltaneh;1936;1964;1999;SC;Biased Intellectual;High;PERMom;X
+9513151;Foreign Minister;Mozaffar Alam;1936;1964;1999;PA;General Staffer;High;PERAal;X
+9513152;Foreign Minister;Moussa Nazm Al Saltaneh;1936;1945;1999;SC;Ideological Crusader;High;PERMou;X
+9513153;Foreign Minister;Abdol Hossein Sardari;1936;1964;1999;SC;Ideological Crusader;High;PERHos;X
+9513154;Minister of Security;Fathollah Khan Akbar;1936;1964;1999;SC;Silent Lawyer;High;PERFat;X
+9513155;Minister of Security;Masoud Keyhan;1936;1964;1999;PA;Crime Fighter;High;PERKey;X
+9513156;Chief of Army;Moussa Nazm Al Saltaneh;1936;1945;1999;SC;Elastic Defence Doctrine;Medium;PERMou;X
+9513157;Chief of Army;Amanullah Jahanbani;1936;1970;1999;SC;Combat Engineering Doctrine;Medium;PERJah;X
+9513158;Chief of Army;Fazlollah Zahedi;1936;1964;1999;FA;Guns and Butter Doctrine;Medium;PERFaz;X
+9513159;Chief of Army;Assadollah Hosseinpoor;1936;1954;1999;PA;Old Cavalry General;Medium;PERPoo;X
+9513160;Chief of Army;Azizollah Khan Zarghami;1936;1964;1999;PA;Static Defence Doctrine;Medium;PERZar;X
+9513161;Chief of Staff;Wilhelm Wassmuss;1936;1945;1999;PA;School of Psychology;Very High;PERWas;X
+9513162;Chief of Staff;Muhammad-Husayn Ayrom;1936;1948;1999;FA;School of Psychology;Very High;PERAyr;X
+9513163;Minister of Security;Hossein Pirnia;1936;1964;1999;ML;Compassionate Gentleman;High;PERPir;X
+9513164;Head of Military Intelligence;Muhammad-Husayn Ayrom;1936;1948;1999;FA;Political Specialist;High;PERAyr;X
+9513165;Minister of Security;Ahmad Kasravi;1936;1964;1999;ML;Man of the People;High;PERKas;X
+9513166;Foreign Minister;Ahmad Kasravi;1936;1964;1999;ML;Biased Intellectual;High;PERKas;X
+9513167;Head of Government;Abdolhossein Teymourtash;1936;1964;1999;ML;Flamboyant Tough Guy;High;PERTey;X
+9513168;Foreign Minister;Abdolhossein Teymourtash;1936;1964;1999;ML;Great Compromiser;High;PERTey;X
+9513169;Foreign Minister;Mohammad-Ali Foroughi;1936;1964;1999;ML;Apologetic Clerk;High;PERFor;X
+9513170;Minister of Armament;Ali-Akbar Davar;1936;1964;1999;ML;Administrative Genius;High;PERAli;X
+9513171;Head of Government;Mohammad Mosaddegh;1936;1964;1999;SL;Naive Optimist;High;PERMos;X
+9513172;Foreign Minister;Ali Shayegan;1936;1964;1999;SL;Biased Intellectual;High;PERShay;X
+9513173;Minister of Armament;Ahmad Zirakzadeh;1936;1970;1999;SL;Industrialiser;High;PERZir;X
+9513174;Minister of Security;Abol-Ghasem Kashani;1936;1964;1999;SL;Compassionate Gentleman;High;PERAbo;X
+9513175;Head of State;Ahmad Shah Qajar;1936;1964;1999;ML;Insignificant Layman;Very High;2930;X
+9513176;Chief of Staff;Vsevolod Starosselsky;1936;1940;1999;PA;School of Manoeuvre;Very High;PERVse;X
+9513177;Minister of Armament;Ali Amini;1942;1970;1999;ML;Keynesian Economy;High;MAli_Amini;X
+9513178;Minister of Armament;Mahmud Djam;1936;1969;1999;PA;Resource Industrialist;High;M53002;X
+9513179;Head of Military Intelligence;Ahmad Zirakzadeh;1941;1970;1999;SL;Industrial Specialist;High;PERZir;X
+9513180;Minister of Armament;Abdolhossein Hazhir;1939;1970;1999;SC;Bank President;High;MAbdolhossein_Hazhir;X
+9513181;Minister of Armament;Mahmoud Hessabi;1936;1970;1999;SL;Theoretical Scientist;High;MMahmoud_Hessabi;X
+9513182;Minister of Armament;Mohammad Ali Saffari;1936;1970;1999;SC;Administrative Genius;High;MMohammad_Ali_Saffari;X
+9513183;Chief of Navy;Mohammad Ali Saffari;1936;1970;1999;SC;Merchant Navy Focus;High;MMohammad_Ali_Saffari;X
+9513184;Chief of Navy;Habibollah Shahandeh;1947;1970;1999;PA;Open Seas Doctrine;High;LHabibollah_Shahandeh;X
+9513185;Chief of Navy;Farajollah Rasai;1950;1970;1999;SC;Power Projection Doctrine;High;LFarajollah_Rasai;X
+9513186;Chief of Navy;Jamshid Pourzand;1945;1970;1999;ML;Hydrographic Service Proponent;High;LJamshid_Pourzand;X
+9513187;Chief of Air Force;Amir Hossein Rabii;1954;1970;1999;SC;Army Aviation Doctrine;High;LAmir_Hossein_Rabii;X
+9513188;Chief of Air Force;Nader Jahanbani;1951;1970;1999;SC;Air Superiority Doctrine;High;LNader_Jahanbani;X
+9513189;Chief of Army;Hassan Arfa;1936;1970;1999;FA;Armoured Spearhead Doctrine;High;LHassan_Arfa;X
+9513190;Head of Military Intelligence;Hassan Arfa;1941;1970;1999;FA;Logistics Specialist;High;LHassan_Arfa;X
+9513191;Foreign Minister;Hassan Arfa;1953;1970;1999;FA;Ideological Crusader;High;LHassan_Arfa;X
+9513192;Minister of Armament;Hassan Arfa;1936;1970;1999;FA;Tank Proponent;High;LHassan_Arfa;X
+9513193;Minister of Security;Ahmad Amir-Ahmadi;1936;1964;1999;FA;Prince of Terror;High;LAhmad_Amir-Ahmadi;X
+9513194;Minister of Armament;Abdullah Hedayat;1953;1968;1999;SC;Reformer;High;LAbdullah_Hedayat;X
+9513195;Minister of Armament;Houshang Khanshaghaqi;1944;1970;1999;ML;Construction Magnate;High;MHoushang_Khanshaghaqi;X
+9513196;Chief of Staff;Amanullah Jahanbani;1936;1970;1999;SC;School of Fire Support;High;PERJah;X
+9513197;Head of Military Intelligence;Amanullah Jahanbani;1936;1970;1999;SC;Technical Specialist;High;PERJah;X
+9513198;Minister of Armament;Nader Batmanghelich;1940;1970;1999;FA;Military Entrepreneur;High;LNader_Batmanghelich;X
+9513199;Minister of Armament;Kazem Hassibi;1941;1970;1999;LWR;Oil Baron;High;MKazem_Hassibi;X
+9513200;Minister of Security;Ali Asghar Nafisi;1936;1950;1999;PA;Health and Safety;High;MAli_Asghar_Nafisi;X
+9513201;Minister of Armament;Habib Nafisi;1943;1970;1999;SC;Theoretical Scientist;High;MHabib_Nafisi;X
+9513202;Minister of Armament;Mohammad Taghi Riahi;1952;1970;1999;LWR;Military Entrepreneur;High;LMohammad_Taghi_Riahi;X
+9513203;Head of Military Intelligence;Teymur Bakhtiar;1952;1970;1999;PA;Dismal Enigma;High;LTeymur_Bakhtiar;X
+9513204;Minister of Security;Nematollah Nassiri;1953;1970;1999;NS;Secret Police Chief;High;LNematollah_Nassiri;X
+9513205;Head of State;Fereydoun Mirza Qajar;1936;1964;1999;PA;Popular Figurehead;High;Fereydoun_Mirza;X
+9513206;Head of State;Mohammad Hassan Mirza Qajar;1936;1964;1999;SC;Ruthless Powermonger;High;PERMoh;X
+9513207;Head of Government;Mohammad Hassan Mirza Qajar;1936;1964;1999;SC;Corporate Suit;High;PERMoh;X
+9513208;Head of State;Fazlollah Zahedi;1953;1964;1999;PA;Resigned Generalissimo;High;PERFaz;X

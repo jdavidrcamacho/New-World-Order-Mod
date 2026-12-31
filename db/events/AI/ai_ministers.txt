@@ -18386,6 +18386,9 @@ event = {
 	date = { day = 15 month = may year = 1938 }
 	offset = 15
 deathdate = { day = 29 month = december year = 1999 }
+
+	action_a = {
+		command = { type = armamentminister which = 50063 }
 	}
 }
 
@@ -18403,7 +18406,7 @@ event = {
 
 	date = { day = 2 month = august year = 1914 }
 	offset = 7
-	date = { day = 24 month = august year = 1914 }
+	deathdate = { day = 24 month = august year = 1914 }
 	name = "AI_EVENT"
 
 	action_a = {
@@ -18445,7 +18448,7 @@ event = {
 		war = { country = FRA country = U08 }
 	}
 
-	date = { day = 30 month = july year = 1915 }
+	date = { day = 29 month = july year = 1915 }
 	offset = 15
 deathdate = { day = 29 month = december year = 1999 }
 

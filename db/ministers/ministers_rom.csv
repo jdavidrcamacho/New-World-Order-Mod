@@ -222,3 +222,22 @@ ROM;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 110302;Head of State;Radu Campeanu;1990;2020;2020;SL;Barking Buffoon;Very High;M110201;X
 110303;Head of Government;Ion Ratiu;1990;2001;2001;SL;Backroom Backstabber;Very High;M110202;X
 110304;Head of Government;Theodor Stolojan;1991;2020;2020;ML;Smiling Oilman;Very High;M110203;X
+9513898;Head of State;Corneliu Codreanu;1936;1964;1999;NS;Stern Imperialist;High;M22053;x
+9513899;Head of Government;Alexander Cuza;1936;1964;1999;FA;Backroom Backstabber;Medium;kai_accza;x
+9513900;Foreign Minister;Ion Antonescu;1936;1964;1999;NS;General Staffer;Medium;M22012;x
+9513901;Chief of Staff;Ion Antonescu;1936;1964;1999;NS;School of Mass Combat;High;M22007;x
+9513902;Chief of Air Force;Dante Vizante;1936;1964;1999;PA;Air Superiority Doctrine;Medium;unknownminister;x
+9513903;Head of State;Victor Antonescu;1936;1964;1999;NS;Resigned Generalissimo;Very High;M22007;x
+9513904;Head of Government;Ion Antonescu;1939;1964;1999;NS;Old General;High;M22007;x
+9513905;Head of Government;Corneliu Codreanu;1936;1964;1999;NS;Flamboyant Tough Guy;High;M22053;x
+9513906;Foreign Minister;Victor Antonescu;1936;1964;1999;NS;General Staffer;Medium;M22007;x
+9513907;Foreign Minister;Victor Antonescu;1936;1964;1999;PA;General Staffer;Medium;;x
+9513908;Foreign Minister;Mihai Antonescu;1940;1964;1999;FA;The Cloak N Dagger Schemer;Low;unknownminister;x
+9513909;Foreign Minister;Grigore Niculescu-Buzesti;1944;1964;1999;PA;Apologetic Clerk;Medium;unknownminister;x
+9513910;Foreign Minister;Corneliu Codreanu;1937;1964;1999;NS;Ideological Crusader;Low;M22053;x
+9513911;Minister of Armament;Gheorghe Potopeanu;1936;1964;1999;FA;Military Entrepreneur;High;unknownminister;x
+9513912;Minister of Armament;Mihail Racovita;1940;1964;1999;SC;Infantry Proponent;High;unknownminister;x
+9513913;Chief of Staff;Mihail Racovita;1937;1964;1999;SC;School of Manoeuvre;High;unknownminister;x
+9513914;Chief of Air Force;Emil Gheorghiu;1936;1964;1999;FA;Air Superiority Doctrine;Medium;unknownminister;x
+9599005;Minister of Armament;Ion Antonescu;1940;1964;1999;FA;rearmament industrialist;High;M22007;X
+9599006;Minister of Armament;Gheorghe Dobre;1940;1964;1999;SC;rearmament industrialist;Low;M22191;X

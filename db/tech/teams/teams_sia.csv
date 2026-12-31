@@ -11,3 +11,13 @@ SIA;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 290010;Thammasat University;T9109;3;1900;2000;mechanics;chemistry;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 290011;Sarit Dhanarajata;T9110;4;1957;2000;individual_courage;infantry_focus;centralized_execution;small_unit_tactics;piloting;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 290012;Bank of Thailand;T9111;2;1943;2000;industrial_engineering;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000980;Phraya Chalerm Akat;T_SIA_Chalerm_Akat;3;1915;1947;fighter_tactics;bomber_tactics;piloting;training;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000981;Bangkok Dock Co.;T6;2;1888;1947;naval_engineering;naval_artillery;general_equipment;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000982;Royal Thai Arsenal;T_SIA_Thai_Arsenal;3;1920;1946;artillery;general_equipment;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000983;Chaiseri Metal and Rubber Co.;T_SIA_Chaiseri1;3;1939;1952;mechanics;chemistry;general_equipment;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000984;Boworadet Kritsadakorn;T_SIA_Boworadet_Kritsadakorn;3;1928;1942;large_unit_tactics;centralized_execution;individual_courage;infantry_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000985;Muni M. Vechayanrangsarit;T_SIA_Muni_Vechayanrangsarit;4;1937;1958;bomber_tactics;centralized_execution;piloting;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000986;Sembawang Naval Dockyard;T_SIA_Sembawang_Dockyard;4;1969;2000;naval_engineering;naval_artillery;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000987;B.Grimm;T_SIA_B-Grimm1;3;1878;1949;general_equipment;management;medicine;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000988;Ford Malaya;T_MLY_Ford_Malaya;3;1969;2000;mechanics;technical_efficiency;vehicle_engineering;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000989;Sarit Thanarat;T_SIA_Sarit_Thanarat;4;1948;1964;large_unit_tactics;individual_courage;infantry_focus;combined_arms_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

@@ -23,3 +23,12 @@ ROM;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 110022;Caile Ferate Romane;100435;2;1880;2000;general_equipment;mechanics;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 110023;Targoviste Army Arsenal;100436;4;1890;2000;general_equipment;artillery;training;chemistry;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 110024;Alexandru Averescu;100271;7;1894;1919;centralized_execution;small_unit_tactics;individual_courage;cavalry_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000905;Fabrica de Avioane SET;T_ROM_SET;4;1923;2000;aeronautics;fighter_design;mechanics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000906;Santierul Naval Constanta;T_ROM_Santierul_Naval_Constanta;3;1892;2000;naval_engineering;naval_artillery;mechanics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000907;Ministerul Apararii Nationale;100429;5;1930;2000;general_equipment;training;management;centralized_execution;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000908;Uzina Const. de Masini Resita;100429;3;1920;1948;artillery;mechanics;electronics;munitions;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000909;Petrobrazi;100429;5;1930;2000;chemistry;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000910;Nicolae Scarlat Stoenescu;T_ROM_Nicolae_Stoenescu;5;1941;1955;small_unit_tactics;decentralized_execution;combined_arms_focus;maneuver_tactics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000911;Industria Aeronautica Romana;T_ROM_IAR;6;1925;2000;aeronautics;fighter_design;bomber_design;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000912;Santierul Naval Galati;100429;3;1897;2000;naval_engineering;naval_artillery;submarine_design;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+110025;Victor Babes;T110025;9;1871;1926;medicine;chemistry;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

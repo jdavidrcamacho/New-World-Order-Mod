@@ -6,3 +6,10 @@ HAI;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 350005;Industries Navales de Port-au-Prince;T3802;2;1900;2000;naval_engineering;naval_artillery;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 350006;Industries Militaires de Port-au-Prince;T6301;1;1900;2000;aeronautics;artillery;mechanics;general_equipment;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 3500000;Service d'Intelligence National;T3500000;2;1986;2013;rt_user_2;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000594;Cale de Halage de Bizoton;T3802;2;1930;2000;naval_engineering;technical_efficiency;seamanship;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000595;Caserne Dessalin;T3802;2;1930;2000;training;general_equipment;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000596;Haitian-American Sugar Company;T3802;2;1930;2000;industrial_engineering;mechanics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000597;SHANDA;T3802;3;1941;2000;industrial_engineering;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000598;Ecole militaire du Hati;T3802;3;1930;2000;training;infantry_focus;centralized_execution;individual_courage;small_unit_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000599;Usine nationale d'armements;T3802;3;1969;2000;artillery;general_equipment;training;munitions;mechanics;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000600;Petit Seminaire Collge St. Martial;T3802;2;1930;2000;training;management;chemistry;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

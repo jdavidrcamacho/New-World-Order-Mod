@@ -1881,12 +1881,18 @@ province = { id = 617   # Kiev - Kiev - Ukraine
    anti_air = 3 
  } 
  
+province = { id = 622   # Nikolayev - Kiev - Ukraine
+   naval_base = { size = 1 current_size = 1 } 
+ } 
+ 
+
 province = { id = 618   # Kamenets-Podolsky - Transnistria - Ukraine
    landfort = 1 
  } 
  
 province = { id = 626   # Odessa - Odessa - Ukraine
    air_base = { size = 4 current_size = 4 } 
+   naval_base = { size = 1 current_size = 1 } 
    anti_air = 3 
  } 
  
@@ -2195,7 +2201,6 @@ province = { id = 36   # Belfast - Northern Ireland
  
 province = { id = 348   # Gibraltar - West Andalucia - Spain
    anti_air = 6 
-   air_base = { size = 4 current_size = 4 } 
    naval_base = { size = 10 current_size = 10 } 
    landfort = 6 
  } 
@@ -2230,6 +2235,7 @@ province = { id = 900   # Suez - Suez Channel Area - Egypt
 province = { id = 929   # Lagos - South Nigeria - West Africa
    anti_air = 1 
    air_base = { size = 4 current_size = 4 } 
+   naval_base = { size = 1 current_size = 1 } 
  } 
  
 province = { id = 956   # Accra - Gold Coast - West Africa

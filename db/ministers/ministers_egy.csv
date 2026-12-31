@@ -208,3 +208,231 @@ EGY;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 340239;Head of Military Intelligence;Ahmed Rushdi;1984;2013;2013;PA;Dismal Enigma;Very High;EGY10;X
 340240;Head of Military Intelligence;Zaki Badr;1986;1997;1997;PA;Political Specialist;Very High;EGY11;X
 340241;Head of Military Intelligence;Abdul Halim Moussa;1990;2003;2003;PA;Political Specialist;Very High;EGY12;X
+9505523;Head of State;M.M. Fuad I;1936;1964;1999;SC;Autocratic Charmer;High;M512001;X
+9505524;Foreign Minister;Ali Mahir Pasha;1936;1961;1999;ML;Great Compromiser;High;M512002;X
+9505525;Minister of Security;Mustafa Al-Nahhas Pasha;1936;1965;1999;PA;Crooked Kleptocrat;High;M512005;X
+9505526;Minister of Armament;Hassan Sabry Pasha;1936;1949;1999;SC;Keynesian Economy;Very High;M512007;X
+9505527;Chief of Navy;Ahmed Ziwar Pasha;1936;1945;1999;SC;Riverine Warfare Doctrine;Medium;unknownminister;X
+9505528;Chief of Air Force;M.M. Fuad I;1936;1964;1999;SC;Vertical Envelopment Doctrine;Medium;unknownminister;X
+9505529;Head of State;M.M. Faruq I;1936;1964;1999;SC;Insignificant Layman;High;unknownminister;X
+9505530;Head of State;M.M. Faruq I;1936;1964;1999;SL;Pig-headed Isolationist;High;unknownminister;X
+9505531;Head of State;M.M. Aga I Khan;1945;1964;1999;SD;Benevolent Gentleman;High;unknownminister;X
+9505532;Head of Government;Mustafa Al-Nahhas Pasha;1936;1965;1999;PA;Flamboyant Tough Guy;High;M512005;X
+9505533;Head of Government;Mahmoud Fahmy El-Nokrashy;1940;1964;1999;SC;Backroom Backstabber;High;M512016;X
+9505534;Head of Government;Mohamed Mahmoud Pasha;1936;1951;1999;PA;Happy Amateur;High;M512017;X
+9505535;Head of Government;Hussein Serry Pasha;1940;1964;1999;ML;Political Protege;High;M512019;X
+9505536;Head of Government;Mahmoud Fahmy El-Nokrashy;1945;1964;1999;ML;Silent Workhorse;High;M512016;X
+9505537;Minister of Security;Abdel Hamid Badawi Pasha;1936;1964;1999;SC;Crime Fighter;Very High;unknownminister;X
+9505538;Head of Government;Mustafa Al-Nahhas Pasha;1942;1965;1999;SL;Backroom Backstabber;High;M512005;X
+9505539;Minister of Security;Ali Mahir Pasha;1936;1961;1999;ML;Crime Fighter;High;M512002;X
+9505540;Head of Government;Ahmed Ziwar Pasha;1936;1945;1999;SD;Old Admiral;High;unknownminister;X
+9505541;Head of Government;Ali Shamsi Pasha;1940;1962;1999;SL;Corporate Suit;High;M512027;X
+9505542;Foreign Minister;Abdelfattah Amr;1936;1964;1999;NS;Ideological Crusader;High;EGY_Abdelfattah Amr;X
+9505543;Minister of Security;Abdelfattah Amr;1936;1964;1999;NS;Crime Fighter;High;EGY_Abdelfattah Amr;X
+9505544;Foreign Minister;Mohamed Mahmoud Pasha;1936;1951;1999;PA;Biased Intellectual;High;M512017;X
+9505545;Foreign Minister;Ibrahim Abdel Hadi;1936;1964;1999;SL;The Cloak N Dagger Schemer;High;unknownminister;X
+9505546;Foreign Minister;Hussein Serry Pasha;1940;1964;1999;ML;Great Compromiser;High;M512019;X
+9505547;Foreign Minister;Mahmoud Fahmy El-Nokrashy;1944;1964;1999;ML;General Staffer;High;M512016;X
+9505548;Foreign Minister;Abdel Hamid Badawi Pasha;1936;1964;1999;SC;The Cloak N Dagger Schemer;High;unknownminister;X
+9505549;Foreign Minister;Ali Shamsi Pasha;1936;1962;1999;SL;The Cloak N Dagger Schemer;High;M512027;X
+9505550;Foreign Minister;Mustafa Al-Nahhas Pasha;1942;1965;1999;SD;General Staffer;High;M512005;X
+9505551;Minister of Armament;M.M. Faruq I;1936;1964;1999;SC;Corrupt Kleptocrat;High;unknownminister;X
+9505552;Minister of Armament;Mohamed Mahmoud Pasha;1936;1951;1999;PA;Industrialiser;High;M512017;X
+9505553;Minister of Security;Hassan al-Banna;1936;1970;1999;SC;Media Magnate;Very High;EGY Hassan al-Banna;X
+9505554;Head of Government;Hassan al-Banna;1936;1970;1999;SC;Naive Optimist;Very High;EGY Hassan al-Banna;X
+9505555;Minister of Armament;Abd al-Hamid Soliman Pasha;1936;1950;1999;SC;Construction Magnate;Medium;unknownminister;X
+9505556;Minister of Security;Abbas Aqqad;1936;1964;1999;ML;Compassionate Gentleman;Medium;kaiserreich_EGY_Abbas_Aqqad;X
+9505557;Head of Military Intelligence;Abbas Aqqad;1936;1964;1999;ML;Logistics Specialist;Medium;kaiserreich_EGY_Abbas_Aqqad;X
+9505558;Head of Military Intelligence;Abbas Mahmud al Aqqad;1936;1964;1999;NS;Political Specialist;Medium;kaiserreich_EGY_Abbas_Mahmud_al_Aqqad;X
+9505559;Minister of Armament;Abbas Mahmud al Aqqad;1936;1964;1999;NS;Motorisation Proponent;Medium;kaiserreich_EGY_Abbas_Mahmud_al_Aqqad;X
+9505560;Minister of Armament;Abdel Badawi;1936;1964;1999;ML;Bank President;Medium;kaiserreich_EGY_Abdel_Badawi;X
+9505561;Minister of Security;Abdel Badawi;1936;1964;1999;ML;Crime Fighter;Medium;kaiserreich_EGY_Abdel_Badawi;X
+9505562;Foreign Minister;Abdel Yahya;1936;1964;1999;NS;Apologetic Clerk;Medium;kaiserreich_EGY_Abdel_Yahya;X
+9505563;Minister of Armament;Abdel Yahya;1936;1964;1999;NS;Artillery Proponent;Medium;kaiserreich_EGY_Abdel_Yahya;X
+9505564;Foreign Minister;Ahmad Mahir;1936;1964;1999;SL;Biased Intellectual;Medium;kaiserreich_EGY_Ahmad_Mahir;X
+9505565;Head of Government;Ahmad Mahir;1936;1964;1999;SL;Flamboyant Tough Guy;Medium;kaiserreich_EGY_Ahmad_Mahir;X
+9505566;Minister of Security;Ahmad Mahir;1936;1964;1999;SL;Silent Lawyer;Medium;kaiserreich_EGY_Ahmad_Mahir;X
+9505567;Minister of Armament;Salib Sami Bey;1936;1958;1999;SC;Military Entrepreneur;High;unknownminister;X
+9505568;Foreign Minister;Abdul-Khalek Hassouna;1941;1970;1999;SL;Apologetic Clerk;High;unknownminister;X
+9505569;Minister of Security;Mohamed Mahmoud Pasha;1940;1951;1999;PA;Compassionate Gentleman;High;M512017;X
+9505570;Minister of Security;M.M. Nawal Zaki;1943;1964;1999;SC;Man of the People;High;unknownminister;X
+9505571;Minister of Security;Safiya Zaghloul;1936;1949;1950;ML;Man of the People;Very High;EGY_Safiya Zaghloul;X
+9505572;Minister of Security;Makram Ebeid;1936;1961;1999;SC;Man of the People;High;M512069;X
+9505573;Head of State;Aziz Ali al-Misri;1936;1965;1999;FA;Resigned Generalissimo;Medium;EGY Aziz Ali al-Misri;X
+9505574;Head of Government;Aziz Ali al-Misri;1936;1965;1999;FA;Old General;Medium;EGY Aziz Ali al-Misri;X
+9505575;Chief of Staff;Aziz Ali al-Misri;1936;1965;1999;FA;School of Psychology;Medium;EGY Aziz Ali al-Misri;X
+9505576;Chief of Army;Aziz Ali al-Misri;1936;1965;1999;FA;Doctrine of Autonomy;Medium;EGY Aziz Ali al-Misri;X
+9505577;Chief of Army;Ahmed Ali al-Mawawi;1940;1970;1999;SC;Decisive Battle Doctrine;High;LAhmed_Ali_al-Mawawi;X
+9505578;Head of Military Intelligence;Ali Shamsi Pasha;1936;1962;1999;SL;Industrial Specialist;High;M512027;X
+9505579;Chief of Staff;Ahmed Ali al-Mawawi;1940;1970;1999;SC;School of Fire Support;High;LAhmed_Ali_al-Mawawi;X
+9505580;Minister of Armament;Ahmed Ali al-Mawawi;1940;1970;1999;SC;Infantry Proponent;High;LAhmed_Ali_al-Mawawi;X
+9505581;Chief of Staff;Hussein Serry Pasha;1936;1964;1999;ML;School of Defence;High;M512019;X
+9505582;Chief of Staff;Ismail Hussein Chirine;1948;1970;1999;PA;School of Manoeuvre;High;MIsmail_Hussein_Chirine;X
+9505583;Chief of Staff;Mohamed Saleh Harb;1936;1964;1999;SC;School of Manoeuvre;Medium;LMuhammad_Saleh_Harb;X
+9505584;Chief of Navy;Hassan Sabry Pasha;1936;1949;1999;SC;Base Control Doctrine;High;M512007;X
+9505585;Chief of Staff;Ahmed Ziwar Pasha;1936;1945;1999;SD;School of Manoeuvre;High;unknownminister;X
+9505586;Chief of Army;Mohamed Haider Pasha;1936;1958;1999;PA;Old Cavalry General;High;LMuhammad_Haider_Pasha;X
+9505587;Chief of Navy;Mohamed Haider Pasha;1936;1958;1999;PA;Base Control Doctrine;High;LMuhammad_Haider_Pasha;X
+9505588;Chief of Army;Mohamed Naguib;1944;1970;1999;SD;Elastic Defence Doctrine;High;M512088;X
+9505589;Chief of Army;Hussein Serry Pasha;1936;1964;1999;ML;Static Defence Doctrine;High;M512019;X
+9505590;Minister of Armament;Mohamed Saleh Harb;1936;1964;1999;SC;Reformer;High;LMuhammad_Saleh_Harb;X
+9505591;Foreign Minister;Mustafa Kamel;1936;1964;1999;SL;Ideological Crusader;High;unknownminister;X
+9505592;Chief of Army;Mohamed Saleh Harb;1936;1964;1999;SC;Guns and Butter Doctrine;High;LMuhammad_Saleh_Harb;X
+9505593;Chief of Navy;Hussein Refki Pasha;1936;1950;1999;PA;Coastal Defence Doctrine;High;LHussein_Refki_Pasha;X
+9505594;Chief of Staff;Hussein Refki Pasha;1936;1950;1999;PA;School of Fire Support;High;LHussein_Refki_Pasha;X
+9505595;Chief of Army;Hussein Refki Pasha;1936;1950;1999;PA;Decisive Battle Doctrine;High;LHussein_Refki_Pasha;X
+9505596;Minister of Security;Mahmoud Azmy;1939;1955;1999;ML;Media Magnate;Medium;MMahmoud_Azmy;X
+9505597;Chief of Navy;Mahmoud Hamza;1938;1970;1999;PA;Indirect Approach Doctrine;Medium;LMahmoud_Hamza;X
+9505598;Chief of Navy;Mahmoud Abdel-Rahman Fahmy;1950;1970;1999;ML;Coastal Defence Doctrine;High;LMahmoud_Abdel-Rahman_Fahmy;X
+9505599;Chief of Navy;Salib Sami Bey;1936;1958;1999;SC;Merchant Navy Focus;Medium;unknownminister;X
+9505600;Chief of Navy;Mohamed Saleh Harb;1936;1964;1999;SC;Coastal Defence Doctrine;Medium;LMuhammad_Saleh_Harb;X
+9505601;Chief of Navy;Fouad Abou Zikry;1950;1970;1999;ML;Decisive Naval Battle Doctrine;Medium;LFouad_Abou_Zikry;X
+9505602;Minister of Security;Wahid Raafat;1944;1970;1999;SD;Silent Lawyer;Medium;unknownminister;X
+9505603;Chief of Air Force;Victor Hubert Tait;1936;1970;1999;SC;Aviation Organizer;High;LVictor_Hubert_Tait;X
+9505604;Foreign Minister;Mahmoud Azmy;1939;1955;1999;ML;Ideological Crusader;Medium;MMahmoud_Azmy;X
+9505605;Chief of Air Force;Mohamed Haider Pasha;1936;1958;1999;PA;Army Aviation Doctrine;High;LMuhammad_Haider_Pasha;X
+9505606;Minister of Armament;Victor Hubert Tait;1936;1970;1999;SC;Air to Ground Proponent;High;LVictor_Hubert_Tait;X
+9505607;Chief of Air Force;Ali Mahir Pasha;1936;1961;1999;ML;Naval Aviation Doctrine;High;M512002;X
+9505608;Minister of Armament;Ali Shamsi Pasha;1936;1962;1999;SL;Bank President;High;M512027;X
+9505609;Chief of Air Force;Abdel Moneim Abdel-Raouf;1946;1970;1999;PA;Naval Aviation Doctrine;Medium;LAbdel_Moneim_Abdel_Raouf;X
+9505610;Chief of Air Force;Mohamed Sidqi Mahmoud;1946;1970;1999;SC;Air Superiority Doctrine;High;LMohamed_Sidqi_Mahmoud;X
+9505611;Head of State;Mohamed Naguib;1952;1970;1999;SD;Resigned Generalissimo;High;M512088;X
+9505612;Head of Government;Ibrahim Abdel Hadi;1936;1964;1999;SL;Silent Workhorse;High;unknownminister;X
+9505613;Head of State;Ibrahim Abdel Hadi;1936;1964;1999;SL;Benevolent Gentleman;High;unknownminister;X
+9505614;Head of Government;Mohamed Naguib;1952;1970;1999;SD;Old General;High;M512088;X
+9505615;Minister of Armament;Sameera Moussa;1950;1970;1999;SD;Theoretical Scientist;High;MSameera_Moussa;X
+9505616;Chief of Staff;Mohamed Naguib;1944;1970;1999;SD;School of Mass Combat;High;M512088;X
+9505617;Chief of Army;Ismail Hussein Chirine;1948;1970;1999;PA;Old Cavalry General;High;MIsmail_Hussein_Chirine;X
+9505618;Chief of Air Force;Lotfia al-Nadi;1936;1970;1999;SL;Air Superiority Doctrine;Medium;LLotfia_Elnadi2;X
+9505619;Head of State;M.M. Abbas II;1936;1964;1999;PA;Autocratic Charmer;High;Kaiserreich AbbasII;X
+9505620;Head of Government;M.M. Abbas II;1936;1964;1999;PA;Political Protege;High;Kaiserreich AbbasII;X
+9505621;Head of Government;M.M. Abbas II;1936;1964;1999;SL;Political Protege;High;Kaiserreich AbbasII;X
+9505622;Head of State;M.M. Abbas II;1936;1964;1999;SL;Autocratic Charmer;High;Kaiserreich AbbasII;X
+9505623;Head of State;Mohamed Mahmoud Pasha;1936;1951;1999;PA;Insignificant Layman;High;M512017;X
+9505624;Minister of Armament;Abdel Hamid Badawi Pasha;1936;1964;1999;SC;Bank President;Very High;unknownminister;X
+9505625;Head of State;Ahmed Ziwar Pasha;1936;1945;1999;SD;Resigned Generalissimo;High;unknownminister;X
+9505626;Head of State;Ali Mahir Pasha;1936;1964;1999;ML;Benevolent Gentleman;High;M512002;X
+9505627;Minister of Armament;Makram Ebeid;1936;1961;1999;SC;Mixed Economy;High;M512069;X
+9505628;Minister of Armament;Ali Moustafa Mosharafa;1936;1950;1999;SC;Theoretical Scientist;High;MAli_Moustafa_Mosharafa;X
+9505629;Minister of Armament;Mohammed Hussein Heikal;1936;1957;1999;ML;Theoretical Scientist;High;MMohammed_Hussein_Heikal;X
+9505630;Minister of Security;Naguib Pasha Mahfouz;1936;1970;1999;SC;Health and Safety;High;MNaguib_Pasha_Mahfouz;X
+9505631;Minister of Security;Naguib Pasha Mahfouz;1936;1970;1999;SD;Health and Safety;High;MNaguib_Pasha_Mahfouz;X
+9505632;Minister of Armament;Ahmad Abbud Pasha;1936;1964;1999;ML;Construction Magnate;High;MAhmad_Abbud_Pasha;X
+9505633;Minister of Armament;Mohammed Ahmed Farghali;1936;1970;1999;ML;Resource Industrialist;High;MMohammed_Ahmed_Farghali;X
+9505634;Minister of Armament;Mourad Wahba Pasha;1936;1970;1999;SC;Mixed Economy;High;MMourad_Wahba_Pasha;X
+9505635;Minister of Armament;Mahmoud Ahmed Younes;1948;1970;1999;SD;Industrialiser;High;MMahmoud_Ahmed_Younes;X
+9505636;Minister of Armament;Fouad Serageddin;1942;1970;1999;SL;Keynesian Economy;High;MFouad_Serageddin;X
+9505637;Minister of Security;Fouad Serageddin;1942;1970;1999;SL;Compassionate Gentleman;High;MFouad_Serageddin;X
+9505638;Minister of Armament;Saba Habachy;1938;1970;1999;ML;Oil Baron;High;MSaba_Habachy;X
+9505639;Minister of Security;Saba Habachy;1938;1970;1999;ML;Silent Lawyer;High;MSaba_Habachy;X
+9505640;Minister of Armament;Helmy Bahgat Badawi;1944;1964;1999;SL;Bank President;High;MHelmy_Bahgat_Badawi;X
+9505641;Minister of Armament;Osman Ahmed Osman;1942;1964;1999;ML;Construction Magnate;High;MOsman_Ahmed_Osman;X
+9505642;Foreign Minister;Abdul Rahman Hassan Azzam;1936;1970;1999;PA;Ideological Crusader;High;MAbdul_Rahman_Hassan_Azzam;X
+9505643;Foreign Minister;Ahmed Hassanein;1936;1964;1999;SC;General Staffer;High;LAhmed_Hassanein;X
+9505644;Minister of Armament;Ahmed Hassanein;1936;1964;1999;SC;Battle Fleet Proponent;High;LAhmed_Hassanein;X
+9505645;Head of Military Intelligence;Ahmed Hassanein;1936;1964;1999;SC;Naval Intelligence Specialist;High;LAhmed_Hassanein;X
+9505646;Head of State;Ahmed Husayn;1936;1964;1999;NS;Barking Buffoon;High;EGY Ahmed Husayn;X
+9505647;Head of Government;Ahmed Husayn;1936;1964;1999;NS;Flamboyant Tough Guy;High;EGY Ahmed Husayn;X
+9505648;Chief of Navy;Ahmed Hassanein;1936;1964;1999;SC;Hydrographic Service Proponent;High;LAhmed_Hassanein;X
+9505649;Chief of Navy;Suleiman Ezzat;1948;1970;1999;SL;Open Seas Doctrine;High;LSuleiman_Ezzat;X
+9505650;Head of Military Intelligence;Suleiman Ezzat;1948;1970;1999;SL;Naval Intelligence Specialist;High;LSuleiman_Ezzat;X
+9505651;Chief of Air Force;Wagih Abaza;1947;1970;1999;SL;Vertical Envelopment Doctrine;High;LWagih_Abaza;X
+9505652;Chief of Air Force;Abdel Latif al-Baghdadi;1948;1970;1999;ML;Carpet Bombing Doctrine;High;LAbdel_Latif_Boghdadi;X
+9505653;Chief of Air Force;Madkour Ahmed Abu El-Ezz;1952;1970;1999;SC;Army Aviation Doctrine;High;LMadkour_Ahmed_Abou_El-Ezz;X
+9505654;Chief of Air Force;Rashad Mehanna;1942;1970;1999;PA;Air Defence Doctrine;High;MRashad_Mehanna;X
+9505655;Chief of Air Force;Mohamed Ali Fahmy;1949;1970;1999;SD;Air Defence Doctrine;High;LMohamed_Aly_Fahmy;X
+9505656;Chief of Air Force;Abdel Hamid Mahmoud;1948;1970;1999;ML;Aviation Organizer;High;LAbdul_Hamid_Hassan_Mahmoud;X
+9505657;Minister of Armament;Abdel Hamid Mahmoud;1948;1970;1999;ML;Air to Ground Proponent;High;LAbdul_Hamid_Hassan_Mahmoud;X
+9505658;Chief of Army;Ahmed Abdulaziz;1944;1970;1999;FA;Guerilla Warfare Doctrine;High;LAhmed_Abdulaziz;X
+9505659;Chief of Staff;Ahmed Abdulaziz;1944;1970;1999;FA;School of Fire Support;High;LAhmed_Abdulaziz;X
+9505660;Chief of Staff;Ahmed Aziz;1936;1970;1999;NS;School of Fire Support;High;kaiserreich_EGY_Ahmed_Aziz;X
+9505661;Minister of Armament;Ahmed Aziz;1936;1970;1999;NS;Infantry Proponent;High;kaiserreich_EGY_Ahmed_Aziz;X
+9505662;Foreign Minister;Ahmed Naguib Hilaly;1936;1970;1999;SC;Iron Fisted Brute;High;kaiserreich_EGY_Ahmed_Naguib_Hilaly;X
+9505663;Head of Military Intelligence;Ahmed Naguib Hilaly;1936;1970;1999;SC;Naval Intelligence Specialist;High;kaiserreich_EGY_Ahmed_Naguib_Hilaly;X
+9505664;Foreign Minister;Ali Shamsi;1936;1970;1999;ML;Apologetic Clerk;High;kaiserreich_EGY_Ali_Shamsi;X
+9505665;Minister of Armament;Aziz Ezzat;1936;1970;1999;FA;Resource Industrialist;High;kaiserreich_EGY_Aziz_Ezzat;X
+9505666;Minister of Armament;Fouad Serageddin;1947;1970;1999;PA;Balanced Budget Economy;High;kaiserreich_EGY_Fouad_Serageddin;X
+9505667;Foreign Minister;Fouad Serageddin;1947;1970;1999;PA;Apologetic Clerk;High;kaiserreich_EGY_Fouad_Serageddin;X
+9505668;Head of State;Gamal Abdel Nasser;1947;1970;1999;FA;Ruthless Powermonger;High;kaiserreich_EGY_Gamal_Abdel_Nasser;X
+9505669;Head of Government;Gamal Abdel Nasser;1947;1970;1999;FA;Backroom Backstabber;High;kaiserreich_EGY_Gamal_Abdel_Nasser;X
+9505670;Chief of Staff;Gamal Abdel Nasser;1947;1970;1999;FA;Strategic Missile Focus;High;kaiserreich_EGY_Gamal_Abdel_Nasser;X
+9505671;Chief of Army;Gamal Abdel Nasser;1947;1970;1999;FA;Innovative Artillery Officer;High;kaiserreich_EGY_Gamal_Abdel_Nasser;X
+9505672;Chief of Staff;Mohamed Fawzi;1952;1970;1999;SL;School of Fire Support;High;LMohamed_Fawzi;X
+9505673;Chief of Army;Mohamed Fawzi;1952;1970;1999;SL;Static Defence Doctrine;High;LMohamed_Fawzi;X
+9505674;Chief of Army;Mohamed Ibrahim Selim;1950;1970;1999;ML;Combat Engineering Doctrine;High;LMohamed_Ibrahim_Selim;X
+9505675;Chief of Army;Hussein el-Shafei;1951;1970;1999;SL;Old Cavalry General;High;LHussein_el-Shafei;X
+9505676;Minister of Security;Hussein el-Shafei;1951;1970;1999;SL;Compassionate Gentleman;High;LHussein_el-Shafei;X
+9505677;Head of Military Intelligence;Zakaria Mohieddin;1950;1970;1999;ML;Logistics Specialist;High;LZakaria_Mohieddin;X
+9505678;Chief of Staff;Abdel Moneim Riad;1953;1970;1999;SD;School of Fire Support;High;LAbdel_Moneim_Riad;X
+9505679;Chief of Army;Abdel Moneim Riad;1953;1970;1999;SD;Decisive Battle Doctrine;High;LAbdel_Moneim_Riad;X
+9505680;Chief of Army;Mohamed Abdel-Ghani al-Gamsi;1957;1970;1999;SL;Armoured Spearhead Doctrine;High;LMohamed_Abdel-Ghani_el-Gamasy;X
+9505681;Chief of Staff;Gamal Hammad;1948;1970;1999;SL;School of Defence;High;LGamal_Hammad;X
+9505682;Minister of Armament;Gamal Hammad;1948;1970;1999;SL;Infantry Proponent;High;LGamal_Hammad;X
+9505683;Chief of Staff;Ibrahim Abboud;1940;1970;1999;SC;School of Defence;High;M555030;X
+9505684;Chief of Army;Ibrahim Abboud;1940;1970;1999;SC;Combat Engineering Doctrine;High;M555030;X
+9505685;Chief of Staff;Kamal Hassan Ali;1950;1970;1999;SL;School of Manoeuvre;High;LKamal_Hassan_Ali;X
+9505686;Chief of Army;Kamal Hassan Ali;1950;1970;1999;SL;Armoured Spearhead Doctrine;High;LKamal_Hassan_Ali;X
+9505687;Head of Military Intelligence;Kamal Hassan Ali;1950;1970;1999;SL;Technical Specialist;High;LKamal_Hassan_Ali;X
+9505688;Minister of Armament;Kamal Hassan Ali;1950;1970;1999;SL;Tank Proponent;High;LKamal_Hassan_Ali;X
+9505689;Minister of Armament;Mohamed Hafez Ismail;1948;1970;1999;SD;Reformer;High;MMohamed_Hafez_Ismail;X
+9505690;Chief of Army;Mohamed Hafez Ismail;1948;1970;1999;SD;Guns and Butter Doctrine;High;MMohamed_Hafez_Ismail;X
+9505691;Foreign Minister;Mohamed Hafez Ismail;1954;1970;1999;SD;General Staffer;High;MMohamed_Hafez_Ismail;X
+9505692;Chief of Staff;Saad Eddin el-Shazly;1953;1970;1999;SL;Commando Doctrine Staff;High;LSaad_Eddin_el-Shazly;X
+9505693;Chief of Army;Saad Eddin el-Shazly;1953;1970;1999;SL;Commando Doctrine Army;High;LSaad_Eddin_el-Shazly;X
+9505694;Chief of Navy;Albrecht Obermaier;1944;1970;1999;SC;Open Seas Doctrine;High;LAlbrecht_Obermaier;X
+9505695;Chief of Air Force;Werner Junck;1939;1970;1999;SC;Air Superiority Doctrine;High;LWerner_Junck;X
+9505696;Chief of Staff;Wilhelm Fahrmbacher;1937;1970;1999;SC;School of Fire Support;High;L55;X
+9505697;Chief of Army;Oskar Munzel;1937;1970;1999;SC;Armoured Spearhead Doctrine;High;LOskar_Munzel;X
+9505698;Chief of Army;Artur Schmitt;1938;1970;1999;SC;Guns and Butter Doctrine;High;LArtur_Schmitt;X
+9505699;Head of State;Anwar Sadat;1950;1970;1999;PA;Stern Imperialist;High;EGY Anwar Sadat;X
+9505700;Head of Government;Anwar Sadat;1950;1970;1999;PA;Silent Workhorse;High;EGY Anwar Sadat;X
+9505701;Chief of Air Force;Emile Boustany;1945;1970;1999;SC;Aviation Organizer;Very High;unknownminister;X
+9505702;Chief of Staff;Iskandar Ghanem;1947;1970;1999;SC;School of Defence;Very High;unknownminister;X
+9505703;Chief of Navy;Iskandar Ghanem;1947;1970;1999;SC;Coastal Defence Doctrine;Very High;unknownminister;X
+9505704;Chief of Air Force;Iskandar Ghanem;1947;1970;1999;SC;Air Defence Doctrine;Very High;unknownminister;X
+9505705;Head of Military Intelligence;Jean Njeim;1948;1970;1999;SC;Technical Specialist;Very High;LJean_Njeim;X
+9505706;Minister of Armament;Fouad Shehab;1944;1970;1999;ML;Reformer;Very High;unknownminister;X
+9505707;Chief of Army;Fouad Shehab;1944;1970;1999;ML;Guns and Butter Doctrine;Very High;unknownminister;X
+9505708;Foreign Minister;Fouad Shehab;1944;1970;1999;ML;General Staffer;Very High;unknownminister;X
+9505709;Head of Government;Fouad Shehab;1944;1970;1999;ML;Reformist Soldierhog;Very High;unknownminister;X
+9505710;Chief of Staff;Aram Karamanoukian;1948;1970;1999;SL;School of Fire Support;Very High;LAram_Karamanoukian;X
+9505711;Chief of Army;Aram Karamanoukian;1948;1970;1999;SL;Decisive Battle Doctrine;Very High;LAram_Karamanoukian;X
+9505712;Chief of Army;Adnan al-Malki;1949;1970;1999;LWR;Doctrine of Autonomy;Very High;LAdnan_al-Malki;X
+9505713;Head of Military Intelligence;Jamal al-Faisal;1954;1970;1999;SD;Logistics Specialist;Very High;LJamal_al-Faisal;X
+9505714;Chief of Staff;Jamal al-Faisal;1954;1970;1999;SD;School of Manoeuvre;Very High;LJamal_al-Faisal;X
+9505715;Chief of Army;Jamal al-Faisal;1954;1970;1999;SD;Guns and Butter Doctrine;Very High;LJamal_al-Faisal;X
+9505716;Chief of Staff;Saleh Saeb al-Jubouri;1944;1970;1999;SC;School of Mass Combat;Very High;LSaleh_Saeb_al-Jubouri;X
+9505717;Head of Military Intelligence;Said Ramadan;1955;1970;1999;SC;Political Specialist;Very High;EGY Said Ramadan;X
+9505718;Chief of Air Force;Sami Fattah;1941;1970;1999;SC;Carpet Bombing Doctrine;Very High;LSami_Fattah;X
+9505719;Chief of Air Force;Jalal al-Awqati;1946;1970;1999;LWR;Army Aviation Doctrine;Very High;LJalal_al-Awqati;X
+9505720;Chief of Staff;Muhammad Rafiq Arif Amin;1941;1970;1999;SC;School of Defence;Very High;LMuhammad_Rafiq_Arif_Amin;X
+9505721;Chief of Army;Ghazi al-Daghistani;1948;1970;1999;SC;Combat Engineering Doctrine;Very High;LGhazi_Mohammed_al-Daghistani;X
+9505722;Minister of Armament;Hassan Allam;1936;1970;1999;SC;Construction Magnate;Very High;kaiserreich_EGY_Hassan_Allam;X
+9505723;Foreign Minister;Hassan Hudaybi;1936;1970;1999;SC;Ideological Crusader;Very High;kaiserreich_EGY_Hassan_Hudaybi;X
+9505724;Minister of Security;Hassan Hudaybi;1936;1970;1999;SC;Crime Fighter;Very High;kaiserreich_EGY_Hassan_Hudaybi;X
+9505725;Minister of Security;Kamil Rahim;1936;1970;1999;SL;Media Magnate;Very High;kaiserreich_EGY_Kamil_Rahim;X
+9505726;Head of Military Intelligence;Kamil Rahim;1936;1970;1999;SL;Political Specialist;Very High;kaiserreich_EGY_Kamil_Rahim;X
+9505727;Foreign Minister;Mahmoud Fawzi;1936;1970;1999;SC;Great Compromiser;Very High;kaiserreich_EGY_Mahmoud_Fawzi;X
+9505728;Minister of Security;Mahmud Shaltut;1936;1970;1999;SC;Man of the People;Very High;kaiserreich_EGY_Mahmud_Shaltut;X
+9505729;Minister of Armament;Mohamed Farghaly;1936;1970;1999;SC;Brilliant Marine Engineer;Very High;kaiserreich_EGY_Mohamed_Farghaly;X
+9505730;Chief of Air Force;Mohammed Sidqi;1936;1970;1999;NS;Aviation Organizer;Very High;kaiserreich_EGY_Mohammed_Sidqi;X
+9505731;Minister of Armament;Mohammed Sidqi;1936;1970;1999;NS;Air to Ground Proponent;Very High;kaiserreich_EGY_Mohammed_Sidqi;X
+9505732;Minister of Security;Mohammed Tewfik;1936;1970;1999;NS;Efficient Sociopath;Very High;kaiserreich_EGY_Mohammed_Tewfik;X
+9505733;Head of Military Intelligence;Mohammed Tewfik;1936;1970;1999;NS;Logistics Specialist;Very High;kaiserreich_EGY_Mohammed_Tewfik;X
+9505734;Minister of Armament;Mohammed Tewfik;1936;1970;1999;NS;Mixed Economy;Very High;kaiserreich_EGY_Mohammed_Tewfik;X
+9505735;Minister of Security;Muhammad Haykal;1936;1970;1999;SL;Silent Lawyer;Very High;kaiserreich_EGY_Muhammad_Haykal;X
+9505736;Chief of Navy;Salah Salem;1948;1970;1999;FA;Indirect Approach Doctrine;Very High;kaiserreich_EGY_Salah_Salem;X
+9505737;Head of Military Intelligence;Taha Hussein;1936;1970;1999;SL;Logistics Specialist;Very High;kaiserreich_EGY_Taha_Hussein;X
+9505738;Foreign Minister;Taha Hussein;1936;1970;1999;SL;Biased Intellectual;Very High;kaiserreich_EGY_Taha_Hussein;X
+9505739;Minister of Security;Youssef Zulficar;1936;1970;1999;PA;Silent Lawyer;Very High;kaiserreich_EGY_Youssef_Zulficar;X
+9505740;Minister of Armament;Salah Salem;1948;1970;1999;FA;Artillery Proponent;Very High;kaiserreich_EGY_Salah_Salem;X
+9505741;Minister of Security;Salah Salem;1948;1970;1999;FA;Back Stabber;Very High;kaiserreich_EGY_Salah_Salem;X
+9505742;Chief of Army;Salah Salem;1948;1970;1999;FA;Innovative Artillery Officer;Very High;kaiserreich_EGY_Salah_Salem;X
+9505743;Head of State;Hassan al-Banna;1936;1970;1999;SC;Die-hard Reformer;Very High;EGY Hassan al-Banna;X
+9505744;Head of State;Abd al-Karim Qasim;1958;1970;1999;LWR;Autocratic Charmer;Very High;LAbd_al-Karim_Qasim;X
+9505745;Head of Government;Abd al-Karim Qasim;1958;1970;1999;LWR;Respected War Hero;Very High;LAbd_al-Karim_Qasim;X
+9505746;Minister of Armament;Abd al-Karim Qasim;1958;1970;1999;LWR;Planned Economy Proponent;Very High;LAbd_al-Karim_Qasim;X
+9505747;Chief of Staff;Abd al-Karim Qasim;1958;1970;1999;LWR;School of Manoeuvre;Very High;LAbd_al-Karim_Qasim;X
+9505748;Chief of Army;Abd al-Karim Qasim;1958;1970;1999;LWR;Elastic Defence Doctrine;Very High;LAbd_al-Karim_Qasim;X
+9505749;Chief of Army;Taher Abdul Ghafour al-Atraji;1948;1970;1999;SC;Armoured Spearhead Doctrine;Very High;LTaher_Abdul_Ghafour_al-Atraji;X
+9505750;Chief of Army;Khalil Jassim al-Dabbagh;1949;1970;1999;ML;Commando Doctrine Army;Very High;LKhalil_Jassim_al-Dabbagh;X

@@ -30,3 +30,35 @@ AST;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 2250001;ASIS;T2250001;6;1952;2013;individual_courage;rt_user_2;small_unit_tactics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 2250002;Australian Aerospace;T2250002;4;1986;2000;rt_user_1;aeronautics;avionics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 2250003;Lithgow Small Arms Factory;T2250003;3;1912;2000;rt_user_3;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000240;Government Aircraft Factories;T_AST_DAP;4;1939;1944;aeronautics;fighter_design;mechanics;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000241;Williamstown Naval Dockyard;100018;4;1874;2000;naval_engineering;naval_artillery;general_equipment;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000242;ANZAC Arsenal;T313;5;1930;2000;artillery;general_equipment;munitions;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000243;Charles Ruwolt Pty Ltd.;T_AST_CharlesRuwolt;5;1930;2000;artillery;mechanics;munitions;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000244;Howard Florey;T_AST_Howard_Walter_Florey;5;1941;1968;chemistry;medicine;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000245;Robert Nimmo;T_AST_Robert_Harold_Nimmo;5;1936;1951;small_unit_tactics;decentralized_execution;combined_arms_focus;maneuver_tactics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000246;Lawrence Wackett;T90080;6;1930;1947;rocketry;aeronautics;management;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000247;Percival Aircraft Co.;T_AST_Percival_Aircraft;5;1933;2000;aeronautics;fighter_design;mechanics;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+13000000;Ford Motors Australia;T503;6;1925;2000;mechanics;industrial_engineering;management;technical_efficiency;vehicle_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+13000001;Faulding's Pharmaceuticals;T2250003;4;1848;2030;medicine;chemistry;general_equipment;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+2250004;Advisory Council of Science and Industry;T2250004;5;1915;1926;chemistry;management;industrial_engineering;mechanics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+2250005;CSIR;T514;7;1926;1949;chemistry;management;industrial_engineering;mechanics;electronics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+2250006;Australian Flying Corps School;T2250006;4;1912;1921;fighter_tactics;bomber_tactics;piloting;individual_courage;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+2250007;Royal Australian Flight School;T2250006;5;1921;1930;fighter_tactics;bomber_tactics;piloting;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+2250008;Royal Australian Airforce Flight School;T2250008;8;1930;2050;fighter_tactics;bomber_tactics;seamanship;training;centralized_execution;decentralized_execution;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+2250009;David Unaipon;T2250009;8;1910;1965;medicine;industrial_engineering;nuclear_physics;chemistry;electronics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+2250010;Frank John Fenner;T2250010;10;1938;2010;chemistry;medicine;management;electronics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+2250011;Sir Charles Kingsford Smith;T2250011;7;1914;1935;fighter_design;bomber_design;aircraft_testing;avionics;technical_efficiency;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+2250012;Australian Special Investigation Organisation;T2250012;5;1949;2050;rt_user_2;electronics;small_unit_tactics;training;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900057;University of Adelaide (School of Physical Sciences);NWO3_TT_UNIVERSITY;7;1874;2000;technical_efficiency;management;training;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900058;University of Melbourne (School of Physics);NWO3_TT_UNIVERSITY;7;1853;2000;nuclear_physics;electronics;technical_efficiency;management;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900060;Woomera Rocket Range (Weapons Research Establishment);NWO3_TT_LAB;7;1947;2000;technical_efficiency;aeronautics;rocketry;artillery;munitions;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900061;CSIRAC Computing Project (CSIR);NWO3_TT_LAB;7;1949;2000;electronics;technical_efficiency;management;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900062;DSTO (Defence Science and Technology Organisation);NWO3_TT_LAB;7;1974;2000;electronics;technical_efficiency;mechanics;aeronautics;rocketry;avionics;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900063;Commonwealth Aircraft Corporation (CAC);NWO3_TT_COMPANY;7;1936;2000;technical_efficiency;industrial_engineering;mechanics;aeronautics;aircraft_testing;fighter_design;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900064;Amalgamated Wireless Australasia (AWA);NWO3_TT_COMPANY;8;1913;2000;electronics;technical_efficiency;industrial_engineering;mechanics;avionics;naval_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900065;Mark Oliphant;NWO3_AST_mark_oliphant;8;1901;1999;technical_efficiency;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900066;John Eccles;NWO3_TT_SCIENTIST;7;1903;1997;technical_efficiency;chemistry;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900068;Ruby Payne-Scott;NWO3_AST_ruby_payne_scott;7;1912;1981;mathematics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900069;David Warren;NWO3_AST_david_warren;6;1925;1999;technical_efficiency;aeronautics;aircraft_testing;general_equipment;mechanics;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900070;Henry Harry Piddington;NWO3_TT_ENGINEER;6;1908;1983;electronics;avionics;technical_efficiency;mechanics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900072;William Hudson;NWO3_TT_ENGINEER;6;1896;1978;technical_efficiency;management;mechanics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

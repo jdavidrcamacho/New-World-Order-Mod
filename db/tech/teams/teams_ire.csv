@@ -18,3 +18,11 @@ IRE;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 125017;Richard Mulcahy;100171;4;1922;2000;small_unit_tactics;infantry_focus;individual_courage;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 125018;Irish Volunteers;100172;2;1913;1919;general_equipment;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 125019;Royal Irish Army;100173;4;2000;2000;general_equipment;artillery;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000653;Henry George Ferguson;T_IRE_Henry_George_Ferguson;4;1930;1960;aeronautics;mechanics;technical_efficiency;vehicle_engineering;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000654;Harland & Wolff;100166;6;1930;2000;naval_engineering;naval_artillery;carrier_design;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000655;Curragh Military College;100166;4;1930;2000;small_unit_tactics;decentralized_execution;infantry_focus;artillery;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000656;James Mackie & Sons;KR James Mackie & Sons;4;1930;2000;artillery;mechanics;general_equipment;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000657;Maxol;KR Maxol;4;1930;2000;chemistry;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000658;Tom Barry;KR Tom Barry;5;1930;1946;small_unit_tactics;individual_courage;maneuver_tactics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000659;Short Brothers Ireland;KR Short Brothers;5;1930;2000;aeronautics;bomber_design;munitions;rocketry;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000660;Irish Air Corps;100166;3;1930;2000;bomber_tactics;centralized_execution;piloting;aeronautics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

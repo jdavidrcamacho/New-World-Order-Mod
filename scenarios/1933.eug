@@ -6,26 +6,11 @@ header =
   selectable = { AFG ALB ARG AST AUS BEL BHU BOL BRA BUL CAN CGX CHC CHI CHL COL COS CSX CUB CXB CYN CZE DEN DOM ECU EGY ENG EST ETH FIN FRA GER GRE GUA HAI HOL HON HUN IRE IRQ ITA 
 		 JAP LAT LIB LIT LUX MAN MEX MON NEP NIC NOR NZL OMN PAN PAR PER POL POR PRU ROM SOV SWE SAF SAL SAU SCH SIA SIK SPR TAN TIB TUR URU USA VEN YEM YUG U02 U06 U03 U04 U05 U60
          UPE      }
+  GER        = { picture = "scenarios\data\propaganda_ger_1933.bmp" flag_ext = _weimar }
   ENG        = { }
   FRA        = { }
-  ITA        = { }
-  GER        = { picture = "scenarios\data\propaganda_GER_1933.bmp" flag_ext = _weimar }
-  SOV        = { picture = "scenarios\data\propaganda_SOV_1936.bmp" }
-  POL        = { }
-  JAP        = { }
-  CHI        = { }
-  CHC 	     = { } 
-  CAN        = { }
-  USA        = { picture = "scenarios\data\propaganda_USA_1933.bmp" }
-  ARG 	     = { }
-  AST 	     = { }
-  BRA 	     = { }
-  CZE 	     = { }
-  FIN 	     = { }
-  HUN 	     = { }
-  ROM 	     = { }
-  SPR 	     = { }
-  U02 	     = { }
+  SOV        = { }
+  USA        = { }
 }
 globaldata =
 { startdate = { year = 1933 month = march day = 3 }
@@ -658,24 +643,24 @@ sleepevent = {
 }
 
 # ###################
-event      = "db\events\AI\AI_GER.txt"
+event      = "db\events\AI\ai_ger.txt"
 event      = "db\events\AI\AI_Other.txt"
-event      = "db\events\AI\AI_JAP.txt"
-event      = "db\events\AI\AI_ENG.txt"
-event      = "db\events\AI\AI_SOV.txt"
+event      = "db\events\AI\ai_jap.txt"
+event      = "db\events\AI\ai_eng.txt"
+event      = "db\events\AI\ai_sov.txt"
 event      = "db\events\AI\AI_FRA.txt"
 event      = "db\events\AI\AI_USA.txt"
 event      = "db\events\AI\AI_ITA.txt"
-event      = "db\events\AI\AI_sov_spheres.txt"
+event      = "db\events\AI\AI_SOV_Spheres.txt"
 event      = "db\events\AI\AI_ROM.txt"
 event      = "db\events\AI\AI_FIN.txt"
-event      = "db\events\AI\AI_HUN.txt"
+event      = "db\events\AI\ai_hun.txt"
 event      = "db\events\AI\AI_TUR.txt"
 event      = "db\events\AI\AI_SPA.txt"
 event      = "db\events\AI\AI_SPR.txt"
 event      = "db\events\AI\AI_SWE.txt"
 event      = "db\events\AI\AI_YUG.txt"
-event      = "db\events\AI\AI_BUL.txt"
+event      = "db\events\AI\ai_bul.txt"
 event      = "db\events\AI\AI_MEX.txt"
 event      = "db\events\AI\AI_BRA.txt"
 event      = "db\events\AI\AI_HON.txt"
@@ -713,6 +698,8 @@ event      = "db\events\AI\AI_BEL.txt"
 event      = "db\events\AI\AI_PHI.txt"
 
 event 	   = "db\events\DayofDecision.txt"
+event 	   = "db\events\NWO3-GermanCivilWar.txt"
+event 	   = "db\events\NWO3-GermanCivilWarSupport.txt"
 event 	   = "db\events\China\1933-CHI-Pre-Long-March.txt"
 event 	   = "db\events\China\1928-CHI-Nanjing-Decade.txt"
 event 	   = "db\events\China\1933-CHI-UPE-First-East-Turkestan-War.txt"
@@ -721,14 +708,12 @@ event 	   = "db\events\China\1933-CHC-Domestic.txt"
 event 	   = "db\events\China\1928-UCH-Unification.txt"
 event 	   = "db\events\China\1933-CHC-Long-March.txt"
 event 	   = "db\events\China\1933-CHC-Long-March-Generated.txt"
-event 	   = "db\events\China\1933-CHI-JAP-Relations.txt"
+event 	   = "db\events\NWO3-EastAsia1933.txt"
 event 	   = "db\events\China\1937-CHI-United-Front.txt"
 event 	   = "db\events\China\1937-CHI-Minor-Warlords.txt"
 event 	   = "db\events\China\1937-CHI-Shanghai-Nanjing.txt"
 event 	   = "db\events\Japan\1933-MAN-Manchukuo.txt"
-event 	   = "db\events\Japan\1933-JAP-Domestic.txt"
-event 	   = "db\events\Japan\1933-JAP-North-Strike.txt"
-event 	   = "db\events\Japan\1937-JAP-Marco-Polo.txt"
+event      = "db\events\1940s_events.txt"
 
 
 # Includes for global data

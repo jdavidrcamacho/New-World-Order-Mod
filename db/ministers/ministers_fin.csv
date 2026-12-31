@@ -265,3 +265,92 @@ FIN;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 145348;Minister of Armament;Emil Skog;1948;1958;1958;SC;Military Entrepreneur;High;FIN30;X
 145349;Minister of Armament;Kauno Kleemola;1954;1966;1966;SC;Construction Magnate;High;FIN31;X
 145350;Chief of Air Force;Olavi Seeve;1958;1966;1966;SC;Air Superiority Doctrine;Very High;FIN32;X
+9506283;Head of State;H.K.M. Fredrik Kaarle I;1936;1964;1999;PA;Weary Stiffneck;High;kaiserreich vaino;X
+9506284;Chief of Staff;K.L. Oesch;1936;1964;1999;SC;School of Fire Support;High;M29007;X
+9506285;Chief of Army;Hugo Österman;1936;1964;1999;SC;Guns and Butter Doctrine;Medium;M29008;X
+9506286;Chief of Navy;Väinö Valve;1936;1964;1999;SC;Base Control Doctrine;High;M29009;X
+9506287;Chief of Air Force;Jarl Lundqvist;1936;1964;1999;SC;Carpet Bombing Doctrine;Very High;M29010;X
+9506288;Head of Government;Väinö Tanner;1936;1964;1999;SD;Silent Workhorse;High;kai_vaitan;X
+9506289;Head of Government;Kaarlo Juhlo Stahlberg;1936;1964;1999;SC;Flamboyant Tough Guy;High;kai_kaarljuh;X
+9506290;Head of State;H.K.M. Moritz I;1936;1964;1999;PA;Stern Imperialist;High;wolfgang;X
+9506291;Head of Government;Carl G. Mannerheim;1936;1947;1999;SC;Flamboyant Tough Guy;High;M29034;X
+9506292;Head of State;H.K.M. Kaarle II;1936;1964;1999;PA;Insignificant Layman;High;kaarle;X
+9506293;Head of State;H.K.M. Moritz I;1936;1964;1999;ML;Popular Figurehead;High;wolfgang;X
+9506294;Head of State;Risto Ryti;1940;1964;1999;ML;Weary Stiffneck;High;unknownminister;X
+9506295;Head of State;Risto Ryti;1940;1964;1999;SC;Weary Stiffneck;High;unknownminister;X
+9506296;Head of State;Risto Ryti;1943;1964;1999;PA;Weary Stiffneck;High;unknownminister;X
+9506297;Head of State;Bruno Salmiala;1936;1964;1999;FA;Ruthless Powermonger;High;unknownminister;X
+9506298;Head of Government;Aimo Cajander;1937;1964;1999;ML;Happy Amateur;High;unknownminister;X
+9506299;Head of Government;Jarl Lundqvist;1943;1964;1999;ML;Smiling Oilman;High;M29010;X
+9506300;Head of Government;Risto Ryti;1939;1964;1999;SC;Backroom Backstabber;High;unknownminister;X
+9506301;Head of Government;Kyosti Järvinen;1946;1964;1999;SC;Silent Workhorse;High;unknownminister;X
+9506302;Head of Government;Edwin H. Linkomies;1943;1964;1999;SC;Naive Optimist;High;unknownminister;X
+9506303;Head of Government;Vihtori Kosola;1936;1964;1999;FA;Silent Workhorse;High;kaiserreich VihtoriKosola;X
+9506304;Foreign Minister;Kaarle V. Voionmaa;1938;1964;1999;ML;Apologetic Clerk;Medium;unknownminister;X
+9506305;Foreign Minister;Carl J. Enckell;1944;1964;1999;ML;Great Compromiser;Medium;unknownminister;X
+9506306;Foreign Minister;Hilja Riipinen;1936;1964;1999;FA;Ideological Crusader;High;unknownminister;X
+9506307;Foreign Minister;Hella Wuolijoki;1942;1964;1999;ST;Great Compromiser;Low;unknownminister;X
+9506308;Minister of Armament;Viljam Sinisalo;1936;1964;1999;SD;Strategic Air Proponent;Medium;unknownminister;X
+9506309;Minister of Armament;K.A. Fagerholm;1943;1964;1999;SD;Laissez-Faire Capitalist;Medium;unknownminister;X
+9506310;Minister of Armament;Aimo Cajander;1939;1964;1999;ML;Resource Industrialist;Medium;unknownminister;X
+9506311;Minister of Armament;Väinö L. Valve;1944;1964;1999;ML;Military Entrepreneur;Medium;M29009;X
+9506312;Minister of Armament;Jarl Lundqvist;1946;1964;1999;ML;Air to Sea Proponent;Very High;M29010;X
+9506313;Minister of Armament;Leonard Grandell;1939;1964;1999;SC;Laissez-Faire Capitalist;Medium;unknownminister;X
+9506314;Minister of Armament;Edwin H. Linkomies;1944;1964;1999;SC;Administrative Genius;Medium;unknownminister;X
+9506315;Minister of Armament;Karl R. Waldén;1944;1964;1999;PA;Resource Industrialist;Medium;unknownminister;X
+9506316;Minister of Armament;Vihtori Kosola;1936;1964;1999;FA;Infantry Proponent;Low;kaiserreich VihtoriKosola;X
+9506317;Minister of Armament;Mauritz Rosenberg;1939;1964;1999;ST;Resource Industrialist;Low;unknownminister;X
+9506318;Minister of Security;Urho K. Kekkonen;1936;1964;1999;SD;Compassionate Gentleman;Medium;unknownminister;X
+9506319;Minister of Security;Hugo Emil Aattela;1943;1964;1999;SD;Prince of Terror;Medium;unknownminister;X
+9506320;Minister of Security;Olavi I. Kojala;1946;1964;1999;SD;Crime Fighter;Medium;unknownminister;X
+9506321;Minister of Security;Richard Lorentz;1936;1964;1999;ML;Crime Fighter;Medium;unknownminister;X
+9506322;Minister of Security;Ernst V.L. von Born;1941;1964;1999;ML;Silent Lawyer;Medium;unknownminister;X
+9506323;Minister of Security;Väinö L. Valve;1943;1964;1999;ML;Compassionate Gentleman;Medium;M29009;X
+9506324;Minister of Security;Kyosti Järvinen;1943;1964;1999;SC;Silent Lawyer;Medium;unknownminister;X
+9506325;Minister of Security;Risto Ryti;1946;1964;1999;SC;Back Stabber;High;unknownminister;X
+9506326;Minister of Security;Bruno Salmiala;1936;1964;1999;FA;Back Stabber;Medium;unknownminister;X
+9506327;Minister of Security;Yrjö Leino;1939;1964;1999;ST;Man of the People;Low;unknownminister;X
+9506328;Head of Military Intelligence;Hjalmar F. Procope;1936;1964;1999;ML;Political Specialist;High;M29123;X
+9506329;Head of Military Intelligence;Berndt R. von Fieandt;1943;1964;1999;ML;Technical Specialist;High;unknownminister;X
+9506330;Head of Military Intelligence;Väinö Valve;1939;1964;1999;SC;Naval Intelligence Specialist;High;M29009;X
+9506331;Head of Military Intelligence;Vihtori Kosola;1936;1964;1999;FA;Industrial Specialist;Very High;kaiserreich VihtoriKosola;X
+9506332;Head of Military Intelligence;Tuure Lehen;1939;1964;1999;ST;Political Specialist;High;unknownminister;X
+9506333;Chief of Staff;Leonard Grandell;1936;1964;1999;SD;School of Fire Support;Very High;unknownminister;X
+9506334;Chief of Staff;Hugo Österman;1936;1964;1999;SC;School of Mass Combat;Medium;M29008;X
+9506335;Chief of Staff;Carl G. Mannerheim;1936;1947;1999;SC;School of Defence;Very High;M29034;X
+9506336;Chief of Staff;Kurt Wallenius;1936;1964;1999;FA;School of Psychology;High;unknownminister;X
+9506337;Chief of Army;Kaarle Voinonmaa;1936;1964;1999;SD;Guns and Butter Doctrine;Very High;unknownminister;X
+9506338;Chief of Army;K.L. Oesch;1936;1964;1999;SC;Elastic Defence Doctrine;High;M29007;X
+9506339;Chief of Army;Carl G. Mannerheim;1941;1947;1999;SC;Static Defence Doctrine;Very High;M29034;X
+9506340;Chief of Army;Vilho Helanen;1936;1964;1999;FA;Static Defence Doctrine;High;unknownminister;X
+9506341;Chief of Navy;Lauri Tiainen;1936;1964;1999;FA;Decisive Naval Battle Doctrine;Medium;unknownminister;X
+9506342;Chief of Navy;Jaakko Rahola;1939;1964;1999;ST;Indirect Approach Doctrine;Very High;unknownminister;X
+9506343;Chief of Air Force;Valio Porvari;1936;1964;1999;SD;Army Aviation Doctrine;Very High;unknownminister;X
+9506344;Foreign Minister;Carl J. Enckell;1944;1964;1999;PA;Biased Intellectual;Medium;unknownminister;X
+9506345;Head of Government;Karl R. Waldén;1940;1964;1999;SC;Happy Amateur;Medium;unknownminister;X
+9506346;Head of Government;Edwin H. Linkomies;1936;1964;1999;PA;Naive Optimist;High;unknownminister;X
+9506347;Head of State;Carl G. Mannerheim;1936;1947;1999;SC;Resigned Generalissimo;High;M29034;X
+9506348;Head of State;The Tsar Of All Russians;1936;1964;1999;PA;Popular Figurehead;High;unknownminister;X
+9506349;Head of State;Vihtori Kosola;1936;1964;1999;NS;Powerhungry Demagogue;Very High;kaiserreich VihtoriKosola;X
+9506350;Head of State;The Tsar Of All Russians;1936;1964;1999;SC;Popular Figurehead;High;unknownminister;X
+9506351;Head of Government;Carl G. Mannerheim;1936;1947;1999;PA;Flamboyant Tough Guy;High;M29034;X
+9506352;Head of State;Under Russian protectorate;1936;1964;1999;PA;Weary Stiffneck;High;rusprotectorate;X
+9506353;Head of State;Under Russian protectorate;1936;1964;1999;SC;Weary Stiffneck;High;rusprotectorate;X
+9506354;Chief of Air Force;Reino Evert Artola;1946;1964;1999;SD;Air Superiority Doctrine;High;MReino_Artola;X
+9506355;Chief of Air Force;Rolf Birger Ek;1946;1964;1999;SL;Naval Aviation Doctrine;High;LRolf_Birger_Ek;X
+9506356;Chief of Staff;Ilmari Karhu;1944;1964;1999;SD;School of Manoeuvre;High;LIlmari_Karhu;X
+9506357;Chief of Staff;Ruben Lagus;1940;1964;1999;SC;School of Manoeuvre;High;unknownminister;X
+9506358;Chief of Army;Ruben Lagus;1940;1964;1999;SC;Armoured Spearhead Doctrine;High;unknownminister;X
+9506359;Chief of Army;Erik Heinrichs;1930;1964;1999;ML;Commando Doctrine Army;High;unknownminister;X
+9506360;Chief of Staff;Kustaa Tapola;1939;1964;1999;SC;School of Psychology;High;unknownminister;X
+9506361;Chief of Army;Kustaa Tapola;1939;1964;1999;SC;Doctrine of Autonomy;High;unknownminister;X
+9506362;Chief of Staff;Uolevi Poppius;1947;1964;1999;SD;School of Fire Support;High;LUolevi_Poppius;X
+9506363;Chief of Staff;Väinö Vainio;1947;1964;1999;SL;School of Defence;High;LVaino_Vainio;X
+9506364;Head of Military Intelligence;Reino Jalmari Castrén;1941;1964;1999;PA;Logistics Specialist;High;MReino_Castren;X
+9506365;Minister of Security;Reino Jalmari Castrén;1941;1964;1999;PA;Secret Police Chief;High;MReino_Castren;X
+9506366;Minister of Armament;Reino Jalmari Castrén;1941;1964;1999;PA;Construction Magnate;High;MReino_Castren;X
+9506367;Minister of Armament;Jaakko Rahola;1939;1964;1999;ST;Submarine Proponent;Very High;unknownminister;X
+9506368;Chief of Navy;Oiva Tapio Koivisto;1940;1964;1999;SD;Base Control Doctrine;High;unknownminister;X
+9506369;Chief of Staff;Kai L.I. Savonjousi;1940;1964;1999;SD;School of Manoeuvre;High;LKai_Savonjousi;X
+9506370;Chief of Army;Kai L.I. Savonjousi;1940;1964;1999;SD;Armoured Spearhead Doctrine;High;LKai_Savonjousi;X
+9506371;Chief of Army;Vilho Petter Nenonen;1936;1960;1999;PA;Innovative Artillery Officer;High;unknownminister;X

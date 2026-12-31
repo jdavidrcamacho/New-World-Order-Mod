@@ -280,3 +280,270 @@ BRA;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 160344;Minister of Security;Octávio de Medeiros;1980;2006;2006;PA;Crime Fighter;Very High;BR5;X
 160345;Chief of Army;João Figueiredo;1980;2000;2013;PA;Guns and Butter Doctrine;High;BR6;X
 160346;Chief of Air Force;Alfredo Karam;1980;2020;2020;PA;Naval Aviation Doctrine;High;BR8;X
+9501302;Head of Government;Fernando de Melo Viana;1936;1964;1999;SC;Backroom Backstabber;High;Kaiserreich Fernando de Melo Viana;X
+9501303;Minister of Security;Mario de Pimentel Brandão;1936;1964;1999;SD;Crooked Kleptocrat;High;M34080;X
+9501304;Chief of Staff;Henrique Teixeira Lott;1936;1964;1999;LWR;School of Fire Support;Medium;M34027;X
+9501305;Chief of Navy;Jorge Dodsworth Martins;1936;1964;1999;ML;Base Control Doctrine;Medium;M34029;X
+9501306;Head of State;Plinio Salgado;1936;1964;1999;NS;Powerhungry Demagogue;High;kaiserreich Pliniosalgado;X
+9501307;Head of State;Miguel Reale;1950;1964;1999;NS;Stern Imperialist;Medium;BRA_Miguel_Reale;X
+9501308;Head of State;Euclides Figueiredo;1936;1964;1999;NS;Autocratic Charmer;Medium;Euclides_Figueiredo;X
+9501309;Head of State;Eurico Gaspar Dutra;1936;1964;1999;PA;Weary Stiffneck;High;unknownminister;X
+9501310;Head of State;Carlos de Lima Cavalcanti;1936;1964;1999;PA;Ruthless Powermonger;Medium;BRA_Carlos_de_Lima_Cavalcanti;X
+9501311;Head of State;Olímpio de Melo;1936;1964;1999;SC;Weary Stiffneck;High;Kaiserreich Olímpio de Melo;X
+9501312;Head of State;Fernando de Melo Viana;1936;1964;1999;SC;Barking Buffoon;High;Kaiserreich Fernando de Melo Viana;X
+9501313;Head of State;Júlio Prestes;1936;1964;1999;ML;Pig-headed Isolationist;Medium;Julio_Prestes;X
+9501314;Head of State;Ernesto Dornelles;1943;1964;1999;SL;Resigned Generalissimo;Medium;Ernesto_Dornelles;X
+9501315;Head of State;Borges de Medeiros;1936;1964;1999;SL;Die-hard Reformer;Medium;Borges_de_Medeiros;X
+9501316;Head of State;Ildo Meneghetti;1936;1964;1999;SD;Benevolent Gentleman;Medium;Ildo_Meneghetti;X
+9501317;Head of State;Luis Carlos Prestes;1936;1964;1999;LWR;Reformist Soldierhos;High;BRA_Luis_Carlos_Prestes;X
+9501318;Head of State;Edgard Leuenroth;1936;1964;1999;LWR;Stern Imperialist;Medium;BRA_Edgard_Leuenroth;X
+9501319;Head of State;Lauro Reginaldo da Rocha;1948;1964;1999;LE;Die-hard Reformer;Medium;BRA_Lauro_Reginaldo_da_Rocha;X
+9501320;Head of State;Minervino de Oliveira;1936;1964;1999;LE;Benevolent Gentleman;Medium;BRA_Minervino_de_Oliveira;X
+9501321;Head of State;Astrojildo Pereira;1936;1964;1999;LE;Popular Figurehead;High;Kaiserreich Astrojildo Pereira;X
+9501322;Head of Government;Gustavo Barroso;1936;1964;1999;NS;Political Protege;Medium;BRA_Gustavo_Barroso;X
+9501323;Head of Government;Plinio Salgado;1936;1964;1999;NS;Backroom Backstabber;High;kaiserreich Pliniosalgado;X
+9501324;Head of Government;Euclides Figueiredo;1936;1964;1999;NS;Old General;Medium;Euclides_Figueiredo;X
+9501325;Head of Government;Monteiro Lobato;1945;1964;1999;FA;Smiling Oilman;Medium;BRA_Monteiro_Lobato;X
+9501326;Head of Government;Altino Arantes;1936;1964;1999;PA;Naive Optimist;Medium;Altino_Arantes;X
+9501327;Head of Government;João Pessoa;1936;1964;1999;PA;Political Protege;Medium;BRA_Joao_Pessoa;X
+9501328;Head of Government;Carlos de Lima Cavalcanti;1936;1964;1999;PA;Flamboyant Tough Guy;Medium;BRA_Carlos_de_Lima_Cavalcanti;X
+9501329;Head of Government;Miguel Costa;1936;1964;1999;PA;Old General;Medium;BRA_Miguel_Costa;X
+9501330;Head of Government;Artur da Silva Bernardes;1936;1964;1999;SC;Corporate Suit;High;Kaiserreich Artur da Silva Bernardes;X
+9501331;Head of Government;Olímpio de Melo;1936;1964;1999;SC;Happy Amateur;High;Kaiserreich Olímpio de Melo;X
+9501332;Head of Government;Júlio Prestes;1936;1964;1999;ML;Flamboyant Tough Guy;Medium;Julio_Prestes;X
+9501333;Head of Government;Prestes Maia;1936;1964;1999;ML;Backroom Backstabber;Medium;Prestes_Maia;X
+9501334;Head of Government;Borges de Medeiros;1936;1964;1999;SL;Silent Workhorse;Medium;Borges_de_Medeiros;X
+9501335;Head of Government;Ernâni do Amaral Peixoto;1936;1964;1999;SD;Old Admiral;Medium;BRA_Ernani_do_Amaral_Peixoto;X
+9501336;Head of Government;Hélio Carlomagno;1936;1964;1999;SD;Ambitious Union Boss;Medium;Helio_Carlomagno;X
+9501337;Head of Government;Luis Carlos Prestes;1936;1964;1999;LWR;Reformist Soldierhog;High;BRA_Luis_Carlos_Prestes;X
+9501338;Head of Government;João da Costa Pimenta;1936;1964;1999;LWR;Ambitious Union Boss;Medium;BRA_Joao_da_Costa_Pimenta;X
+9501339;Head of Government;Isidoro Dias Lopes;1936;1964;1999;LWR;Old General;Medium;BRA_Isidoro_Dias_Lopes;X
+9501340;Head of Government;Astrojildo Pereira;1936;1964;1999;LE;Ambitious Union Boss;High;Kaiserreich Astrojildo Pereira;X
+9501341;Head of Government;Lívio Xavier;1936;1964;1999;LE;Naive Optimist;Medium;BRA_Livio_Xavier;X
+9501342;Foreign Minister;Belisário Penna;1936;1964;1999;NS;Iron Fisted Brute;Medium;BRA_Belisario_Penna;X
+9501343;Foreign Minister;Plinio Salgado;1936;1964;1999;NS;Apologetic Clerk;Very High;kaiserreich Pliniosalgado;X
+9501344;Foreign Minister;Gustavo Barroso;1936;1964;1999;NS;Biased Intellectual;Medium;BRA_Gustavo_Barroso;X
+9501345;Foreign Minister;Luís da Câmara Cascudo;1936;1964;1999;FA;Ideological Crusader;Medium;BRA_Luis_da_Camara_Cascudo;X
+9501346;Foreign Minister;Pedro Leão Veloso;1944;1964;1999;PA;Great Compromiser;Medium;unknownminister;X
+9501347;Foreign Minister;José Maria Whitaker;1936;1964;1999;PA;Great Compromiser;Medium;Whitaker;X
+9501348;Foreign Minister;Augusto Frederico Schmidt;1946;1964;1999;PA;Great Compromiser;Medium;BRA_Augusto_Frederico_Schmidt;X
+9501349;Foreign Minister;Newton Cavalcanti;1944;1964;1999;PA;General Staffer;Medium;unknownminister;X
+9501350;Foreign Minister;Plínio Barreto;1936;1964;1999;SC;Biased Intellectual;Medium;Barreto;X
+9501351;Foreign Minister;Afrânio de Mello Franco;1939;1964;1999;SC;Great Compromiser;High;unknownminister;X
+9501352;Foreign Minister;Oswaldo Aranha;1938;1964;1999;SC;Biased Intellectual;Medium;unknownminister;X
+9501353;Foreign Minister;Samuel Leão Gracíe;1946;1964;1999;SC;Biased Intellectual;High;unknownminister;X
+9501354;Foreign Minister;Oscar Weinschenck;1936;1964;1999;SC;The Cloak N Dagger Schemer;High;unknownminister;X
+9501355;Foreign Minister;José de Macedo Soares;1936;1964;1999;SC;Iron Fisted Brute;Medium;unknownminister;X
+9501356;Foreign Minister;Acyr do Nascimento Paes;1943;1964;1999;ML;Biased Intellectual;Low;unknownminister;X
+9501357;Foreign Minister;Mario de Pimentel Brandão;1937;1964;1999;SD;The Cloak N Dagger Schemer;High;M34080;X
+9501358;Foreign Minister;Júlio de Mesquita Filho;1936;1964;1999;SD;Biased Intellectual;Medium;Julio_de_Mesquita_Filho;X
+9501359;Foreign Minister;Benjamim Mota;1936;1964;1999;SD;Apologetic Clerk;Medium;MBenjamim_Franklin_Silveira_daMota;X
+9501360;Foreign Minister;Ernâni do Amaral Peixoto;1936;1964;1999;SD;Ideological Crusader;Medium;BRA_Ernani_do_Amaral_Peixoto;X
+9501361;Foreign Minister;Walter Só Jobim;1936;1964;1999;LWR;Iron Fisted Brute;Medium;Valter_So_Jobim;X
+9501362;Foreign Minister;Antônio Candeias Duarte;1936;1964;1999;LWR;The Cloak N Dagger Schemer;Medium;MAntonio_Candeias_Duarte;X
+9501363;Foreign Minister;Reinaldo Ramos;1936;1964;1999;LWR;General Staffer;Medium;Reinaldo_Ramos;X
+9501364;Foreign Minister;Isidoro Dias Lopes;1936;1964;1999;LWR;General Staffer;Medium;BRA_Isidoro_Dias_Lopes;X
+9501365;Foreign Minister;Heitor Ferreira Lima;1936;1964;1999;LWR;Iron Fisted Brute;Medium;BRA_Heitor_Ferreira_Lima;X
+9501366;Foreign Minister;Patrícia Galvão;1950;1964;1999;LWR;Ideological Crusader;Medium;BRA_Patricia_Galvao;X
+9501367;Foreign Minister;Avelino Fóscolo;1936;1964;1999;LWR;Great Compromiser;Medium;BRA_Avelino_Foscolo;X
+9501368;Foreign Minister;Cristiano Cordeiro;1936;1964;1999;LE;Great Compromiser;Medium;BRA_Cristiano_Cordeiro;X
+9501369;Foreign Minister;Artur Campagnolli;1936;1964;1999;LE;Biased Intellectual;Medium;MArtur_Campagnolli;X
+9501370;Foreign Minister;Abílio de Nequete;1936;1964;1999;LE;Ideological Crusader;Medium;BRA_Abilio_de_Nequete;X
+9501371;Minister of Armament;Gustavo Barroso;1937;1964;1999;NS;Military Entrepreneur;Medium;unknownminister;X
+9501372;Minister of Armament;Euclides Figueiredo;1936;1964;1999;NS;Infantry Proponent;Medium;Euclides_Figueiredo;X
+9501373;Minister of Armament;Plinio Salgado;1936;1964;1999;NS;Military Entrepreneur;Medium;kaiserreich Pliniosalgado;X
+9501374;Minister of Armament;Raimundo Padilha;1940;1964;1999;FA;Corrupt Kleptocrat;Medium;BRA_Raimundo_Padilha;X
+9501375;Minister of Armament;Monteiro Lobato;1945;1964;1999;FA;Resource Industrialist;Medium;BRA_Monteiro_Lobato;X
+9501376;Minister of Armament;Getulio Vargas;1941;1964;1999;PA;Administrative Genius;High;M34001;X
+9501377;Minister of Armament;Marcondes Salgado;1936;1964;1999;PA;Military Entrepreneur;Medium;Marcondes_Salgado;X
+9501378;Minister of Armament;Antônio Ramos Caiado;1936;1964;1999;PA;Corrupt Kleptocrat;Medium;BRA_Antonio_Ramos_Caiado;X
+9501379;Minister of Armament;Café Filho;1936;1964;1999;SC;Military Entrepreneur;Low;unknownminister;X
+9501380;Minister of Armament;Ciccillo Matarazzo;1936;1964;1999;SC;Resource Industrialist;Medium;Ciccillo_Matarazzo;X
+9501381;Minister of Armament;José de Macedo Soares;1939;1964;1999;SC;Laissez-Faire Capitalist;Medium;unknownminister;X
+9501382;Minister of Armament;Elyseu da Fonseca Montarroyos;1945;1964;1999;SC;Air Superiority Proponent;High;unknownminister;X
+9501383;Minister of Armament;Armando de Sales Oliveira;1936;1964;1999;SC;Administrative Genius;Medium;Sales_De_Oliveira;X
+9501384;Minister of Armament;Curt Johannpeter;1936;1964;1999;ML;Administrative Genius;Medium;Curt_Johannpeter;X
+9501385;Minister of Armament;José Antônio Flores da Cunha;1936;1964;1999;SL;Infantry Proponent;Medium;Jose_Antonio_Flores_da_Cunha;X
+9501386;Minister of Armament;José Américo de Almeida;1937;1964;1999;SD;Resource Industrialist;Medium;unknownminister;X
+9501387;Minister of Armament;José Augusto Martins;1936;1964;1999;SD;Administrative Genius;Medium;Jose_Augusto_Martins;X
+9501388;Minister of Armament;Herculano de Carvalho e Silva;1936;1964;1999;SD;Military Entrepreneur;Medium;BRA_Herculano_de_Carvalho_e_Silva;X
+9501389;Minister of Armament;Henrique Smith Bayma;1936;1964;1999;SD;Military Entrepreneur;Medium;Henrique_Smith_Bayma;X
+9501390;Minister of Armament;Zenon de Almeida Budaszweksi;1936;1964;1999;LWR;Air Superiority Proponent;Medium;BRA_Zenon_de_Almeida;X
+9501391;Minister of Armament;Mário Pedrosa;1941;1964;1999;LWR;Administrative Genius;Medium;BRA_Mario_Pedrosa;X
+9501392;Minister of Armament;Manuel Cendón;1936;1964;1999;LWR;Military Entrepreneur;Medium;BRA_Manuel_Cendon;X
+9501393;Minister of Armament;Luis Carlos Prestes;1945;1964;1999;LWR;Strategic Air Proponent;Very Low;BRA_Luis_Carlos_Prestes;X
+9501394;Minister of Armament;Honório de Freitas Guimarães;1936;1964;1999;LWR;Infantry Proponent;Medium;unknown;X
+9501395;Minister of Armament;Elias Iltchenco;1936;1964;1999;LE;Resource Industrialist;Medium;BRA_Elias_Itchenco;X
+9501396;Minister of Armament;Hermogênio da Silva Fernandes;1936;1964;1999;LE;Tank Proponent;Medium;BRA_Hermogenio_da_Silva_Fernandes;X
+9501397;Minister of Security;Filinto Muller;1936;1964;1999;NS;Prince of Terror;Medium;M34006;X
+9501398;Minister of Security;Miguel Reale;1936;1964;1999;NS;Prince of Terror;Medium;BRA_Miguel_Reale;X
+9501399;Minister of Security;Belisário Penna;1936;1964;1999;NS;Silent Lawyer;Medium;BRA_Belisario_Penna;X
+9501400;Minister of Security;Euclides Figueiredo;1936;1964;1999;NS;Man of the People;Medium;Euclides_Figueiredo;X
+9501401;Minister of Security;Gustavo Capanema;1936;1964;1999;FA;Crime Fighter;Medium;BRA_Gustavo_Capanema;X
+9501402;Minister of Security;Lourival Fontes;1939;1964;1999;PA;Back Stabber;Medium;BRA_Lourival_Fontes;X
+9501403;Minister of Security;Tasso da Silveira;1936;1964;1999;PA;Silent Lawyer;Medium;BRA_Tasso_da_Silveira;X
+9501404;Minister of Security;Pedro Leão Veloso;1937;1964;1999;PA;Compassionate Gentleman;Medium;unknownminister;X
+9501405;Minister of Security;Anor Butler Maciel;1936;1964;1999;PA;Silent Lawyer;Medium;Anor_Butler_Maciel;X
+9501406;Minister of Security;Oscar Weinschenck;1941;1964;1999;SC;Silent Lawyer;High;unknownminister;X
+9501407;Minister of Security;João Bonumá;1947;1964;1999;ML;Crime Fighter;Medium;Joao_Bonuma;X
+9501408;Minister of Security;José Antônio Flores da Cunha;1936;1964;1999;SL;Crime Fighter;Medium;Jose_Antonio_Flores_da_Cunha;X
+9501409;Minister of Security;Joaquim Maurício Cardoso;1936;1964;1999;SL;Silent Lawyer;Medium;Joaquim_Mauricio_Cardoso;X
+9501410;Minister of Security;Pompílio Cylon Fernandes Rosa;1947;1964;1999;SD;Silent Lawyer;Medium;Pompilio_Cilon_Fernandes_Rosa;X
+9501411;Minister of Security;Sebastião Nogueira de Lima;1936;1964;1999;SD;Crime Fighter;Medium;Sebastiao_Nogueira_de_Lima;X
+9501412;Minister of Security;Borges de Medeiros;1936;1964;1999;SD;Crime Fighter;Medium;Borges_de_Medeiros;X
+9501413;Minister of Security;Guilherme Guinlé;1939;1964;1999;SD;Efficient Sociopath;High;unknownminister;X
+9501414;Minister of Security;Ildo Meneghetti;1936;1964;1999;SD;Crime Fighter;Medium;Ildo_Meneghetti;X
+9501415;Minister of Security;José Conrado Wagner;1936;1964;1999;SD;Silent Lawyer;Medium;Jose_Conrado_Wagner;X
+9501416;Minister of Security;Gigi Damiani;1936;1964;1999;LWR;Efficient Sociopath;Medium;BRA_Gigi_Damiani;X
+9501417;Minister of Security;Walter Só Jobim;1936;1964;1999;LWR;Prince of Terror;Medium;Valter_So_Jobim;X
+9501418;Minister of Security;Florentino de Carvalho;1939;1964;1999;LWR;Man of the People;Medium;BRA_Florentino_de_Carvalho;X
+9501419;Minister of Security;João Penteado;1936;1964;1999;LWR;Silent Lawyer;Medium;BRA_Joao_Penteado;X
+9501420;Minister of Security;Fábio Lopes dos Santos Luz;1936;1964;1999;LWR;Man of the People;Medium;BRA_Fabio_Lopes_dos_Santos_Luz;X
+9501421;Minister of Security;Orestes Ristori;1936;1964;1999;LWR;Prince of Terror;Medium;BRA_Oreste_Ristori;X
+9501422;Minister of Security;Carlos Heitor de Azevedo;1936;1964;1999;LWR;Silent Lawyer;Medium;Carlos_Heitor_de_Azevedo;X
+9501423;Minister of Security;João Cabanas;1936;1964;1999;LE;Prince of Terror;Medium;BRA_Joao_Cabanas;X
+9501424;Minister of Security;João Alberto Lins de Barros;1937;1964;1999;LE;Crime Fighter;Medium;BRA_Joao_Alberto_Lins_de_Barros;X
+9501425;Head of Military Intelligence;Filinto Muller;1936;1964;1999;NS;Political Specialist;Very High;M34006;X
+9501426;Head of Military Intelligence;Mansueto Bernardi;1936;1964;1999;NS;Dismal Enigma;Medium;BRA_Mansueto_Bernardi;X
+9501427;Head of Military Intelligence;Luís da Câmara Cascudo;1936;1964;1999;FA;Logistics Specialist;Medium;BRA_Luis_da_Camara_Cascudo;X
+9501428;Head of Military Intelligence;Francisco Campos;1936;1964;1999;FA;Logistics Specialist;Medium;BRA_Francisco_Campos;X
+9501429;Head of Military Intelligence;Tasso da Silveira;1936;1964;1999;PA;Technical Specialist;Medium;BRA_Tasso_da_Silveira;X
+9501430;Head of Military Intelligence;Plínio Barreto;1936;1964;1999;SC;Political Specialist;Medium;Barreto;X
+9501431;Head of Military Intelligence;Samuel Figueiredo da Silva;1945;1964;1999;SL;Political Specialist;Medium;Samuel_Figueiredo_da_Silva;X
+9501432;Head of Military Intelligence;Sebastião Nogueira de Lima;1936;1964;1999;SD;Political Specialist;Medium;Sebastiao_Nogueira_de_Lima;X
+9501433;Head of Military Intelligence;Luiz Derivi;1936;1964;1999;LWR;Industrial Specialist;Medium;unknown;X
+9501434;Head of Military Intelligence;José Oiticica;1936;1964;1999;LWR;Industrial Specialist;Medium;BRA_Jose_Oiticica;X
+9501435;Head of Military Intelligence;Antonio Piccarolo;1936;1964;1999;LE;Political Specialist;Medium;BRA_Antonio_Picarollo;X
+9501436;Head of Military Intelligence;João Cabanas;1936;1964;1999;LE;Dismal Enigma;Medium;BRA_Joao_Cabanas;X
+9501437;Chief of Staff;Magalhães Barata de Azevedo;1943;1964;1999;PA;School of Manoeuvre;Medium;unknownminister;X
+9501438;Chief of Staff;Miguel Costa;1936;1964;1999;PA;School of Defence;Medium;BRA_Miguel_Costa;X
+9501439;Chief of Staff;Newton Cavalcanti;1937;1964;1999;PA;School of Psychology;Medium;unknownminister;X
+9501440;Chief of Staff;José Fernandes Leite de Castro;1936;1964;1999;FA;School of Fire Support;Medium;BRA_Jose_Fernandes_Leite_de_Castro;X
+9501441;Chief of Staff;Henrique Smith Bayma;1936;1964;1999;SD;School of Psychology;Medium;Henrique_Smith_Bayma;X
+9501442;Chief of Staff;Herculano de Carvalho e Silva;1936;1964;1999;SD;School of Manoeuvre;Medium;BRA_Herculano_de_Carvalho_e_Silva;X
+9501443;Chief of Staff;Cordeiro de Farias;1941;1964;1999;SD;School of Mass Combat;Medium;BRA_Cordeiro_de_Farias;X
+9501444;Chief of Staff;Newton Estillac Leal;1936;1964;1999;LWR;School of Manoeuvre;Medium;BRA_Newton_Estillac_Leal;X
+9501445;Chief of Staff;Luis Carlos Prestes;1936;1964;1999;LWR;School of Mass Combat;Undying;BRA_Luis_Carlos_Prestes;X
+9501446;Chief of Staff;Juarez Távora;1938;1964;1999;LE;School of Psychology;Medium;BRA_Juarez_Tavora;X
+9501447;Chief of Army;Atanagildo França;1936;1964;1999;NS;Decisive Battle Doctrine;Medium;BRA_Atanagildo_Franca;X
+9501448;Chief of Army;Euclides Figueiredo;1936;1964;1999;NS;Elastic Defence Doctrine;Medium;Euclides_Figueiredo;X
+9501449;Chief of Army;Olímpio Mourão Filho;1936;1964;1999;FA;Static Defence Doctrine;Medium;BRA_Olimpio_Mourao_Filho;X
+9501450;Chief of Army;Ari Salgado Freire;1936;1964;1999;FA;Guns and Butter Doctrine;Medium;BRA_Ari_Salgado_Freire;X
+9501451;Chief of Army;Paulo Kruger da Cunha Cruz;1936;1964;1999;FA;Static Defence Doctrine;Medium;BRA_Paulo_Kruger_da_Cunha_Cruz;X
+9501452;Chief of Army;José Fernandes Leite de Castro;1936;1964;1999;FA;Decisive Battle Doctrine;Medium;BRA_Jose_Fernandes_Leite_de_Castro;X
+9501453;Chief of Army;Trifino Corrêia;1936;1964;1999;PA;Static Defence Doctrine;Medium;BRA_Trifino_Correa;X
+9501454;Chief of Army;Eurico Gaspar Dutra;1937;1964;1999;PA;Static Defence Doctrine;Medium;unknownminister;X
+9501455;Chief of Army;Manuel de Cerqueira Daltro Filho;1936;1964;1999;PA;Decisive Battle Doctrine;Medium;Daltro_Filho;X
+9501456;Chief of Army;Sadi Vale Machado;1936;1964;1999;PA;Decisive Battle Doctrine;Medium;BRA_Sadi_Vale_Machado;X
+9501457;Chief of Army;Miguel Costa;1936;1964;1999;PA;Guns and Butter Doctrine;Medium;BRA_Miguel_Costa;X
+9501458;Chief of Army;Emídio da Costa Miranda;1936;1964;1999;PA;Elastic Defence Doctrine;Medium;BRA_Emidio_da_Costa_Miranda;X
+9501459;Chief of Army;José Pinheiro Machado;1936;1964;1999;PA;Guns and Butter Doctrine;Medium;BRA_Jose_Pinheiro_Machado;X
+9501460;Chief of Army;Djalma Dutra;1936;1964;1999;PA;Armoured Spearhead Doctrine;Medium;BRA_Djalma_Dutra;X
+9501461;Chief of Army;Newton Cavalcanti;1943;1964;1999;PA;Decisive Battle Doctrine;Medium;unknownminister;X
+9501462;Chief of Army;João Neves da Fontoura;1936;1964;1999;SC;Static Defence Doctrine;Medium;unknownminister;X
+9501463;Chief of Army;Manuel Lima Nascimento;1936;1964;1999;SC;Armoured Spearhead Doctrine;Medium;BRA_Manuel_Lima_Nascimento;X
+9501464;Chief of Army;Ernesto Dornelles;1936;1964;1999;SL;Armoured Spearhead Doctrine;Medium;Ernesto_Dornelles;X
+9501465;Chief of Army;Herculano de Carvalho e Silva;1936;1964;1999;SD;Armoured Spearhead Doctrine;Medium;BRA_Herculano_de_Carvalho_e_Silva;X
+9501466;Chief of Army;Henrique Smith Bayma;1936;1964;1999;SD;Static Defence Doctrine;Medium;Henrique_Smith_Bayma;X
+9501467;Chief of Army;Henrique Teixeira Lott;1937;1964;1999;LWR;Decisive Battle Doctrine;Medium;M34027;X
+9501468;Chief of Army;Antônio de Siqueira Campos;1938;1964;1999;LWR;Elastic Defence Doctrine;Medium;BRA_Antonio_de_Siqueira_Campos;X
+9501469;Chief of Army;Newton Estillac Leal;1936;1964;1999;LWR;Armoured Spearhead Doctrine;Medium;BRA_Newton_Estillac_Leal;X
+9501470;Chief of Army;Silo Meireles;1943;1964;1999;LE;Elastic Defence Doctrine;Very Low;unknownminister;X
+9501471;Chief of Army;Juarez Távora;1938;1964;1999;LE;Decisive Battle Doctrine;Medium;BRA_Juarez_Tavora;X
+9501472;Chief of Navy;Augusto do Amaral Peixoto;1941;1964;1999;SD;Base Control Doctrine;Medium;BRA_Augusto_do_Amaral_Peixoto;X
+9501473;Chief of Navy;Ernâni do Amaral Peixoto;1936;1964;1999;SD;Indirect Approach Doctrine;Medium;BRA_Ernani_do_Amaral_Peixoto;X
+9501474;Chief of Navy;Henrique Smith Bayma;1936;1964;1999;SD;Base Control Doctrine;Medium;Henrique_Smith_Bayma;X
+9501475;Chief of Navy;Protógenes Guimarães;1936;1964;1999;LWR;Open Seas Doctrine;Medium;BRA_Protogenes_Guimaraes;X
+9501476;Chief of Air Force;Eduardo Pacheco Chaves;1936;1964;1999;SC;Army Aviation Doctrine;Medium;Eduardo_Pacheco_Chaves;X
+9501477;Chief of Air Force;Eduardo Gomes;1945;1964;1999;ML;Army Aviation Doctrine;Medium;unknownminister;X
+9501478;Chief of Air Force;João Ribeiro de Barros;1936;1964;1999;SL;Naval Aviation Doctrine;Medium;Joao_Ribeiro;X
+9501479;Chief of Air Force;Ernesto Dornelles;1936;1964;1999;SL;Air Superiority Doctrine;Medium;Ernesto_Dornelles;X
+9501480;Chief of Air Force;Salgado Filho;1936;1964;1999;SD;Army Aviation Doctrine;Medium;unknownminister;X
+9501481;Chief of Air Force;Teresa de Marzo;1943;1964;1999;SD;Air Superiority Doctrine;Medium;Teresa_de_Marzo;X
+9501482;Chief of Air Force;Leonel Benevides de Rezende;1936;1964;1999;LWR;Vertical Envelopment Doctrine;Very High;unknownminister;X
+9501483;Chief of Air Force;Agilberto Vieira;1936;1964;1999;LE;Naval Aviation Doctrine;Very High;unknownminister;X
+9501484;Head of State;José Américo de Almeida;1937;1964;1999;SD;Benevolent Gentleman;Medium;unknownminister;X
+9501485;Head of State;Armando de Sales Oliveira;1936;1964;1999;SC;Weary Stiffneck;Medium;Sales_De_Oliveira;X
+9501486;Head of Government;Armando de Sales Oliveira;1936;1964;1999;SC;Corporate Suit;Medium;Sales_De_Oliveira;X
+9501487;Head of State;Cristiano Machado;1936;1964;1999;SC;Autocratic Charmer;Medium;BRA_cristiano_machado;X
+9501488;Head of Government;Cristiano Machado;1936;1964;1999;SC;Happy Amateur;Medium;BRA_cristiano_machado;X
+9501489;Head of Government;Ildo Meneghetti;1936;1964;1999;SD;Naive Optimist;Medium;Ildo_Meneghetti;X
+9501490;Head of State;Oswaldo Aranha;1938;1964;1999;SC;Stern Imperialist;Medium;unknownminister;X
+9501491;Head of Government;Oswaldo Aranha;1938;1964;1999;SC;Naive Optimist;Medium;unknownminister;X
+9501492;Head of State;Tancredo Neves;1950;1964;1999;SL;Die-hard Reformer;Medium;BRA_tancredo_neves;X
+9501493;Head of Government;Tancredo Neves;1950;1964;1999;SL;Silent Workhorse;Medium;BRA_tancredo_neves;X
+9501494;Head of State;João Cleofas de Oliveira;1950;1964;1999;SC;Barking Buffoon;Medium;BRA_joao_cleofas;X
+9501495;Head of Government;João Cleofas de Oliveira;1950;1964;1999;SC;Political Protege;Medium;BRA_joao_cleofas;X
+9501496;Head of State;Júlio de Mesquita Filho;1936;1964;1999;SD;Insignificant Layman;Medium;Julio_de_Mesquita_Filho;X
+9501497;Head of Government;Júlio de Mesquita Filho;1936;1964;1999;SD;Corporate Suit;Medium;Julio_de_Mesquita_Filho;X
+9501498;Head of State;Leonel Brizola;1950;1964;1999;SC;Stern Imperialist;Medium;BRA_leonel_brizola;X
+9501499;Head of Government;Leonel Brizola;1950;1964;1999;SC;Flamboyant Tough Guy;Medium;BRA_leonel_brizola;X
+9501500;Head of State;Olímpio Mourão Filho;1936;1964;1999;FA;Popular Figurehead;Medium;BRA_Olimpio_Mourao_Filho;X
+9501501;Head of Government;Sylvio de Noronha;1943;1964;1999;SC;Old Admiral;High;M34019;X
+9501502;Head of State;Filinto Muller;1936;1964;1999;NS;Ruthless Powermonger;Very High;M34006;X
+9501503;Head of Government;Filinto Muller;1936;1964;1999;NS;Old General;Very High;M34006;X
+9501504;Head of State;Sylvio de Noronha;1943;1964;1999;SC;Autocratic Charmer;High;M34019;X
+9501505;Head of State;Magalhães Barata de Azevedo;1943;1964;1999;PA;Resigned Generalissimo;High;unknownminister;X
+9501506;Head of Government;Magalhães Barata de Azevedo;1943;1964;1999;PA;Smiling Oilman;Medium;unknownminister;X
+9501507;Head of Government;Olímpio Mourão Filho;1936;1964;1999;FA;Political Protege;Medium;BRA_Olimpio_Mourao_Filho;X
+9501508;Head of State;Eduardo Pacheco Chaves;1954;1964;1999;SC;Benevolent Gentleman;Medium;Eduardo_Pacheco_Chaves;X
+9501509;Head of Government;Eduardo Pacheco Chaves;1954;1964;1999;SC;Old Airmarshal;Medium;Eduardo_Pacheco_Chaves;X
+9501510;Head of State;Newton Cavalcanti;1944;1964;1999;PA;Stern Imperialist;Medium;unknownminister;X
+9501511;Head of Government;Newton Cavalcanti;1944;1964;1999;PA;Silent Workhorse;Medium;unknownminister;X
+9501512;Head of State;Figueira de Almeida;1943;1964;1999;SC;Pig-headed Isolationist;Medium;unknownminister;X
+9501513;Head of Government;Figueira de Almeida;1943;1964;1999;SC;Naive Optimist;Medium;unknownminister;X
+9501514;Head of State;Djalma Dutra;1936;1964;1999;PA;Powerhungry Demagogue;Medium;BRA_Djalma_Dutra;X
+9501515;Head of Government;Djalma Dutra;1936;1964;1999;PA;Happy Amateur;Medium;BRA_Djalma_Dutra;X
+9501516;Head of State;Humberto de Alencar Castelo-Branco;1936;1964;1999;SC;Resigned Generalissimo;Medium;BRA_castelo_branco;X
+9501517;Head of Government;Humberto de Alencar Castelo-Branco;1936;1964;1999;SC;Old General;Medium;BRA_castelo_branco;X
+9501518;Head of State;Lívio Xavier;1936;1964;1999;LE;Pig-headed Isolationist;Medium;BRA_Livio_Xavier;X
+9501519;Head of Government;Avelino Fóscolo;1936;1964;1999;LWR;Political Protege;Medium;BRA_Avelino_Foscolo;X
+9501520;Head of State;João da Costa Pimenta;1936;1964;1999;LWR;Popular Figurehead;Medium;BRA_Joao_da_Costa_Pimenta;X
+9501521;Head of State;Avelino Fóscolo;1936;1964;1999;LWR;Insignificant Layman;Medium;BRA_Avelino_Foscolo;X
+9501522;Head of Government;Edgard Leuenroth;1936;1964;1999;LWR;Silent Workhorse;Medium;BRA_Edgard_Leuenroth;X
+9501523;Head of Government;Minervino de Oliveira;1936;1964;1999;LE;Naive Optimist;Medium;BRA_Minervino_de_Oliveira;X
+9501524;Head of Government;José Oiticica;1936;1964;1999;LWR;Naive Optimist;Medium;BRA_Jose_Oiticica;X
+9501525;Head of Government;Zenon de Almeida Budaszewski;1936;1964;1999;LWR;Happy Amateur;Medium;BRA_Zenon_de_Almeida;X
+9501526;Head of Government;Henrique Teixeira Lott;1937;1964;1999;LWR;Flamboyant Tough Guy;Medium;M34027;X
+9501527;Head of Government;Lauro Reginaldo da Rocha;1948;1964;1999;LE;Ambitious Union Boss;Medium;BRA_Lauro_Reginaldo_da_Rocha;X
+9501528;Head of State;José Oiticica;1936;1964;1999;LWR;Weary Stiffneck;Medium;BRA_Jose_Oiticica;X
+9501529;Head of State;Zenon de Almeida Budaszewski;1936;1964;1999;LWR;Popular Figurehead;Medium;BRA_Zenon_de_Almeida;X
+9501530;Head of State;Iedo Fiúza;1944;1964;1999;LE;Insignificant Layman;Medium;BRA_iedo_fiuza;X
+9501531;Head of Government;Iedo Fiúza;1944;1964;1999;LE;Silent Workhorse;Medium;BRA_iedo_fiuza;X
+9501532;Head of State;João Amazonas;1944;1964;1999;LE;Die-hard Reformer;Medium;BRA_joao_amazonas;X
+9501533;Head of Government;João Amazonas;1944;1964;1999;LE;Ambitious Union Boss;Medium;BRA_joao_amazonas;X
+9501534;Head of State;João Penteado;1936;1964;1999;LWR;Pig-headed Isolationist;Medium;BRA_Joao_Penteado;X
+9501535;Head of Government;João Penteado;1936;1964;1999;LWR;Backroom Backstabber;Medium;BRA_Joao_Penteado;X
+9501536;Head of State;Francisco Julião;1955;1964;1999;LWR;Benevolent Gentleman;Medium;BRA_francisco_juliao;X
+9501537;Head of Government;Francisco Julião;1955;1964;1999;LWR;Corporate Suit;Medium;BRA_francisco_juliao;X
+9501538;Head of State;Elza Monnerat;1953;1964;1999;LE;Barking Buffoon;Medium;BRA_elza_monnerat;X
+9501539;Head of Government;Elza Monnerat;1953;1964;1999;LE;Political Protege;Medium;BRA_elza_monnerat;X
+9501540;Head of State;Carlos Marighella;1951;1964;1999;LE;Powerhungry Demagogue;Medium;BRA_carlos_marighella;X
+9501541;Head of Government;Carlos Marighella;1951;1964;1999;LE;Silent Workhorse;Medium;BRA_carlos_marighella;X
+9501542;Head of Government;Juarez Távora;1938;1964;1999;LE;Smiling Oilman;Medium;BRA_Juarez_Tavora;X
+9501543;Head of State;Miguel Arraes;1956;1964;1999;LWR;Popular Figurehead;Medium;BRA_miguel_arraes;X
+9501544;Head of Government;Miguel Arraes;1956;1964;1999;LWR;Silent Workhorse;Medium;BRA_miguel_arraes;X
+9501545;Head of State;Patrícia Galvão;1960;1964;1999;LWR;Weary Stiffneck;Medium;BRA_Patricia_Galvao;X
+9501546;Head of Government;Patrícia Galvão;1960;1964;1999;LWR;Happy Amateur;Medium;BRA_Patricia_Galvao;X
+9501547;Head of State;Pedro Inácio de Araújo;1959;1964;1999;LE;Autocratic Charmer;Medium;BRA_pedro_inacio_de_araujo;X
+9501548;Head of Government;Pedro Inácio de Araújo;1959;1964;1999;LE;Naive Optimist;Medium;BRA_pedro_inacio_de_araujo;X
+9501549;Head of Government;Miguel Reale;1950;1964;1999;NS;Political Protege;Medium;BRA_Miguel_Reale;X
+9501550;Head of Government;Severo Fournier;1936;1964;1999;NS;Political Protege;Medium;BRA_severo_fournier;X
+9501551;Head of Government;Atanagildo França;1936;1964;1999;NS;Old General;Medium;BRA_Atanagildo_Franca;X
+9501552;Head of Government;Luís da Câmara Cascudo;1936;1964;1999;FA;Flamboyant Tough Guy;Medium;BRA_Luis_da_Camara_Cascudo;X
+9501553;Head of Government;Gustavo Capanema;1936;1964;1999;FA;Naive Optimist;Medium;BRA_Gustavo_Capanema;X
+9501554;Head of Government;João Cândido;1960;1964;1999;FA;Happy Amateur;Medium;BRA_joao_candido;X
+9501555;Head of Government;Arlindo Veiga dos Santos;1936;1964;1999;NS;Political Protege;Medium;BRA_arlindo_veiga_dos_santos;X
+9501556;Head of Government;Antônio Paim Vieira;1940;1964;1999;NS;Happy Amateur;Medium;MAntonio_Paim_Vieira;X
+9501557;Head of State;S.M.I. Dom Pedro Gastão de Orléans e Bragança;1936;1964;1999;PA;Popular Figurehead;Medium;BRA_dom_pedro_gastao;X
+9501558;Head of State;S.M.I. Dom Pedro Henrique de Orléans e Bragança;1936;1964;1999;PA;Stern Imperialist;Medium;BRA_dom_pedro_henrique;X
+9501559;Head of Government;José Américo de Almeida;1937;1964;1999;SD;Silent Workhorse;Medium;unknownminister;X
+9501560;Head of State;Juscelino Kubitscheck;1954;1964;1999;SL;Benevolent Gentleman;Medium;BRA_juscelino_kubitscheck;X
+9501561;Head of Government;Juscelino Kubitscheck;1954;1964;1999;SL;Silent Workhorse;Medium;BRA_juscelino_kubitscheck;X
+9501562;Head of State;Prestes Maia;1936;1964;1999;ML;Ruthless Powermonger;Medium;Prestes_Maia;X
+9501563;Head of Government;S.E.R. Dom Miguel de Lima Valverde;1948;1964;1999;PA;Happy Amateur;Medium;BRA_miguel_de_lima_valverde;X
+9501564;Head of Government;S.E.R. Dom Augusto Álvaro da Silva;1960;1964;1999;FA;Backroom Backstabber;Medium;BRA_augusto_alvaro_da_silva;X
+9501565;Head of Government;S.E.R. Dom Jaime de Barros Câmara;1960;1964;1999;PA;Political Protege;Medium;BRA_jaime_de_barros_camara;X
+9501566;Foreign Minister;S.E.R. Dom Miguel de Lima Valverde;1948;1964;1999;PA;Ideological Crusader;Medium;BRA_miguel_de_lima_valverde;X
+9501567;Foreign Minister;S.E.R. Dom Augusto Álvaro da Silva;1960;1964;1999;FA;Apologetic Clerk;Medium;BRA_augusto_alvaro_da_silva;X
+9501568;Foreign Minister;S.E.R. Dom Jaime de Barros Câmara;1960;1964;1999;PA;Iron Fisted Brute;Medium;BRA_jaime_de_barros_camara;X

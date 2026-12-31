@@ -32,3 +32,77 @@ U15;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 890030;Chief of Army;Otelo Saraiva de Carvalho;1975;2020;2020;LE;Commando Doctrine Army;Very High;U15_3;X
 890031;Chief of Navy;António Rosa Coutinho;1975;2010;2011;ST;Base Control Doctrine;Very High;U15_2;X
 890032;Chief of Air Force;Otelo Saraiva de Carvalho;1975;2020;2020;LE;Army Aviation Doctrine;Very High;U15_3;X
+9517809;Head of State;H.R.M. Edward D. Kawananakoa;1936;1964;1999;SC;Popular Figurehead;High;kaiserreich Edward D. Kawananakoa;X
+9517810;Head of State;Samuel W. King;1936;1964;1999;SL;Resigned Generalissimo;Medium;Samuel_Wilder_King;X
+9517811;Head of State;Joseph Poindexter;1936;1964;1999;SD;Popular Figurehead;Medium;Joseph_Poindexter;X
+9517812;Head of State;Henry Alexander Baldwin;1936;1964;1999;ML;Benevolent Gentleman;High;kaiserreich Henry A. Baldwin;X
+9517813;Head of State;Jack Hall;1936;1964;1999;LE;Autocratic Charmer;Medium;Jack_Hall;X
+9517814;Head of State;Lawrence M. Judd;1936;1964;1999;LWR;Die-hard Reformer;Medium;Lawrence_M_Judd;X
+9517815;Head of State;Charles Fujimoto;1936;1964;1999;ST;Die-hard Reformer;Medium;unknownminister;X
+9517816;Head of State;H.R.M. Abigail Kawananakoa;1953;1964;1999;SC;Autocratic Charmer;High;Abigail_Wahiikaahuula_Campbell_Kawananakoa;X
+9517817;Head of Government;Hiram Fong;1936;1964;1999;SC;Corporate Suit;Medium;Hiram_Fong;X
+9517818;Head of Government;James Kealoha;1936;1964;1999;SC;Backroom Backstabber;High;kaiserreich James Kealoha;X
+9517819;Head of Government;Henry Alexander Baldwin;1936;1964;1999;ML;Political Protege;High;kaiserreich Henry A. Baldwin;X
+9517820;Head of Government;John A. Burns;1936;1964;1999;SD;Old Admiral;Medium;John_Anthony_Burns;X
+9517821;Head of Government;Nolle Smith;1936;1964;1999;LWR;Happy Amateur;Medium;Nolle_Smith;X
+9517822;Head of Government;Oren E. Long;1936;1964;1999;SC;Silent Workhorse;Medium;Oren_E_Long;X
+9517823;Head of Government;Lester Petrie;1936;1964;1999;ML;Flamboyant Tough Guy;Medium;Lester_Petrie;X
+9517824;Head of Government;James Dole;1936;1964;1999;SC;Corporate Suit;High;kaiserreich James Dole;X
+9517825;Head of Government;James J. Sweeney;1948;1964;1999;SL;Silent Workhorse;Medium;James_J_Sweeney;X
+9517826;Foreign Minister;Riley Allen;1936;1964;1999;SD;Biased Intellectual;Medium;Riley_Allen;X
+9517827;Foreign Minister;Hiram Fong;1936;1964;1999;SC;Great Compromiser;Medium;Hiram_Fong;X
+9517828;Foreign Minister;Mollie Hong Min;1936;1964;1999;SD;Great Compromiser;Medium;Mollie_Hong_Min;X
+9517829;Foreign Minister;Princess Theresa Laanui;1936;1964;1999;PA;Biased Intellectual;Medium;Theresa_Laanui;X
+9517830;Foreign Minister;John Reinecke;1936;1964;1999;LWR;Biased Intellectual;Medium;John_Reinecke;X
+9517831;Foreign Minister;John A. Burns;1936;1964;1999;ML;Great Compromiser;High;John_Anthony_Burns;X
+9517832;Foreign Minister;Curtis Laukea;1936;1964;1999;PA;The Cloak N Dagger Schemer;Medium;Curtis_Laukea;X
+9517833;Foreign Minister;Aiko Tokimasa;1936;1964;1999;LE;Biased Intellectual;Medium;Aiko_Tokimasa;X
+9517834;Foreign Minister;Fred Kinzaburo Makino;1936;1964;1999;LWR;Ideological Crusader;Medium;Fred_Kinzaburo_Makino;X
+9517835;Foreign Minister;Harriet Bouslog;1948;1964;1999;LWR;Ideological Crusader;Medium;Harriet_Bouslog;X
+9517836;Foreign Minister;Koji Ariyoshi;1948;1964;1999;SD;Great Compromiser;Medium;unknownminister;X
+9517837;Minister of Armament;Charles F. Washburn;1936;1964;1999;SD;Administrative Genius;Medium;Charles_F_Washburn;X
+9517838;Minister of Armament;Arthur Rutledge;1936;1964;1999;SC;Administrative Genius;Medium;Arthur_Rutledge;X
+9517839;Minister of Armament;Harold A. Seering;1936;1964;1999;SL;Administrative Genius;Medium;Harold_A_Seering;X
+9517840;Minister of Armament;Henry Alexander Baldwin;1936;1964;1999;PA;Resource Industrialist;High;kaiserreich Henry A. Baldwin;X
+9517841;Minister of Armament;James Dole;1936;1964;1999;SC;Laissez-Faire Capitalist;High;kaiserreich James Dole;X
+9517842;Minister of Armament;Joseph Rider Farrington;1936;1964;1999;SD;Resource Industrialist;Medium;Joseph_Rider_Farrington;X
+9517843;Minister of Armament;Lincoln Loy McCandless;1936;1964;1999;ML;Resource Industrialist;Medium;Lincoln_Loy_McCandless;X
+9517844;Minister of Armament;Ernest K. Kai;1936;1964;1999;LWR;Battle Fleet Proponent;Medium;Ernest_K_Kai;X
+9517845;Minister of Armament;Koji Ariyoshi;1948;1964;1999;SD;Military Entrepreneur;Medium;unknownminister;X
+9517846;Minister of Security;Herbert Choy;1936;1964;1999;SD;Silent Lawyer;Medium;Herbert_Choy;X
+9517847;Minister of Security;Princess Theresa Laanui;1936;1964;1999;PA;Man of the People;Medium;Theresa_Laanui;X
+9517848;Minister of Security;Duke Kahanamoku;1936;1964;1999;SL;Man of the People;Medium;Duke_Kahanamoku;X
+9517849;Minister of Security;Joseph Poindexter;1936;1964;1999;SD;Crime Fighter;Medium;Joseph_Poindexter;X
+9517850;Minister of Security;Ingram Stainback;1936;1964;1999;SC;Crime Fighter;High;unknownminister;X
+9517851;Minister of Security;John Henry Wilson;1936;1964;1999;SC;Efficient Sociopath;Medium;John_Henry_Wilson;X
+9517852;Minister of Security;W. A. Gabrielson;1936;1964;1999;ML;Crime Fighter;Medium;WA_Gabrielson;X
+9517853;Minister of Security;Delbert Metzger;1936;1964;1999;ML;Crime Fighter;Medium;unknownminister;X
+9517854;Minister of Security;Masaji Marumoto;1936;1964;1999;SC;Efficient Sociopath;Medium;Masaji_Marumoto;X
+9517855;Minister of Security;Ah Quon McElrath;1940;1964;1999;SL;Man of the People;Medium;Ah_Quon_McElrath;X
+9517856;Minister of Security;William S. Richardson;1944;1964;1999;SD;Silent Lawyer;Medium;William_S_Richardson;X
+9517857;Minister of Security;Yoshito Takamine;1958;1964;1999;SD;Health and Safety;Medium;U15 Yoshito Takamine;X
+9517858;Minister of Security;Koji Ariyoshi;1948;1964;1999;SD;Compassionate Gentleman;Medium;unknownminister;X
+9517859;Head of Military Intelligence;Samuel W. King;1936;1964;1999;SL;Naval Intelligence Specialist;Medium;Samuel_Wilder_King;X
+9517860;Head of Military Intelligence;Owen D. Roberts;1936;1964;1999;SC;Naval Intelligence Specialist;Medium;Owen_D_Roberts;X
+9517861;Head of Military Intelligence;Theresa Laanui;1936;1964;1999;PA;Political Specialist;Medium;unknown;X
+9517862;Head of Military Intelligence;Ingram Stainback;1936;1964;1999;SD;Political Specialist;Medium;Ingram_Stainback;X
+9517863;Head of Military Intelligence;Frank R. McCoy;1936;1964;1999;SD;Naval Intelligence Specialist;Medium;Frank_R_McCoy;X
+9517864;Head of Military Intelligence;George Ariyoshi;1944;1964;1999;SD;Technical Specialist;Medium;George_Ariyoshi;X
+9517865;Chief of Staff;Daniel Inouye;1946;1964;1999;SL;School of Defence;Medium;Daniel_Inouye;X
+9517866;Chief of Staff;John A. Burns;1936;1964;1999;SD;School of Psychology;Medium;John_Anthony_Burns;X
+9517867;Chief of Staff;Charles N. Stevens;1936;1964;1999;ML;School of Defence;Medium;Charles_N_Stevens;X
+9517868;Chief of Staff;T. C. S. Walker;1936;1964;1999;SC;School of Manoeuvre;Medium;TCS_Walker;X
+9517869;Chief of Staff;Delos Carleton Emmons;1936;1964;1999;ML;School of Psychology;High;Delos C. Emmons;X
+9517870;Chief of Army;Delos Carleton Emmons;1936;1964;1999;ML;Guns and Butter Doctrine;High;Delos C. Emmons;X
+9517871;Chief of Army;Frank R. McCoy;1936;1964;1999;SD;Decisive Battle Doctrine;Medium;Frank_R_McCoy;X
+9517872;Chief of Army;Joseph T. McNarney;1936;1964;1999;SC;Decisive Battle Doctrine;Medium;Joseph_T_McNarney;X
+9517873;Chief of Army;Ralph Yempuku;1936;1964;1999;PA;Decisive Battle Doctrine;Medium;Ralph_Yempuku;X
+9517874;Chief of Army;Mark Clark;1936;1964;1999;SD;Armoured Spearhead Doctrine;Medium;Mark_Clark;X
+9517875;Chief of Navy;Isaac C. Kidd;1936;1964;1999;SD;Decisive Naval Battle Doctrine;Medium;Isaac_C_Kidd;X
+9517876;Chief of Navy;Victor Stewart Kaleoaloha Houston;1936;1964;1999;SC;Base Control Doctrine;Medium;unknown;X
+9517877;Chief of Navy;Samuel W. King;1936;1964;1999;SL;Base Control Doctrine;Medium;Samuel_Wilder_King;X
+9517878;Chief of Navy;James Richardson;1936;1964;1999;SD;Decisive Naval Battle Doctrine;Medium;James_Richardson;X
+9517879;Chief of Navy;Hiram Bingham III;1936;1964;1999;SC;Power Projection Doctrine;Medium;Hiram_Bingham_III;X
+9517880;Chief of Navy;Joseph N. Reeves;1936;1964;1999;SC;Decisive Naval Battle Doctrine;Medium;Joseph_N_Reeves;X
+9517881;Chief of Air Force;William A Patterson;1936;1964;1999;SC;Air Superiority Doctrine;Medium;William_A_Patterson;X
+9517882;Chief of Air Force;Samuel W. King;1936;1964;1999;SL;Naval Aviation Doctrine;Very High;Samuel_Wilder_King;X

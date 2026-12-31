@@ -120,3 +120,68 @@ NIC;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 315230;Chief of Army;Arturo Cruz Sequeira;1985;2020;2020;SC;Commando Doctrine Army;Very High;NIC6;X
 315231;Chief of Navy;Arturo Cruz Sequeira;1985;2020;2020;SC;Base Control Doctrine;Very High;NIC6;X
 315232;Chief of Air Force;Arturo Cruz Sequeira;1985;2020;2020;SC;Army Aviation Doctrine;Very High;NIC6;X
+9512184;Head of Government;Otto Cortes Fernandez;1936;1964;1999;SC;Silent Workhorse;High;unknownminister;x
+9512185;Minister of Armament;Anastasio Somoza García;1936;1964;1999;FA;Corrupt Kleptocrat;Very High;unknownminister;x
+9512186;Chief of Staff;Anastasio Somoza García;1936;1964;1999;FA;School of Defence;Very High;unknownminister;x
+9512187;Head of State;Anastasio Somoza García;1936;1964;1999;FA;Resigned Generalissimo;High;unknownminister;x
+9512188;Head of State;Tobias Zúñiaga Montúfar;1936;1964;1999;SL;Stern Imperialist;High;unknownminister;x
+9512189;Head of State;Otto Cortes Fernandez;1936;1964;1999;SC;Insignificant Layman;High;unknownminister;x
+9512190;Head of State;Rafael Calderon Guardia;1940;1964;1999;SC;Barking Buffoon;High;unknownminister;x
+9512191;Head of State;Teodoro Picado Michalski;1944;1964;1999;SC;Resigned Generalissimo;High;unknownminister;x
+9512192;Head of State;Alejandro de Castro Lopez;1944;1964;1999;SL;Barking Buffoon;High;unknownminister;x
+9512193;Head of State;Santos León Herrera;1947;1964;1999;SC;Pig-headed Isolationist;High;unknownminister;x
+9512194;Head of Government;Anastasio Somoza García;1936;1964;1999;FA;Old General;High;unknownminister;x
+9512195;Head of Government;Adolfo Urribe Castro;1936;1964;1999;SC;Smiling Oilman;High;unknownminister;x
+9512196;Head of Government;Tobias Zúñiaga Montúfar;1936;1964;1999;SL;Ambitious Union Boss;High;unknownminister;x
+9512197;Head of Government;Leon Cortes Castro;1936;1964;1999;SL;Political Protege;NA;unknownminister;x
+9512198;Head of Government;Santos León Herrera;1947;1964;1999;SC;Corporate Suit;High;unknownminister;x
+9512199;Head of Government;Alejandro de Castro Lopez;1944;1964;1999;SL;Happy Amateur;High;unknownminister;x
+9512200;Head of Government;Teodoro Picado Michalski;1940;1964;1999;SC;Old General;High;unknownminister;x
+9512201;Head of Government;Rafael Calderon Guardia;1944;1964;1999;SC;Flamboyant Tough Guy;High;unknownminister;x
+9512202;Foreign Minister;Anastasio Somoza García;1936;1964;1999;FA;The Cloak N Dagger Schemer;High;unknownminister;x
+9512203;Foreign Minister;Raúl Gundían;1936;1964;1999;PA;General Staffer;Medium;unknownminister;x
+9512204;Foreign Minister;Adolfo Urribe Castro;1936;1964;1999;SC;Apologetic Clerk;Medium;unknownminister;x
+9512205;Foreign Minister;Raúl Gundían;1936;1964;1999;SL;General Staffer;Medium;unknownminister;x
+9512206;Foreign Minister;Leon Cortes Castro;1936;1964;1999;SL;The Cloak N Dagger Schemer;Medium;unknownminister;x
+9512207;Foreign Minister;Manuel F. Jímenez;1938;1964;1999;SL;General Staffer;Medium;unknownminister;x
+9512208;Foreign Minister;Albert Echandi Montero;1939;1964;1999;SL;Iron Fisted Brute;Medium;unknownminister;x
+9512209;Foreign Minister;Roberto Brenes Mesen;1940;1964;1999;SL;Apologetic Clerk;Medium;unknownminister;x
+9512210;Foreign Minister;Rafael Calderon Guardia;1940;1964;1999;SC;Biased Intellectual;Medium;unknownminister;x
+9512211;Foreign Minister;Tobias Zúñiaga Montúfar;1942;1964;1999;SL;Biased Intellectual;High;unknownminister;x
+9512212;Foreign Minister;Julio Acosta Garcia;1942;1964;1999;SC;Great Compromiser;Medium;unknownminister;x
+9512213;Foreign Minister;Teodoro Picado Michalski;1943;1964;1999;SC;Ideological Crusader;High;unknownminister;x
+9512214;Foreign Minister;Manuel de Peralta;1944;1964;1999;SC;Iron Fisted Brute;Medium;unknownminister;x
+9512215;Foreign Minister;Chico Orlich Bolmarich;1944;1964;1999;SL;Ideological Crusader;High;unknownminister;x
+9512216;Minister of Armament;Juan Cortes Castro;1936;1964;1999;SC;laissez-faire capitalist;Medium;unknownminister;x
+9512217;Minister of Armament;Julio Acosta Garcia;1936;1964;1999;SL;Military Entrepreneur;Medium;unknownminister;x
+9512218;Minister of Armament;Ignacio Mendéz Alino;1936;1964;1999;FA;Corrupt Kleptocrat;High;unknownminister;x
+9512219;Minister of Armament;Otto Cortes Fernandez;1938;1964;1999;SC;Administrative Genius;High;unknownminister;x
+9512220;Minister of Armament;Chico Orlich Bolmarich;1940;1964;1999;SL;Tank Proponent;High;unknownminister;x
+9512221;Minister of Armament;Tobias Picado Cortes;1941;1964;1999;SC;Battle Fleet Proponent;Very High;unknownminister;x
+9512222;Minister of Armament;Roberto Brenes Mesen;1944;1964;1999;SL;Infantry Proponent;Medium;unknownminister;x
+9512223;Minister of Armament;Tobias Zúñiaga Montúfar;1947;1964;1999;SL;Air to Ground Proponent;High;unknownminister;x
+9512224;Minister of Security;Anastasio Somoza García;1936;1964;1999;FA;Efficient Sociopath;Low;unknownminister;x
+9512225;Minister of Security;Victor Sanabria Martinéz;1936;1964;1999;SL;Efficient Sociopath;Very High;unknownminister;x
+9512226;Minister of Security;Adolfo Urribe Castro;1936;1964;1999;SC;Compassionate Gentleman;Medium;unknownminister;x
+9512227;Minister of Security;Gustavo Pavon Ochoa;1936;1964;1999;FA;Silent Lawyer;Medium;unknownminister;x
+9512228;Minister of Security;Alberto Marten Chavarria;1936;1964;1999;PA;Crooked Kleptocrat;Very Low;unknownminister;x
+9512229;Minister of Security;Isalino de Silva Londres;1940;1964;1999;SL;Crime Fighter;Low;unknownminister;x
+9512230;Minister of Security;Tobias Zúñiaga Montúfar;1944;1964;1999;SL;Silent Lawyer;High;unknownminister;x
+9512231;Minister of Security;Tobias Picado Cortes;1946;1964;1999;SC;Prince of Terror;Very High;unknownminister;x
+9512232;Minister of Security;Alejandro de Castro Lopez;1947;1964;1999;SL;Man of the People;High;unknownminister;x
+9512233;Head of Military Intelligence;Romualdo Jímenez Oreamurio;1936;1964;1999;SL;Technical Specialist;High;unknownminister;x
+9512234;Head of Military Intelligence;Benjamin Nuñez Vargas;1936;1964;1999;SC;Logistics Specialist;High;unknownminister;x
+9512235;Head of Military Intelligence;José Mendéz Alino;1936;1964;1999;FA;Industrial Specialist;Medium;unknownminister;x
+9512236;Head of Military Intelligence;Raúl Gundían;1936;1964;1999;SL;Dismal Enigma;Medium;unknownminister;x
+9512237;Head of Military Intelligence;Enrique Díaz Toledo;1944;1964;1999;SL;Logistics Specialist;Medium;unknownminister;x
+9512238;Head of Military Intelligence;Tobias Zúñiaga Montúfar;1947;1964;1999;SL;Political Specialist;High;unknownminister;x
+9512239;Chief of Staff;Jorge Volio Jimenéz;1936;1964;1999;SC;School of Manoeuvre;Medium;unknownminister;x
+9512240;Chief of Staff;Alejandro de Castro Lopez;1936;1964;1999;SL;School of Mass Combat;High;unknownminister;x
+9512241;Chief of Army;Baptista E. Gutierrez;1936;1964;1999;SC;Elastic Defence Doctrine;Medium;unknownminister;x
+9512242;Chief of Army;Alejandro de Castro Lopez;1936;1964;1999;SL;Elastic Defence Doctrine;High;unknownminister;x
+9512243;Chief of Army;Anastasio Somoza García;1936;1964;1999;FA;Static Defence Doctrine;Very High;unknownminister;x
+9512244;Chief of Army;Don Arnaldo Zamora;1940;1964;1999;SC;Guns and Butter Doctrine;Medium;unknownminister;x
+9512245;Chief of Army;Jorge Volio Jimenéz;1944;1964;1999;SC;Armoured Spearhead Doctrine;High;unknownminister;x
+9512246;Chief of Navy;Roberto Juarez Camposino;1936;1964;1999;SL;Open Seas Doctrine;Medium;unknownminister;x
+9512247;Chief of Air Force;Don Arnaldo Zamora;1936;1964;1999;SL;Army Aviation Doctrine;Medium;unknownminister;x
+9512248;Chief of Air Force;Carlos Uribé Alpoveda;1936;1964;1999;SC;Carpet Bombing Doctrine;Medium;unknownminister;x

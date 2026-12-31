@@ -115,3 +115,73 @@ GUA;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 305138;Chief of Army;Rodrigo Asturias Amado;1971;2005;2006;LE;Guerilla Warfare Doctrine;Very High;GUA13;X
 305139;Chief of Navy;Rodrigo Asturias Amado;1971;2005;2006;LE;Base Control Doctrine;Very High;GUA13;X
 305140;Chief of Air Force;Rodrigo Asturias Amado;1971;2005;2006;LE;Carpet Bombing Doctrine;Very High;GUA13;X
+9507537;Head of State;Jose Manuel Fortuny;1936;1964;1999;LE;Die-hard Reformer;Medium;kaiserreich fortuny;X
+9507538;Head of Government;Víctor Manuel Gutiérrez;1936;1964;1999;LE;Ambitious Union Boss;Medium;kaiserreich gutierrez;X
+9507539;Foreign Minister;Laura H. de Salazar;1936;1964;1999;LWR;Iron Fisted Brute;Medium;unknownminister;X
+9507540;Foreign Minister;Luisa Moreno;1936;1964;1999;LWR;Iron Fisted Brute;Medium;GUA Luisa Moreno;X
+9507541;Minister of Armament;Franco Hernandez Ávila;1936;1964;1999;LE;Resource Industrialist;Medium;unknownminister;X
+9507542;Minister of Security;Augustín Farabundo Martí;1936;1964;1999;LE;Man of the People;Medium;kaiserreich farabundo;X
+9507543;Chief of Staff;Augustín Farabundo Martí;1936;1964;1999;LE;School of Fire Support;Medium;kaiserreich farabundo;X
+9507544;Chief of Army;Salvador Cayetano Carpio;1936;1964;1999;LE;Guns and Butter Doctrine;Medium;kaiserreich cayetano;X
+9507545;Head of State;Augustín Farabundo Martí;1936;1964;1999;LE;Weary Stiffneck;High;M77021;X
+9507546;Head of State;Andrés Ignacio Menéndez;1936;1964;1999;SD;Benevolent Gentleman;High;M77011;X
+9507547;Head of State;Romualdo Jímenez Oreamurio;1936;1964;1999;LWR;Ruthless Powermonger;High;unknownminister;X
+9507548;Head of State;Luis Cardenal;1936;1964;1999;LE;Weary Stiffneck;High;unknownminister;X
+9507549;Head of State;Manuel Mora Valverde;1940;1964;1999;LE;Insignificant Layman;High;unknownminister;X
+9507550;Head of State;Otilio Ulate;1944;1964;1999;SD;Benevolent Gentleman;High;unknownminister;X
+9507551;Head of State;Isalino de Silva Londres;1947;1964;1999;LWR;Autocratic Charmer;High;unknownminister;X
+9507552;Head of Government;Luis Cardenal;1936;1964;1999;LE;Flamboyant Tough Guy;High;unknownminister;X
+9507553;Head of Government;Jose Maria Cuellar;1936;1964;1999;LE;Naive Optimist;High;unknownminister;X
+9507554;Head of Government;Jose Figueres Ferrer;1936;1964;1999;SD;Political Protege;High;unknownminister;X
+9507555;Head of Government;Guillermo Cuadra;1936;1964;1999;SD;Ambitious Union Boss;High;unknownminister;X
+9507556;Head of Government;Manuel Mora Valverde;1940;1964;1999;LE;Happy Amateur;High;unknownminister;X
+9507557;Head of Government;Andrés Ignacio Menéndez;1944;1964;1999;SD;Naive Optimist;High;M77011;X
+9507558;Head of Government;Juan Arevalo Bermejo;1945;1964;1999;LE;Backroom Backstabber;High;unknownminister;X
+9507559;Head of Government;Manuel Orellana;1945;1964;1999;SD;Smiling Oilman;High;unknownminister;X
+9507560;Head of Government;Isalino de Silva Londres;1947;1964;1999;LWR;Political Protege;NA;unknownminister;X
+9507561;Foreign Minister;Luis Cardenal;1936;1964;1999;LE;Ideological Crusader;Very High;unknownminister;X
+9507562;Foreign Minister;Julio Enrique Ávila;1936;1964;1999;SD;Iron Fisted Brute;Medium;unknownminister;X
+9507563;Foreign Minister;Manuel Mora Valverde;1940;1964;1999;LE;The Cloak N Dagger Schemer;Medium;unknownminister;X
+9507564;Foreign Minister;Otilio Ulate;1944;1964;1999;SD;The Cloak N Dagger Schemer;Very High;unknownminister;X
+9507565;Foreign Minister;Luís Fernandéz Rodríguez;1947;1964;1999;SD;Ideological Crusader;Medium;unknownminister;X
+9507566;Foreign Minister;Enrique Díaz Toledo;1947;1964;1999;LWR;Apologetic Clerk;Medium;unknownminister;X
+9507567;Foreign Minister;Franco Amerigo Paz;1948;1964;1999;PA;Iron Fisted Brute;Medium;unknownminister;X
+9507568;Minister of Armament;Teophilo S. Grálles;1936;1964;1999;ST;Strategic Air Proponent;Medium;unknownminister;X
+9507569;Minister of Armament;Luís Fernandéz Rodríguez;1936;1964;1999;LE;Air to Ground Proponent;Medium;unknownminister;X
+9507570;Minister of Armament;Julio Herrera;1945;1964;1999;LWR;Resource Industrialist;Medium;unknownminister;X
+9507571;Minister of Armament;Ignacio Mendéz Alino;1947;1964;1999;LWR;Corrupt Kleptocrat;High;unknownminister;X
+9507572;Minister of Armament;Jose Figueres Ferrer;1944;1964;1999;SD;Administrative Genius;Medium;unknownminister;X
+9507573;Minister of Armament;Calufa Fallas Sinaja;1947;1964;1999;SD;Submarine Proponent;High;unknownminister;X
+9507574;Minister of Security;Franco Hernandez Ávila;1936;1964;1999;LE;Compassionate Gentleman;Medium;unknownminister;X
+9507575;Minister of Security;Guillermo Cuadra;1936;1964;1999;SD;Crime Fighter;High;unknownminister;X
+9507576;Minister of Security;Juan Y. Masquez;1936;1964;1999;LWR;Efficient Sociopath;Medium;unknownminister;X
+9507577;Minister of Security;Isalino de Silva Londres;1940;1964;1999;LWR;Crime Fighter;Low;unknownminister;X
+9507578;Minister of Security;Calufa Fallas Sinaja;1944;1964;1999;SD;Silent Lawyer;Medium;unknownminister;X
+9507579;Minister of Security;Carmen Lyra;1947;1964;1999;LWR;Prince of Terror;Low;unknownminister;X
+9507580;Minister of Security;Jose Figueres Ferrer;1947;1964;1999;SD;Man of the People;High;unknownminister;X
+9507581;Head of Military Intelligence;Jose Figueres Ferrer;1936;1964;1999;SD;Political Specialist;Medium;unknownminister;X
+9507582;Head of Military Intelligence;Juan Pablo Esquerra;1936;1964;1999;LWR;Dismal Enigma;Medium;unknownminister;X
+9507583;Head of Military Intelligence;Hugo Montés Ramirez;1940;1964;1999;LE;Logistics Specialist;Medium;unknownminister;X
+9507584;Head of Military Intelligence;Salvador Peña Trejo;1944;1964;1999;SD;Logistics Specialist;Medium;unknownminister;X
+9507585;Head of Military Intelligence;Tomas Mendoza Urribe;1945;1964;1999;SD;Naval Intelligence Specialist;Medium;unknownminister;X
+9507586;Head of Military Intelligence;Miguel Ramirez Alcantara;1947;1964;1999;LWR;Dismal Enigma;Medium;unknownminister;X
+9507587;Chief of Staff;Juan Pablo Esquerra;1936;1964;1999;LWR;School of Psychology;Medium;unknownminister;X
+9507588;Chief of Staff;Felipe Abreu Castro;1936;1964;1999;SD;School of Fire Support;High;unknownminister;X
+9507589;Chief of Staff;Hugo Montés Ramirez;1940;1964;1999;LE;School of Psychology;Medium;unknownminister;X
+9507590;Chief of Staff;Miguel Ramirez Alcantara;1947;1964;1999;LWR;School of Fire Support;Medium;unknownminister;X
+9507591;Chief of Staff;Jose Figueres Ferrer;1947;1964;1999;SD;School of Mass Combat;High;unknownminister;X
+9507592;Chief of Army;Manuel Corovél Kirsch;1936;1964;1999;LWR;Static Defence Doctrine;Medium;unknownminister;X
+9507593;Chief of Army;Manuel Orellana;1936;1964;1999;SD;Static Defence Doctrine;Medium;unknownminister;X
+9507594;Chief of Army;Hugo Montés Ramirez;1940;1964;1999;LE;Decisive Battle Doctrine;Medium;unknownminister;X
+9507595;Chief of Army;José Angél Castillo;1944;1964;1999;SD;Guns and Butter Doctrine;Low;unknownminister;X
+9507596;Chief of Army;Francisco Rosendo Arguello;1947;1964;1999;LWR;Guns and Butter Doctrine;Medium;unknownminister;X
+9507597;Chief of Army;Jose Figueres Ferrer;1947;1964;1999;SD;Decisive Battle Doctrine;High;unknownminister;X
+9507598;Chief of Navy;Noel Esto Niño Miranda;1936;1964;1999;LWR;Open Seas Doctrine;Very High;unknownminister;X
+9507599;Chief of Navy;Raul Rodolfí Sanchez;1936;1964;1999;LE;Open Seas Doctrine;Medium;unknownminister;X
+9507600;Chief of Navy;Manuel Mora Valverde;1940;1964;1999;LE;Base Control Doctrine;Medium;unknownminister;X
+9507601;Chief of Navy;Hugo Siedler Mendoza;1947;1964;1999;LWR;Indirect Approach Doctrine;Medium;unknownminister;X
+9507602;Chief of Air Force;Oscar Padilla Sellean;1936;1964;1999;LWR;Naval Aviation Doctrine;Medium;unknownminister;X
+9507603;Chief of Air Force;Joel Garcia Zaldana;1936;1964;1999;LWR;Army Aviation Doctrine;Medium;unknownminister;X
+9507604;Chief of Air Force;Manuel Mora Valverde;1936;1964;1999;LE;Army Aviation Doctrine;Medium;unknownminister;X
+9507605;Chief of Air Force;Guillermo Macho Nuñez;1936;1964;1999;SD;Air Superiority Doctrine;Medium;unknownminister;X
+9507606;Chief of Air Force;Milton Andrade Cabrera;1944;1964;1999;SD;Army Aviation Doctrine;Medium;unknownminister;X

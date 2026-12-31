@@ -4,3 +4,12 @@ DOM;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 320003;Universidad Autónoma de Santo Domingo;T6702;2;1900;2000;mechanics;chemistry;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 320004;Arsenal Militar de Santo Domingo;T9800;3;1900;2000;artillery;mechanics;general_equipment;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 320005;Astillero de Barahona;T3802;2;1900;2000;naval_engineering;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000448;Compañia de Aviación;Z_T_DOM_AIRFORCE;2;1942;2000;aeronautics;aircraft_testing;piloting;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000449;Astilleros Dominicanos-Ingalls;T9800;2;1930;2000;naval_engineering;technical_efficiency;naval_artillery;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000450;Armeria San Cristóbal F.A.;T_DOM_Armeria_San_Cristobal;4;1930;2000;artillery;general_equipment;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000451;South Puerto Rico Sugar Co.;T9800;2;1930;2000;industrial_engineering;technical_efficiency;chemistry;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000452;Rafael Leónidas Trujillo;T9800;2;1930;2000;centralized_execution;infantry_focus;large_unit_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000453;Academia Naval de Sans Soucci;T9800;2;1930;2000;naval_training;seamanship;small_taskforce_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000454;Escuela Militar de San Isidro;Z_T_DOM_MIL;2;1937;2000;training;general_equipment;small_unit_tactics;individual_courage;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000455;Rio Haina C. por A.;T9800;3;1942;2000;industrial_engineering;technical_efficiency;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000456;UASD;T9800;2;1930;2000;training;management;mechanics;medicine;chemistry;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

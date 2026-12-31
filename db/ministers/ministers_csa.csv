@@ -56,3 +56,161 @@ CSA;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 600055;Foreign Minister;Ross Barnett;1952;1988;1988;SC;Iron Fisted Brute;High;CSA2;X
 600056;Minister of Security;William David McCain;1953;1993;1993;SC;Efficient Sociopath;Medium;CSA3;X
 600057;Head of Military Intelligence;Strom Thurmond;1944;1980;1980;SC;Political Specialist;High;M6051;X
+9503334;Head of State;Norman Thomas;1936;1964;1999;LWR;Insignificant Layman;High;unknownminister;X
+9503335;Head of Military Intelligence;Elizabeth Bentley;1936;1964;1999;LWR;Industrial Specialist;High;CSA Elizabeth Bentley;X
+9503336;Minister of Security;Edgar Snow;1936;1964;1999;ST;Media Magnate;High;CSA Edgar Snow;X
+9503337;Minister of Armament;Helen Foster Snow;1940;1964;1999;LE;Industrialiser;High;CSA Helen Foster Snow;X
+9503338;Chief of Air Force;Bruce Campbell Hopper;1936;1961;1999;LWR;Air Superiority Doctrine;High;CSA Bruce Campbell Hopper;X
+9503339;Head of Military Intelligence;Bruce Campbell Hopper;1936;1961;1999;LWR;Political Specialist;High;CSA Bruce Campbell Hopper;X
+9503340;Minister of Armament;Donald Armstrong;1936;1964;1999;LWR;Tank Proponent;High;CSA Donald Armstrong;X
+9503341;Minister of Security;Edith Abbott;1936;1957;1999;LWR;Health and Safety;High;CSA Edith Abbott;X
+9503342;Minister of Armament;Paul Schuster Taylor;1936;1957;1999;SD;Mixed Economy;High;CSA Paul Schuster Taylor;X
+9503343;Minister of Security;Walter Lippmann;1936;1964;1999;SD;Media Magnate;High;CSA Walter Lippmann;X
+9503344;Minister of Security;Henry F. Vaughan;1936;1964;1999;SD;Health and Safety;High;CSA Henry F Vaughan;X
+9503345;Head of Military Intelligence;Walter Lippmann;1936;1964;1999;SD;Counterintelligence Specialist;High;CSA Walter Lippmann;X
+9503346;Foreign Minister;Albert Weisbord;1936;1977;1999;LE;Biased Intellectual;High;CSA Albert Weisbord;X
+9503347;Head of Government;Roy Lee Williams;1955;1989;1999;LE;Ambitious Union Boss;High;CSA Roy Lee Williams;X
+9503348;Head of Military Intelligence;Myra Wolfgang;1940;1976;1999;LWR;Political Specialist;High;CSA Myra Wolfgang;X
+9503349;Minister of Security;Nelson Cruikshank;1940;1976;1999;SD;Man of the People;High;CSA Nelson Cruikshank;X
+9503350;Minister of Armament;Nelson Edwards;1950;1970;1999;LWR;Industrial Chemist;High;CSA Nelson Edwards;X
+9503351;Head of Government;Matthew Woll;1936;1956;1999;SD;Flamboyant Tough Guy;High;CSA Matthew Woll;X
+9503352;Head of State;William Green;1936;1952;1999;SD;Insignificant Layman;High;CSA William Green;X
+9503353;Minister of Armament;John L. Lewis;1936;1960;1999;LWR;Resource Industrialist;High;CSA John L Lewis;X
+9503354;Minister of Armament;John P. Frey;1936;1957;1999;SD;Steel Magnate;High;CSA John P Frey;X
+9503355;Foreign Minister;Josephine Gomon;1936;1970;1999;SD;Ideological Crusader;High;CSA Josephine Gomon;X
+9503356;Head of Military Intelligence;Jay Lovestone;1936;1970;1999;ST;Counterintelligence Specialist;High;CSA Jay Lovestone;X
+9503357;Chief of Army;John P. Frey;1936;1957;1999;SD;Innovative Artillery Officer;High;CSA John P Frey;X
+9503358;Minister of Armament;Leo Wolman;1936;1961;1999;SD;Keynesian Economy;High;CSA Leo Wolman;X
+9503359;Head of Government;Louis Stulberg;1945;1964;1999;LE;Silent Workhorse;High;CSA Louis Stulberg;X
+9503360;Minister of Armament;Ann Burlak;1940;1999;1999;ST;Planned Economy Proponent;High;CSA Ann Burlak;X
+9503361;Foreign Minister;Hosea Hudson;1936;1964;1999;ST;Iron Fisted Brute;High;CSA Hosea Hudson;X
+9503362;Head of Government;William Z. Foster;1936;1964;1999;ST;Totalist Chairman;High;M6055;X
+9503363;Head of State;William Weinstone;1940;1964;1999;ST;Totalist President;High;CSA William Weinstone;X
+9503364;Head of Government;William Weinstone;1940;1964;1999;ST;Backroom Backstabber;High;CSA William Weinstone;X
+9503365;Minister of Security;William Weinstone;1940;1964;1999;ST;Back Stabber;High;CSA William Weinstone;X
+9503366;Foreign Minister;Sam Darcy;1936;1964;1999;ST;Ideological Crusader;Low;unknownminister;X
+9503367;Minister of Armament;Samuel Orr;1936;1964;1999;LE;Bank President;Low;CSA Samuel Orr;X
+9503368;Minister of Armament;Elizabeth Gurley Flynn;1936;1964;1999;ST;Battle Fleet Proponent;Very High;M6099;X
+9503369;Minister of Armament;Elizabeth Bentley;1936;1964;1999;ST;Battle Fleet Proponent;Very High;CSA Elizabeth Bentley;X
+9503370;Minister of Security;Raymond Charles Moley;1936;1964;1999;LE;Prince of Terror;Low;unknownminister;X
+9503371;Minister of Security;Richard Frankensteen;1936;1977;1999;LWR;Silent Lawyer;Low;CSA Richard Frankensteen;X
+9503372;Head of Military Intelligence;Harry Haywood;1936;1964;1999;LE;Dismal Enigma;High;M6026;X
+9503373;Minister of Security;Harold J Gibbons;1948;1964;1999;LWR;Compassionate Gentleman;High;CSA Harold J Gibbons;X
+9503374;Chief of Army;Robert Merriman;1936;1964;1999;LE;Armoured Spearhead Doctrine;High;M6028;X
+9503375;Chief of Air Force;John Abt;1936;1964;1999;LE;Army Aviation Doctrine;Medium;M6029;X
+9503376;Chief of Staff;Hans Amlie;1936;1964;1999;ST;School of Defence;High;unknownminister;X
+9503377;Chief of Navy;John Abt;1936;1964;1999;LE;Base Control Doctrine;Medium;M6029;X
+9503378;Head of Government;John Dent;1936;1964;1999;SD;Naive Optimist;Medium;CSA John Dent;X
+9503379;Head of Government;James Cannon;1936;1964;1999;LWR;Smiling Oilman;High;M6056;X
+9503380;Head of Government;Joseph P. Lash;1936;1964;1999;LE;Naive Optimist;High;unknownminister;X
+9503381;Head of Government;Lane Kirkland;1955;1964;1999;LE;Happy Amateur;High;CSA Lane Kirkland;X
+9503382;Head of Military Intelligence;Leon Josephson;1936;1966;1999;ST;Counterintelligence Specialist;High;CSA Leon Josephson;X
+9503383;Foreign Minister;James Paul Warburg;1936;1964;1999;LE;Ideological Crusader;High;unknownminister;X
+9503384;Foreign Minister;Robert Minor;1936;1964;1999;ST;General Staffer;High;unknownminister;X
+9503385;Foreign Minister;Eugene Dennis;1936;1964;1999;LE;Biased Intellectual;High;unknownminister;X
+9503386;Minister of Security;Evelyn Dubrow;1936;1964;1999;LE;Media Magnate;High;CSA Evelyn Dubrow;X
+9503387;Head of Military Intelligence;Fannia Cohn;1936;1962;1999;LWR;Technical Specialist;High;CSA Fannia Cohn;X
+9503388;Foreign Minister;Farrell Dobbs;1939;1964;1999;LE;Apologetic Clerk;High;CSA Farrell Dobbs;X
+9503389;Minister of Armament;Wyndham Mortimer;1936;1964;1999;ST;Resource Industrialist;Low;M6098;X
+9503390;Minister of Armament;Lemart Harris;1936;1964;1999;LWR;Resource Industrialist;Very High;unknownminister;X
+9503391;Minister of Armament;Walther Reuther;1936;1964;1999;LWR;Resource Industrialist;Very High;unknownminister;X
+9503392;Minister of Security;William Aalto;1936;1964;1999;LWR;Back Stabber;Medium;unknownminister;X
+9503393;Minister of Security;Charles Chaplin;1936;1964;1999;LWR;Man of the People;Medium;M6115;X
+9503394;Minister of Security;John Abt;1936;1964;1999;LE;Efficient Sociopath;Medium;M6029;X
+9503395;Foreign Minister;John J. Ballam;1936;1954;1999;ST;Ideological Crusader;Medium;CSA John J Ballam;X
+9503396;Minister of Security;Daniel Hoan;1936;1964;1999;LWR;Silent Lawyer;Medium;unknownminister;X
+9503397;Minister of Security;Jessica Smith;1936;1964;1999;LE;Compassionate Gentleman;Medium;unknownminister;X
+9503398;Chief of Army;Oliver Law;1936;1964;1999;ST;Decisive Battle Doctrine;High;M6149;X
+9503399;Chief of Army;Steve Nelson;1936;1964;1999;LWR;Static Defence Doctrine;High;M6150;X
+9503400;Minister of Armament;Joseph P. Lash;1936;1964;1999;LWR;Resource Industrialist;Very High;unknownminister;X
+9503401;Minister of Security;Archibald MacLeish;1936;1964;1999;LWR;Man of the People;Medium;unknownminister;X
+9503402;Minister of Armament;Angela Bambace;1936;1964;1999;LWR;Planned Economy Proponent;Medium;CSA Angela Bambace;X
+9503403;Foreign Minister;Archibald MacLeish;1936;1964;1999;LWR;Biased Intellectual;Medium;unknownminister;X
+9503404;Head of State;Earl Browder;1936;1964;1999;ST;Ruthless Powermonger;High;unknownminister;X
+9503405;Head of State;Jack Reed;1936;1964;1999;LE;All-American Worker;High;unknownminister;X
+9503406;Minister of Armament;Jack T. Conway;1950;1964;1999;SD;Construction Magnate;High;CSA Jack T Conway;X
+9503407;Minister of Armament;James Renshaw Cox;1936;1951;1999;LWR;Oil Baron;Medium;CSA James Renshaw Cox;X
+9503408;Head of Government;Norman Thomas;1936;1964;1999;SD;Happy Amateur;Very High;unknownminister;X
+9503409;Head of Government;Max Shachtman;1936;1964;1999;LWR;Silent Workhorse;High;kaiserreich maxschachtman;X
+9503410;Head of Military Intelligence;Morton Bahr;1955;1964;1999;LWR;Technical Specialist;High;CSA Morton Bahr;X
+9503411;Head of Government;Paul Mattick;1936;1964;1999;LE;Ambitious Union Boss;High;kaiserreich paulmattick;X
+9503412;Foreign Minister;Peter Cacchione;1936;1947;1999;ST;Great Compromiser;High;CSA Peter Cacchione;X
+9503413;Foreign Minister;Jack Reed;1936;1964;1999;LE;Ideological Crusader;High;unknownminister;X
+9503414;Head of Military Intelligence;Norman Thomas;1936;1964;1999;SD;Logistics Specialist;Very High;unknownminister;X
+9503415;Foreign Minister;Max Shachtman;1936;1964;1999;LWR;Great Compromiser;High;kaiserreich maxschachtman;X
+9503416;Minister of Security;Milton P. Webster;1936;1964;1999;LWR;Man of the People;High;CSA Milton P Webster;X
+9503417;Minister of Armament;Paul Mattick;1936;1964;1999;LE;Administrative Genius;High;kaiserreich paulmattick;X
+9503418;Foreign Minister;Paul Vories McNutt;1936;1955;1999;SD;Great Compromiser;High;CSA Paul Vories McNutt;X
+9503419;Minister of Security;Gus Hall;1936;1964;1999;ST;Prince of Terror;High;CSA Gus Hall;X
+9503420;Head of Government;Gus Hall;1936;1964;1999;ST;Local Tyrant;High;CSA Gus Hall;X
+9503421;Foreign Minister;Irving Bluestone;1946;1999;1999;SD;Great Compromiser;High;CSA Irving Bluestone;X
+9503422;Head of Military Intelligence;Edmund V. Bobrowicz;1950;1999;1999;LWR;Technical Specialist;High;CSA Edmund V Bobrowicz;X
+9503423;Minister of Security;Elmer Al Bramlet;1956;1977;1999;LE;Efficient Sociopath;High;CSA Bramlet;X
+9503424;Minister of Security;Roy Martin Brewer;1943;1999;1999;SD;Media Magnate;High;CSA Roy Brewer;X
+9503425;Minister of Armament;Harry Bridges;1940;1990;1999;LE;Carrier Proponent;Medium;CSA Harry Bridges;X
+9503426;Head of Military Intelligence;Irving Brown;1944;1990;1999;SD;Logistics Specialist;Medium;CSA Irving Brown;X
+9503427;Minister of Security;Gene Buck;1936;1957;1999;LWR;Media Magnate;Medium;CSA Gene Buck;X
+9503428;Chief of Army;Irving Brown;1944;1990;1999;SD;Doctrine of Autonomy;Medium;CSA Irving Brown;X
+9503429;Minister of Security;Charles Hayes;1936;1964;1999;SD;Compassionate Gentleman;High;CSA Charles Hayes;X
+9503430;Minister of Security;William Z. Foster;1936;1964;1999;ST;Silent Lawyer;High;M6055;X
+9503431;Chief of Air Force;William C. Lambert;1936;1964;1999;LE;Air Superiority Doctrine;Medium;Kaiserreich Lambert officer;X
+9503432;Chief of Air Force;Raoul Lufbery;1936;1964;1999;LE;Army Aviation Doctrine;High;Kaiserreich Lufbery officer;X
+9503433;Head of Military Intelligence;Ralph Chaplin;1936;1961;1999;LE;Political Specialist;High;CSA Ralph Chaplin;X
+9503434;Minister of Armament;Clark Millikan;1936;1964;1999;SD;Air Superiority Proponent;Medium;Kaiserreich Milikan pic;X
+9503435;Chief of Navy;Hugh Mulzac;1936;1964;1999;LE;Indirect Approach Doctrine;High;Kaiserreich Mulzac officer;X
+9503436;Chief of Navy;Joseph Curran;1936;1964;1999;ST;Open Seas Doctrine;Very High;Kaiserreich Curran;X
+9503437;Foreign Minister;Rudolf Rocker;1936;1964;1999;LE;Biased Intellectual;Very High;KMrrocker;X
+9503438;Foreign Minister;Asa P. Randolph;1936;1964;1999;LE;Great Compromiser;High;Kaiserreich Asa Philip Randolph;X
+9503439;Minister of Security;Asa P. Randolph;1936;1964;1999;LE;Man of the People;High;Kaiserreich Asa Philip Randolph;X
+9503440;Minister of Security;Sidney Hillman;1936;1946;1999;SD;Crime Fighter;Very High;Kaiserreich Sidney Hillman;X
+9503441;Minister of Armament;Sidney Hillman;1936;1946;1999;SD;Administrative Genius;Very High;Kaiserreich Sidney Hillman;X
+9503442;Head of Military Intelligence;David Dubinsky;1936;1964;1999;LE;Industrial Specialist;High;Kaiserreich Dubinsky;X
+9503443;Minister of Security;Otto Braun;1936;1964;1999;ST;Efficient Sociopath;Very High;unknownminister;X
+9503444;Head of Military Intelligence;Otto Braun;1936;1964;1999;ST;Technical Specialist;Very High;unknownminister;X
+9503445;Head of State;James B. Carey;1936;1973;1999;SD;Die-hard Reformer;Very High;CSA James B Carey;X
+9503446;Foreign Minister;James B. Carey;1936;1973;1999;SD;Ideological Crusader;Very High;CSA James B Carey;X
+9503447;Head of State;Charles J. Carney;1950;1979;1999;SD;Popular Figurehead;Very High;CSA Charles J Carney;X
+9503448;Chief of Staff;Smedley Butler;1936;1964;1999;LWR;School of Fire Support;High;CSA_Butler;X
+9503449;Chief of Army;Smedley Butler;1936;1964;1999;LWR;Decisive Battle Doctrine;High;CSA_Butler;X
+9503450;Chief of Navy;Hyman G. Rickover;1936;1964;1999;LWR;Power Projection Doctrine;High;Kaiserreich Rickover;X
+9503451;Minister of Security;Joan Riddell Cook;1950;1964;1999;LWR;Media Magnate;High;CSA Joan Riddell Cook;X
+9503452;Chief of Army;Maurice Rose;1936;1964;1999;SD;Armoured Spearhead Doctrine;Medium;L60316;X
+9503453;Minister of Security;Maurice Sugar;1936;1974;1999;LWR;Silent Lawyer;Medium;CSA Maurice Sugar;X
+9503454;Minister of Security;Maud Malone;1936;1951;1999;LE;Media Magnate;Medium;CSA Maud Malone;X
+9503455;Minister of Armament;Covington Hall;1936;1964;1999;LWR;Resource Industrialist;Medium;unknown;X
+9503456;Minister of Security;Hellen Keller;1936;1964;1999;LWR;Compassionate Gentleman;Medium;Hellen_Keller;X
+9503457;Foreign Minister;Flora Blackford;1936;1964;1999;LE;Ideological Crusader;High;Kaiserreich Flora;X
+9503458;Minister of Armament;Frank Fitzsimmons;1942;1964;1999;LWR;Balanced Budget Economy;High;CSA Frank Fitzsimmons;X
+9503459;Minister of Security;Frances Nacke Noel;1936;1964;1999;LE;Silent Lawyer;High;CSA Frances Nacke Noel;X
+9503460;Head of State;George Meany;1936;1964;1999;LE;Die-hard Reformer;High;CSA Meany George;X
+9503461;Minister of Armament;George Meany;1936;1964;1999;LE;Resource Industrialist;High;CSA Meany George;X
+9503462;Chief of Staff;Sidney Lens;1951;1970;1999;LWR;Strategic Missile Focus;High;CSA sidney lens;X
+9503463;Head of Military Intelligence;Luther Duncan;1936;1964;1999;SL;Technical Specialist;Medium;Luther_Duncan;X
+9503464;Chief of Air Force;Bruce K. Holloway;1948;1964;1999;SD;Carpet Bombing Doctrine;Medium;Holloway;X
+9503465;Head of State;William Z. Foster;1936;1964;1999;ST;Syndicalist Demagogue;High;M6055;X
+9503466;Head of State;Benjamin Gitlow;1936;1964;1999;LE;Insignificant Layman;High;kaibenjamin_gitlow;X
+9503467;Head of State;Ben Gold;1948;1964;1999;ST;Totalist President;High;CSA Ben Gold;X
+9503468;Head of Government;Ben Gold;1948;1964;1999;ST;Backroom Backstabber;High;CSA Ben Gold;X
+9503469;Minister of Security;Ben Gold;1948;1964;1999;ST;Back Stabber;High;CSA Ben Gold;X
+9503470;Minister of Armament;Bessie Abramowitz Hillman;1936;1964;1999;LWR;Industrialiser;High;CSA Bessie Abramowitz Hillman;X
+9503471;Head of Government;Eugene Dennis;1936;1964;1999;LE;Silent Workhorse;High;unknownminister;X
+9503472;Head of Government;James W. Ford;1936;1964;1999;LWR;Ambitious Union Boss;High;kaijamewfor;X
+9503473;Minister of Security;James Baldwin;1936;1964;1999;LWR;Compassionate Gentleman;High;CSA James Baldwin;X
+9503474;Head of Government;Bayard Rustin;1936;1964;1999;LE;Naive Optimist;High;kaibayardrus;X
+9503475;Head of Government;Jay Lovestone;1936;1964;1999;ST;Totalist Chairman;High;kaijaylovestone;X
+9503476;Head of Government;Carlo Tresca;1936;1964;1999;LWR;Ambitious Union Boss;High;kaicartres;X
+9503477;Head of Government;Robert M. La Follette;1936;1964;1999;ST;Totalist Chairman;High;kailafolete;X
+9503478;Head of Government;James P. Cannon;1936;1964;1999;LE;Ambitious Union Boss;High;kaijamescan;X
+9503479;Head of Government;Joseph P. Lash;1936;1964;1999;LWR;Naive Optimist;High;kaijosephlash;X
+9503480;Minister of Security;Smedley Butler;1936;1970;1999;LWR;Crime Fighter;Very High;CSA_Butler;X
+9503481;Chief of Staff;Maurice Rose;1936;1970;1999;SD;School of Manoeuvre;Very High;L60316;X
+9503482;Chief of Army;Jimmy Hoffa;1940;1970;1999;LE;Guns and Butter Doctrine;Very High;Jimmy Hoffa;X
+9503483;Minister of Security;Joseph Walter Mountin;1936;1970;1999;LE;Health and Safety;Very High;CSA Joseph Walter Mountin;X
+9503484;Head of Military Intelligence;Agnes Smedley;1936;1950;1999;ST;Political Specialist;Very High;CSA Agnes Smedley;X
+9503485;Head of Government;Adolph Germer;1936;1955;1999;SD;Silent Workhorse;Very High;CSA Adolph Germer;X
+9503486;Foreign Minister;V. J. Jerome;1936;1965;1999;ST;Biased Intellectual;Very High;CSA V J Jerome;X
+9503487;Head of Military Intelligence;Cedric Belfrage;1936;1990;1999;LE;Technical Specialist;Very High;CSA Cedric Belfrage;X
+9503488;Chief of Staff;Edward A. Carter Jr.;1940;1970;1999;LWR;School of Mass Combat;Very High;Edward A Carter;X
+9503489;Chief of Army;Edward A. Carter Jr.;1940;1970;1999;LWR;Armoured Spearhead Doctrine;Very High;Edward A Carter;X
+9503490;Minister of Armament;Harold Hotelling;1938;1970;1999;SD;Pioneer Of Econometrics;High;MHarold_Hotelling;X
+9503491;Foreign Minister;W.E.B. Dubois;1936;1964;1999;LE;Iron Fisted Brute;High;unknownminister;X

@@ -138,3 +138,22 @@ CUB;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 85221;Chief of Army;N/A;1936;2020;2020;ST;Generic;Very High;Unknown;X
 85222;Chief of Navy;N/A;1936;2020;2020;ST;Generic;Very High;Unknown;X
 85223;Chief of Air Force;N/A;1936;2020;2020;ST;Generic;Very High;Unknown;X
+9504199;Head of State;Juan Martines-Villera;1936;1964;1999;LWR;Powerhungry Demagogue;High;unknownminister;X
+9504200;Head of Government;Eugenio Molinet Amoros;1944;1964;1999;ML;Corporate Suit;High;unknownminister;X
+9504201;Minister of Armament;José Orlando Ferrer;1936;1964;1999;ML;Industrialiser;Medium;unknownminister;X
+9504202;Minister of Armament;Federico L. Bru;1941;1964;1999;SC;Infantry Proponent;Low;unknownminister;X
+9504203;Head of State;Julio Antonio Mella;1936;1964;1999;LE;Die-hard Reformer;High;Kaiserreich_CUB_Julio_Antonio_Mella;X
+9504204;Head of Government;Fabio Grobart;1936;1964;1999;LE;Ambitious Union Boss;High;Kaiserreich_CUB_Fabio_Grobart;X
+9504205;Foreign Minister;Luis Amado-Blanco;1936;1964;1999;LE;Great Compromiser;High;Kaiserreich_CUB_Luis_Amado_Blanco;X
+9504206;Minister of Armament;Carlos Rafael Rodríguez;1936;1964;1999;LE;Resource Industrialist;High;Kaiserreich_CUB_Carlos_Rafael_Rodríguez;X
+9504207;Minister of Security;Roberto Agramonte;1936;1964;1999;LE;Crime Fighter;High;Kaiserreich_CUB_Roberto_Agramonte;X
+9504208;Head of Military Intelligence;Luis Amado-Blanco;1936;1964;1999;LE;Political Specialist;High;Kaiserreich_CUB_Luis_Amado_Blanco;X
+9504209;Chief of Staff;Alberto Bayo;1936;1964;1999;LE;School of Mass Combat;High;Kaiserreich_CUB_Alberto_Bayo;X
+9504210;Chief of Army;Alberto Bayo;1936;1964;1999;LE;Static Defence Doctrine;High;Kaiserreich_CUB_Alberto_Bayo;X
+9504211;Chief of Air Force;Mario Torres Menier;1936;1964;1999;LE;Air Superiority Doctrine;High;;X
+9504212;Foreign Minister;Roberto Agramonte;1936;1964;1999;LE;Biased Intellectual;High;Kaiserreich_CUB_Roberto_Agramonte;X
+9504213;Head of State;Raúl Castro;1944;1964;1999;LWR;Die-hard Reformer;Medium;Raul;X
+9504214;Foreign Minister;Raúl Castro;1944;1964;1999;LWR;Iron Fisted Brute;Medium;Raul;X
+9504215;Head of Government;Camilo Cienfuegos;1950;1964;1999;LWR;Happy Amateur;High;Cienfuegos;X
+9504216;Chief of Staff;Camilo Cienfuegos;1950;1964;1999;LWR;School of Mass Combat;High;Cienfuegos;X
+9504217;Minister of Security;Raúl Roa García;1936;1964;1999;LE;Silent Lawyer;High;Kaiserreich_CUB_Raúl_Roa_García;X

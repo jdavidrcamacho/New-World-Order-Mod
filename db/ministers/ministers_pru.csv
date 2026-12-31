@@ -179,3 +179,57 @@ PRU;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 185219;Head of Government;Maximo San Roman Caceres;1990;2020;2020;SL;Old Admiral;Medium;M185219;X
 185220;Head of State;Mario Vargas Llosa;1990;2020;2020;ML;Stern Imperialist;Medium;M185220;X
 185221;Head of Government;Eduardo Orrego;1990;1995;1995;ML;Silent Workhorse;Medium;M185221;X
+9513817;Head of State;Zenón Noriega Agüero;1941;1964;1999;SC;Resigned Generalissimo;High;;X
+9513818;Head of Government;Zenón Noriega Agüero;1941;1964;1999;SC;Flamboyant Tough Guy;High;;X
+9513819;Chief of Army;Zenón Noriega Agüero;1941;1964;1999;SC;Static Defence Doctrine;High;;X
+9513820;Foreign Minister;Raul Ferrero Rebagliati;1936;1964;1999;NS;The Cloak N Dagger Schemer;Medium;;X
+9513821;Head of State;Oscar Benavides Larrea;1936;1964;1999;FA;Resigned Generalissimo;High;M39001;X
+9513822;Head of State;José de la Riva Agüero;1936;1964;1999;NS;Stern Imperialist;High;M39011;X
+9513823;Head of State;Jorge Prado Ugarteche;1935;1964;1999;SL;Powerhungry Demagogue;High;;X
+9513824;Head of State;Jorge Prado Ugarteche;1935;1964;1999;ML;Powerhungry Demagogue;High;;X
+9513825;Head of State;Eloy G. Ureta;1945;1964;1999;NS;Resigned Generalissimo;High;unknownminister;X
+9513826;Head of Government;José de la Riva Agüero;1936;1964;1999;NS;Old Admiral;High;M39011;X
+9513827;Foreign Minister;Ernesto Montagne Markholz;1936;1954;1999;SC;Biased Intellectual;High;;X
+9513828;Minister of Security;Ernesto Montagne Markholz;1936;1954;1999;SC;Health and Safety;High;;X
+9513829;Head of Government;Adolfo Solf y Muro;1939;1964;1999;SC;Naive Optimist;High;unknownminister;X
+9513830;Head of Government;Manuel Vicente Villarán;1936;1958;1999;SC;Naive Optimist;High;;X
+9513831;Head of Government;José Alcamora;1947;1964;1999;SL;Corporate Suit;High;unknownminister;X
+9513832;Head of Government;Armando Reveredo Iglesias;1948;1964;1999;ML;Old Airmarshal;High;unknownminister;X
+9513833;Head of Government;Alberto Zenon Agüero;1948;1964;1999;PA;Old General;High;unknownminister;X
+9513834;Minister of Security;Ciro Alegria;1936;1964;1999;LE;Media Magnate;Medium;;X
+9513835;Chief of Army;Ciro Alegria;1936;1964;1999;LE;Combat Engineering Doctrine;Medium;;X
+9513836;Foreign Minister;Cesar Atahualpa;1936;1964;1999;ST;Apologetic Clerk;Medium;;X
+9513837;Chief of Army;Cesar Atahualpa;1936;1964;1999;ST;Guerilla Warfare Doctrine;Medium;;X
+9513838;Chief of Staff;Cesar Atahualpa;1936;1964;1999;ST;School of Mass Combat;Medium;;X
+9513839;Foreign Minister;Cesar Vallejo;1936;1964;1999;LE;Biased Intellectual;High;;X
+9513840;Minister of Security;Carlos Manuel Cox Roose;1936;1964;1999;LE;Silent Lawyer;Medium;;X
+9513841;Chief of Navy;Carlos Manuel Cox Roose;1936;1964;1999;LE;Riverine Warfare Doctrine;Medium;;X
+9513842;Minister of Security;Carlos Miro Quesada;1936;1964;1999;NS;Prince of Terror;Medium;;X
+9513843;Foreign Minister;Adolfo Solf y Muro;1940;1964;1999;SC;The Cloak N Dagger Schemer;High;unknownminister;X
+9513844;Minister of Armament;Wilhelm Faupel;1936;1945;1999;PA;Reformer;Medium;PRU_Wilhelm_Faupel;X
+9513845;Minister of Armament;Manuel Gonzalez Prada;1936;1964;1999;ST;Construction Magnate;High;;X
+9513846;Chief of Navy;Manuel Gonzalez Prada;1936;1964;1999;ST;Coastal Defence Doctrine;High;;X
+9513847;Minister of Armament;Felipe Sassone;1936;1964;1999;SD;Battle Fleet Proponent;Medium;;X
+9513848;Minister of Armament;Armando Reveredo Iglesias;1950;1964;1999;SC;Military Entrepreneur;Medium;unknownminister;X
+9513849;Minister of Armament;Antenor Orrego;1936;1964;1999;SD;Balanced Budget Economy;Medium;;X
+9513850;Minister of Security;Luis A. Flores;1940;1964;1999;NS;Prince of Terror;Low;unknownminister;X
+9513851;Minister of Armament;Luis A. Flores;1940;1964;1999;NS;Military Entrepreneur;Low;unknownminister;X
+9513852;Head of State;Luis Antonio Eguiguren;1936;1964;1999;SD;Autocratic Charmer;Medium;;X
+9513853;Chief of Army;Luis Edgardo Mercado Jarrín;1945;1964;1999;SC;Guns and Butter Doctrine;Medium;;X
+9513854;Foreign Minister;Luis Edgardo Mercado Jarrín;1945;1964;1999;SC;General Staffer;Medium;;X
+9513855;Foreign Minister;Jose Carlos Mariategui;1936;1964;1999;ST;Ideological Crusader;Medium;;X
+9513856;Chief of Air Force;Jose Carlos Mariategui;1936;1964;1999;ST;Aviation Organizer;Medium;;X
+9513857;Head of State;Alfredo González Prada;1936;1964;1999;LWR;Die-hard Reformer;Medium;;X
+9513858;Minister of Armament;Francisco Morales-Bermúdez;1955;1964;1999;ML;Military Entrepreneur;Medium;;X
+9513859;Minister of Security;Francisco Morales-Bermúdez;1955;1964;1999;ML;Crooked Kleptocrat;Medium;;X
+9513860;Head of State;Francisco Morales-Bermúdez;1955;1964;1999;ML;Die-hard Reformer;Medium;;X
+9513861;Head of Government;Francisco Morales-Bermúdez;1955;1964;1999;ML;Naive Optimist;Medium;;X
+9513862;Head of State;Gamaliel Churata;1936;1964;1999;ST;Totalist President;Medium;;X
+9513863;Head of State;Jose Galevez Barrenchea;1936;1964;1999;ST;Totalist President;Medium;;X
+9513864;Chief of Staff;Alberto Zenon Agüero;1948;1964;1999;SC;School of Psychology;Medium;unknownminister;X
+9513865;Minister of Security;Alejandro Peralta;1936;1964;1999;ST;Man of the People;Medium;;X
+9513866;Chief of Army;Eloy G. Ureta;1939;1964;1999;NS;Guns and Butter Doctrine;Medium;unknownminister;X
+9513867;Chief of Army;Manuel Odria Amoretti;1948;1964;1999;PA;Elastic Defence Doctrine;Medium;unknownminister;X
+9513868;Chief of Navy;José de la Riva Agüero;1941;1964;1999;NS;Base Control Doctrine;Medium;M39011;X
+9513869;Chief of Navy;Felipe Tudela;1936;1964;1999;FA;Merchant Navy Focus;Medium;unknownminister;X
+9513870;Head of State;Victor R. Haya de la Torre;1936;1964;1999;LE;Syndicalist Demagogue;High;;X

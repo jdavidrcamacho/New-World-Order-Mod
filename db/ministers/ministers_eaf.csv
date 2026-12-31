@@ -50,3 +50,132 @@ EAF;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 635048;Chief of Air Force;James Howe-Dobson;1941;1964;1999;ML;Army Aviation Doctrine;Medium;M550048;X
 635049;Chief of Air Force;Nasirdas Mehta;1933;1964;1999;SD;Carpet Bombing Doctrine;Medium;M550025;X
 635050;Chief of Air Force;Edward Montford;1933;1964;1999;LWR;Vertical Envelopment Doctrine;Medium;M550046;X
+9505302;Head of State;Chen Guangfu;1936;1970;1999;SL;Die-hard Reformer;High;MChen_Guangfu;X
+9505303;Minister of Armament;Chen Guangfu;1936;1970;1999;SL;Administrative Genius;High;MChen_Guangfu;X
+9505304;Head of State;Nelson T. Johnson;1936;1955;1999;ML;Die-hard Reformer;High;MNelson_Trusler_Johnson;X
+9505305;Head of Government;Nelson T. Johnson;1936;1955;1999;ML;Pragmatic Statesman;High;MNelson_Trusler_Johnson;X
+9505306;Foreign Minister;Nelson T. Johnson;1936;1955;1999;ML;Ideological Crusader;High;MNelson_Trusler_Johnson;X
+9505307;Head of State;Norman Lockhart Smith;1936;1968;1999;SC;Benevolent Gentleman;Very High;MNorman_Lockhart_Smith;X
+9505308;Head of State;Cornell Sidney Franklin;1936;1959;1999;PA;Resigned Generalissimo;Very High;MCornell_Sidney_Franklin;X
+9505309;Head of Government;Cornell Sidney Franklin;1936;1959;1999;PA;Corporate Suit;Very High;MCornell_Sidney_Franklin;X
+9505310;Minister of Security;Cornell Sidney Franklin;1936;1959;1999;PA;Silent Lawyer;Very High;MCornell_Sidney_Franklin;X
+9505311;Head of State;Siegmund Bodenheimer;1936;1966;1999;FA;Insignificant Layman;High;MSiegmund_Bodenheimer;X
+9505312;Head of Government;Siegmund Bodenheimer;1936;1966;1999;FA;Corporate Suit;High;MSiegmund_Bodenheimer;X
+9505313;Head of State;Du Yuesheng;1936;1952;1999;FA;Ruthless Powermonger;Very High;kaiserreich Tu Yueh sen;X
+9505314;Head of Government;Du Yuesheng;1936;1952;1999;FA;Flamboyant Tough Guy;Very High;kaiserreich Tu Yueh sen;X
+9505315;Minister of Armament;Du Yuesheng;1936;1952;1999;FA;Corrupt Kleptocrat;Very High;kaiserreich Tu Yueh sen;X
+9505316;Minister of Security;Du Yuesheng;1936;1952;1999;FA;Prince of Terror;Very High;kaiserreich Tu Yueh sen;X
+9505317;Head of Military Intelligence;Du Yuesheng;1936;1952;1999;FA;Political Specialist;Very High;kaiserreich Tu Yueh sen;X
+9505318;Head of Government;Huang Jinrong;1936;1954;1999;FA;Ambitious Union Boss;Very High;kaiserreich HuangJinrong;X
+9505319;Minister of Security;Huang Jinrong;1936;1954;1999;FA;Crooked Kleptocrat;Very High;kaiserreich HuangJinrong;X
+9505320;Chief of Army;Huang Jinrong;1936;1954;1999;FA;Guns and Butter Doctrine;Very High;kaiserreich HuangJinrong;X
+9505321;Head of State;Katsuo Okazaki;1936;1966;1999;NS;Stern Imperialist;High;MKatsuo_Okazaki;X
+9505322;Head of Government;Katsuo Okazaki;1936;1966;1999;NS;Backroom Backstabber;High;MKatsuo_Okazaki;X
+9505323;Foreign Minister;Katsuo Okazaki;1936;1966;1999;NS;Iron Fisted Brute;High;MKatsuo_Okazaki;X
+9505324;Head of Government;Song Hanzhang;1936;1968;1999;SL;Happy Amateur;High;MSong_Hanzhang;X
+9505325;Minister of Armament;Song Hanzhang;1936;1968;1999;SL;Bank President;High;MSong_Hanzhang;X
+9505326;Head of Government;John Leighton Stuart;1936;1963;1999;SL;Naive Optimist;High;MJohn_Leighton_Stuart;X
+9505327;Foreign Minister;John Leighton Stuart;1936;1963;1999;SL;Great Compromiser;High;MJohn_Leighton_Stuart;X
+9505328;Minister of Security;John Leighton Stuart;1936;1963;1999;SL;Man of the People;High;MJohn_Leighton_Stuart;X
+9505329;Head of Government;Stirling Fessenden;1936;1945;1999;ML;Silent Workhorse;Very High;kaiserreich stirlingfessenden;X
+9505330;Minister of Security;Stirling Fessenden;1936;1945;1999;ML;Silent Lawyer;Very High;kaiserreich stirlingfessenden;X
+9505331;Head of Government;Cecil Clementi;1936;1948;1999;SC;Silent Workhorse;Very High;kaiserreich cecilclementi;X
+9505332;Minister of Security;Cecil Clementi;1936;1948;1999;SC;Man of the People;Very High;kaiserreich cecilclementi;X
+9505333;Head of Government;Nikolay Georgievich Fomin;1936;1965;1999;SC;Old Admiral;High;LNikolai_Georgievich_Fomin;X
+9505334;Chief of Navy;Nikolay Georgievich Fomin;1936;1965;1999;SC;Base Control Doctrine;High;LNikolai_Georgievich_Fomin;X
+9505335;Foreign Minister;Wang Zhengting;1936;1961;1999;SL;Ideological Crusader;High;MWang_Zhengting;X
+9505336;Foreign Minister;Yuan Kewen;1936;1954;1999;SL;Iron Fisted Brute;High;M750013;X
+9505337;Foreign Minister;László Hudec;1941;1959;1999;ML;Apologetic Clerk;High;MLaszlo_Hudec;X
+9505338;Minister of Armament;László Hudec;1936;1959;1999;ML;Construction Magnate;High;MLaszlo_Hudec;X
+9505339;Foreign Minister;James M. McHugh;1936;1967;1999;ML;General Staffer;High;MJames_Marshall_McHugh;X
+9505340;Head of Military Intelligence;James M. McHugh;1936;1967;1999;ML;Naval Intelligence Specialist;High;MJames_Marshall_McHugh;X
+9505341;Foreign Minister;John Van Antwerp MacMurray;1936;1961;1999;SC;Biased Intellectual;Medium;MJohn_Van_Antwerp_MacMurray;X
+9505342;Foreign Minister;Victor Sassoon;1936;1962;1999;SC;Apologetic Clerk;Very High;kaiserreich tsassoon;X
+9505343;Minister of Armament;Victor Sassoon;1936;1962;1999;SC;Resource Industrialist;Very High;kaiserreich tsassoon;X
+9505344;Foreign Minister;Jiang Qing;1936;1970;1999;FA;Ideological Crusader;Very High;kaiserreich jiangqing;X
+9505345;Minister of Security;Jiang Qing;1945;1970;1999;FA;Media Magnate;Very High;kaiserreich jiangqing;X
+9505346;Foreign Minister;Hubert Knipping;1936;1956;1999;FA;Biased Intellectual;High;MHubert_Knipping;X
+9505347;Foreign Minister;Masahiko Amakasu;1936;1964;1999;NS;The Cloak N Dagger Schemer;High;MMasahiko_Amakasu;X
+9505348;Minister of Security;Masahiko Amakasu;1936;1964;1999;NS;Secret Police Chief;High;MMasahiko_Amakasu;X
+9505349;Minister of Armament;Rudolf Hamburger;1936;1970;1999;SD;Construction Magnate;High;MRudolf_Albert_Hamburger;X
+9505350;Minister of Armament;Lu Bohong;1936;1945;1999;SL;Steel Magnate;High;MLu_Bohong;X
+9505351;Minister of Armament;Huang Juhua;1936;1960;1999;SL;Battle Fleet Proponent;High;MHuang_Juhua;X
+9505352;Minister of Armament;Ba Yuzao;1936;1964;1999;ML;Air to Sea Proponent;High;MBa_Yuzao;X
+9505353;Minister of Armament;Liu Hongsheng;1936;1957;1999;ML;Industrialiser;High;MLiu_Hongsheng;X
+9505354;Minister of Armament;Robert Hotung;1936;1956;1999;ML;Laissez-Faire Capitalist;High;kaiserreich hotung;X
+9505355;Minister of Armament;Paul Yung Tso;1949;1970;1999;ML;Construction Magnate;High;MPaul_Yung_Tso;X
+9505356;Minister of Armament;Bei Zuyi;1941;1970;1999;ML;Bank President;High;MBezu_Yi;X
+9505357;Minister of Armament;Vandaleur Molyneux Grayburn;1936;1951;1999;SC;Bank President;High;MVandaleur_Molyneux_Grayburn;X
+9505358;Minister of Armament;Frederick Maze;1936;1958;1999;SC;Laissez-Faire Capitalist;High;MFrederick_William_Maze;X
+9505359;Minister of Armament;William Forbes-Sempill;1936;1966;1999;FA;Air to Sea Proponent;High;LWilliam_Forbes-Sempill;X
+9505360;Head of Military Intelligence;William Forbes-Sempill;1936;1966;1999;FA;Technical Specialist;High;LWilliam_Forbes-Sempill;X
+9505361;Minister of Security;Lin Kesheng;1936;1970;1999;SL;Health and Safety;High;MRobert_Kho-Seng_Lim;X
+9505362;Minister of Security;Geoffry Northcote;1936;1948;1999;SC;Compassionate Gentleman;High;MGeoffry_Northcote;X
+9505363;Head of Military Intelligence;Kemp Tolley;1949;1970;1999;ML;Naval Intelligence Specialist;High;LKemp_Tolley;X
+9505364;Head of Military Intelligence;John Henry Keswick;1939;1970;1999;ML;Industrial Specialist;High;MJohn_Henry_Keswick;X
+9505365;Head of Military Intelligence;William A. Worton;1936;1970;1999;ML;Dismal Enigma;High;LWilliam_Arthur_Worton;X
+9505366;Head of Military Intelligence;Koreshige Inuzuka;1936;1965;1999;PA;Industrial Specialist;High;MKoreshige_Inuzuka;X
+9505367;Head of Military Intelligence;Suga Hikojiro;1936;1960;1999;FA;Dismal Enigma;High;LSuga_Hikojiro;X
+9505368;Chief of Staff;James Marshall-Cornwall;1936;1970;1999;ML;School of Fire Support;High;LJames_Marshall-Cornwall;X
+9505369;Chief of Army;James Marshall-Cornwall;1936;1970;1999;ML;Decisive Battle Doctrine;High;LJames_Marshall-Cornwall;X
+9505370;Chief of Air Force;James Marshall-Cornwall;1936;1970;1999;ML;Air Defence Doctrine;High;LJames_Marshall-Cornwall;X
+9505371;Foreign Minister;James Marshall-Cornwall;1936;1970;1999;ML;Great Compromiser;High;LJames_Marshall-Cornwall;X
+9505372;Head of Military Intelligence;James Marshall-Cornwall;1936;1970;1999;ML;Logistics Specialist;High;LJames_Marshall-Cornwall;X
+9505373;Chief of Staff;Francis Festing;1946;1970;1999;ML;School of Manoeuvre;High;L1120;X
+9505374;Chief of Army;Francis Festing;1946;1970;1999;ML;Doctrine of Autonomy;High;L1120;X
+9505375;Minister of Armament;Francis Festing;1946;1970;1999;ML;Reformer;High;L1120;X
+9505376;Chief of Staff;Oswald Cuthbert Borrett;1936;1951;1999;SC;School of Defence;High;LOswald_Cuthbert_Borrett;X
+9505377;Chief of Army;Oswald Cuthbert Borrett;1936;1951;1999;SC;Elastic Defence Doctrine;High;LOswald_Cuthbert_Borrett;X
+9505378;Chief of Staff;Lev Mikhailovich Adamovich;1936;1960;1999;PA;School of Psychology;High;LLev_Mikhailovich_Adamovich;X
+9505379;Chief of Army;Lev Mikhailovich Adamovich;1936;1960;1999;PA;Elastic Defence Doctrine;High;LLev_Mikhailovich_Adamovich;X
+9505380;Foreign Minister;Lev Mikhailovich Adamovich;1936;1960;1999;PA;General Staffer;High;LLev_Mikhailovich_Adamovich;X
+9505381;Chief of Staff;Georg Wetzell;1936;1944;1999;PA;School of Mass Combat;High;LGeorg_Wetzell;X
+9505382;Chief of Army;Georg Wetzell;1936;1944;1999;PA;Combat Engineering Doctrine;High;LGeorg_Wetzell;X
+9505383;Head of Military Intelligence;Georg Wetzell;1936;1944;1999;PA;Logistics Specialist;High;LGeorg_Wetzell;X
+9505384;Chief of Staff;Walther Stennes;1944;1970;1999;PA;School of Mass Combat;High;M750035;X
+9505385;Chief of Army;Walther Stennes;1944;1970;1999;PA;Decisive Battle Doctrine;High;M750035;X
+9505386;Minister of Armament;Walther Stennes;1936;1970;1999;PA;Infantry Proponent;High;M750035;X
+9505387;Chief of Army;Esmond H.M. Clifford;1938;1970;1999;ML;Combat Engineering Doctrine;High;LEsmond_Humphrey_Miller_Clifford;X
+9505388;Chief of Army;James Walter Sandilands;1936;1959;1999;SC;Guns and Butter Doctrine;High;LJames_Walter_Sandilands;X
+9505389;Chief of Army;John Duncan;1938;1949;1999;SC;Static Defence Doctrine;High;LJohn_Duncan;X
+9505390;Chief of Army;William E. Fairbairn;1936;1960;1999;SC;Commando Doctrine Army;High;kaiserreich fairbairn;X
+9505391;Minister of Security;William E. Fairbairn;1936;1960;1999;SC;Crime Fighter;High;kaiserreich fairbairn;X
+9505392;Head of Military Intelligence;William E. Fairbairn;1936;1960;1999;SC;Counterintelligence Specialist;High;kaiserreich fairbairn;X
+9505393;Chief of Army;German Germanovich Time;1936;1961;1999;PA;Old Cavalry General;High;LGerman_Germanovich_Time;X
+9505394;Minister of Security;German Germanovich Time;1936;1961;1999;PA;Prince of Terror;High;LGerman_Germanovich_Time;X
+9505395;Chief of Navy;Milton Edward Miles;1944;1964;1999;SL;Open Seas Doctrine;High;LMilton_Edward_Miles;X
+9505396;Head of Military Intelligence;Milton Edward Miles;1942;1964;1999;SL;Naval Intelligence Specialist;High;LMilton_Edward_Miles;X
+9505397;Chief of Navy;Huang Tingshu;1946;1970;1999;SL;Riverine Warfare Doctrine;High;LHuang_Tingshu;X
+9505398;Chief of Navy;Thomas Tingey Craven;1936;1950;1999;ML;Power Projection Doctrine;High;LThomas_Tingey_Craven;X
+9505399;Chief of Navy;Reginald Vesey Holt;1936;1957;1999;ML;Riverine Warfare Doctrine;High;LReginald_Vesey_Holt;X
+9505400;Chief of Navy;Hugh Marrack;1936;1970;1999;ML;Indirect Approach Doctrine;High;LHugh_Richard_Marrack;X
+9505401;Chief of Navy;Xia Sunpeng;1936;1950;1999;ML;Merchant Navy Focus;High;LXia_Sunpeng;X
+9505402;Chief of Navy;John C. Beaumont;1936;1955;1999;ML;Merchant Navy Focus;High;LJohn_C_Beaumont;X
+9505403;Chief of Navy;Liu Yonggao;1936;1964;1999;SC;Hydrographic Service Proponent;High;LLiu_Yonggao;X
+9505404;Chief of Navy;Marshal Llewelyn Clarke;1936;1959;1999;SC;Power Projection Doctrine;High;LMarshal_Llewelyn_Clarke;X
+9505405;Chief of Navy;Donald Brotchie;1936;1964;1999;SC;Merchant Navy Focus;Medium;kaiserreich brotchie;X
+9505406;Chief of Navy;Francis George Gillilan Chilton;1936;1964;1999;SC;Decisive Naval Battle Doctrine;High;LFrancis_George_Gillilan_Chilton;X
+9505407;Chief of Navy;Reginald Tyrwhitt;1936;1951;1999;PA;Decisive Naval Battle Doctrine;High;LReginald_Yorke_Tyrwhitt;X
+9505408;Chief of Air Force;Wang Zhu;1936;1965;1999;SL;Aviation Organizer;High;MWong_Tsu;X
+9505409;Chief of Air Force;Florence Lowe Barnes;1936;1970;1999;SL;Air Superiority Doctrine;High;kaiserreich lowebarnes;X
+9505410;Chief of Air Force;Conway Pulford;1936;1964;1999;ML;Naval Aviation Doctrine;High;L1471;X
+9505411;Chief of Air Force;John Babington;1936;1970;1999;ML;Army Aviation Doctrine;High;LJohn_Tremayne_Babington;X
+9505412;Chief of Air Force;Maxwell Norman Oxford;1937;1970;1999;SC;Air Superiority Doctrine;High;LMaxwell_Norman_Oxford;X
+9505413;Chief of Air Force;Semyon Astafyev;1936;1960;1999;PA;Naval Aviation Doctrine;High;LSemyon_Semenovich_Astafiev;X
+9505414;Foreign Minister;Zhu Xuefan;1945;1970;1999;SD;Apologetic Clerk;High;MZhu_Xuefan;X
+9505415;Minister of Security;Zhu Xuefan;1945;1970;1999;SD;Man of the People;High;MZhu_Xuefan;X
+9505416;Minister of Armament;Qiu Weiyu;1936;1950;1999;SL;Theoretical Scientist;High;MQiu_Weiyu;X
+9505417;Minister of Armament;Wei Ru;1930;1966;1999;SL;Motorisation Proponent;High;MWei_Ru;X
+9505418;Minister of Armament;Wang Xiaolai;1936;1967;1999;SL;Laissez-Faire Capitalist;High;MWang_Xiaolai;X
+9505419;Minister of Armament;Ma Deji;1930;1954;1999;SC;Battle Fleet Proponent;High;MMa_Deji;X
+9505420;Minister of Armament;Yu Hongjun;1936;1960;1999;SC;Bank President;High;MYu_Hongjun;X
+9505421;Minister of Armament;Hu Dunfu;1936;1970;1999;SC;Theoretical Scientist;High;MHu_Dunfu;X
+9505422;Minister of Security;Shi Liangcai;1936;1950;1999;SL;Media Magnate;High;MShi_Liangcai;X
+9505423;Minister of Security;Li Shufen;1936;1966;1999;SC;Man of the People;High;MLi_Shufen;X
+9505424;Minister of Security;Pan Gongzhan;1936;1970;1999;FA;Media Magnate;High;MPan_Gongzhan;X
+9505425;Chief of Staff;Hashimoto Gun;1936;1963;1999;PA;School of Fire Support;High;LJAPHashimotoGun;X
+9505426;Chief of Army;Hashimoto Gun;1940;1963;1999;PA;Static Defence Doctrine;High;LJAPHashimotoGun;X
+9505427;Chief of Staff;Katsuki Kiyoshi;1936;1950;1999;FA;School of Mass Combat;High;LJAPKatsukiKiyoshi;X
+9505428;Chief of Army;Katsuki Kiyoshi;1936;1950;1999;FA;Doctrine of Autonomy;High;LJAPKatsukiKiyoshi;X
+9505429;Chief of Navy;Tajiri Shoji;1936;1969;1999;SC;Merchant Navy Focus;High;LTajiri_Shoji;X
+9505430;Chief of Air Force;Kinoshita Hayashi;1936;1969;1999;PA;Army Aviation Doctrine;High;LJAPKinoshitaHayashi;X

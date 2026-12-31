@@ -1,3 +1,10 @@
 TIB;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;Speciality4;Speciality5;Speciality6;Speciality7;Speciality8;Speciality9;Speciality10;Speciality11;Speciality12;Speciality13;Speciality14;Speciality15;Speciality16;Speciality17;Speciality18;Speciality19;Speciality20;Speciality21;Speciality22;Speciality23;Speciality24;Speciality25;Speciality26;Speciality27;Speciality28;Speciality29;Speciality30;Speciality31;Speciality32;x
 440001;Royal Military Academy;T10401;2;1900;2000;individual_courage;small_unit_tactics;decentralized_execution;centralized_execution;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 440002;Royal Ordnance;100470;1;1900;2000;mechanics;artillery;general_equipment;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001063;Sampho Tsewang Rigzin;T_TIB_Sampho_Tsewang_Rigzin;3;1950;1969;combined_arms_focus;artillery;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001064;Lhasa Arsenal-Mint;Tech_arsenal;1;1930;2000;artillery;mechanics;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001065;Lhasa Men-Tsee-Khang;Tech_hopital;1;1916;2000;chemistry;medicine;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001066;Trapchi Regiment;Tech_Trapchi;2;1930;1949;small_unit_tactics;infantry_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001067;Trapchi Hydroelectric Factory;T_INO_ANIEM;1;1934;2000;electronics;industrial_engineering;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001068;Tsarong;Tech_Tsarong;2;1932;1960;small_unit_tactics;centralized_execution;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001069;Dogan Penjor Rabgye;T_TIB_Dogan_Penjor_Rabgye;3;1949;1968;small_unit_tactics;infantry_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

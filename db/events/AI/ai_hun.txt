@@ -36,7 +36,7 @@ deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/EXP_Russia.ai" }
-		command = { type = ai which = "Air_Ground.ai" }
+		command = { type = ai which = "air_ground.ai" }
 	}
 }
 ################
@@ -147,7 +147,7 @@ deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_setflag which = HUNAggressive }
-		command = { type = ai which = "switch/HUN_Aggressive.ai" }
+		command = { type = ai which = "switch/hun_aggressive.ai" }
 	}
 }
 ################
@@ -383,7 +383,7 @@ deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/EXP_95.ai" }
-		command = { type = ai which = "Air_Ground.ai" }
+		command = { type = ai which = "air_ground.ai" }
 	}
 }
 

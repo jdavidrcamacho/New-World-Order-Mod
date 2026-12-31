@@ -66,3 +66,52 @@ U13;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 880121;Chief of Army;Ferenc Kárpáti;1985;2014;2014;LE;Guns and Butter Doctrine;Very High;HUN12;X
 880122;Chief of Navy;N/A;1933;2020;2020;ST;Generic;Very High;Unknown;X
 880123;Chief of Air Force;Ferenc Kárpáti;1985;2014;2014;LE;Army Aviation Doctrine;Very High;HUN12;X
+9517702;Head of State;Sadri Maksudi Arsal;1936;1964;1999;SC;Benevolent Gentleman;High;unknownminister;x
+9517703;Head of Government;Zeki Velidi Togan;1936;1964;1999;SC;Silent Workhorse;High;M990002;x
+9517704;Foreign Minister;Sadri Maksudi Arsal;1936;1964;1999;SC;Great Compromiser;High;unknownminister;x
+9517705;Head of State;Arseniy Zverev;1936;1964;1999;LWR;Barking Buffoon;High;unknownminister;x
+9517706;Head of Government;Vlas Chubar;1936;1964;1999;LWR;Smiling Oilman;High;unknownminister;x
+9517707;Foreign Minister;Grigory Grinko;1936;1964;1999;LWR;Great Compromiser;High;unknownminister;x
+9517708;Minister of Armament;Nikolay Bryukhanov;1936;1964;1999;LWR;Infantry Proponent;Medium;M523004;x
+9517709;Minister of Security;Vselevod Merkulov;1936;1964;1999;LWR;Back Stabber;Medium;unknownminister;x
+9517710;Head of Military Intelligence;Grigorij Sokolnikov;1936;1964;1999;LWR;Dismal Enigma;Medium;unknownminister;x
+9517711;Chief of Staff;Keldysh Nikitin;1936;1964;1999;LWR;School of Defence;Medium;unknownminister;x
+9517712;Chief of Army;Osip Fokine;1936;1964;1999;LWR;Decisive Battle Doctrine;Medium;unknownminister;x
+9517713;Chief of Navy;Rurik Ertelkin;1936;1964;1999;LWR;Decisive Naval Battle Doctrine;Medium;unknownminister;x
+9517714;Chief of Air Force;Genneadij Abakumov;1936;1964;1999;LWR;Army Aviation Doctrine;Medium;unknownminister;x
+9517715;Head of State;Mikhail Lazurkin;1936;1964;1999;ML;Popular Figurehead;High;unknownminister;x
+9517716;Head of State;H.R.H. Igor III. Chavchavadzhe;1936;1964;1999;FA;Pig-headed Isolationist;High;unknownminister;x
+9517717;Head of Government;Mikhail Serbryakov;1936;1964;1999;ML;Silent Workhorse;High;unknownminister;x
+9517718;Head of Government;Sergey Bulich;1936;1964;1999;FA;Ambitious Union Boss;High;unknownminister;x
+9517719;Foreign Minister;Nikolay Voznesensky;1936;1964;1999;LWR;Biased Intellectual;High;unknownminister;x
+9517720;Foreign Minister;Vsevolod Tomashevsky;1936;1964;1999;ML;Apologetic Clerk;High;unknownminister;x
+9517721;Foreign Minister;Sergei Bernstein;1936;1964;1999;ML;Iron Fisted Brute;High;unknownminister;x
+9517722;Foreign Minister;Viktor Fausek;1936;1964;1999;PA;Great Compromiser;High;unknownminister;x
+9517723;Foreign Minister;Vladimir Orlov;1936;1964;1999;PA;Iron Fisted Brute;High;unknownminister;x
+9517724;Minister of Armament;Maksim Saburov;1936;1964;1999;LWR;Theoretical Scientist;Medium;unknownminister;x
+9517725;Minister of Armament;Nikolay Derzhavin;1936;1964;1999;ML;Air Superiority Proponent;Medium;unknownminister;x
+9517726;Minister of Armament;Nikita Krylov;1936;1964;1999;ML;Military Entrepreneur;Medium;unknownminister;x
+9517727;Minister of Armament;Dimitrij Golenkov;1936;1964;1999;PA;Tank Proponent;Medium;unknownminister;x
+9517728;Minister of Armament;Pavel Vorony;1936;1964;1999;PA;Battle Fleet Proponent;Medium;unknownminister;x
+9517729;Minister of Armament;Dimitri Grabbe-Nikitin;1936;1964;1999;PA;Infantry Proponent;Medium;unknownminister;x
+9517730;Minister of Security;Gennadij Smirnov;1936;1964;1999;LWR;Compassionate Gentleman;Medium;unknownminister;x
+9517731;Minister of Security;Viktor Abakumov;1936;1964;1999;LWR;Prince of Terror;Medium;unknownminister;x
+9517732;Minister of Security;Vladimir Shimkevich;1936;1964;1999;ML;Efficient Sociopath;Medium;unknownminister;x
+9517733;Minister of Security;Nikita Günther;1936;1964;1999;ML;Crime Fighter;Medium;unknownminister;x
+9517734;Minister of Security;Alexei Friedmann;1936;1964;1999;PA;Prince of Terror;Medium;unknownminister;x
+9517735;Minister of Security;Shavrov Nikitin;1936;1964;1999;PA;Crime Fighter;Medium;unknownminister;x
+9517736;Head of Military Intelligence;Aleksandr Ivanov;1936;1964;1999;LWR;Industrial Specialist;Medium;unknownminister;x
+9517737;Head of Military Intelligence;Yurtsev Smirnov;1936;1964;1999;ML;Technical Specialist;Medium;unknownminister;x
+9517738;Head of Military Intelligence;Boris Galerkin;1936;1964;1999;ML;Dismal Enigma;Medium;unknownminister;x
+9517739;Head of Military Intelligence;Patriarch Tikhon;1936;1964;1999;PA;Political Specialist;Medium;unknownminister;x
+9517740;Head of Military Intelligence;Gleb Krzhizhanovsky;1936;1964;1999;PA;Dismal Enigma;Medium;unknownminister;x
+9517741;Chief of Staff;Vasili Chebykimov;1936;1964;1999;ML;School of Fire Support;Medium;unknownminister;x
+9517742;Chief of Staff;Razak Hadjiev;1936;1964;1999;PA;School of Mass Combat;Medium;unknownminister;x
+9517743;Chief of Army;Alesksandr Saburov;1936;1964;1999;LWR;Elastic Defence Doctrine;Medium;unknownminister;x
+9517744;Chief of Army;Volya Borshevski;1936;1964;1999;ML;Armoured Spearhead Doctrine;Medium;unknownminister;x
+9517745;Chief of Army;Igor Kovlon;1936;1964;1999;PA;Static Defence Doctrine;Medium;unknownminister;x
+9517746;Chief of Army;Sergei Korovalcheff;1936;1964;1999;PA;Guns and Butter Doctrine;Medium;unknownminister;x
+9517747;Chief of Navy;Ignatz Dmyrkin;1936;1964;1999;ML;Open Seas Doctrine;Medium;unknownminister;x
+9517748;Chief of Navy;Dimitriy Sakarski;1936;1964;1999;PA;Indirect Approach Doctrine;Medium;unknownminister;x
+9517749;Chief of Air Force;Nikifor Gapon;1936;1964;1999;ML;Carpet Bombing Doctrine;Medium;unknownminister;x
+9517750;Chief of Air Force;Karl Deinhardt;1936;1964;1999;PA;Air Superiority Doctrine;Medium;unknownminister;x

@@ -6,3 +6,13 @@ ARM;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 455005;Drastamat Kanayan;100070;4;1914;1956;small_unit_tactics;infantry_focus;individual_courage;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 455006;Wilhelm Betche;T9503;4;1930;1970;small_taskforce_tactics;submarine_tactics;naval_training;seamanship;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 455007;Military Aviation Institute;T9504;4;1930;1970;piloting;fighter_tactics;combined_arms_focus;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000230;Armenian Airforce;T_ARM_Airforce;2;1930;1945;aeronautics;fighter_design;mechanics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000231;Artavazd Saghoyan;T_ARM_Artavazd_Aramovich_Saghoyan;4;1941;1969;naval_artillery;centralized_execution;naval_training;seamanship;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000232;Yerevan Armory;T_ARM_Yerevan_Armory;2;1935;1946;artillery;general_equipment;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000233;Hamo Yolyan;T_ARM_Amo_Sergeevich_Elyan;4;1940;1965;artillery;mechanics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000234;Armenian Hydroelectric;T_GEO_Khram_Hydroelectric;2;1923;2000;electronics;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000235;Andrey Melik-Shahnazarov;T_ARM_Andrey_Melik-Shahnazarov;4;1935;1945;mountain_training;small_unit_tactics;decentralized_execution;infantry_focus;maneuver_tactics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000236;Anushavan Mikoyan;T_ARM_Artem_Mikoyan;5;1946;2000;aeronautics;fighter_design;technical_efficiency;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000237;Zangezur Mining Combine;T_ARM_ZCMC;3;1935;2000;mechanics;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000238;Viktor Hambardzumyan;T_ARM_Viktor_Hambardzumyan;4;1946;2000;mathematics;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000239;Hovhannes Baghramyan;T_ARM_Bagramyan;5;1942;2000;large_unit_tactics;centralized_execution;combined_arms_focus;maneuver_tactics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

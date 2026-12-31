@@ -30,3 +30,17 @@ IND;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 250029;Kodendera Subayya Thimayya;100627;5;1950;2000;small_unit_tactics;infantry_focus;centralized_execution;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 2500000;Intelligence Bureau;T8250000;7;1887;2013;rt_user_2;training;individual_courage;small_unit_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 2500001;Ishapore Rifle Factory;T8250001;4;1902;2000;rt_user_3;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000635;Rajputana Avionics Centre;T12510;4;1970;2000;aeronautics;fighter_design;bomber_design;munitions;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000636;Karachi Shipyard & Engineering Works;T12500;4;1970;2000;naval_engineering;naval_artillery;submarine_design;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000637;Cannanore Fort;Cannoreforttech;3;1930;1944;artillery;general_equipment;munitions;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000638;Ordnance Factory Kanpur;T_PAK_Ordnance_Kanpur;4;1942;2000;artillery;mechanics;electronics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000639;Singareni Collieries Company Ltd.;Singarenitech;4;1930;2000;chemistry;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000640;Hashim Ali Khan;T_IND_Hashim_Ali_Khan;4;1930;1940;small_unit_tactics;decentralized_execution;maneuver_tactics;cavalry_tactics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000641;Muhammad Raziuddin Siddiqui;Raztech;4;1930;2000;nuclear_physics;nuclear_engineering;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000642;National Defence Academy;Natdeftech;5;1970;2000;aeronautics;centralized_execution;combined_arms_focus;naval_training;electronics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900077;Indian Institute of Technology Kharagpur (IIT);NWO3_TT_UNIVERSITY;7;1951;2000;technical_efficiency;management;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900079;Tata Institute of Fundamental Research (TIFR);NWO3_TT_LAB;7;1945;2000;nuclear_engineering;technical_efficiency;mathematics;electronics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900080;ISRO (Indian Space Research Organisation);NWO3_TT_LAB;7;1969;2000;technical_efficiency;aeronautics;rocketry;vehicle_engineering;mathematics;electronics;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900087;Homi J. Bhabha;NWO3_TT_SCIENTIST;7;1909;1966;management;mathematics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900090;Sir C.V. Raman;NWO3_TT_SCIENTIST;7;1888;1970;nuclear_physics;technical_efficiency;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900092;Vikram Sarabhai;NWO3_TT_ENGINEER;6;1919;1971;management;aeronautics;rocketry;technical_efficiency;mechanics;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

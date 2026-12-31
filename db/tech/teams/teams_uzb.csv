@@ -2,3 +2,5 @@ UZB;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 550001;Tashkent Aviation Production Organisation;T14200;4;1930;2000;aeronautics;fighter_design;mechanics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 550002;Uzbek National University;T14201;2;1900;2000;management;chemistry;mechanics;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 550003;Tashkent Cadet Recruitment Center;T10402;2;1900;2000;centralized_execution;decentralized_execution;large_unit_tactics;infantry_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9002024;Tashkent Industrial Institute;T14200;3;1930;2000;industrial_engineering;mechanics;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9002025;Uzbek Military Academy;T10402;2;1930;2000;large_unit_tactics;training;centralized_execution;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

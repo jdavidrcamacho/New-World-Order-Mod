@@ -530,3 +530,32 @@ SPA;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 35508;Chief of Army;José Rodrigo Rodrigo;1936;1999;2012;SD;Static Defence Doctrine;Very High;ESP8;X
 35509;Chief of Air Force;Juan Luis Abad Cellini;1936;2012;2012;SD;Air Superiority Doctrine;High;ESP9;X
 35510;Chief of Navy;Fernando del Pozo;1936;2012;2012;SD;Decisive Naval Battle Doctrine;Very High;ESP10;X
+9516081;Head of State;S.C.M. Juan III;1941;1964;1999;SC;Benevolent Gentleman;High;unknownminister;x
+9516082;Head of State;S.C.M. Alfonso XIII;1936;1964;1999;SC;Insignificant Layman;High;unknownminister;x
+9516083;Head of Government;J.M. Gil-Robles Quiñones;1936;1964;1999;PA;Silent Workhorse;High;M10012;x
+9516084;Foreign Minister;Juan Luís Beigbeder Atienza;1939;1964;1999;PA;General Staffer;Medium;unknownminister;x
+9516085;Foreign Minister;Tomás Conde de Redezno;1936;1964;1999;FA;Iron Fisted Brute;High;unknownminister;x
+9516086;Foreign Minister;J. de Areilza y Martínez-Rodas;1942;1964;1999;FA;Great Compromiser;High;unknownminister;x
+9516087;Minister of Armament;Fidel Dávila Arrondo;1938;1964;1999;FA;Military Entrepreneur;High;unknownminister;x
+9516088;Minister of Armament;J.A. Primo de Rivera de Heredia;1936;1964;1999;FA;Resource Industrialist;High;M10036;x
+9516089;Minister of Armament;Diego Hidalgo Dúran;1936;1964;1999;ML;Military Entrepreneur;High;unknownminister;x
+9516090;Minister of Armament;Joaquín Chapaprieta Torregosa;1942;1964;1999;ML;Resource Industrialist;High;unknownminister;x
+9516091;Minister of Security;Tomás  Conde de Redezno;1937;1964;1999;FA;Prince of Terror;High;unknownminister;x
+9516092;Head of Military Intelligence;Diego Hidalgo Dúran;1940;1964;1999;ML;Logistics Specialist;High;unknownminister;x
+9516093;Head of Military Intelligence;Joaquín Chapaprieta Torregosa;1943;1964;1999;ML;Industrial Specialist;High;unknownminister;x
+9516094;Chief of Navy;J. de Areilza y Martínez-Rodas;1936;1964;1999;FA;Decisive Naval Battle Doctrine;High;unknownminister;x
+9516095;Chief of Air Force;J. de Areilza y Martínez-Rodas;1941;1964;1999;FA;Carpet Bombing Doctrine;High;unknownminister;x
+9516096;Chief of Air Force;Diego Hidalgo Dúran;1940;1964;1999;ML;Air Superiority Doctrine;High;unknownminister;x
+9516097;Minister of Armament;Diego Hidalgo Durán;1938;1964;1999;SC;Military Entrepreneur;High;unknownminister;x
+9516098;Foreign Minister;Juan Beigbéder Atienza;1936;1964;1999;PA;Apologetic Clerk;Medium;unknownminister;x
+9516099;Head of State;José Díaz Ramos;1936;1964;1999;LE;Powerhungry Demagogue;High;unknownminister;x
+9516100;Head of Government;José Díaz Ramos;1936;1964;1999;LE;Backroom Backstabber;High;unknownminister;x
+9516101;Head of State;Fidel Dávila Arrondo;1936;1964;1999;FA;Benevolent Gentleman;High;unknownminister;x
+9516102;Head of State;J.M. Gil-Robles Quiñones;1936;1964;1999;PA;Benevolent Gentleman;High;M10012;x
+9516103;Head of State;S.C.M. Jaime I;1937;1964;1999;SC;Powerhungry Demagogue;High;unknownminister;x
+9516104;Head of State;S.K.H Frederick I;1936;1964;1999;PA;german aristocrat;High;Kaiserreich_SPA_Frederick_I;x
+9516105;Head of Government;Manuel Azaña Díaz;1938;1964;1999;SD;Silent Workhorse;High;unknownminister;x
+9516106;Head of Government;Indalencio Prieto Tuero;1939;1964;1999;SD;Political Protege;High;unknownminister;x
+9516107;Head of Government;Santiago Casares Quiroga;1936;1964;1999;SD;Corporate Suit;High;unknownminister;x
+9516108;Head of Government;José Giral Pereira;1936;1964;1999;SD;Naive Optimist;High;unknownminister;x
+9516109;Head of Government;Manuel Portela Valladares;1936;1964;1999;SL;Naive Optimist;High;M11002;x

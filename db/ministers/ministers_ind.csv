@@ -103,3 +103,158 @@ IND;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 250130;Chief of Air Force;Lakshman Mohan Katre;1985;1992;1992;ML;Air Superiority Doctrine;Very High;IND6;X
 250131;Chief of Air Force;Denis La Fontaine;1985;1992;1992;ML;Air Superiority Doctrine;Very High;IND7;X
 250132;Head of Government;P. V. Narasimha Rao;1991;1992;1992;SL;Silent Workhorse;Very High;IND3;X
+9509056;Head of State;Osman Ali Khan;1936;1967;1999;FA;Powerhungry Demagogue;High;INDOsm;X
+9509057;Head of Government;Council of Princes;1936;1964;1999;PA;The Gun-Salute Legislature;High;INDPri;X
+9509058;Foreign Minister;Maharaja Kishen Pershad;1936;1964;1999;PA;Great Compromiser;High;INDKis;X
+9509059;Minister of Armament;Mokshagundam Visveswaraiah;1936;1962;1999;PA;Construction Magnate;High;INDMok;X
+9509060;Minister of Security;Albion Rajkumar Banerjee;1936;1964;1999;PA;Silent Lawyer;Very High;INDAlb;X
+9509061;Head of Military Intelligence;Nawab Nisar Ahmed Khan;1936;1964;1999;PA;Political Specialist;High;INDNis;X
+9509062;Chief of Staff;Osman Ali Khan;1936;1967;1999;PA;School of Fire Support;High;INDOsm;X
+9509063;Chief of Army;Nawab Khwaja Habibullah Bahadur;1936;1958;1999;PA;Elastic Defence Doctrine;High;INDHab;X
+9509064;Chief of Navy;Mir Ahmed Ali;1936;1950;1999;PA;Riverine Warfare Doctrine;Medium;INDMir;X
+9509065;Chief of Air Force;Mir Yousuf Ali Khan;1936;1949;1999;PA;Aviation Organizer;High;INDYou;X
+9509066;Head of State;Krishna Raja Wadiyar IV;1960;1964;1999;SC;Benevolent Gentleman;High;INDKri;X
+9509067;Head of State;Jayachamarajendra Wadiyar;1960;1964;1999;SC;Popular Figurehead;High;INDJay;X
+9509068;Head of Government;Mirza Muhammad Ismail;1936;1964;1999;SC;Silent Workhorse;High;INDMirz;X
+9509069;Head of Government;Krushna Chandra Gajapati;1936;1964;1999;PA;Respected War Hero;High;INDKru;X
+9509070;Foreign Minister;Muhammad Ahmad Said Khan Chhatari;1936;1964;1999;PA;General Staffer;High;INDMuh;X
+9509071;Foreign Minister;Chithira Thirunal Balarama Varma;1936;1964;1999;PA;Apologetic Clerk;High;INDChi;X
+9509072;Foreign Minister;Krushna Chandra Gajapati;1936;1964;1999;PA;Ideological Crusader;High;INDKru;X
+9509073;Foreign Minister;Mirza Muhammad Ismail;1936;1964;1999;PA;Biased Intellectual;High;INDMirz;X
+9509074;Minister of Armament;Akbar Hydari;1936;1964;1999;SC;Keynesian Economy;High;INDAkb;X
+9509075;Minister of Armament;George Jivajirao Scindia;1936;1964;1999;PA;Military Entrepreneur;High;INDGeo;X
+9509076;Minister of Armament;Aga Khan III;1936;1957;1999;PA;Administrative Genius;High;INDAga;X
+9509077;Minister of Security;T. Raghavaiah;1936;1964;1999;PA;Efficient Sociopath;Very High;INDRag;X
+9509078;Minister of Security;Sayyid Wasif Ali Mirza Khan Bahadur;1936;1964;1999;PA;Compassionate Gentleman;Very High;INDSay;X
+9509079;Minister of Security;Syed Kasim Razvi;1936;1964;1999;PA;Prince of Terror;Very High;INDKas;X
+9509080;Minister of Security;Nawab Muhammad Habibullah;1936;1964;1999;PA;Back Stabber;Very High;INDHabi;X
+9509081;Head of Military Intelligence;Jayanto Nath Chaudhuri;1946;1970;1999;SC;Technical Specialist;High;INDChaur;X
+9509082;Head of Military Intelligence;Azam Jah of Berar;1936;1964;1999;FA;Dismal Enigma;High;INDAza;X
+9509083;Head of Military Intelligence;Krishna Raja Wadiyar IV;1936;1964;1999;PA;Technical Specialist;High;INDKri;X
+9509084;Chief of Staff;Jayanto Nath Chaudhuri;1946;1970;1999;SC;School of Manoeuvre;High;INDChaur;X
+9509085;Chief of Staff;Kodandera Madappa Cariappa;1940;1970;1999;PA;School of Psychology;High;INDKod;X
+9509086;Chief of Staff;Muhammad Ahmad Said Khan Chhatari;1936;1970;1999;PA;School of Mass Combat;High;INDMuh;X
+9509087;Chief of Army;Kodendera Subayya Thimayya;1941;1966;1999;PA;Doctrine of Autonomy;High;INDThim;X
+9509088;Chief of Army;Azam Jah of Berar;1936;1970;1999;PA;Decisive Battle Doctrine;High;INDAza;X
+9509089;Chief of Air Force;Hoshang Kaikhushroo Patel;1943;1970;1999;PA;Air Superiority Doctrine;High;INDPat;X
+9509090;Chief of Air Force;Ravinder Hari Darshan Singh;1938;1970;1999;ML;Army Aviation Doctrine;High;unknownminister;X
+9509091;Chief of Air Force;Maurice Barker;1948;1970;1999;SC;Carpet Bombing Doctrine;High;INDBar;X
+9509092;Chief of Air Force;Yeshwant Ramachandra Agtey;1948;1970;1999;PA;Air Superiority Doctrine;High;LYeshwant_Ramachandra_Agtey;X
+9509093;Chief of Air Force;Jagdish Chandra Varma;1942;1970;1999;SC;Air Defence Doctrine;High;INDVar;X
+9509094;Chief of Air Force;Hrushikesh Moolgavkar;1942;1970;1999;SC;Air Superiority Doctrine;High;INDMoo;X
+9509095;Chief of Air Force;Aspy Merwan Engineer;1936;1970;1999;PA;Army Aviation Doctrine;High;INDAsp;X
+9509096;Chief of Navy;D.N. Mukerji;1936;1964;1999;PA;Coastal Defence Doctrine;High;INDMuk;X
+9509097;Chief of Navy;Adhar Kumar Chatterjee;1944;1970;1999;PA;Indirect Approach Doctrine;High;INDCha;X
+9509098;Chief of Navy;Ram Dass Katari;1942;1970;1999;PA;Open Seas Doctrine;High;INDRam;X
+9509099;Chief of Army;Rajaram III of Kolhapur;1936;1964;1999;PA;Guns and Butter Doctrine;High;INDRajaram;X
+9509100;Chief of Army;Bir Bikram Kishore Debbarman;1936;1964;1999;PA;Decisive Battle Doctrine;High;INDBik;X
+9509101;Minister of Security;Burgula Ramakrishna Rao;1936;1964;1999;SL;Man of the People;Very High;INDBur;X
+9509102;Chief of Staff;Syed Ahmed El-Edroos;1936;1962;1999;FA;School of Fire Support;High;INDEdr;X
+9509103;Minister of Security;Nawab Deen Yar Jung Bahadur;1936;1964;1999;PA;Crime Fighter;Very High;INDDee;X
+9509104;Minister of Security;Raja Bahadur Venkatarama Reddy;1936;1964;1999;PA;Man of the People;Very High;INDVen;X
+9509105;Head of Military Intelligence;Azizul Haque;1936;1964;1999;PA;Political Specialist;High;INDHaq;X
+9509106;Head of Government;Osman Ali Khan;1960;1967;1999;FA;Flamboyant Tough Guy;High;INDOsm;X
+9509107;Head of Government;Akbar Hydari;1936;1964;1999;SC;Corporate Suit;High;INDAkb;X
+9509108;Minister of Armament;Nawab Mir Alam Ali Khan;1936;1970;1999;SC;Administrative Genius;High;INDAla;X
+9509109;Chief of Army;Nawab Subhan Ali Khan;1936;1964;1999;PA;Armoured Spearhead Doctrine;High;INDSub2;X
+9509110;Chief of Staff;Nawab Subhan Ali Khan;1936;1964;1999;PA;School of Manoeuvre;High;INDSub2;X
+9509111;Chief of Army;Nawab Hashim Ali Khan;1936;1945;1999;PA;Old Cavalry General;High;INDSub;X
+9509112;Head of Government;Nawab Fazal Nawaz Jung Bahadur;1936;1964;1999;SC;Smiling Oilman;High;INDFaz;X
+9509113;Minister of Armament;Nawab Fazal Nawaz Jung Bahadur;1936;1964;1999;SC;Balanced Budget Economy;High;INDFaz;X
+9509114;Foreign Minister;Kazi Zainul Abedin;1936;1964;1999;SC;Great Compromiser;High;INDKaz;X
+9509115;Head of Government;Madapati Hanumantha Rao;1936;1964;1999;ML;Naive Optimist;High;INDMad;X
+9509116;Minister of Armament;Muhammad Raziuddin Siddiqui;1939;1970;1999;SC;Theoretical Scientist;High;INDRaz;X
+9509117;Chief of Air Force;Shri Krishna Chandra Welingkar;1936;1964;1999;SC;Air Superiority Doctrine;High;INDWel;X
+9509118;Minister of Security;Harilal Jekisundas Kania;1936;1964;1999;SC;Back Stabber;Very High;INDJek;X
+9509119;Head of Military Intelligence;Vijayasinhrao Fatehsinhrao Bhonsle;1936;1964;1999;PA;Dismal Enigma;High;INDFat;X
+9509120;Foreign Minister;Shri Khwaja Moin ud-din Khan;1936;1964;1999;ML;Great Compromiser;High;INDKwh;X
+9509121;Chief of Air Force;Yeshwant Vinayak Malse;1946;1970;1999;SC;Vertical Envelopment Doctrine;High;LYeshwant_Vinayak_Malse;X
+9509122;Head of Government;Krishna Raja Wadiyar IV;1936;1964;1999;PA;Flamboyant Tough Guy;High;INDKri;X
+9509123;Head of Government;Jayachamarajendra Wadiyar;1936;1964;1999;PA;Naive Optimist;High;INDJay;X
+9509124;Head of Government;Chithira Thirunal Balarama Varma;1936;1964;1999;SC;Ambitious Union Boss;High;INDChi;X
+9509125;Head of Government;Rajaram III of Kolhapur;1936;1964;1999;PA;Old General;High;INDRajaram;X
+9509126;Chief of Staff;Rao Raja Kalyan Singh Bahadur;1936;1964;1999;SC;School of Defence;High;INDKal;X
+9509127;Chief of Army;Nawab Sidi Mohamad Haidar Khan;1936;1964;1999;PA;Static Defence Doctrine;High;INDSid;X
+9509128;Minister of Security;M. Patanjali Sastri;1936;1964;1999;PA;Crime Fighter;High;U35Pat;X
+9509129;Head of Military Intelligence;Annepu Parasuramdas Patro;1936;1964;1999;PA;Political Specialist;High;U35Ann;X
+9509130;Foreign Minister;C.S. Ranga Iyer;1936;1964;1999;SC;Great Compromiser;High;U35CSR;X
+9509131;Foreign Minister;S. Rm. M. Annamalai Chettiar;1936;1964;1999;PA;Biased Intellectual;High;U35Uhm;X
+9509132;Chief of Staff;Sri Ramakrishna Ranga Rao;1936;1970;1999;PA;School of Psychology;Low;U35Ram;X
+9509133;Chief of Army;Sri Ramakrishna Ranga Rao;1936;1970;1999;PA;Guns and Butter Doctrine;Low;U35Ram;X
+9509134;Minister of Armament;M.A. Muthiah Chettiar;1936;1964;1999;PA;Bank President;High;U35Mut;X
+9509135;Minister of Armament;Cattamanchi Ramalinga Reddy;1936;1964;1999;SC;Resource Industrialist;High;INDCat;X
+9509136;Minister of Armament;Chintamanrao II Dhundirajao Patwardhan;1936;1964;1999;PA;Reformer;High;INDDhu;X
+9509137;Head of State;H.I.M. Osman Ali Khan I;1936;1964;1999;FA;Kaiser-I-Hind;High;INDOsman_emperor;X
+9509138;Chief of Staff;Khengarji III Sawai Bahadur;1936;1964;1999;SC;School of Defence;High;PAKKhen;X
+9509139;Chief of Staff;Maharaja Ranbir Singh;1936;1964;1999;SC;School of Psychology;High;PAKRanbir;X
+9509140;Minister of Security;Maharaja Pratap Singh Gaekwad;1936;1964;1999;PA;Media Magnate;High;PAKPratap;X
+9509141;Minister of Security;Khengarji III Sawai Bahadur;1936;1964;1999;SC;Compassionate Gentleman;High;PAKKhen;X
+9509142;Chief of Staff;Umed Singh II of Kotah;1936;1964;1999;SL;School of Defence;Very High;PAKUme;X
+9509143;Head of Military Intelligence;Maharaja K. S. Digvijaysinhji;1936;1964;1999;SD;Logistics Specialist;High;PAKDigv;X
+9509144;Head of State;Madapati Hanumantha Rao;1936;1964;1999;ML;Unpopular President;High;INDMad;X
+9509145;Minister of Armament;M.K. Vellodi;1936;1964;1999;SC;Industrialiser;Very High;INDVel;X
+9509146;Foreign Minister;K.M. Panikkar;1936;1970;1999;SC;Great Compromiser;Very High;INDKMP;X
+9509147;Minister of Security;K.M. Panikkar;1936;1970;1999;SC;Health and Safety;Very High;INDKMP;X
+9509148;Minister of Armament;Maharaja Srish Kumar Nandy;1936;1970;1999;SC;Mixed Economy;Very High;INDSKN;X
+9509149;Foreign Minister;Maharaja Srish Kumar Nandy;1936;1970;1999;SC;Ideological Crusader;Very High;INDSKN;X
+9509150;Foreign Minister;Sri Jadunath Sarkar;1936;1970;1999;PA;Biased Intellectual;Very High;INDJad;X
+9509151;Head of Military Intelligence;Hemchandra Raychaudhuri;1936;1970;1999;PA;Dismal Enigma;Very High;INDHem;X
+9509152;Minister of Armament;Ram Dass Katari;1942;1970;1999;PA;Battle Fleet Proponent;High;INDRam;X
+9509153;Minister of Armament;Adhar Kumar Chatterjee;1944;1970;1999;PA;Submarine Proponent;High;INDCha;X
+9509154;Chief of Navy;Nilakanta Krishnan;1949;1970;1999;SC;Power Projection Doctrine;High;LNilakanta_Krishnan;X
+9509155;Minister of Armament;Nilakanta Krishnan;1949;1970;1999;SC;Carrier Proponent;High;LNilakanta_Krishnan;X
+9509156;Head of Military Intelligence;Syed Mohammad Ahsan;1948;1970;1999;SL;Naval Intelligence Specialist;High;LSyed_Mohammad_Ahsan;X
+9509157;Chief of Staff;Syed Mohammad Ahsan;1948;1970;1999;SL;Commando Doctrine Staff;High;LSyed_Mohammad_Ahsan;X
+9509158;Chief of Navy;Syed Mohammad Ahsan;1948;1970;1999;SL;Base Control Doctrine;High;LSyed_Mohammad_Ahsan;X
+9509159;Minister of Armament;H.R. Janardhana Iyengar;1936;1970;1999;ML;Construction Magnate;High;MHR_Janardhana_Iyengar;X
+9509160;Minister of Armament;Abasaheb Garware;1936;1970;1999;SL;Laissez-Faire Capitalist;High;MAbasaheb_Garware;X
+9509161;Minister of Armament;Syed Ahmed Quadri;1939;1970;1999;SD;Administrative Genius;High;MSyed_Ahmed_Quadri;X
+9509162;Head of Military Intelligence;Syed Ahmed Quadri;1939;1970;1999;SD;Industrial Specialist;High;MSyed_Ahmed_Quadri;X
+9509163;Minister of Security;Syed Ahmed Quadri;1939;1970;1999;SD;Man of the People;High;MSyed_Ahmed_Quadri;X
+9509164;Minister of Armament;G.D. Naidu;1944;1970;1999;ML;Theoretical Scientist;High;MGD_Naidu;X
+9509165;Head of Government;R.K. Shanmukham Chetty;1936;1964;1999;SC;Silent Workhorse;High;MRK_Shanmukham_Chetty;X
+9509166;Minister of Armament;R.K. Shanmukham Chetty;1936;1964;1999;SC;Mixed Economy;High;MRK_Shanmukham_Chetty;X
+9509167;Minister of Security;R.K. Shanmukham Chetty;1936;1964;1999;SC;Silent Lawyer;High;MRK_Shanmukham_Chetty;X
+9509168;Chief of Air Force;Karl Jamshed Khandalavala;1936;1960;1999;ML;Army Aviation Doctrine;High;LKarl_Jamshed_Khandalavala;X
+9509169;Chief of Air Force;Dadi Ardeshir Mehta;1942;1970;1999;SC;Naval Aviation Doctrine;High;LDadi_Ardeshir_Mehta;X
+9509170;Chief of Air Force;Idris Hasan Latif;1948;1970;1999;ML;Vertical Envelopment Doctrine;High;LIdris_Hasan_Latif;X
+9509171;Chief of Air Force;Kanianthra Alexander Joseph;1947;1970;1999;ML;Air Defence Doctrine;High;LKanianthra_Alexander_Joseph;X
+9509172;Head of Military Intelligence;Satyawant Mallanna Shrinagesh;1945;1970;1999;SL;Logistics Specialist;High;INDSri;X
+9509173;Chief of Army;Satyawant Mallanna Shrinagesh;1945;1970;1999;SL;Guns and Butter Doctrine;High;INDSri;X
+9509174;Chief of Army;Kodandera Madappa Cariappa;1940;1970;1999;PA;Elastic Defence Doctrine;High;INDKod;X
+9509175;Chief of Staff;Kodendera Subayya Thimayya;1941;1966;1999;PA;School of Manoeuvre;High;INDThim;X
+9509176;Chief of Army;Jayanto Nath Chaudhuri;1946;1970;1999;SC;Armoured Spearhead Doctrine;High;INDChaur;X
+9509177;Chief of Staff;Paramasiva Kumaramangalam;1948;1970;1999;SL;School of Fire Support;High;LParamasiva_Kumaramangalam;X
+9509178;Chief of Army;Paramasiva Kumaramangalam;1948;1970;1999;SL;Decisive Battle Doctrine;High;LParamasiva_Kumaramangalam;X
+9509179;Minister of Armament;Paramasiva Kumaramangalam;1948;1970;1999;SL;Reformer;High;LParamasiva_Kumaramangalam;X
+9509180;Chief of Army;Aboobaker Osman Mitha;1948;1970;1999;ML;Commando Doctrine Army;High;LAboobaker_Osman_Mitha;X
+9509181;Minister of Armament;Dadi Ardeshir Mehta;1942;1970;1999;SC;Air to Sea Proponent;High;LDadi_Ardeshir_Mehta;X
+9509182;Minister of Armament;Ravinder Hari Darshan Singh;1938;1970;1999;ML;Air to Ground Proponent;High;unknownminister;X
+9509183;Minister of Armament;Maurice Barker;1948;1970;1999;SC;Strategic Air Proponent;High;INDBar;X
+9509184;Minister of Armament;Hrushikesh Moolgavkar;1942;1970;1999;SC;Air Superiority Proponent;High;INDMoo;X
+9509185;Chief of Air Force;Narenda Singh;1940;1970;1999;ML;Vertical Envelopment Doctrine;High;LNarenda_Singh;X
+9509186;Chief of Air Force;Arjan Singh;1947;1970;1999;SL;Air Superiority Doctrine;High;LArjan_Singh;X
+9509187;Chief of Air Force;Hardutt Singh Malik;1936;1970;1999;SL;Army Aviation Doctrine;High;PAKHar;X
+9509188;Chief of Navy;Sardarilal Mathradas Nanda;1946;1970;1999;ML;Power Projection Doctrine;High;LSardarilal_Mathradas_Nanda;X
+9509189;Chief of Navy;Haji Mohammad Siddique Choudri;1942;1970;1999;ML;Indirect Approach Doctrine;High;PAKCho;X
+9509190;Chief of Navy;Jal Cursetji;1947;1970;1999;SC;Hydrographic Service Proponent;High;LJal_Cursetji;X
+9509191;Chief of Navy;F.P.R. Noronha;1936;1966;1999;ML;Base Control Doctrine;High;PAKNoh;X
+9509192;Chief of Navy;John Henry Godfrey;1936;1970;1999;SC;Decisive Naval Battle Doctrine;High;PAKGod;X
+9509193;Head of Military Intelligence;John Henry Godfrey;1936;1970;1999;SC;Naval Intelligence Specialist;High;PAKGod;X
+9509194;Head of Military Intelligence;D.K. Palit;1950;1970;1999;ML;Technical Specialist;High;PAKPal;X
+9509195;Chief of Staff;D.K. Palit;1950;1970;1999;ML;Strategic Missile Focus;High;PAKPal;X
+9509196;Chief of Army;Hira Lal Atal;1946;1970;1999;SD;Armoured Spearhead Doctrine;High;LHira_Lal_Atal;X
+9509197;Chief of Staff;Joginder Singh Dhillon;1949;1970;1999;SC;School of Defence;High;LJoginder_Singh_Dhillon;X
+9509198;Chief of Army;Joginder Singh Dhillon;1949;1970;1999;SC;Combat Engineering Doctrine;High;LJoginder_Singh_Dhillon;X
+9509199;Minister of Armament;Pran Nath Thapar;1947;1970;1999;SC;Military Entrepreneur;High;PAKTha;X
+9509200;Chief of Army;Pran Nath Thapar;1947;1970;1999;SC;Guns and Butter Doctrine;High;PAKTha;X
+9509201;Head of Military Intelligence;Pran Nath Thapar;1947;1970;1999;SC;Technical Specialist;High;PAKTha;X
+9509202;Head of Military Intelligence;Premindra Singh Bhagat;1948;1970;1999;SD;Logistics Specialist;High;PAK_Bhagat;X
+9509203;Chief of Army;Premindra Singh Bhagat;1948;1970;1999;SD;Combat Engineering Doctrine;High;PAK_Bhagat;X
+9509204;Chief of Staff;Premindra Singh Bhagat;1948;1970;1999;SD;School of Defence;High;PAK_Bhagat;X
+9509205;Chief of Army;Prem Singh Gyani;1947;1970;1999;SD;Static Defence Doctrine;High;LPrem_Singh_Gyani;X
+9509206;Chief of Staff;Prem Singh Gyani;1947;1970;1999;SD;School of Fire Support;High;LPrem_Singh_Gyani;X
+9509207;Chief of Staff;Sam Manekshaw;1948;1970;1999;SL;School of Mass Combat;High;LSam_Manekshaw;X
+9509208;Chief of Army;Sam Manekshaw;1948;1970;1999;SL;Guns and Butter Doctrine;High;LSam_Manekshaw;X
+9509209;Chief of Army;Walter Colyear Walker;1948;1970;1999;FA;Commando Doctrine Army;High;LWalter_Colyear_Walker;X
+9509210;Chief of Staff;Walter Colyear Walker;1948;1970;1999;FA;Commando Doctrine Staff;High;LWalter_Colyear_Walker;X

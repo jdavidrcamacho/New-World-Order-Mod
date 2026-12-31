@@ -143,3 +143,154 @@ U32;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 975209;Chief of Army;Florian Siwicki;1980;2014;2014;LE;Guns and Butter Doctrine;Very High;POL3;X
 975210;Chief of Navy;Ludwik Janczyszyn;1969;1994;1994;LE;Indirect Approach Doctrine;Very High;M975210;X
 975211;Chief of Air Force;Longin Lozowicki;1978;2013;2013;LE;Army Aviation Doctrine;Very High;M975211;X
+9520320;Head of State;Dwight H. Green;1936;1964;1999;ML;Autocratic Charmer;Medium;M44500;X
+9520321;Head of Government;John H. Stelle;1936;1964;1999;SL;Old General;Medium;M44501;X
+9520322;Foreign Minister;Harry F. Kelly;1936;1964;1999;ML;General Staffer;Medium;M44502;X
+9520323;Minister of Armament;Preston T. Tucker;1936;1964;1999;ML;Resource Industrialist;Medium;M44503;X
+9520324;Minister of Security;Kimber C. Sigler;1936;1964;1999;ML;Crime Fighter;Medium;M44504;X
+9520325;Head of Military Intelligence;Luren D. Dickinson;1936;1964;1999;ML;Technical Specialist;Medium;M44505;X
+9520326;Chief of Staff;Murray D. Van Wagoner;1936;1964;1999;SL;School of Defence;Medium;M44506;X
+9520327;Chief of Army;Martin H. Kennelly;1936;1964;1999;SL;Guns and Butter Doctrine;Medium;M44507;X
+9520328;Chief of Navy;Aubrey W. Fitch;1936;1964;1999;ML;Open Seas Doctrine;Medium;M44508;X
+9520329;Chief of Air Force;Talbert Abrams;1936;1964;1999;ML;Naval Aviation Doctrine;Medium;M44509;X
+9520330;Head of State;John H. Stelle;1936;1964;1999;SL;Resigned Generalissimo;Medium;M44501;X
+9520331;Head of State;Henry Horner;1936;1964;1999;SL;Weary Stiffneck;Medium;M44511;X
+9520332;Head of State;Adlai Ewing Stevenson II;1948;1964;1999;SL;Benevolent Gentleman;Medium;M44512;X
+9520333;Foreign Minister;Adlai Ewing Stevenson II;1948;1964;1999;SL;Ideological Crusader;Medium;M44512;X
+9520334;Head of State;William G. Stratton;1950;1964;1999;ML;Popular Figurehead;Medium;M44513;X
+9520335;Head of State;Otto Kerner, Jr;1954;1964;1999;SL;Die-hard Reformer;Medium;M44514;X
+9520336;Head of State;Charles H. Percy;1960;1964;1999;ML;Pig-headed Isolationist;Medium;M44515;X
+9520337;Head of State;Richard J. Daley;1955;1964;1999;ML;Autocratic Charmer;Medium;M44516;X
+9520338;Head of State;Edward J. Kelly;1936;1964;1999;SL;Die-hard Reformer;Medium;M44517;X
+9520339;Head of State;Martin H. Kennelly;1936;1964;1999;SL;Resigned Generalissimo;Medium;M44507;X
+9520340;Head of State;Frank D. Fitzgerald;1936;1964;1999;ML;Pig-headed Isolationist;Medium;M44519;X
+9520341;Head of State;William F. Murphy;1936;1964;1999;SL;Benevolent Gentleman;Medium;M44520;X
+9520342;Head of State;Luren D. Dickinson;1936;1964;1999;ML;Popular Figurehead;Medium;M44505;X
+9520343;Head of State;Murray D. Van Wagoner;1940;1964;1999;SL;Die-hard Reformer;Medium;M44506;X
+9520344;Head of State;Harry F. Kelly;1940;1964;1999;ML;Resigned Generalissimo;Medium;M44502;X
+9520345;Head of State;Kimber C. Sigler;1946;1964;1999;ML;Benevolent Gentleman;Medium;M44504;X
+9520346;Head of State;G. Mennen Williams;1946;1964;1999;SL;Benevolent Gentleman;Medium;M44525;X
+9520347;Head of State;John B. Swainson;1960;1964;1999;SL;Resigned Generalissimo;Medium;M44526;X
+9520348;Head of State;George W. Romney;1960;1964;1999;ML;Stern Imperialist;Medium;M44527;X
+9520349;Head of State;Jerome P. Cavanagh;1960;1964;1999;SL;Die-hard Reformer;Medium;M44528;X
+9520350;Head of State;Charles Lindbergh;1936;1964;1999;PA;Pig-headed Isolationist;Medium;M44529;X
+9520351;Head of State;Walter Reuther;1936;1964;1999;LWR;Die-hard Reformer;Medium;M44530;X
+9520352;Head of State;John L. Lewis;1936;1964;1999;LWR;Powerhungry Demagogue;Medium;M44531;X
+9520353;Head of State;Jimmy Hoffa;1955;1964;1999;SD;Powerhungry Demagogue;Medium;M44532;X
+9520354;Head of Government;Henry Horner;1936;1964;1999;SL;Ambitious Union Boss;Medium;M44511;X
+9520355;Head of Government;John Brophy;1936;1964;1999;LWR;Backroom Backstabber;Medium;M44534;X
+9520356;Head of Government;Dwight H. Green;1936;1964;1999;ML;Flamboyant Tough Guy;Medium;M44500;X
+9520357;Head of Military Intelligence;Murray D. Van Wagoner;1936;1964;1999;SL;Industrial Specialist;Medium;M44506;X
+9520358;Head of Government;Adlai Ewing Stevenson II;1948;1964;1999;SL;Happy Amateur;Medium;M44512;X
+9520359;Head of Government;William G. Stratton;1950;1964;1999;ML;Silent Workhorse;Medium;M44513;X
+9520360;Head of Government;Otto Kerner, Jr;1954;1964;1999;SL;Ambitious Union Boss;Medium;M44514;X
+9520361;Head of Government;Charles H. Percy;1960;1964;1999;ML;Corporate Suit;Medium;M44515;X
+9520362;Head of Government;Richard J. Daley;1955;1964;1999;ML;Backroom Backstabber;Medium;M44516;X
+9520363;Head of Government;Edward J. Kelly;1936;1964;1999;SL;Ambitious Union Boss;Medium;M44517;X
+9520364;Head of Government;Martin H. Kennelly;1936;1964;1999;SL;Old General;Medium;M44507;X
+9520365;Head of Government;Frank D. Fitzgerald;1936;1964;1999;ML;Naive Optimist;Medium;M44519;X
+9520366;Head of Government;William F. Murphy;1936;1964;1999;SL;Silent Workhorse;Medium;M44520;X
+9520367;Head of Government;Murray D. Van Wagoner;1940;1964;1999;SL;Corporate Suit;Medium;M44506;X
+9520368;Head of Government;Harry F. Kelly;1940;1964;1999;ML;Old General;Medium;M44502;X
+9520369;Head of Government;Kimber C. Sigler;1946;1964;1999;ML;Backroom Backstabber;Medium;M44504;X
+9520370;Head of Government;G. Mennen Williams;1946;1964;1999;SL;Ambitious Union Boss;Medium;M44525;X
+9520371;Head of Government;John B. Swainson;1960;1964;1999;SL;Ambitious Union Boss;Medium;M44526;X
+9520372;Head of Government;George W. Romney;1960;1964;1999;ML;Corporate Suit;Medium;M44527;X
+9520373;Head of Government;William G. Milliken;1960;1964;1999;ML;Old Airmarshal;Medium;M44551;X
+9520374;Head of Government;Jerome P. Cavanagh;1960;1964;1999;SL;Naive Optimist;Medium;M44528;X
+9520375;Head of Government;Talbert Abrams;1936;1964;1999;ML;Old Airmarshal;Medium;M44509;X
+9520376;Head of Government;Henry Ford;1936;1964;1999;PA;Corporate Suit;Medium;M44554;X
+9520377;Head of Government;Walter Reuther;1936;1964;1999;LWR;Ambitious Union Boss;Medium;M44530;X
+9520378;Head of Government;Thomas Kennedy;1936;1964;1999;LWR;Ambitious Union Boss;Medium;M44556;X
+9520379;Head of Government;Jimmy Hoffa;1955;1964;1999;SD;Flamboyant Tough Guy;Medium;M44532;X
+9520380;Chief of Air Force;Frank Stuart Patterson;1936;1964;1999;ML;Army Aviation Doctrine;High;KR_Frank_Stewart_Patterson;X
+9520381;Foreign Minister;Richard J. Daley;1936;1964;1999;ML;The Cloak N Dagger Schemer;Medium;M44516;X
+9520382;Foreign Minister;G. Mennen Williams;1936;1964;1999;SL;Ideological Crusader;Medium;M44525;X
+9520383;Foreign Minister;John B. Swainson;1946;1964;1999;SL;General Staffer;Medium;M44526;X
+9520384;Foreign Minister;Charles Coughlin;1936;1964;1999;PA;Ideological Crusader;Medium;M44562;X
+9520385;Foreign Minister;Leonard Freel Woodcock;1936;1964;1999;LWR;Great Compromiser;Medium;M44563;X
+9520386;Foreign Minister;Victor G. Reuther;1936;1964;1999;LWR;Ideological Crusader;Medium;M44564;X
+9520387;Foreign Minister;Saul Alinsky;1936;1964;1999;LWR;Biased Intellectual;Medium;M44565;X
+9520388;Minister of Armament;John H. Stelle;1936;1964;1999;SL;Military Entrepreneur;Medium;M44501;X
+9520389;Minister of Armament;Otto Kerner, Jr;1940;1964;1999;SL;Corrupt Kleptocrat;Medium;M44514;X
+9520390;Minister of Armament;Charles H. Percy;1940;1964;1999;ML;Administrative Genius;Medium;M44515;X
+9520391;Minister of Armament;Edward J. Kelly;1936;1964;1999;SL;Resource Industrialist;Medium;M44517;X
+9520392;Minister of Armament;Murray D. Van Wagoner;1936;1964;1999;SL;Resource Industrialist;Medium;M44506;X
+9520393;Minister of Armament;G. Mennen Williams;1936;1964;1999;SL;Laissez-Faire Capitalist;Medium;M44525;X
+9520394;Minister of Armament;John B. Swainson;1946;1964;1999;SL;Infantry Proponent;Medium;M44526;X
+9520395;Minister of Armament;George W. Romney;1940;1964;1999;ML;Tank Proponent;Medium;M44527;X
+9520396;Minister of Armament;William G. Milliken;1942;1964;1999;ML;Strategic Air Proponent;Medium;M44551;X
+9520397;Minister of Armament;Alex Manoogian;1936;1964;1999;ML;Laissez-Faire Capitalist;Medium;M44575;X
+9520398;Minister of Armament;Talbert Abrams;1936;1964;1999;ML;Air to Sea Proponent;Medium;M44509;X
+9520399;Minister of Armament;Ed Heinemann;1936;1964;1999;ML;Air to Ground Proponent;Medium;M44577;X
+9520400;Minister of Armament;Clarence L. Johnson;1938;1964;1999;ML;Air Superiority Proponent;Medium;M44578;X
+9520401;Minister of Armament;Albert Kahn;1936;1964;1999;ML;Resource Industrialist;Medium;M44579;X
+9520402;Minister of Armament;Henry Ford;1936;1964;1999;PA;Administrative Genius;Medium;M44554;X
+9520403;Minister of Armament;John L. Lewis;1936;1964;1999;LWR;Resource Industrialist;Medium;M44531;X
+9520404;Minister of Armament;Walter Reuther;1936;1964;1999;LWR;Resource Industrialist;Medium;M44530;X
+9520405;Minister of Security;Dwight H. Green;1936;1964;1999;ML;Crime Fighter;Medium;M44500;X
+9520406;Minister of Security;Adlai Ewing Stevenson II;1936;1964;1999;SL;Silent Lawyer;Medium;M44512;X
+9520407;Minister of Security;Otto Kerner, Jr;1940;1964;1999;SL;Crime Fighter;Medium;M44514;X
+9520408;Minister of Security;William F. Murphy;1936;1964;1999;SL;Compassionate Gentleman;Medium;M44520;X
+9520409;Minister of Security;Luren D. Dickinson;1936;1964;1999;ML;Man of the People;Medium;M44505;X
+9520410;Minister of Security;Jerome P. Cavanagh;1955;1964;1999;SL;Compassionate Gentleman;Medium;M44528;X
+9520411;Minister of Security;Richard J. Daley;1936;1964;1999;SL;Efficient Sociopath;Medium;M44516;X
+9520412;Minister of Security;Emily Helen Butterfield;1936;1964;1999;SL;Compassionate Gentleman;Medium;M44590;X
+9520413;Minister of Security;Harry Bennett;1936;1964;1999;PA;Efficient Sociopath;Medium;M44591;X
+9520414;Minister of Security;Charles Coughlin;1936;1964;1999;PA;Compassionate Gentleman;Medium;M44562;X
+9520415;Minister of Security;Peter Werbe;1960;1964;1999;LWR;Compassionate Gentleman;Medium;M44593;X
+9520416;Minister of Security;Richard Frankensteen;1936;1964;1999;LWR;Silent Lawyer;Medium;M44594;X
+9520417;Minister of Security;Walter Reuther;1936;1964;1999;LWR;Efficient Sociopath;Medium;M44530;X
+9520418;Minister of Security;John Brophy;1936;1964;1999;LWR;Prince of Terror;Medium;M44534;X
+9520419;Minister of Security;John L. Lewis;1936;1964;1999;LWR;Prince of Terror;Medium;M44531;X
+9520420;Minister of Security;Saul Alinsky;1936;1964;1999;LWR;Compassionate Gentleman;Medium;M44565;X
+9520421;Head of Military Intelligence;Richard J. Daley;1936;1964;1999;ML;Political Specialist;Medium;M44516;X
+9520422;Head of Military Intelligence;Martin H. Kennelly;1936;1964;1999;SL;Logistics Specialist;Medium;M44507;X
+9520423;Head of Military Intelligence;G. Mennen Williams;1940;1964;1999;SL;Naval Intelligence Specialist;Medium;M44525;X
+9520424;Head of Military Intelligence;George D. Birkhoff;1936;1964;1999;ML;Technical Specialist;Medium;M44603;X
+9520425;Head of Military Intelligence;Henry Ford;1936;1964;1999;PA;Industrial Specialist;Medium;M44554;X
+9520426;Head of Military Intelligence;Talbert Abrams;1936;1964;1999;ML;Logistics Specialist;Medium;M44509;X
+9520427;Head of Military Intelligence;Eduard C. Lindeman;1936;1964;1999;SL;Technical Specialist;Medium;M44606;X
+9520428;Head of Military Intelligence;Claude Elwood Shannon;1940;1964;1999;SL;Dismal Enigma;Medium;M44607;X
+9520429;Head of Military Intelligence;Victor G. Reuther;1936;1964;1999;LWR;Technical Specialist;Medium;M44564;X
+9520430;Head of Military Intelligence;John L. Lewis;1936;1964;1999;LWR;Political Specialist;Medium;M44531;X
+9520431;Chief of Staff;John B. Swainson;1951;1964;1999;SL;School of Psychology;Medium;M44526;X
+9520432;Chief of Staff;George W. Romney;1940;1964;1999;ML;School of Fire Support;Medium;M44527;X
+9520433;Chief of Staff;Nancy Harkness Love;1940;1964;1999;SL;School of Mass Combat;Medium;M44612;X
+9520434;Chief of Staff;John L. Lewis;1936;1964;1999;LWR;School of Mass Combat;Medium;M44531;X
+9520435;Chief of Army;Albert Kahn;1936;1964;1999;ML;Guns and Butter Doctrine;Medium;M44579;X
+9520436;Chief of Army;George W. Romney;1940;1964;1999;ML;Armoured Spearhead Doctrine;Medium;M44527;X
+9520437;Chief of Army;Henry Ford;1936;1964;1999;PA;Armoured Spearhead Doctrine;Medium;M44554;X
+9520438;Chief of Navy;Talbert Abrams;1936;1964;1999;ML;Open Seas Doctrine;Medium;M44509;X
+9520439;Chief of Navy;Harry Bennett;1936;1964;1999;PA;Decisive Naval Battle Doctrine;Medium;M44591;X
+9520440;Chief of Air Force;William G. Milliken;1942;1964;1999;ML;Carpet Bombing Doctrine;Medium;M44551;X
+9520441;Chief of Air Force;Aubrey W. Fitch;1936;1964;1999;ML;Naval Aviation Doctrine;Medium;M44508;X
+9520442;Chief of Air Force;Ed Heinemann;1936;1964;1999;ML;Army Aviation Doctrine;Medium;M44577;X
+9520443;Chief of Air Force;Clarence L. Johnson;1938;1964;1999;ML;Air Superiority Doctrine;Medium;M44578;X
+9520444;Chief of Air Force;Charles Lindbergh;1936;1964;1999;PA;Air Superiority Doctrine;Medium;M44529;X
+9520445;Chief of Air Force;Eddie Rickenbacker;1936;1964;1999;SD;Army Aviation Doctrine;Medium;M44625;X
+9520446;Chief of Air Force;George C. Axtell;1940;1964;1999;SC;Naval Aviation Doctrine;Medium;M44626;X
+9520447;Minister of Armament;Kenneth H. Dahlberg;1947;1964;1999;SD;Air Superiority Proponent;Medium;M44627;X
+9520448;Chief of Air Force;Kenneth H. Dahlberg;1947;1964;1999;SD;Air Superiority Doctrine;Medium;M44627;X
+9520449;Chief of Navy;Walden L. Ainsworth;1936;1964;1999;SD;Indirect Approach Doctrine;Medium;M44629;X
+9520450;Head of Military Intelligence;Walden L. Ainsworth;1936;1964;1999;SD;Naval Intelligence Specialist;Medium;M44629;X
+9520451;Minister of Armament;Clayton Bissell;1936;1964;1999;SC;Strategic Air Proponent;Medium;M44631;X
+9520452;Chief of Air Force;Clayton Bissell;1936;1964;1999;SC;Army Aviation Doctrine;Medium;M44631;X
+9520453;Chief of Navy;Winfield S. Cunningham;1936;1964;1999;SD;Indirect Approach Doctrine;Medium;M44633;X
+9520454;Chief of Air Force;John K. Gerhart;1936;1964;1999;SC;Air Superiority Doctrine;Medium;M44634;X
+9520455;Minister of Armament;Arthur Japy Hepburn;1936;1964;1999;SC;Submarine Proponent;Medium;M44635;X
+9520456;Head of Military Intelligence;Arthur Japy Hepburn;1936;1964;1999;SC;Naval Intelligence Specialist;Medium;M44635;X
+9520457;Chief of Navy;Arthur Japy Hepburn;1936;1964;1999;SC;Indirect Approach Doctrine;Medium;M44635;X
+9520458;Chief of Staff;Lewis Blaine Hershey;1936;1964;1999;SC;School of Manoeuvre;Medium;M44638;X
+9520459;Chief of Army;Lewis Blaine Hershey;1936;1964;1999;SC;Guns and Butter Doctrine;Medium;M44638;X
+9520460;Foreign Minister;Hanford MacNider;1936;1964;1999;SC;Iron Fisted Brute;Medium;M44640;X
+9520461;Chief of Staff;Hanford MacNider;1936;1964;1999;SC;School of Fire Support;Medium;M44640;X
+9520462;Chief of Air Force;Keith B. McCutcheon;1948;1964;1999;SD;Naval Aviation Doctrine;Medium;M44642;X
+9520463;Head of Military Intelligence;Keith B. McCutcheon;1948;1964;1999;SD;Naval Intelligence Specialist;Medium;M44642;X
+9520464;Chief of Staff;George Van Horn Moseley;1936;1964;1999;FA;School of Fire Support;Medium;M44644;X
+9520465;Chief of Army;George Van Horn Moseley;1936;1964;1999;FA;Decisive Battle Doctrine;Medium;M44644;X
+9520466;Minister of Security;Elizabeth Dilling;1936;1964;1999;PA;Man of the People;Medium;M44646;X
+9520467;Foreign Minister;William J. Cameron;1936;1964;1999;PA;Ideological Crusader;Medium;M44647;X
+9520468;Foreign Minister;Robert Rutherford McCormick;1936;1964;1999;PA;Apologetic Clerk;Medium;M44648;X
+9520469;Minister of Armament;Robert Rutherford McCormick;1936;1964;1999;PA;Laissez-Faire Capitalist;Medium;M44648;X
+9520470;Minister of Armament;Jay Hormel;1936;1964;1999;PA;Military Entrepreneur;Medium;M44650;X

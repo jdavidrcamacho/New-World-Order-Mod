@@ -10,3 +10,13 @@ MEN;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 700009;Mengkukuo Zaibatsu Empire;T1902;4;1900;2000;industrial_engineering;management;mathematics;mechanics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 700010;Kalgan Central Academy;T1003;4;1900;2000;artillery;general_equipment;munitions;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 700011;Kalgan Defence Minister;T1003;3;1900;2000;combined_arms_focus;individual_courage;large_unit_tactics;centralized_execution;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000768;Teiichi Suzuki;Teichi SuzukiT;3;1939;2000;aircraft_testing;piloting;bomber_tactics;fighter_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000769;Ren Yuandao;Ren_YuandaoT;4;1939;2000;small_taskforce_tactics;submarine_tactics;seamanship;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000770;Mauser-Drache Werke;100649;7;1960;2000;general_equipment;artillery;munitions;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000771;North China Railway;NCHrailwaysT;4;1930;2000;industrial_engineering;general_equipment;electronics;management;mechanics;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000772;Fudan University;fudanT;4;1930;2000;electronics;management;mathematics;medicine;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000773;Noboyuki Abe;Abe-NobuyukiT;5;1940;2000;combined_arms_focus;individual_courage;small_unit_tactics;decentralized_execution;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000774;Rumpler Flugzeugwerke China;100649;5;1960;2000;aeronautics;fighter_design;bomber_design;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000775;Nanjing Shipyards;T88893;3;1930;2000;naval_artillery;naval_engineering;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000776;Shanghai Arsenal;kaiserreich Tshanghaiarsenal;4;1964;2000;artillery;general_equipment;training;munitions;marine_training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000777;Nanjing Bureau;100649;5;1930;2000;industrial_engineering;mechanics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

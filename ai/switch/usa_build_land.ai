@@ -1,45 +1,48 @@
-# USA Land Prio Build by Lothos
+# USA Land Prio Build by Nekron
 
+###Aim for 53-11-36% split w/ relative build
 ###################################
 # Construction and Tech Research
 ###################################
 military = { 
 	relative_build_scheme 	= no
-
+	extra_convoys_war = 0.3300 
+	max_batch_war 		= 720 
 	#### Divisions etc...
-   	infantry   		= 8 
-	cavalry 		= 0
+   	infantry   		= 11
+	d_06			= 2 #Rangers
+	cavalry 		= 1
 	motorized 		= 10
-	mechanized 		= 6
-	light_armor 	= 0
+	mechanized 		= 7
+	light_armor 	= 3
 	armor 			= 8
-   	paratrooper     = 1 
-	marine 			= 19
-	bergsjaeger 	= 0
+   	paratrooper     = 2 
+	marine 			= 7
+	bergsjaeger 	= 1
 	garrison		= 0
     hq	 			= 3
 	militia 		= 0
-#				55 %
-   	interceptor   		= 4 
-   	multi_role   		= 9 
+#				49 %
+   	interceptor   		= 1 
+   	multi_role   		= 2 
 	cas 				= 0
-	strategic_bomber 	= 3
-	tactical_bomber 	= 7
-	naval_bomber 		= 3
+	strategic_bomber 	= 2
+	tactical_bomber 	= 3
+	naval_bomber 		= 2
    	transport_plane   	= 1 
 	flying_bomb 		= 0
 	flying_rocket 		= 1
-#				28 %
-	battleship 			= 0
-   	carrier     		= 3
-   	light_carrier  = 1 
+#				10 %
+	battleship 			= 1
+   	carrier     		= 5
+   	light_carrier  = 2
 	escort_carrier		= 1
-   	destroyer   		= 2 
-	light_cruiser 		= 0
-	heavy_cruiser 		= 0
+   	destroyer   		= 6 
+	light_cruiser 		= 5
+	heavy_cruiser 		= 4
 	battlecruiser 		= 0
-	submarine 			= 0
-	nuclear_submarine 	= 0
-	transports 			= 10
-#				17 %
+	submarine 			= 4
+	nuclear_submarine 	= 2
+	transports 			= 3 #Handled by Transport events
+#				41 %
 }

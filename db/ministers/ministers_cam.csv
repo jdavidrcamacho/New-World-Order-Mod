@@ -67,3 +67,7 @@ CAM;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 580129;Chief of Army;Paul Biya;1984;2020;2020;PA;Decisive Battle Doctrine;High;CAM1;X
 580130;Chief of Navy;Paul Biya;1984;2020;2020;PA;Indirect Approach Doctrine;High;CAM1;X
 580131;Chief of Air Force;Paul Biya;1984;2020;2020;PA;Naval Aviation Doctrine;High;CAM1;X
+9501914;Minister of Armament;Pierre Charles Cournaire;1936;1964;1999;SL;Corrupt Kleptocrat;Medium;unknownminister;x
+9501915;Head of State;Pierre Charles Cournaire;1940;1964;1999;SL;Insignificant Layman;High;unknownminister;x
+9501916;Head of State;Under German administration;1963;1964;1999;PA;Weary Stiffneck;High;kai_gercoladmi;x
+9501917;Head of State;Under German administration;1963;1964;1999;SC;Weary Stiffneck;High;kai_gercoladmi;x

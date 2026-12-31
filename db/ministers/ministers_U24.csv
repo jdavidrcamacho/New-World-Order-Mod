@@ -29,3 +29,266 @@ U24;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 935028;Chief of Army;Red Shadow;1933;1964;1999;LE;Undistinguished Suit;Very High;unknown;X
 935029;Chief of Navy;Red Shadow;1933;1964;1999;LE;Undistinguished Suit;Very High;unknown;X
 935030;Chief of Air Force;Red Shadow;1933;1964;1999;LE;Undistinguished Suit;Very High;unknown;X
+9518416;Head of State;S.K.u.K.M. Otto I von Habsburg;1936;1964;1999;PA;young kaiser;High;unknownminister;x
+9518417;Head of Government;O. Lˆwenfels-Aarengau;1936;1964;1999;PA;Naive Optimist;High;unknownminister;x
+9518418;Foreign Minister;O. Lˆwenfels-Aarengau;1936;1964;1999;PA;General Staffer;High;unknownminister;x
+9518419;Minister of Armament;T. Winkler-Kreuth-Mautner;1936;1964;1999;PA;laissez-faire capitalist;High;unknownminister;x
+9518420;Minister of Security;W. Ehrenburg von Loetitz;1936;1964;1999;PA;Efficient Sociopath;High;unknownminister;x
+9518421;Head of Military Intelligence;Kalm·n Szell;1936;1964;1999;PA;Political Specialist;Medium;unknownminister;x
+9518422;Chief of Staff;Karl Kirchbach;1936;1964;1999;FA;School of Defence;High;MKirchbach;x
+9518423;Chief of Army;Erzherzog Friedrich;1936;1964;1999;FA;Guns and Butter Doctrine;High;MErzFriedrich;x
+9518424;Chief of Navy;Janko Vukovic;1936;1964;1999;PA;Decisive Naval Battle Doctrine;Very High;MVukovic;x
+9518425;Chief of Air Force;Godwin Brumowski;1936;1964;1999;FA;Air Superiority Doctrine;Very High;kaiserreich brumowski;x
+9518426;Head of State;Wilhelm Miklas;1936;1964;1999;FA;Weary Stiffneck;High;M23001;x
+9518427;Head of Government;Kurt Schuschnigg;1936;1964;1999;FA;Silent Workhorse;High;M23002;x
+9518428;Foreign Minister;Egon Berger-Waldenegg;1936;1964;1999;FA;Apologetic Clerk;High;M23003;x
+9518429;Minister of Armament;Julius Raab;1936;1964;1999;FA;Resource Industrialist;Medium;M23004;x
+9518430;Minister of Security;Eduard Baar-Baarenfels;1936;1964;1999;FA;Man of the People;High;M23005;x
+9518431;Head of Military Intelligence;Wilhelm Gebauer;1936;1964;1999;FA;Logistics Specialist;Medium;M23006;x
+9518432;Chief of Staff;Alfred von Jansa;1936;1964;1999;FA;School of Defence;Medium;M23007;x
+9518433;Chief of Army;Wilhelm Zehner;1936;1964;1999;FA;Elastic Defence Doctrine;High;M23008;x
+9518434;Chief of Navy;Paul von HegedÅE;1936;1964;1999;FA;Decisive Naval Battle Doctrine;High;unknownminister;x
+9518435;Chief of Air Force;Alexander Lˆhr;1936;1964;1999;NS;Army Aviation Doctrine;Medium;M23010;x
+9518436;Head of State;Josef BÅEckel;1936;1964;1999;FA;Insignificant Layman;High;M23042;x
+9518437;Head of State;Arthur Seyss-Inquart;1936;1964;1999;NS;Die-hard Reformer;High;unknownminister;x
+9518438;Head of State;Karl Renner;1936;1964;1999;SC;Benevolent Gentleman;High;M23021;x
+9518439;Head of State;Leopold Figl;1936;1964;1999;SD;Pig-headed Isolationist;High;M23045;x
+9518440;Head of State;Otto Bauer;1936;1964;1999;LE;Insignificant Layman;High;M23031;x
+9518441;Head of State;Josef Teufl;1936;1964;1999;ST;Barking Buffoon;High;M23047;x
+9518442;Head of Government;Albert Mendsdorff-Pouilly;1936;1964;1999;FA;Happy Amateur;High;M23049;x
+9518443;Head of Government;Edmund Glaise-Horstenau;1936;1964;1999;NS;Old General;High;M23050;x
+9518444;Head of Government;Wilhelm Wolff;1936;1964;1999;NS;Flamboyant Tough Guy;High;M23013;x
+9518445;Head of Government;Ludwig HÅegerth;1936;1964;1999;SC;Corporate Suit;High;M23052;x
+9518446;Head of Government;Adolf Sch‰rf;1936;1964;1999;SD;Naive Optimist;High;M23022;x
+9518447;Head of Government;Willi Frank;1936;1964;1999;LE;Happy Amateur;High;unknownminister;x
+9518448;Head of Government;Josef Teufl;1936;1964;1999;ST;Backroom Backstabber;High;M23047;x
+9518449;Foreign Minister;Guido Schmidt;1936;1964;1999;FA;The Cloak N Dagger Schemer;High;M23057;x
+9518450;Foreign Minister;Eduard Baar-Baarenfels;1936;1964;1999;FA;Iron Fisted Brute;High;M23005;x
+9518451;Foreign Minister;Albert Mendsdorff-Pouilly;1936;1964;1999;FA;Apologetic Clerk;Medium;M23049;x
+9518452;Foreign Minister;Wilhelm Wolff;1936;1964;1999;NS;Ideological Crusader;High;M23013;x
+9518453;Foreign Minister;Edmund Glaise-Horstenau;1936;1964;1999;NS;General Staffer;Medium;unknownminister;x
+9518454;Foreign Minister;Karl Gruber;1936;1964;1999;ML;Biased Intellectual;Low;M23023;x
+9518455;Foreign Minister;Leopold Figl;1936;1964;1999;ML;Great Compromiser;Medium;M23045;x
+9518456;Foreign Minister;Adolf Sch‰rf;1936;1964;1999;ML;Biased Intellectual;Medium;M23022;x
+9518457;Foreign Minister;Alfred Klahr;1936;1964;1999;LE;Ideological Crusader;High;M23033;x
+9518458;Foreign Minister;Willi Frank;1936;1964;1999;ST;Iron Fisted Brute;Medium;unknownminister;x
+9518459;Minister of Armament;Albert Mendsdorff-Pouilly;1936;1964;1999;PA;Administrative Genius;Medium;M23049;x
+9518460;Minister of Armament;Josef Dobretsberger;1936;1964;1999;FA;laissez-faire capitalist;High;M23069;x
+9518461;Minister of Armament;Paul von HegedÅe;1936;1964;1999;FA;Battle Fleet Proponent;High;unknownminister;x
+9518462;Minister of Armament;Rudolf Neumayr;1936;1964;1999;NS;Resource Industrialist;Medium;unknownminister;x
+9518463;Minister of Armament;Hans Fischbˆck;1936;1964;1999;NS;Military Entrepreneur;High;M23072;x
+9518464;Minister of Armament;Alfred Maleta;1936;1964;1999;NS;Tank Proponent;Medium;M23073;x
+9518465;Minister of Armament;Eduard Heinl;1936;1964;1999;ML;Theoretical Scientist;Medium;M23024;x
+9518466;Minister of Armament;Karl Gruber;1936;1964;1999;ML;Air Superiority Proponent;Low;M23023;x
+9518467;Minister of Armament;Karl Renner;1936;1964;1999;SC;Strategic Air Proponent;Low;M23021;x
+9518468;Minister of Armament;Karl Tuppy;1936;1964;1999;SD;Corrupt Kleptocrat;Low;unknownminister;x
+9518469;Minister of Armament;Fritz Stˆckinger;1936;1964;1999;SD;Air to Ground Proponent;High;M23078;x
+9518470;Minister of Armament;Ludwig Huelgerth;1936;1964;1999;SD;Air to Sea Proponent;Medium;M23052;x
+9518471;Minister of Armament;Robert Winterstein;1936;1964;1999;LE;Submarine Proponent;Medium;M23025;x
+9518472;Minister of Armament;Erwin Puschmann;1936;1964;1999;ST;Infantry Proponent;Medium;unknownminister;x
+9518473;Minister of Security;Kurt Schuschnigg;1936;1964;1999;FA;Compassionate Gentleman;High;M23002;x
+9518474;Minister of Security;Constantin Dumba;1936;1964;1999;FA;Man of the People;Medium;M23084;x
+9518475;Minister of Security;Arthur Seyss-Inquart;1936;1964;1999;NS;Silent Lawyer;High;unknownminister;x
+9518476;Minister of Security;Hanns Rauter;1936;1964;1999;NS;Man of the People;High;unknownminister;x
+9518477;Minister of Security;Edmund Glaise-Horstenau;1936;1964;1999;NS;Prince of Terror;Medium;M23050;x
+9518478;Minister of Security;Robert Winterstein;1936;1964;1999;SC;Crooked Kleptocrat;Medium;M23025;x
+9518479;Minister of Security;Karl Tuppy;1936;1964;1999;SC;Efficient Sociopath;Low;unknownminister;x
+9518480;Minister of Security;Franz Sebek;1936;1964;1999;SD;Compassionate Gentleman;High;M23036;x
+9518481;Minister of Security;Otto Bauer;1936;1964;1999;LE;Back Stabber;Very Low;M23031;x
+9518482;Minister of Security;Willi Frank;1936;1964;1999;ST;Crime Fighter;Medium;unknownminister;x
+9518483;Head of Military Intelligence;Constantin Dumba;1936;1964;1999;FA;Naval Intelligence Specialist;Medium;M23084;x
+9518484;Head of Military Intelligence;Karl Eglseer;1936;1964;1999;FA;Logistics Specialist;High;unknownminister;x
+9518485;Head of Military Intelligence;Wilhelm Wolff;1936;1964;1999;NS;Technical Specialist;High;M23013;x
+9518486;Head of Military Intelligence;Alexander Lˆhr;1936;1964;1999;NS;Dismal Enigma;Medium;M23010;x
+9518487;Head of Military Intelligence;Robert Winterstein;1936;1964;1999;SC;Technical Specialist;High;M23025;x
+9518488;Head of Military Intelligence;Julius Raab;1936;1964;1999;SC;Industrial Specialist;Medium;M23004;x
+9518489;Head of Military Intelligence;Franz Sebek;1936;1964;1999;SD;Political Specialist;High;M23036;x
+9518490;Head of Military Intelligence;Richard Bernaschek;1936;1964;1999;ST;Technical Specialist;High;M23038;x
+9518491;Chief of Staff;O. Meixner von Zweienstamm;1936;1964;1999;PA;School of Defence;Medium;M23103;x
+9518492;Chief of Staff;Walter Ernst;1936;1964;1999;FA;School of Defence;High;unknownminister;x
+9518493;Chief of Staff;Rudolf von Brudermann;1936;1964;1999;FA;School of Manoeuvre;High;M23105;x
+9518494;Chief of Staff;Emil Hickmann;1936;1964;1999;NS;School of Manoeuvre;High;M23017;x
+9518495;Chief of Staff;Alfred Hubicki;1936;1964;1999;NS;School of Psychology;Medium;M23107;x
+9518496;Chief of Staff;Eugen Beyer;1936;1964;1999;NS;School of Fire Support;Medium;unknownminister;x
+9518497;Chief of Staff;Wilhelm Zehner;1936;1964;1999;SC;School of Mass Combat;High;M23008;x
+9518498;Chief of Staff;Adolf Sch‰rf;1936;1964;1999;SD;School of Fire Support;Medium;M23022;x
+9518499;Chief of Staff;Ferdinand Strasser;1936;1964;1999;LE;School of Manoeuvre;High;unknownminister;x
+9518500;Chief of Army;Eric von Klopfenburg;1936;1964;1999;PA;Static Defence Doctrine;High;unknownminister;x
+9518501;Chief of Army;O. Meixner von Zweienstamm;1936;1964;1999;FA;Guns and Butter Doctrine;Medium;M23103;x
+9518502;Chief of Army;Eugen Beyer;1936;1964;1999;NS;Elastic Defence Doctrine;High;unknownminister;x
+9518503;Chief of Army;Lothar Rendulic;1936;1964;1999;NS;Armoured Spearhead Doctrine;Medium;M23118;x
+9518504;Chief of Army;Heinrich Gleissner;1936;1964;1999;SC;Decisive Battle Doctrine;Very Low;M23028;x
+9518505;Chief of Army;Richard Bernaschek;1936;1964;1999;LE;Static Defence Doctrine;Medium;M23038;x
+9518506;Chief of Navy;Ignaz Seipel;1936;1964;1999;FA;Power Projection Doctrine;High;M23124;x
+9518507;Chief of Navy;Emil Hickmann;1936;1964;1999;NS;Open Seas Doctrine;Low;M23017;x
+9518508;Chief of Navy;Robert Winterstein;1936;1964;1999;SC;Indirect Approach Doctrine;Medium;M23025;x
+9518509;Chief of Navy;Eric von Klopfenburg;1936;1964;1999;LE;Open Seas Doctrine;High;unknownminister;x
+9518510;Chief of Navy;Josef Teufl;1936;1964;1999;ST;Base Control Doctrine;Medium;M23047;x
+9518511;Chief of Air Force;W. Ehrenburg von LÅEtitz;1936;1964;1999;PA;Army Aviation Doctrine;High;unknownminister;x
+9518512;Chief of Air Force;Otto Schˆbel;1936;1964;1999;FA;Vertical Envelopment Doctrine;High;unknownminister;x
+9518513;Chief of Air Force;Josef BÅEckel;1936;1964;1999;NS;Carpet Bombing Doctrine;High;M23042;x
+9518514;Chief of Air Force;Julius Yllam;1936;1964;1999;SC;Air Superiority Doctrine;Low;M23040;x
+9518515;Chief of Air Force;Egon Berger-Waldenegg;1936;1964;1999;SC;Carpet Bombing Doctrine;High;M23003;x
+9518516;Head of Military Intelligence;Kurt Schuschnigg;1936;1964;1999;FA;Political Specialist;Undying;M23002;x
+9518517;Chief of Staff;Kurt Schuschnigg;1936;1964;1999;FA;School of Fire Support;Undying;M23002;x
+9518518;Head of State;Alfred Hubicki;1936;1964;1999;NS;Stern Imperialist;High;M23107;x
+9518519;Chief of Air Force;Artur Breycha-Vauthier;1936;1964;1999;LE;Naval Aviation Doctrine;Low;unknownminister;x
+9518520;Foreign Minister;Alfred von Arbengau;1936;1964;1999;PA;Biased Intellectual;Very High;kaiserreich AlfredRappaportvA;x
+9518521;Minister of Security;Michael Hainisch;1936;1964;1999;FA;Compassionate Gentleman;Very High;kaiserreich hainisch;x
+9518522;Head of Military Intelligence;Alois Schˆnburg-Hartenstein;1936;1964;1999;FA;Logistics Specialist;Very High;kaiserreich schonburghartenstein2;x
+9518523;Chief of Staff;Eugen von Habsburg-Lothringen ;1936;1964;1999;PA;School of Fire Support;Very High;kaiserreich archdukeeugen;x
+9518524;Chief of Navy;Franz von Keil;1950;1964;1999;PA;Indirect Approach Doctrine;Very High;unknownminister;x
+9518525;Chief of Air Force;Benno von Fernbrugg;1936;1964;1999;PA;Army Aviation Doctrine;Very High;kaiserreich fernbrugg;x
+9518526;Chief of Army;Eduard von Bˆhm-Ermolli;1936;1964;1999;FA;static defence doctrine;Very High;kaiserreich bohmermolli;x
+9518527;Chief of Staff;Eduard von Bˆhm-Ermolli;1936;1964;1999;FA;School of Mass Combat;Very High;kaiserreich bohmermolli;x
+9518528;Head of Military Intelligence;Ernst Kaltenbrunner;1936;1964;1999;NS;Logistics Specialist;High;unknownminister;x
+9518529;Chief of Staff;Julius Ringel;1944;1964;1999;PA;School of Manoeuvre;Medium;M169;x
+9518530;Chief of Army;Julius Ringel;1942;1964;1999;PA;Guns and Butter Doctrine;Medium;M169;x
+9518531;Foreign Minister;Arthur Seyss-Inquart;1945;1964;1999;NS;Iron Fisted Brute;Very High;M58;x
+9518532;Head of State;MiklÛs Horthy de Nagyb·nya;1936;1964;1999;FA;Resigned Generalissimo;High;unknownminister;x
+9518533;Head of Government;Gyula Gˆmbˆs de Jakfa;1936;1964;1999;FA;Flamboyant Tough Guy;High;unknownminister;x
+9518534;Foreign Minister;K·lm·n K·nya;1936;1964;1999;FA;Great Compromiser;Medium;M21003;x
+9518535;Minister of Armament;TihamÈr Fabinyi;1936;1964;1999;FA;Military Entrepreneur;Medium;M21004;x
+9518536;Minister of Security;MiklÛs Kozma;1936;1964;1999;FA;Prince of Terror;Medium;M21005;x
+9518537;Head of Military Intelligence;Gyula Gˆmbˆs de Jakfa;1936;1964;1999;FA;Political Specialist;High;unknownminister;x
+9518538;Chief of Staff;Gust·v Henneyey;1936;1964;1999;FA;School of Mass Combat;High;unknownminister;x
+9518539;Chief of Army;Istv·n Shvoy;1936;1964;1999;FA;Decisive Battle Doctrine;Medium;unknownminister;x
+9518540;Chief of Navy;MiklÛs Horthy de Nagyb·nya;1936;1964;1999;FA;Decisive Naval Battle Doctrine;Medium;unknownminister;x
+9518541;Chief of Air Force;L·szlÛ Tomor;1936;1964;1999;FA;Air Superiority Doctrine;Medium;unknownminister;x
+9518542;Head of State;Ferenc Sz·lasi;1936;1964;1999;NS;Powerhungry Demagogue;High;unknownminister;x
+9518543;Head of State;MiklÛs Horthy de Nagyb·nya;1936;1964;1999;NS;Resigned Generalissimo;High;unknownminister;x
+9518544;Head of State;S.K.u.K.H. Otto I von Habsburg;1936;1964;1999;PA;young kaiser;High;unknownminister;x
+9518545;Head of State;K·roly Peyer;1936;1964;1999;SD;Insignificant Layman;High;M21045;x
+9518546;Head of State;Zolt·n Tildy;1936;1964;1999;SC;Autocratic Charmer;High;M21011;x
+9518547;Head of State;Zolt·n Tildy;1936;1964;1999;ST;Autocratic Charmer;High;M21011;x
+9518548;Head of State;BÈla ZsedÈnyi;1936;1964;1999;ST;Stern Imperialist;High;M21031;x
+9518549;Head of State;L·szÛ Rajk;1936;1964;1999;ST;Autocratic Charmer;High;M21035;x
+9518550;Head of State;M·ty·s R·kosi;1936;1964;1999;ST;Powerhungry Demagogue;High;M21032;x
+9518551;Head of Government;Dˆme SztÛjay;1936;1964;1999;NS;Happy Amateur;High;unknownminister;x
+9518552;Head of Government;Jenˆ R·cz;1936;1964;1999;NS;Political Protege;High;unknownminister;x
+9518553;Head of Government;K. Dar·nyi de Pusztaszentgyˆrgyi;1936;1964;1999;FA;Smiling Oilman;High;M21053;x
+9518554;Head of Government;BÈla ImrÈdy de Omoravia;1936;1964;1999;FA;Corporate Suit;High;M21024;x
+9518555;Head of Government;P·l Teleki de Szek;1936;1964;1999;FA;Naive Optimist;High;M21055;x
+9518556;Head of Government;L·szlÛ B·rdossy;1936;1964;1999;FA;Silent Workhorse;High;M21056;x
+9518557;Head of Government;M. K·llay de Nagy-KallÛ;1936;1964;1999;FA;Happy Amateur;High;M21057;x
+9518558;Head of Government;GÈza Lakatos;1936;1964;1999;FA;Old General;High;unknownminister;x
+9518559;Head of Government;BÈla MiklÛs de DalnÛk;1936;1964;1999;PA;Corporate Suit;High;M21059;x
+9518560;Head of Government;Karoly Barth· von D·lnokfalva;1936;1964;1999;PA;Old General;High;unknownminister;x
+9518561;Head of Government;Arp·d Szakasits;1936;1964;1999;SD;Happy Amateur;High;M21061;x
+9518562;Head of Government;Zolt·n Tildy;1936;1964;1999;SC;Silent Workhorse;High;M21011;x
+9518563;Head of Government;Ferenc Nagy;1936;1964;1999;SC;Happy Amateur;High;M21012;x
+9518564;Head of Government;L·szlÛ Rajk;1936;1964;1999;ST;Flamboyant Tough Guy;High;M21035;x
+9518565;Head of Government;M·tyas R·kosi;1936;1964;1999;ST;Backroom Backstabber;High;M21032;x
+9518566;Foreign Minister;Dˆme SztÛjay;1936;1964;1999;NS;Ideological Crusader;Medium;unknownminister;x
+9518567;Foreign Minister;G·bor KemÈny;1936;1964;1999;NS;Great Compromiser;Medium;unknownminister;x
+9518568;Foreign Minister;BÈla ImrÈdy de Omoravia;1936;1964;1999;FA;Ideological Crusader;Medium;M21024;x
+9518569;Foreign Minister;Istv·n Cs·ky;1936;1964;1999;FA;The Cloak N Dagger Schemer;Medium;M21070;x
+9518570;Foreign Minister;L·szlÛ B·rdossy;1936;1964;1999;FA;Iron Fisted Brute;Medium;M21056;x
+9518571;Foreign Minister;Gust·v Henneyey;1936;1964;1999;FA;General Staffer;High;unknownminister;x
+9518572;Foreign Minister;Edgar Keksz;1936;1964;1999;PA;Iron Fisted Brute;Medium;unknownminister;x
+9518573;Foreign Minister;Endre Bajcsy-Zsilinszky;1936;1964;1999;PA;General Staffer;Medium;M21074;x
+9518574;Foreign Minister;Arp·d Szakasits;1936;1964;1999;SD;Biased Intellectual;High;M21061;x
+9518575;Foreign Minister;Francois Deak;1936;1964;1999;SC;Apologetic Clerk;Medium;unknownminister;x
+9518576;Foreign Minister;Ferenc Nagy;1936;1964;1999;SC;Great Compromiser;High;M21012;x
+9518577;Foreign Minister;J·nos Gyˆngyˆsi;1936;1964;1999;SC;Great Compromiser;Medium;M21013;x
+9518578;Foreign Minister;Erik Moln·r;1936;1964;1999;ST;Ideological Crusader;Medium;M21079;x
+9518579;Foreign Minister;Matta Zalka;1936;1964;1999;ST;General Staffer;Medium;unknownminister;x
+9518580;Foreign Minister;L·szlÛ Rajk;1936;1964;1999;ST;Iron Fisted Brute;Medium;M21035;x
+9518581;Minister of Armament;Jenˆ R·cz;1936;1964;1999;NS;laissez-faire capitalist;Medium;unknownminister;x
+9518582;Minister of Armament;Bela ImrÈdy de Omoravia;1936;1964;1999;FA;Infantry Proponent;Medium;M21024;x
+9518583;Minister of Armament;Lajos RemÈnyi-Schneller;1936;1964;1999;FA;Administrative Genius;Medium;M21084;x
+9518584;Minister of Armament;Laszlo Endre;1936;1964;1999;FA;Strategic Air Proponent;Medium;unknownminister;x
+9518585;Minister of Armament;Imre Oltv·nyi;1936;1964;1999;PA;Administrative Genius;Medium;M21086;x
+9518586;Minister of Armament;Edgar Keksz;1936;1964;1999;PA;Corrupt Kleptocrat;Medium;unknownminister;x
+9518587;Minister of Armament;Etienne de Winchkler;1936;1964;1999;PA;Resource Industrialist;Medium;M21088;x
+9518588;Minister of Armament;Reszˆ Kastner;1936;1964;1999;SD;Administrative Genius;Medium;unknownminister;x
+9518589;Minister of Armament;Albert Apponyi;1936;1964;1999;SC;Strategic Air Proponent;Medium;unknownminister;x
+9518590;Minister of Armament;Miklos Olgyay;1936;1964;1999;SC;Resource Industrialist;Medium;unknownminister;x
+9518591;Minister of Armament;BÈla ZsedÈnyi;1936;1964;1999;ST;Infantry Proponent;High;M21031;x
+9518592;Minister of Armament;Ernˆ Gerˆ;1936;1964;1999;ST;Resource Industrialist;Medium;M21093;x
+9518593;Minister of Armament;Zolt·n Vas;1936;1964;1999;ST;Military Entrepreneur;Medium;M21034;x
+9518594;Minister of Security;Andor Jaross;1936;1964;1999;NS;Prince of Terror;Medium;M21025;x
+9518595;Minister of Security;G·bor Vajna;1936;1964;1999;NS;Man of the People;Medium;unknownminister;x
+9518596;Minister of Security;K. Dar·nyi de Pusztaszentgyˆrgyi;1936;1964;1999;FA;Back Stabber;Medium;M21053;x
+9518597;Minister of Security;P·l Teleki de Szek;1936;1964;1999;FA;Compassionate Gentleman;Low;M21055;x
+9518598;Minister of Security;Ferenc Keresztes-Fischer;1936;1964;1999;FA;Silent Lawyer;High;M21100;x
+9518599;Minister of Security;M. K·llay de Nagy-KallÛ;1936;1964;1999;FA;Man of the People;Medium;M21057;x
+9518600;Minister of Security;Kalm·n Szell;1936;1964;1999;FA;Crime Fighter;Medium;unknownminister;x
+9518601;Minister of Security;Edgar Keksz;1936;1964;1999;PA;Crooked Kleptocrat;Medium;unknownminister;x
+9518602;Minister of Security;Laszlo Baky;1936;1964;1999;PA;Crime Fighter;Medium;M21105;x
+9518603;Minister of Security;Jozsef Revay;1936;1964;1999;SD;Crime Fighter;Medium;M21107;x
+9518604;Minister of Security;JÛzsef SzÈll;1936;1964;1999;SC;Efficient Sociopath;Medium;M21108;x
+9518605;Minister of Security;MiklÛs Bonczos;1936;1964;1999;SC;Silent Lawyer;Medium;M21109;x
+9518606;Minister of Security;Mihaly Farkas;1936;1964;1999;ST;Prince of Terror;Medium;unknownminister;x
+9518607;Minister of Security;L·szlÛ Rajk;1936;1964;1999;ST;Crime Fighter;Medium;M21035;x
+9518608;Minister of Security;M·ty·s R·kosi;1936;1964;1999;ST;Crooked Kleptocrat;Very High;M21032;x
+9518609;Minister of Security;Imre Nagy;1936;1964;1999;ST;Back Stabber;Medium;M21113;x
+9518610;Minister of Security;Ferenc Erdei;1936;1964;1999;ST;Compassionate Gentleman;Medium;M21114;x
+9518611;Head of Military Intelligence;Ferenc Rajniss;1936;1964;1999;NS;Dismal Enigma;Medium;unknownminister;x
+9518612;Head of Military Intelligence;Andor Jaross;1936;1964;1999;NS;Political Specialist;Medium;M21025;x
+9518613;Head of Military Intelligence;Rezsˆ Andorka;1936;1964;1999;FA;Technical Specialist;Medium;unknownminister;x
+9518614;Head of Military Intelligence;Mihaly Ujv·ri;1936;1964;1999;FA;Logistics Specialist;High;unknownminister;x
+9518615;Head of Military Intelligence;Andr·s Z·kÛ;1936;1964;1999;FA;Political Specialist;Medium;unknownminister;x
+9518616;Head of Military Intelligence;K·d·r Gyula;1936;1964;1999;FA;Dismal Enigma;Medium;unknownminister;x
+9518617;Head of Military Intelligence;Edgar Keksz;1936;1964;1999;PA;Naval Intelligence Specialist;Medium;unknownminister;x
+9518618;Head of Military Intelligence;Ferenc Keresztes-Fischer;1936;1964;1999;PA;Industrial Specialist;Medium;M21100;x
+9518619;Head of Military Intelligence;K·roly Peyer;1936;1964;1999;SD;Industrial Specialist;Low;M21045;x
+9518620;Head of Military Intelligence;Zolt·n Tildy;1936;1964;1999;SC;Dismal Enigma;Medium;M21011;x
+9518621;Head of Military Intelligence;JÛzsef SzÈll;1936;1964;1999;SC;Political Specialist;Medium;M21108;x
+9518622;Head of Military Intelligence;Ernˆ Gerˆ;1936;1964;1999;ST;Logistics Specialist;Medium;M21093;x
+9518623;Head of Military Intelligence;L·szlÛ Rajk;1936;1964;1999;ST;Political Specialist;Medium;M21035;x
+9518624;Chief of Staff;Lajos Csatay von Csatai;1936;1964;1999;NS;School of Manoeuvre;Medium;unknownminister;x
+9518625;Chief of Staff;K·rolyi Beregffy;1936;1964;1999;NS;School of Manoeuvre;Medium;unknownminister;x
+9518626;Chief of Staff;Karoly Barth· von D·lnokfalva;1936;1964;1999;FA;School of Psychology;Medium;unknownminister;x
+9518627;Chief of Staff;Vilmos Nagy;1936;1964;1999;FA;School of Defence;Medium;unknownminister;x
+9518628;Chief of Staff;SandÛr Szurmay;1936;1964;1999;FA;School of Fire Support;Medium;unknownminister;x
+9518629;Chief of Staff;Vilmos Rˆder;1936;1964;1999;PA;School of Fire Support;Medium;M21135;x
+9518630;Chief of Staff;J·nos Vˆrˆs;1936;1964;1999;SC;School of Manoeuvre;Medium;unknownminister;x
+9518631;Chief of Staff;Matta Zalka;1936;1964;1999;ST;School of Psychology;Medium;unknownminister;x
+9518632;Chief of Army;Lajos Csatay von Csatai;1936;1964;1999;NS;Armoured Spearhead Doctrine;Medium;unknownminister;x
+9518633;Chief of Army;K·rolyi Beregffy;1936;1964;1999;NS;Guns and Butter Doctrine;Medium;unknownminister;x
+9518634;Chief of Army;Henrik Werth;1936;1964;1999;FA;Static Defence Doctrine;Medium;unknownminister;x
+9518635;Chief of Army;Edgar Keksz;1936;1964;1999;FA;Guns and Butter Doctrine;Medium;unknownminister;x
+9518636;Chief of Army;GÈza Lakatos;1936;1964;1999;FA;Elastic Defence Doctrine;Low;unknownminister;x
+9518637;Chief of Army;BÈla MiklÛs de DalnÛk;1936;1964;1999;PA;Static Defence Doctrine;Medium;M21059;x
+9518638;Chief of Army;HugÛ SÛnyi;1936;1964;1999;PA;Decisive Battle Doctrine;Medium;unknownminister;x
+9518639;Chief of Army;Gabor Sziszkalatay;1936;1964;1999;SD;Guns and Butter Doctrine;Medium;unknownminister;x
+9518640;Chief of Army;Ferenc Szombathelyi;1936;1964;1999;SC;Static Defence Doctrine;High;M21148;x
+9518641;Chief of Army;J·nos Vˆrˆs;1936;1964;1999;SC;Elastic Defence Doctrine;Medium;unknownminister;x
+9518642;Chief of Army;Nikolaj Berzin;1936;1964;1999;ST;Decisive Battle Doctrine;Medium;unknownminister;x
+9518643;Chief of Navy;Sandor Csia;1936;1964;1999;NS;Base Control Doctrine;Medium;unknownminister;x
+9518644;Chief of Navy;Edgar Keksz;1936;1964;1999;PA;Base Control Doctrine;Medium;unknownminister;x
+9518645;Chief of Navy;Otto I Habsburg;1936;1964;1999;PA;Indirect Approach Doctrine;High;unknownminister;x
+9518646;Chief of Navy;Reszˆ Kastner;1936;1964;1999;SD;Base Control Doctrine;High;unknownminister;x
+9518647;Chief of Navy;Francois Deak;1936;1964;1999;SC;Power Projection Doctrine;High;unknownminister;x
+9518648;Chief of Navy;K·lm·n Hardy;1936;1964;1999;ST;Decisive Naval Battle Doctrine;Medium;unknownminister;x
+9518649;Chief of Air Force;Sandor Maguarosy;1936;1964;1999;NS;Army Aviation Doctrine;Medium;unknownminister;x
+9518650;Chief of Air Force;Ferenc Sz·lasi;1936;1964;1999;NS;Naval Aviation Doctrine;Medium;unknownminister;x
+9518651;Chief of Air Force;Ferenc Feketehalmy-Czeydner;1936;1964;1999;FA;Army Aviation Doctrine;Medium;unknownminister;x
+9518652;Chief of Air Force;Gyˆrghyi De Brody;1936;1964;1999;FA;Vertical Envelopment Doctrine;Medium;unknownminister;x
+9518653;Chief of Air Force;K·lm·n Ternegg-Ratz;1936;1964;1999;PA;Army Aviation Doctrine;Medium;unknownminister;x
+9518654;Chief of Air Force;Ferenc Keresztes-Fischer;1936;1964;1999;PA;Air Superiority Doctrine;High;M21100;x
+9518655;Chief of Air Force;Edgar Keksz;1936;1964;1999;SD;Air Superiority Doctrine;Medium;unknownminister;x
+9518656;Chief of Air Force;BÈla R·kosi;1936;1964;1999;SC;Vertical Envelopment Doctrine;Medium;unknownminister;x
+9518657;Chief of Air Force;Gyˆrghyi De Brody;1936;1964;1999;ST;Air Superiority Doctrine;Medium;unknownminister;x
+9518658;Head of State;MiklÛs Horthy de Nagyb·nya;1936;1964;1999;SC;Resigned Generalissimo;High;unknownminister;x
+9518659;Foreign Minister;Ferenc Sz·lasi;1936;1964;1999;NS;Iron Fisted Brute;Medium;unknownminister;x
+9518660;Head of Military Intelligence;Sandor Csia;1936;1964;1999;NS;Industrial Specialist;Medium;unknownminister;x
+9518661;Chief of Army;Ferenc Feketehalmy-Czeydner;1936;1964;1999;NS;Elastic Defence Doctrine;Medium;unknownminister;x
+9518662;Head of State;GÈza Lakatos;1936;1964;1999;PA;Resigned Generalissimo;High;unknownminister;x
+9518663;Chief of Staff;Gabor Sziszkalatay;1936;1964;1999;ST;School of Psychology;Medium;unknownminister;x
+9518664;Head of Government;Ferenc Keresztes-Fischer;1936;1964;1999;FA;Happy Amateur;High;M21100;x
+9518665;Foreign Minister;P·l Teleki de Szek;1936;1964;1999;FA;Great Compromiser;High;M21055;x
+9518666;Foreign Minister;Ferenc Keresztes-Fischer;1936;1964;1999;FA;Apologetic Clerk;High;M21100;x
+9518667;Foreign Minister;M. K·llay de Nagy-KallÛ;1936;1964;1999;FA;General Staffer;High;M21057;x
+9518668;Foreign Minister;Jenˆ Ghyczy;1936;1964;1999;FA;Apologetic Clerk;High;M21179;x
+9518669;Head of State;Oskar Kokoschka ;1936;1964;1999;NS;Powerhungry Demagogue;High;kaiserreich OskarKokoschka ;x
+9518670;Head of Government;Oskar Kokoschka ;1936;1964;1999;NS;Happy Amateur;High;kaiserreich OskarKokoschka ;x
+9518671;Chief of Staff;Oskar Kokoschka ;1936;1964;1999;NS;School of Mass Combat;High;kaiserreich OskarKokoschka ;x
+9518672;Head of State;Felix zu Schwarzenberg;1936;1964;1999;PA;Autocratic Charmer;High;kaiserreich fvschwarzenberg;x
+9518673;Minister of Armament;Felix zu Schwarzenberg;1936;1964;1999;PA;laissez-faire capitalist;High;kaiserreich fvschwarzenberg;x
+9518674;Head of State;S.K.u.K.M. Maria II von Romanov;1936;1964;1999;SC;russian aristocrat;High;kaiserreich mariaII;x
+9518675;Head of State;S.K.u.K.M. Maria II von Romanov;1936;1964;1999;FA;russian aristocrat;High;kaiserreich mariaII;x
+9518676;Head of State;S.K.u.K.M. Otto I von Habsburg;1936;1964;1999;SC;young kaiser;High;unknownminister;x
+9518677;Head of State;S.K.u.K.M. Karl I;1914;1934;1935;PA;Die-hard Reformer;High;3515;X
+9518678;Head of Government;Heinrich Lammasch (A)/Wekerle S·ndor (H);1914;1934;1935;FA;Naive Optimist;Very High;lammasch_werk_u24;X

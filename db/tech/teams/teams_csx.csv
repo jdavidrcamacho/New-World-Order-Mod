@@ -4,3 +4,13 @@ CSX;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 605003;Shanxi Research Academy;100759;1;1902;1918;mathematics;chemistry;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 605004;National Shanxi Academy;100759;2;1918;1931;mathematics;chemistry;technical_efficiency;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 605005;Shanxi University;100759;3;1931;1999;mathematics;chemistry;management;technical_efficiency;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000398;Ma Mingde;T_CSX_Ma_Mingde;4;1945;1969;aeronautics;mechanics;technical_efficiency;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000399;Wuchang Shipyard;T_CSX_Wuchang_Shipyard;3;1934;1947;naval_engineering;naval_artillery;general_equipment;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000400;Hanyang Arsenal;T1002;4;1893;1940;artillery;general_equipment;munitions;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000401;Hanyang Ordnance Engineering School;100759;4;1924;2000;mechanics;chemistry;general_equipment;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000402;Hoechst AG Ostasien;T_GER_Hoechst;3;1887;1950;medicine;chemistry;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000403;Xu Tingyao;T_CSX_Xu_Tingyao;4;1935;1948;small_unit_tactics;decentralized_execution;combined_arms_focus;maneuver_tactics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000404;Qian Xuesen;Tsien Hsue-shen;6;1940;2000;rocketry;aeronautics;avionics;technical_efficiency;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000405;Nanyuan Aviation Factory;TC_CHC_8317;4;1920;1952;aeronautics;fighter_design;bomber_design;munitions;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000406;Molleis Shipbuilding & Engineering Works;kaiserreich TNingbo;3;1928;1952;naval_engineering;naval_artillery;electronics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000407;Chen Baocang;T_CSX_Chen_Baocang;4;1937;1965;small_unit_tactics;static_defense_tactics;general_equipment;training;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

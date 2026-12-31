@@ -2168,7 +2168,6 @@ event = {
 		ai_chance = 10
 		name = EVT_8014377_B # Si!
 		command = { type = independence which = EUS value = 0 }
-		command = { type = trigger which = 17000 }
 	}
 }
 

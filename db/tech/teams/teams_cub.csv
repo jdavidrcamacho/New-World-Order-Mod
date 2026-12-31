@@ -9,3 +9,12 @@ CUB;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 85008;MINFAR;T6307;4;1959;2000;general_equipment;artillery;technical_efficiency;mechanics;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 85009;La Vizcaya;TT85009;3;1878;1921;industrial_engineering;general_equipment;mechanics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 800000;Dirección de Inteligencia;T800000;5;1961;2013;rt_user_2;training;individual_courage;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000040;Astillero La Habana;T800000;3;1943;2000;naval_engineering;naval_artillery;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000041;Armamentos Cubanos Savage-Stevens;T800000;3;1969;2000;artillery;training;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000042;Arechalaba Industries;T800000;3;1939;2000;mechanics;chemistry;general_equipment;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000043;Compania Cubana de Telefonos;T800000;3;1930;2000;mechanics;electronics;management;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000044;Hershey Chocolate Corp;T800000;4;1930;2000;mechanics;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000045;Universidad de La Habana;T800000;3;1930;2000;mathematics;chemistry;training;management;medicine;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000046;La Academia Naval del Mariel;T800000;2;1930;2000;naval_engineering;centralized_execution;naval_training;seamanship;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000047;Agustin Parla Ordua;T800000;2;1930;2000;piloting;aeronautics;aircraft_testing;mechanics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000048;Academia Militar de la Habana;T800000;3;1930;2000;large_unit_tactics;centralized_execution;infantry_focus;general_equipment;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

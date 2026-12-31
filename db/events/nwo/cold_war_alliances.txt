@@ -411,8 +411,8 @@ deathdate = { day = 29 month = december year = 1999 }
 		command = { trigger = { atwar = GRE NOT = { alliance = { country = GRE } } guarantee = { country = USA country = GRE } } type = alliance which = GRE }
 		
 		command = { trigger = { atwar = U24 NOT = { alliance = { country = U24 } } guarantee = { country = USA country = U24 } } type = alliance which = U24 }
-		command = { trigger = { atwar = DFR NOT = { alliance = { country = DFR } } guarantee = { country = USA country = DFR } } type = alliance which = DFR }		
-		command = { trigger = { atwar = DDR NOT = { alliance = { country = DDR } } guarantee = { country = USA country = DDR } } type = alliance which = DDR }
+		command = { trigger = { atwar = DFR OR = { NOT = { event = 2003221 } event = 2003230 event = 2003232 event = 2003233 } NOT = { alliance = { country = DFR } } guarantee = { country = USA country = DFR } } type = alliance which = DFR }
+		command = { trigger = { atwar = DDR OR = { NOT = { event = 2003221 } event = 2003230 event = 2003232 event = 2003233 } NOT = { alliance = { country = DDR } } guarantee = { country = USA country = DDR } } type = alliance which = DDR }
 		command = { trigger = { atwar = AUS NOT = { alliance = { country = AUS } } guarantee = { country = USA country = AUS } } type = alliance which = AUS }
 		command = { trigger = { atwar = JAP NOT = { alliance = { country = JAP } } guarantee = { country = USA country = JAP } } type = alliance which = JAP }
 		command = { trigger = { atwar = KOR NOT = { war = { country = PRK country = KOR } } NOT = { alliance = { country = KOR } } guarantee = { country = USA country = KOR } } type = alliance which = KOR }
@@ -645,8 +645,8 @@ deathdate = { day = 29 month = december year = 1999 }
 		
 		command = { trigger = { atwar = PRK NOT = { war = { country = PRK country = KOR } } NOT = { alliance = { country = PRK } } guarantee = { country = SOV country = PRK } } type = alliance which = PRK }
 		command = { trigger = { atwar = U25 NOT = { alliance = { country = U25 } } guarantee = { country = SOV country = U25 } } type = alliance which = U25 }
-		command = { trigger = { atwar = DFR NOT = { alliance = { country = DFR } } guarantee = { country = SOV country = DFR } } type = alliance which = SOV where = DFR }
-		command = { trigger = { atwar = DDR NOT = { alliance = { country = DDR } } guarantee = { country = SOV country = DDR } } type = alliance which = DDR }
+		command = { trigger = { atwar = DFR OR = { NOT = { event = 2003221 } event = 2003230 event = 2003232 event = 2003233 } NOT = { alliance = { country = DFR } } guarantee = { country = SOV country = DFR } } type = alliance which = SOV where = DFR }
+		command = { trigger = { atwar = DDR OR = { NOT = { event = 2003221 } event = 2003230 event = 2003232 event = 2003233 } NOT = { alliance = { country = DDR } } guarantee = { country = SOV country = DDR } } type = alliance which = DDR }
 		command = { trigger = { atwar = AUS NOT = { alliance = { country = AUS } } guarantee = { country = SOV country = AUS } } type = alliance which = AUS }
 	}
 

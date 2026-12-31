@@ -5,3 +5,13 @@ QUE;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 740004;McGill University;T12803;4;1900;2000;mathematics;mechanics;management;chemistry;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 740005;Montréal Locomotive Works;T906;4;1900;2000;mechanics;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 740006;Ecole Militaire du Montréal;T10401;4;1900;2000;centralized_execution;decentralized_execution;large_unit_tactics;infantry_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000892;Fairchild Aircraft of Canada;T_CAN_Fairchild_Aircraft;6;1920;2000;aeronautics;bomber_design;naval_artillery;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000893;Canadian Vickers Ltd.;T_CAN_Canadian_Vickers;5;1912;2000;naval_engineering;naval_artillery;technical_efficiency;submarine_design;electronics;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000894;Dominion Arsenal Quebec City;T_CAN_Dominion_Arsenal;5;1882;2000;artillery;chemistry;general_equipment;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000895;Sorel Industries Ltd.;T_CAN_Sorel_Industries;6;1937;2000;artillery;mechanics;electronics;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000896;Dominion Bridge Company;T_CAN_Dominion_Bridge;6;1886;2000;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000897;Université McGill;T10401;6;1821;2000;mathematics;chemistry;nuclear_physics;management;medicine;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000898;Pratt & Whitney Canada;prattwhit;6;1928;2000;aeronautics;mechanics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000899;Davie Shipbuilding;Canadian Shipyard;7;1914;2000;naval_engineering;naval_artillery;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000900;Canadian Marconi Company;T_ENG_Marconi;5;1903;2000;mechanics;electronics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000901;Canadian General Electric;westinghouse;5;1892;2000;electronics;management;industrial_engineering;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

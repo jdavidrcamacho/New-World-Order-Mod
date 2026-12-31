@@ -50,3 +50,52 @@ ICL;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 360113;Head of Government;Steingrimur Hermannsson;1983;2011;2011;ML;Silent Workhorse;Very High;ICL2;X
 360114;Foreign Minister;Geir Hallgrimsson;1985;1991;1991;ML;Great Compromiser;Very High;ICL3;X
 360115;Minister of Armament;Thorsteinn Palsson;1985;2020;2020;ML;Laissez-Faire Capitalist;Very High;ICL4;X
+9508918;Head of State;Sveinn Bjornsson;1936;1964;1999;PA;Stern Imperialist;High;unknownminister;x
+9508919;Head of Government;Hermann Jonasson;1936;1964;1999;PA;Smiling Oilman;High;unknownminister;x
+9508920;Foreign Minister;Olafur Thors;1936;1964;1999;LWR;Ideological Crusader;High;unknownminister;x
+9508921;Minister of Armament;Einar Thordarsson;1936;1964;1999;PA;Infantry Proponent;Medium;unknownminister;x
+9508922;Minister of Security;Knud Dyby;1936;1964;1999;PA;Crime Fighter;Medium;unknownminister;x
+9508923;Head of Military Intelligence;Stefan J. Stefansson;1936;1964;1999;PA;Political Specialist;Medium;unknownminister;x
+9508924;Chief of Staff;Thorkil Sonne;1936;1964;1999;PA;School of Defence;Medium;unknownminister;x
+9508925;Chief of Army;Walter Ulrich;1936;1964;1999;PA;Guns and Butter Doctrine;Medium;unknownminister;x
+9508926;Chief of Navy;Ingvar Palmasson;1936;1964;1999;PA;Indirect Approach Doctrine;Medium;unknownminister;x
+9508927;Chief of Air Force;Jakob R.V. Moller;1936;1964;1999;PA;Air Superiority Doctrine;Medium;unknownminister;x
+9508928;Minister of Armament;Ingvar Palmasson;1936;1964;1999;LWR;Submarine Proponent;Medium;unknownminister;x
+9508929;Minister of Security;Jakob R.V. Moller;1936;1964;1999;PA;Man of the People;Medium;unknownminister;x
+9508930;Head of Military Intelligence;Jorgen F.T. Lolle;1936;1964;1999;PA;Naval Intelligence Specialist;Medium;unknownminister;x
+9508931;Chief of Staff;August Arendrup;1936;1964;1999;PA;School of Mass Combat;Medium;unknownminister;x
+9508932;Chief of Army;Kai Hammerich;1936;1964;1999;PA;Decisive Battle Doctrine;Medium;unknownminister;x
+9508933;Chief of Navy;Paul Ipsen;1936;1964;1999;PA;Open Seas Doctrine;Medium;unknownminister;x
+9508934;Chief of Air Force;Asger E.V. Grandjean;1936;1964;1999;PA;Naval Aviation Doctrine;Medium;unknownminister;x
+9508935;Head of Government;Olafur Thors;1936;1964;1999;LWR;Flamboyant Tough Guy;High;unknownminister;x
+9508936;Foreign Minister;Vilhjalmur Thor;1936;1964;1999;PA;Apologetic Clerk;High;unknownminister;x
+9508937;Minister of Armament;Petur Magnusson;1936;1964;1999;LWR;Submarine Proponent;Medium;unknownminister;x
+9508938;Minister of Security;Finnur Jonsson;1936;1964;1999;LWR;Back Stabber;Medium;unknownminister;x
+9508939;Head of Military Intelligence;Ingvar Palmasson;1936;1964;1999;PA;Naval Intelligence Specialist;Medium;unknownminister;x
+9508940;Minister of Armament;Bjorn Olofsson;1936;1964;1999;LWR;Battle Fleet Proponent;Medium;unknownminister;x
+9508941;Foreign Minister;Gudmundur Gudmundsson;1936;1964;1999;LWR;The Cloak N Dagger Schemer;High;unknownminister;x
+9508942;Minister of Security;Einar Arnorsson;1936;1964;1999;LWR;Crime Fighter;Medium;unknownminister;x
+9508943;Head of State;Brynjólfur Bjarnason;1936;1964;1999;LE;Barking Buffoon;Medium;ICL_bjarnason;x
+9508944;Head of Government;Einar Olgeirsson;1936;1964;1999;LE;Silent Workhorse;Medium;ICL_olgeirsson;x
+9508945;Head of Military Intelligence;Brynjólfur Bjarnason;1936;1964;1999;LE;Political Specialist;Medium;ICL_bjarnason;x
+9508946;Foreign Minister;Thórbergur Thórdarson;1936;1964;1999;LE;Ideological Crusader;Medium;ICL_thordarson;x
+9508947;Foreign Minister;Jóhannes úr Kötlum;1936;1964;1999;LE;Great Compromiser;Medium;ICL_kotlum;x
+9508948;Foreign Minister;Adalsteinn Kristmundsson;1936;1964;1999;LE;Iron fisted brute;Medium;ICL_kristmundsson;x
+9508949;Head of Military Intelligence;Hédinn Valdimarsson;1936;1964;1999;LE;Industrial Specialist;Medium;ICL_valdimarsson;x
+9508950;Head of Military Intelligence;Einar Olgeirsson;1936;1964;1999;LE;Political Specialist;Medium;ICL_olgeirsson;x
+9508951;Minister of Security;Adalsteinn Kristmundsson;1936;1964;1999;LE;Man of the People;Medium;ICL_kristmundsson;x
+9508952;Minister of Security;Hédinn Valdimarsson;1936;1964;1999;LE;Silent Lawyer;Medium;ICL_valdimarsson;x
+9508953;Minister of Security;Einar Olgeirsson;1936;1964;1999;LE;Crime Fighter;Medium;ICL_olgeirsson;x
+9508954;Minister of Armament;Hédinn Valdimarsson;1936;1964;1999;LE;Administrative Genius;Medium;ICL_valdimarsson;x
+9508955;Chief of Staff;Björn Sveinsson Björnsson;1936;1964;1999;NS;School of Psychology;Medium;ICL_bjornsson;x
+9508956;Chief of Staff;Hallgrímur Hallgrímsson;1936;1964;1999;LE;School of Mass Combat;Medium;ICL_hallgrimsson;x
+9508957;Chief of Staff;Agnar Kofoed-Hansen;1936;1964;1999;SD;School of Psychology;Medium;ICL_hansen;x
+9508958;Chief of Army;Björn Sveinsson Björnsson;1936;1964;1999;NS;Elastic Defence Doctrine;Medium;ICL_bjornsson;x
+9508959;Chief of Army;Hallgrímur Hallgrímsson;1936;1964;1999;LE;Decisive Battle Doctrine;Medium;ICL_hallgrimsson;x
+9508960;Chief of Army;Agnar Kofoed-Hansen;1936;1964;1999;SD;Static Defence Doctrine;Medium;ICL_hansen;x
+9508961;Chief of Navy;Agnar Kofoed-Hansen;1936;1964;1999;SD;Open Seas Doctrine;Medium;ICL_hansen;x
+9508962;Chief of Air Force;Agnar Kofoed-Hansen;1936;1964;1999;SD;Naval Aviation Doctrine;Medium;ICL_hansen;x
+9508963;Chief of Air Force;Thorsteinn Jonsson;1936;1964;1999;SD;Air Superiority Doctrine;Medium;ICL_jonsson;x
+9508964;Head of Military Intelligence;Einar Arnalds;1936;1964;1999;SL;Naval Intelligence Specialist;Medium;ICL_arnalds;x
+9508965;Minister of Security;Einar Arnalds;1936;1964;1999;SL;Compassionate Gentleman;Medium;ICL_arnalds;x
+9508966;Chief of Navy;Einar Arnalds;1936;1964;1999;SL;Indirect Approach Doctrine;Medium;ICL_arnalds;x

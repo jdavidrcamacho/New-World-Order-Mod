@@ -29,3 +29,11 @@ CSA;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 600028;NCR;100600;5;1942;1952;mathematics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 600029;NCR;100601;6;1952;2000;mathematics;technical_efficiency;electronics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 600030;TECO Energy;100602;6;1930;2000;industrial_engineering;chemistry;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000390;Curtiss-Wright Aircraft Syndicate;CurtissWright;5;1929;2000;aeronautics;fighter_design;bomber_design;mechanics;munitions;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000391;Manitowoc Union Naval Works;Z_T_CSA_SUBS;6;1939;2000;naval_engineering;submarine_design;chemistry;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000392;Henry Aurand;T_CSA_Henry_Aurand;7;1937;1954;centralized_execution;decentralized_execution;general_equipment;training;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000393;Rock Island Arsenal;rockisland;6;1862;2000;artillery;mechanics;chemistry;general_equipment;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000394;Parke-Davis Pharmaceutical Bureau;T_CSA_Parke-Davis_Company;7;1891;2000;medicine;chemistry;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000395;Benjamin O. Davis Sr.;T_CSA_Benjamin_Oliver_Davis_Sr;5;1936;1943;small_unit_tactics;decentralized_execution;combined_arms_focus;cavalry_tactics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000396;McDonnell-Millikan Aerospace;PAB;7;1944;2000;aeronautics;fighter_design;electronics;technical_efficiency;rocketry;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000397;Buchman Heavy Aircraft Works;T_USA_Martin_Company2;6;1917;2000;aeronautics;bomber_design;naval_artillery;munitions;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

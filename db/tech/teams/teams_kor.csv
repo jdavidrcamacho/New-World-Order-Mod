@@ -10,3 +10,14 @@ KOR;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 265009;Seoul National University;T13508;4;1946;2000;management;chemistry;mechanics;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 265010;Seoul Military Academy;T10401;4;1900;2000;centralized_execution;small_unit_tactics;large_unit_tactics;small_unit_tactics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 2650000;National Intelligence Service;T2650000;6;1961;2000;rt_user_2;small_unit_tactics;individual_courage;mathematics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000692;Busan Aircraft Factory;TJAPNakajima;2;1930;2000;aeronautics;fighter_design;mechanics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000693;Manseok-dong Factories;TKORIncheon;3;1930;2000;naval_engineering;submarine_design;technical_efficiency;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000694;Bupyeong Arsenal;TKORJinsen;3;1930;2000;artillery;general_equipment;munitions;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000695;Pyeongyang Arsenal;TJAPKokura;3;1930;2000;artillery;mechanics;general_equipment;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000696;Korean Hydroelectric Power Company;T_KOR_KHPC;4;1930;2000;electronics;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000697;Korean Constabulary Academy;TKORKCA;3;1970;2000;small_unit_tactics;combined_arms_focus;infantry_focus;individual_courage;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000698;Science and Technology Laboratory;T9800;4;1945;2000;artillery;mechanics;general_equipment;rocketry;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000699;Pyeongyang Aircraft Factory;TJAPShowa;3;1930;2000;aeronautics;bomber_design;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000700;Yeongdo Shipyard;TKORBusan;4;1930;1945;naval_engineering;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000701;Korea Explosives Co.;T_KOR_Hanhwa;3;1946;2000;mechanics;general_equipment;chemistry;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900083;Samsung Electronics;NWO3_KOR_samsung_electronics;7;1969;2000;electronics;technical_efficiency;industrial_engineering;mechanics;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

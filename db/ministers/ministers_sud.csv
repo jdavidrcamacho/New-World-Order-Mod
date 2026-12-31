@@ -70,3 +70,65 @@ SUD;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 775129;Head of State;Omar al-Bashir;1989;2020;2020;PA;Popular Figurehead;Medium;M775129;X
 775130;Head of Government;Zubair Mohamed Salih;1989;1999;1999;PA;Smiling Oilman;Medium;M775130;X
 775131;Head of State;M.M. Fuad II;1980;2020;2020;PA;Benevolent Gentleman;High;M340225;X
+9516178;Head of State;Abdella Bey Khaleel;1936;1964;1999;SD;Benevolent Gentleman;High;unknownminister;x
+9516179;Head of Government;Ismael Alazhari;1936;1964;1999;SD;Silent Workhorse;High;unknownminister;x
+9516180;Foreign Minister;dr. Aljazooli Daffa'alla;1936;1964;1999;SD;Biased Intellectual;Medium;unknownminister;x
+9516181;Foreign Minister;Ismael Alazhari;1936;1964;1999;SD;Great Compromiser;High;unknownminister;x
+9516182;Foreign Minister;Abdella Bey Khaleel;1936;1964;1999;SD;Ideological Crusader;High;unknownminister;x
+9516183;Minister of Armament;Rasheed Altahir Bakr;1950;1964;1999;SD;Corrupt Kleptocrat;Medium;unknownminister;x
+9516184;Minister of Armament;Farik Ibrahim Abboud;1936;1964;1999;SD;air to ground proponent;Medium;M555030;x
+9516185;Minister of Armament;Mohammed Ahmad Yasin;1936;1964;1999;SD;Infantry Proponent;Medium;unknownminister;x
+9516186;Minister of Armament;Mohammed Ahmed Mahjoob;1936;1964;1999;SD;air to sea proponent;High;unknownminister;x
+9516187;Minister of Armament;Sirr Al-Khatim Al-Khalifa;1939;1964;1999;SD;Air Superiority Proponent;Medium;unknownminister;x
+9516188;Minister of Armament;Ismael Alazhari;1936;1964;1999;SD;Resource Industrialist;High;unknownminister;x
+9516189;Minister of Security;Mohammed Ahmed Mahjoob;1936;1964;1999;SD;Prince of Terror;High;unknownminister;x
+9516190;Minister of Security;Abdella Bey Khaleel;1936;1964;1999;SD;Man of the People;High;unknownminister;x
+9516191;Head of Military Intelligence;dr. Aljazooli Daffa'alla;1936;1964;1999;SD;Technical Specialist;Medium;unknownminister;x
+9516192;Head of Military Intelligence;Ismael Alazhari;1936;1964;1999;SD;Industrial Specialist;High;unknownminister;x
+9516193;Head of Military Intelligence;Babiker Awadalla;1937;1964;1999;SD;Naval Intelligence Specialist;Medium;unknownminister;x
+9516194;Head of Military Intelligence;Abdella Bey Khaleel;1936;1964;1999;SD;Political Specialist;High;unknownminister;x
+9516195;Chief of Staff;Farik Ibrahim Abboud;1936;1964;1999;SD;School of Manoeuvre;Medium;M555030;x
+9516196;Chief of Staff;Mohammed Ahmad Yasin;1936;1964;1999;SD;School of Mass Combat;Medium;unknownminister;x
+9516197;Chief of Army;Farik Ibrahim Abboud;1936;1964;1999;SD;Elastic Defence Doctrine;Medium;M555030;x
+9516198;Chief of Army;Mohammed Ahmad Yasin;1936;1964;1999;SD;Decisive Battle Doctrine;Medium;unknownminister;x
+9516199;Chief of Navy;Mohammed Ahmed Mahjoob;1936;1964;1999;SD;Power Projection Doctrine;High;unknownminister;x
+9516200;Chief of Air Force;Sirr Al-Khatim Al-Khalifa;1939;1964;1999;SD;Air Superiority Doctrine;Medium;unknownminister;x
+9516201;Chief of Air Force;Slah Elzubir;1942;1964;1999;SD;Carpet Bombing Doctrine;Medium;unknownminister;x
+9516202;Chief of Air Force;Farik Ibrahim Abboud;1936;1964;1999;SD;Army Aviation Doctrine;Medium;M555030;x
+9516203;Chief of Air Force;Babiker Awadalla;1937;1964;1999;SD;Vertical Envelopment Doctrine;Medium;unknownminister;x
+9516204;Chief of Air Force;Mohammed Ahmed Mahjoob;1936;1964;1999;SD;Naval Aviation Doctrine;High;unknownminister;x
+9516205;Head of State;H.R.M. Sayed Abd-el-Rahman el-Mahdi;1936;1964;1999;PA;Ruthless Powermonger;High;Sayed;X
+9516206;Head of State;Abdul Raheem Glaiati;1936;1964;1999;PA;Pig-headed Isolationist;High;unknown;X
+9516207;Head of State;Mahmoud Mohammed Taha;1936;1964;1999;PA;Benevolent Gentleman;High;Taha;X
+9516208;Head of Government;Siddick Sayed el-Mahdi;1936;1964;1999;PA;Silent Workhorse;High;unknown;X
+9516209;Head of Government;Abdul Raheem Glaiati;1936;1964;1999;PA;Silent Workhorse;High;unknown;X
+9516210;Head of Government;Mahmoud Mohammed Taha;1936;1964;1999;PA;Flamboyant Tough Guy;High;Taha;X
+9516211;Foreign Minister;Abdul Raheem Glaiati;1936;1964;1999;PA;The Cloak N Dagger Schemer;High;unknown;X
+9516212;Foreign Minister;Mahmoud Mohammed Taha;1936;1964;1999;PA;Biased Intellectual;High;Taha;X
+9516213;Foreign Minister;Sayed Abd-el-Rahman el-Mahdi;1936;1964;1999;PA;Ideological Crusader;High;Sayed;X
+9516214;Foreign Minister;Siddick Sayed el-Mahdi;1936;1964;1999;PA;iron fisted brute;High;unknown;X
+9516215;Minister of Armament;Mahmoud Mohammed Taha;1936;1964;1999;PA;Theoretical Scientist;High;Taha;X
+9516216;Minister of Armament;Rashad Hashim;1936;1964;1999;PA;Battle fleet Proponent;High;unknown;X
+9516217;Minister of Armament;Abdallah Bakr Mustafa;1936;1964;1999;PA;Infantry Proponent;High;unknown;X
+9516218;Minister of Armament;Abdel Khaliq Mahjub;1945;1964;1999;PA;Tank Proponent;High;unknown;X
+9516219;Minister of Armament;Emilio Tafeng;1936;1964;1999;PA;air to ground proponent;High;unknown;X
+9516220;Minister of Armament;Al-Tijani Yusuf Bashir;1936;1964;1999;PA;air to sea proponent;High;unknown;X
+9516221;Minister of Armament;Mohammed Ahmed Sarror;1936;1964;1999;PA;Resource Industrialist;High;unknown;X
+9516222;Minister of Security;Al-Tijani Yusuf Bashir;1936;1964;1999;PA;Crime Fighter;High;unknown;X
+9516223;Minister of Security;Mohammed Ahmed Sarror;1936;1964;1999;PA;Man of the People;High;unknown;X
+9516224;Minister of Security;Abdul Raheem Glaiati;1936;1964;1999;PA;Efficient Sociopath;High;unknown;X
+9516225;Head of Military Intelligence;Abdul Raheem Glaiati;1936;1964;1999;PA;Dismal Enigma;High;unknown;X
+9516226;Head of Military Intelligence;Mahmoud Mohammed Taha;1936;1964;1999;PA;Technical Specialist;High;Taha;X
+9516227;Head of Military Intelligence;Abdallah Bakr Mustafa;1936;1964;1999;PA;Logistics Specialist;High;unknown;X
+9516228;Head of Military Intelligence;Rashad Hashim;1936;1964;1999;PA;Naval Intelligence Specialist;High;unknown;X
+9516229;Head of Military Intelligence;Mohammed Ahmed Sarror;1936;1964;1999;PA;Industrial Specialist;High;unknown;X
+9516230;Chief of Staff;Abdallah Bakr Mustafa;1936;1964;1999;PA;School of Mass Combat;High;unknown;X
+9516231;Chief of Staff;Abdel Khaliq Mahjub;1945;1964;1999;PA;School of Fire Support;High;unknown;X
+9516232;Chief of Staff;Emilio Tafeng;1936;1964;1999;PA;School of Defence;High;unknown;X
+9516233;Chief of Army;Abdallah Bakr Mustafa;1936;1964;1999;PA;Decisive Battle Doctrine;High;unknown;X
+9516234;Chief of Army;Abdel Khaliq Mahjub;1945;1964;1999;PA;Armoured Spearhead Doctrine;High;unknown;X
+9516235;Chief of Army;Emilio Tafeng;1936;1964;1999;PA;Static Defence Doctrine;High;unknown;X
+9516236;Chief of Navy;Rashad Hashim;1936;1964;1999;PA;Decisive Naval Battle Doctrine;High;unknown;X
+9516237;Chief of Navy;Al-Tijani Yusuf Bashir;1936;1964;1999;PA;Power Projection Doctrine;High;unknown;X
+9516238;Chief of Air Force;Emilio Tafeng;1936;1964;1999;PA;Army Aviation Doctrine;High;unknown;X
+9516239;Chief of Air Force;Al-Tijani Yusuf Bashir;1936;1964;1999;PA;Naval Aviation Doctrine;High;unknown;X

@@ -278,3 +278,59 @@ BUL;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 95322;Head of Government;Ivan Dochev;1980;2005;2006;PA;Old General;High;BUL9;X
 95323;Foreign Minister;Konstantin Pavlov;1980;2008;2009;PA;Ideological Crusader;Very High;BUL10;X
 95324;Minister of Armament;Valeri Simeonov;1989;2020;2020;PA;Laissez-Faire Capitalist;Very High;BUL11;X
+9501609;Head of Government;Georgi Kioseivanov;1936;1964;1999;PA;Backroom Backstabber;High;KRGeorgi;X
+9501610;Foreign Minister;Georgi Kioseivanov;1936;1964;1999;PA;Biased Intellectual;High;KRGeorgi;X
+9501611;Minister of Armament;Kiril Gounev;1936;1964;1999;PA;Administrative Genius;Medium;unknownminister;X
+9501612;Head of State;Kiril de Preslav;1943;1964;1999;FA;Stern Imperialist;High;M19042;X
+9501613;Head of State;S.T.V. Boris III;1936;1964;1999;FA;Tsar Unifier;High;KRBoris;X
+9501614;Head of State;Aleksandur Tsankov;1943;1964;1999;NS;Barking Buffoon;High;unknownminister;X
+9501615;Head of State;S.T.V. Boris III;1936;1964;1999;ML;Tsar Unifier;High;KRBoris;X
+9501616;Head of State;Kiril de Preslav;1943;1964;1999;ML;Stern Imperialist;High;M19042;X
+9501617;Head of State;Kiril de Preslav;1944;1964;1999;SD;Stern Imperialist;High;M19042;X
+9501618;Head of Government;Dobri Bojilov;1943;1964;1999;PA;Corporate Suit;High;unknownminister;X
+9501619;Head of Government;Ivan Bagrianov;1944;1964;1999;PA;Old General;High;unknownminister;X
+9501620;Head of Government;Aleksander Tsankov;1936;1964;1999;NS;Backroom Backstabber;High;unknownminister;X
+9501621;Head of Government;Petur Gabrovski;1943;1964;1999;PA;Naive Optimist;High;unknownminister;X
+9501622;Head of Government;Konstantin Muraviev;1939;1964;1999;ML;Happy Amateur;High;unknownminister;X
+9501623;Foreign Minister;Aleksander Nikolaiev;1939;1964;1999;PA;Ideological Crusader;Medium;unknownminister;X
+9501624;Foreign Minister;Ivan Bagrianov;1944;1964;1999;PA;Iron Fisted Brute;Medium;unknownminister;X
+9501625;Foreign Minister;Pyrvan Draganov;1944;1964;1999;FA;General Staffer;Medium;unknownminister;X
+9501626;Foreign Minister;Aleksandur Tsankov;1939;1964;1999;FA;Ideological Crusader;Medium;unknownminister;X
+9501627;Foreign Minister;Georgi Kulichev;1945;1964;1999;LWR;The Cloak N Dagger Schemer;Very High;unknownminister;X
+9501628;Foreign Minister;Georgi Damianov;1944;1964;1999;ST;Iron Fisted Brute;Very High;unknownminister;X
+9501629;Minister of Armament;Dobri Bojilov;1938;1964;1999;PA;Infantry Proponent;Medium;unknownminister;X
+9501630;Minister of Armament;Ivan Gaidimitriv;1945;1964;1999;SC;Strategic Air Proponent;Low;unknownminister;X
+9501631;Minister of Armament;Petko Kounin;1945;1964;1999;ST;Air to Ground Proponent;High;unknownminister;X
+9501632;Minister of Security;Aleksandyr Stanishev;1944;1964;1999;PA;Prince of Terror;Medium;unknownminister;X
+9501633;Minister of Security;Petur Gabrovski;1944;1964;1999;FA;Back Stabber;Low;unknownminister;X
+9501634;Minister of Security;Rajcho Pekimov;1943;1964;1999;SC;Efficient Sociopath;Medium;unknownminister;X
+9501635;Minister of Security;Georgi Kulichev;1944;1964;1999;LWR;Crime Fighter;Very High;unknownminister;X
+9501636;Minister of Security;Vulko Chervenkov;1939;1964;1999;ST;Prince of Terror;High;unknownminister;X
+9501637;Head of Military Intelligence;Kiril Gounev;1939;1964;1999;PA;Naval Intelligence Specialist;Medium;unknownminister;X
+9501638;Head of Military Intelligence;Stefan Noikov;1943;1964;1999;PA;Political Specialist;Low;unknownminister;X
+9501639;Head of Military Intelligence;Georgi Kulichev;1944;1964;1999;LWR;Naval Intelligence Specialist;Very High;unknownminister;X
+9501640;Chief of Staff;Russi Russev;1943;1964;1999;PA;School of Mass Combat;High;unknownminister;X
+9501641;Chief of Staff;Ivan Vulkov;1939;1964;1999;FA;School of Defence;High;unknownminister;X
+9501642;Chief of Staff;Hristo Mikhailov;1939;1964;1999;ST;School of Mass Combat;Medium;unknownminister;X
+9501643;Chief of Staff;Assen Grekov;1945;1964;1999;ST;School of Manoeuvre;Medium;unknownminister;X
+9501644;Chief of Army;Iordan Peev;1937;1964;1999;PA;Decisive Battle Doctrine;Medium;unknownminister;X
+9501645;Chief of Army;Nikola Hadjipetkov;1939;1964;1999;PA;Static Defence Doctrine;Low;unknownminister;X
+9501646;Chief of Army;Rajcho Slavkov;1944;1964;1999;SC;Guns and Butter Doctrine;Medium;unknownminister;X
+9501647;Chief of Army;Mikhail Mintchev;1944;1964;1999;LWR;Guns and Butter Doctrine;Medium;unknownminister;X
+9501648;Chief of Army;Tsvjatko Radojnov;1939;1964;1999;ST;Decisive Battle Doctrine;High;unknownminister;X
+9501649;Chief of Navy;Ivan Variclechkov;1938;1964;1999;PA;Base Control Doctrine;High;unknownminister;X
+9501650;Chief of Navy;Kiril Khalatchev;1939;1964;1999;ST;Indirect Approach Doctrine;Medium;M19039;X
+9501651;Chief of Navy;Stefan Tzanev;1945;1964;1999;ST;Decisive Naval Battle Doctrine;Very Low;unknownminister;X
+9501652;Chief of Air Force;Dimitar Ayrjanov;1941;1964;1999;PA;Air Superiority Doctrine;Medium;unknownminister;X
+9501653;Chief of Air Force;Stoyan Stoyanov;1939;1964;1999;SC;Air Superiority Doctrine;Medium;unknownminister;X
+9501654;Chief of Air Force;Vasil Vylkov;1944;1964;1999;LWR;Vertical Envelopment Doctrine;Medium;unknownminister;X
+9501655;Chief of Air Force;Zakhari Zakhariev;1939;1964;1999;ST;Vertical Envelopment Doctrine;Medium;unknownminister;X
+9501656;Head of State;Georgi Kulichev;1945;1964;1999;LWR;Popular Figurehead;Very High;unknownminister;X
+9501657;Head of Government;Georgi Kulichev;1936;1964;1999;LWR;Happy Amateur;Very High;unknownminister;X
+9501658;Head of State;S.T.V. Symeon II;1953;1964;1999;ML;Popular Figurehead;High;M19039;X
+9501659;Foreign Minister;Vladimir Stoychev;1936;1964;1999;PA;General Staffer;High;KRStoy;X
+9501660;Head of Military Intelligence;Pencho Zlatev;1936;1964;1999;PA;Logistics Specialist;High;KRZlatev;X
+9501661;Chief of Army;Vladimir Vazov;1936;1964;1999;PA;Elastic Defence Doctrine;High;KRVazov;X
+9501662;Minister of Security;Vladimir Nikolov Avramov;1936;1964;1999;SC;Man of the People;High;KRAvramov;X
+9501663;Minister of Armament;Stoyan Danev;1936;1964;1999;SC;Administrative Genius;High;KRDanev;X
+9501664;Head of State;S.T.V. Symeon II;1953;1964;1999;PA;Popular Figurehead;High;M19039;X

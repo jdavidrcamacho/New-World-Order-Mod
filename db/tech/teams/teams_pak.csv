@@ -15,3 +15,11 @@ PAK;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 725014;Pakistan Chief of Naval Staff;T12513;1;1956;2000;small_taskforce_tactics;centralized_execution;seamanship;naval_training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 725015;Command and Staff College;100268;4;1907;2000;training;centralized_execution;small_unit_tactics;infantry_focus;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 7250150;Intelligence Bureau;T7250150;5;1949;2000;training;rt_user_2;small_unit_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000837;Rajputana Avionics Centre;T12510;3;1930;2000;aeronautics;bomber_design;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000838;Scindia Navigation Company Ltd;Scindiatech;4;1930;1941;naval_engineering;naval_artillery;electronics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000839;Red Fort Arsenal;Redforttech;4;1930;2000;artillery;general_equipment;munitions;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000840;Ishapore Rifle Factory;Ishaporetech;4;1970;2000;artillery;mechanics;general_equipment;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000841;Sir Shanti Swaroop Bhatnagar;T12509;6;1930;1955;electronics;chemistry;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000842;Hugh Elles;Ellestech;5;1930;1946;decentralized_execution;blitzkrieg_tactics;maneuver_tactics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000843;Defence Research & Development Organisation;T12500;4;1970;2000;artillery;electronics;munitions;management;technical_efficiency;rocketry;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000844;Indian Air Force;Indianairtech;3;1930;2000;aeronautics;fighter_design;technical_efficiency;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

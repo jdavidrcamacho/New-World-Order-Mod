@@ -9,3 +9,13 @@ EAF;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 635008;Charles Farquharson Dundas;T10707;3;1930;1940;fighter_tactics;centralized_execution;piloting;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 635009;Nasirdas Mehta;T10708;3;1930;2000;bomber_tactics;piloting;centralized_execution;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 635010;Military Academy;100389;3;1900;2000;centralized_execution;large_unit_tactics;combined_arms_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000457;Far East Aviation Company Ltd.;T_EAF_Far_East_Aviation_Company;3;1930;2000;aeronautics;fighter_design;general_equipment;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000458;China Shipbuilding Machinery Co.;100751;3;1926;1952;naval_engineering;naval_artillery;general_equipment;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000459;Shanghai Arsenal;kaiserreich Tshanghaiarsenal;4;1865;2000;artillery;general_equipment;munitions;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000460;Xinzhong Engineering Co.;T_EAF_Xinzhong_Machinery_Factory;3;1925;2000;mechanics;technical_efficiency;vehicle_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000461;Asiatic Petroleum Company;T_EAF_Asiatic_Petroleum_Company;4;1903;2000;chemistry;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000462;William E. Fairbairn;Kaiserreich TFairbairn;5;1926;1950;small_unit_tactics;individual_courage;infantry_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000463;Mawei Naval Aircraft Engineering Dept.;T_EAF_Mawei_Shipping_Bureau;3;1916;2000;aeronautics;fighter_design;mechanics;munitions;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000464;Molleis Shipbuilding & Engineering Works;kaiserreich TNingbo;3;1928;1952;naval_engineering;naval_artillery;electronics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000465;James Marshall-Cornwall;T_EAF_James_Marshall-Cornwall;5;1936;1952;small_unit_tactics;centralized_execution;combined_arms_focus;artillery;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000466;Green Island Cement;T_EAF_Green_Island_Cement;4;1898;2000;mechanics;general_equipment;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

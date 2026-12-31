@@ -51,8 +51,36 @@ USA;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 240100;US Army;T240100;7;1775;2000;small_unit_tactics;decentralized_execution;training;combined_arms_focus;maneuver_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 240101;US Navy;T240101;7;1797;2000;large_taskforce_tactics;carrier_tactics;naval_training;submarine_tactics;seamanship;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 240102;US Air Force;T240102;7;1947;2000;centralized_execution;training;bomber_tactics;piloting;fighter_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
-2400103;Bell Helicopters;T2400103;9;1935;1999;rt_user_1;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
-2400104;Sikorsky Helicopters;T2400104;8;1924;1999;rt_user_1;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
-2400105;Office of Strategic Services;T2400105;8;1942;1946;rt_user_2;training;small_unit_tactics;individual_courage;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
-2400106;Central Intelligence Agency;T2400106;9;1946;2000;rt_user_2;training;small_unit_tactics;individual_courage;mathematics;electronics;piloting;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+2400103;Bell Helicopters;T2400103;9;1935;1999;rt_user_1;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+2400104;Sikorsky Helicopters;T2400104;8;1924;1999;rt_user_1;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+2400105;Office of Strategic Services;T2400105;8;1942;1946;rt_user_2;training;small_unit_tactics;individual_courage;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+2400106;Central Intelligence Agency;T2400106;9;1946;2000;rt_user_2;training;small_unit_tactics;individual_courage;mathematics;electronics;piloting;;;;;;;;;;;;;;;;;;;;;;;;;;x
 2400107;Browning Arms Company;T2400107;6;1927;2000;rt_user_3;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001107;Vought Aircraft;chancevought;5;1930;1942;aeronautics;fighter_design;mechanics;munitions;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001108;Electric Boat Company;electricboat;6;1899;2000;naval_engineering;submarine_design;electronics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001109;John C.H. Lee;T_USA_John_Clifford_Hodges_Lee;6;1938;1947;decentralized_execution;general_equipment;training;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001110;Rock Island Arsenal;rockisland;6;1862;2000;artillery;mechanics;chemistry;general_equipment;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001111;Eli Lilly and Company;T_USA_Eli_Lilly;5;1876;1943;chemistry;industrial_engineering;medicine;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001112;Daniel Van Voorhis;T_USA_Daniel_Van_Voorhis;5;1930;1941;small_unit_tactics;combined_arms_focus;maneuver_tactics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001113;Robert H. Goddard;Robert_H_Goddard_T;6;1914;1945;rocketry;aeronautics;chemistry;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001114;Boeing Airplane Company;Z_T_USA_FWBW;6;1930;1943;aeronautics;bomber_design;technical_efficiency;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+13000080;Robert Adler;T2400107;10;1938;2007;technical_efficiency;electronics;general_equipment;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+2400108;Hal Anger;T2400108;10;1952;2005;electronics;nuclear_physics;mechanics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+2400109;Edwin Howard-Armstrong;T2400109;8;1914;1954;electronics;mechanics;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+2400110;John Bardeen;T2400110;9;1932;1991;mathematics;mechanics;nuclear_physics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900019;MIT Radiation Laboratory (Rad Lab);NWO3_TT_UNIVERSITY;7;1940;2000;electronics;technical_efficiency;management;mechanics;avionics;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900020;University of Chicago (Metallurgical Laboratory);NWO3_TT_UNIVERSITY;7;1942;2000;nuclear_physics;nuclear_engineering;technical_efficiency;management;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900021;UC Berkeley Radiation Laboratory;NWO3_TT_UNIVERSITY;7;1931;2000;nuclear_physics;technical_efficiency;management;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900022;California Institute of Technology (Caltech);NWO3_TT_UNIVERSITY;7;1891;2000;nuclear_physics;technical_efficiency;management;chemistry;mechanics;aeronautics;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900024;Los Alamos National Laboratory (Project Y);NWO3_TT_LAB;8;1943;2000;nuclear_physics;technical_efficiency;artillery;munitions;mathematics;electronics;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900025;Bell Labs (AT&T);NWO3_TT_LAB;8;1925;2000;mathematics;electronics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900026;NASA (National Aeronautics and Space Administration);NWO3_TT_LAB;8;1958;2000;technical_efficiency;management;mechanics;aeronautics;rocketry;avionics;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900027;Lawrence Livermore National Laboratory;NWO3_USA_lawrence_livermore_national_laboratory;7;1952;2000;nuclear_physics;nuclear_engineering;electronics;technical_efficiency;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900029;Lockheed Aircraft Corporation (Skunk Works);NWO3_TT_COMPANY;8;1943;2000;technical_efficiency;industrial_engineering;mechanics;aeronautics;aircraft_testing;fighter_design;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900030;DuPont;NWO3_TT_COMPANY;7;1802;2000;nuclear_physics;management;industrial_engineering;chemistry;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900032;Richard Feynman;NWO3_TT_SCIENTIST;7;1918;1988;nuclear_physics;mathematics;electronics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900035;Albert Einstein;NWO3_USA_albert_einstein;7;1879;1955;munitions;mathematics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900036;Vannevar Bush;NWO3_USA_vannevar_bush;6;1890;1974;technical_efficiency;mechanics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900037;Clarence Kelly Johnson;NWO3_USA_clarence_kelly_johnson;7;1910;1990;technical_efficiency;mechanics;rocketry;aircraft_testing;vehicle_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900038;Grace Hopper;NWO3_USA_grace_hopper;6;1906;1992;electronics;technical_efficiency;mechanics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900039;Claude Shannon;NWO3_USA_claude_shannon;6;1916;1999;mathematics;electronics;technical_efficiency;mechanics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

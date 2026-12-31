@@ -24,3 +24,11 @@ CGX;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 585400;Kaiping Coal Mine;T1004;3;1877;1898;industrial_engineering;management;chemistry;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 585401;Kaiping Coal Mine;T1004;1;1898;1912;industrial_engineering;management;chemistry;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 585402;Kailan Mining Administration ;T1004;2;1912;1999;industrial_engineering;management;chemistry;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000342;Guangzhou Aircraft Factory;T_CGX_Guangzhou_Aircraft_Factory;3;1924;2000;aeronautics;fighter_design;mechanics;munitions;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000343;Ye Zaifu;Zaifutech;4;1926;1958;naval_engineering;naval_artillery;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000344;Erich Hauger;T_CGX_Erich_Hauger;5;1944;1961;small_unit_tactics;infantry_focus;combined_arms_focus;general_equipment;training;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000345;Pajiang Artillery Factory;T_CGX_Pajiang_Artillery_Factory;5;1935;2000;artillery;mechanics;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000346;Ling Hongxun;T_CGX_Ling_Hongxun;6;1927;2000;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000347;Xiaoguwei Allgemeine Kriegschule;T1013;4;1924;2000;small_unit_tactics;large_unit_tactics;centralized_execution;decentralized_execution;individual_courage;training;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000348;Junkers-Fokker China;kaiserreich_T2;4;1936;2000;aeronautics;fighter_design;bomber_design;general_equipment;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000349;Huangpu Wenchong Shipbuilding;T110;5;1955;2000;naval_engineering;naval_artillery;electronics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

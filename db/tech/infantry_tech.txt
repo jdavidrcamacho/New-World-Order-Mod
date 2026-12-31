@@ -3650,4 +3650,55 @@ technology =
       command = { type = supply_consumption value = -0.02 }
     }
   }
+  # Digital Infantry Systems
+  application =
+  { id        = 199210
+    name      = TECH_APP_INFANTRY_900_NAME
+    position  = { x = 456 y = 489 }
+    picture   = "199200"
+    year      = 1995
+    # Squad Radios and Data Terminals
+    component = { id = 199211 name = TECH_CMP_INFANTRY_900_1_NAME type = electronics difficulty = 12 double_time = yes }
+    # Modular Body Armor
+    component = { id = 199212 name = TECH_CMP_INFANTRY_900_2_NAME type = general_equipment difficulty = 12 }
+    # Night-Vision Distribution
+    component = { id = 199213 name = TECH_CMP_INFANTRY_900_3_NAME type = electronics difficulty = 12 }
+    # GPS-Enabled Patrol Control
+    component = { id = 199214 name = TECH_CMP_INFANTRY_900_4_NAME type = small_unit_tactics difficulty = 12 }
+    # Digital Fire Team Training
+    component = { id = 199215 name = TECH_CMP_INFANTRY_900_5_NAME type = training difficulty = 12 double_time = yes }
+    required  = { 199200 31010 }
+    effects =
+    { command = { type = max_organization which = infantry value = 3 }
+      command = { type = morale which = infantry value = 3 }
+      command = { type = night_attack which = infantry value = 5 }
+      command = { type = night_defense which = infantry value = 5 }
+      command = { type = softness which = infantry value = -1 }
+    }
+  }
+  # Containerized Expeditionary Logistics
+  application =
+  { id        = 199220
+    name      = TECH_APP_INFANTRY_901_NAME
+    position  = { x = 576 y = 489 }
+    picture   = "199200"
+    year      = 1998
+    # Container Tracking Systems
+    component = { id = 199221 name = TECH_CMP_INFANTRY_901_1_NAME type = management difficulty = 13 double_time = yes }
+    # Expeditionary Warehouses
+    component = { id = 199222 name = TECH_CMP_INFANTRY_901_2_NAME type = general_equipment difficulty = 13 }
+    # Modular Port Handling
+    component = { id = 199223 name = TECH_CMP_INFANTRY_901_3_NAME type = mechanics difficulty = 13 }
+    # Automated Supply Forecasting
+    component = { id = 199224 name = TECH_CMP_INFANTRY_901_4_NAME type = mathematics difficulty = 13 }
+    # Joint Logistics Staff Work
+    component = { id = 199225 name = TECH_CMP_INFANTRY_901_5_NAME type = centralized_execution difficulty = 13 double_time = yes }
+    required  = { 199210 14390 }
+    effects =
+    { command = { type = tc_mod value = 10 }
+      command = { type = supply_dist_mod value = 10 }
+      command = { type = repair_mod value = 10 }
+      command = { type = supply_consumption value = -0.01 }
+    }
+  }
 }

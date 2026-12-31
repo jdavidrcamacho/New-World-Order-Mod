@@ -1,0 +1,133 @@
+U00;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Personality;Loyalty;Picturename;X
+1610001;Head of State;J.K.M. Mindaugaas III;1933;1999;1999;FA;Popular Figurehead;High;kaiserreich mindaugasiii;x
+1610002;Head of Government;Stanislaw Narutowicz;1933;1999;1999;SC;Naive Optimist;Very High;kaiserreich snarutowicz;x
+1610003;Foreign Minister;Jan hr. Szembek;1933;1999;1999;PA;Great Compromiser;Low;M13013;x
+1610004;Minister of Armament;Vladas Jurgutis;1933;1999;1999;PA;Resource Industrialist;High;M28072;x
+1610005;Minister of Security;Janusz Radziwill;1933;1999;1999;PA;Efficient Sociopath;Medium;M13104;x
+1610006;Head of Military Intelligence;Franciskus Ivinskis;1933;1999;1999;PA;Logistics Specialist;High;M28103;x
+1610007;Chief of Staff;Wladyslaw Sikorski;1933;1999;1999;PA;School of Manoeuvre;Medium;M13043;x
+1610008;Chief of Army;Stasys Rastikis;1933;1999;1999;FA;Elastic Defence Doctrine;Medium;M28008;x
+1610009;Chief of Navy;Jerzy Swirski;1933;1999;1999;PA;Open Seas Doctrine;Medium;M13009;x
+1610010;Chief of Air Force;Józef Zajac;1933;1999;1999;PA;Air Superiority Doctrine;Medium;M13010;x
+1610011;Head of State;Feliks Dzierzynski;1933;1999;1999;ST;powerhungry demagogue;Very High;kaiserreich feliksdzierzynski;x
+1610012;Head of State;Justas Paleckis;1938;1999;1999;ST;Insignificant Layman;High;M28021;x
+1610013;Head of State;Karol Radek;1938;1999;1999;ST;Ruthless Powermonger;High;kaiserreich kradek;x
+1610014;Head of State;Jan Wolski;1933;1999;1999;LWR;Die-hard Reformer;High;kaiserreich jwolski;x
+1610015;Head of State;Stanislaw Wojciechowski;1933;1999;1999;SD;Insignificant Layman;High;kaiserreich swojciechowski;x
+1610016;Head of State;Kazys Grinius;1933;1999;1999;SL;Stern Imperialist;High;kaiserreich kgrinius;x
+1610017;Head of State;Mieczyslaw Michalowicz;1933;1999;1999;ML;Die-hard Reformer;High;kaiserreich mmichalowicz;x
+1610018;Head of State;Stanislaw Narutowicz;1933;1999;1999;SC;Benevolent Gentleman;High;kaiserreich snarutowicz;x
+1610019;Head of State;Wladyslaw Sikorski;1933;1999;1999;PA;Resigned Generalissimo;High;M13043;x
+1610020;Head of State;Roman Dmowski;1933;1999;1999;NS;Stern Imperialist;High;M13050;x
+1610021;Head of State;Tadeusz Bielecki;1933;1999;1999;NS;Barking Buffoon;High;M13051;x
+1610022;Head of Government;Karol Radek;1933;1999;1999;ST;Silent Workhorse;High;kaiserreich kradek;x
+1610023;Head of Government;Vincas Kreve-Mickevicius;1933;1999;1999;ST;Ambitious Union Boss;High;M28053;x
+1610024;Head of Government;Stanislaw Lancucki;1933;1999;1999;LWR;Silent Workhorse;High;kaiserreich slancucki;x
+1610025;Head of Government;Norbert Barlicki;1933;1999;1999;SD;Silent Workhorse;High;M13021;x
+1610026;Head of Government;Stanislaw Mikolajczyk;1940;1999;1999;SL;Ambitious Union Boss;Medium;M13046;x
+1610027;Head of Government;Mikolaj Kwasniewski;1933;1999;1999;ML;Silent Workhorse;Very High;kaiserreich mkwasniewski;x
+1610028;Head of Government;Leonas Bistras;1933;1999;1999;SC;Backroom Backstabber;High;M28077;x
+1610029;Head of Government;Jan Stanislaw Jankowski;1933;1999;1999;SC;Silent Workhorse;High;kaiserreich jsjankowski;x
+1610030;Head of Government;Wladyslaw Sikorski;1933;1999;1999;PA;Old General;High;M13043;x
+1610031;Head of Government;Stanislaw Cat-Mackiewicz;1933;1999;1999;PA;Flamboyant Tough Guy;High;kaiserreich smackiewicz;x
+1610032;Head of Government;Eustachy Sapieha;1933;1999;1999;PA;Naive Optimist;High;kaiserreich esapieha;x
+1610033;Head of Government;Wladyslaw Studnicki;1933;1999;1999;PA;Backroom Backstabber;High;kaiserreich wstudnicki;x
+1610034;Head of Government;Adam Doboszyñski;1933;1999;1999;NS;Flamboyant Tough Guy;High;kaiserreich adoboszynski;x
+1610035;Head of Government;Tadeusz Bielecki;1933;1999;1999;NS;Backroom Backstabber;High;M13051;x
+1610036;Head of Government;Janusz Radziwill;1933;1999;1999;PA;Political Protege;Very High;M13104;x
+1610037;Head of Government;Juozas Ambrazevicius;1933;1999;1999;SC;Corporate Suit;High;M28020;x
+1610038;Foreign Minister;Roza Luksemburg;1933;1999;1999;ST;Ideological Crusader;Low;kaiserreich rluksemburg;x
+1610039;Foreign Minister;Henryk Walecki;1933;1999;1999;ST;Biased Intellectual;High;kaiserreich hwalecki;x
+1610040;Foreign Minister;Karolis Didziulis-Grosmanas;1933;1999;1999;ST;The Cloak N Dagger Schemer;Medium;M28067;x
+1610041;Foreign Minister;Eliezer Herszauge;1933;1999;1999;LWR;Ideological Crusader;Low;kaiserreich eherszuage;x
+1610042;Foreign Minister;Norbert Barlicki;1933;1999;1999;SD;The Cloak N Dagger Schemer;High;M13021;x
+1610043;Foreign Minister;Adam Ciolkosz;1941;1999;1999;SD;Apologetic Clerk;Medium;kaiserreich aciolkosz;x
+1610044;Foreign Minister;Gabriel Narutowicz;1933;1999;1999;SL;Biased Intellectual;High;kaiserreich gnarutowicz;x
+1610045;Foreign Minister;Ernestas Galvanauskas;1933;1999;1999;SL;Apologetic Clerk;Medium;M28059;x
+1610046;Foreign Minister;Stasys Lozoraitis;1933;1999;1999;ML;Great Compromiser;Medium;M28003;x
+1610047;Foreign Minister;Aleksander Lednicki;1933;1999;1999;ML;Biased Intellectual;Low;kaiserreich alednicki;x
+1610048;Foreign Minister;Petras Klimas;1933;1999;1999;ML;The Cloak N Dagger Schemer;Medium;kaiserreich pklimas;x
+1610049;Foreign Minister;Konstanty Skirmunt;1933;1999;1999;SC;Great Compromiser;Medium;kaiserreich kskirmunt;x
+1610050;Foreign Minister;Aleksandras Stulginskis;1933;1999;1999;SC;Biased Intellectual;Medium;kaiserreich astulginskis;x
+1610051;Foreign Minister;Eustachy Sapieha;1933;1999;1999;PA;Biased Intellectual;Low;kaiserreich esapieha;x
+1610052;Foreign Minister;Alfred Wysocki;1933;1999;1999;PA;Biased Intellectual;Medium;kaiserreich awysocki;x
+1610053;Foreign Minister;Archbishop A. Sapieha;1933;1999;1999;FA;Ideological Crusader;Very High;kaiserreich asapieha;x
+1610054;Foreign Minister;Jedrzej Giertych;1933;1999;1999;NS;Ideological Crusader;Medium;M13067;x
+1610055;Foreign Minister;Zygmunt Berezowski;1933;1999;1999;NS;iron fisted brute;Medium;kaiserreich zberezowski;x
+1610056;Foreign Minister;Jonas Vileisis;1933;1999;1999;SD;Biased Intellectual;Medium;kaiserreich jvilesis;x
+1610057;Foreign Minister;Juozas Urbsys;1933;1999;1999;PA;General Staffer;Medium;M28058;x
+1610058;Minister of Armament;Icikas Meskupas-Adomas;1933;1999;1999;ST;Corrupt Kleptocrat;Medium;M28081;x
+1610059;Minister of Armament;Mecislovas Gedvilas;1940;1999;1999;ST;Theoretical Scientist;Medium;M28024;x
+1610060;Minister of Armament;Wanda Wasilewska;1933;1999;1999;LE;Military Entrepreneur;Medium;M13038;x
+1610061;Minister of Armament;Tomasz Pilarski;1933;1999;1999;LWR;Military Entrepreneur;High;kaiserreich tpilarski;x
+1610062;Minister of Armament;Herman Liebermann;1938;1999;1999;SD;Infantry Proponent;High;M13027;x
+1610063;Minister of Armament;Aleksander Prystor;1933;1999;1999;SD;Infantry Proponent;High;kaiserreich aprystor;x
+1610064;Minister of Armament;Marian Zyndram-Koscialkowski;1933;1999;1999;SL;Infantry Proponent;Medium;M13002;x
+1610065;Minister of Armament;Jan Piekalkiewicz;1933;1999;1999;SL;Administrative Genius;Very High;M13065;x
+1610066;Minister of Armament;Jonas Vailokaitis;1933;1999;1999;ML;Laissez-Faire Capitalist;Medium;M28063;x
+1610067;Minister of Armament;Leonas Bistras;1933;1999;1999;SC;Infantry Proponent;Medium;M28077;x
+1610068;Minister of Armament;Jan Stecki;1933;1999;1999;PA;Resource Industrialist;High;kaiserreich jstecki;x
+1610069;Minister of Armament;Jonas Smilgevicius;1933;1999;1999;PA;laissez-faire capitalist;Medium;kaiserreich jsmilgevicius;x
+1610070;Minister of Armament;Andrzej Wierzbicki;1933;1999;1999;PA;laissez-faire capitalist;High;kaiserreich AndrzejWierzbicki;x
+1610071;Minister of Armament;Eugeniusz Kwiatkowski;1938;1999;1999;PA;Administrative Genius;High;M13052;x
+1610072;Minister of Armament;Jerzy Zdziechowski;1933;1999;1999;NS;Resource Industrialist;Medium;kaiserreich jzdziechowski;x
+1610073;Minister of Armament;Roman Rybarski;1933;1999;1999;NS;Administrative Genius;Medium;kaiserreich rrybarski;x
+1610074;Minister of Armament;Henryk Leon Strasburger;1933;1999;1999;PA;laissez-faire capitalist;Medium;M13066;x
+1610075;Minister of Armament;Adam Krzyzanowski;1938;1999;1999;ML;laissez-faire capitalist;High;kaiserreich akrzyzankowski;x
+1610076;Minister of Security;Antanas Snieckus;1933;1999;1999;ST;Crime Fighter;Medium;M28041;x
+1610077;Minister of Security;Adolf Warski;1933;1999;1999;LE;Man of the People;High;kaiserreich awarski;x
+1610078;Minister of Security;Boleslaw Bierut;1933;1999;1999;ST;Back Stabber;High;M13033;x
+1610079;Minister of Security;Szymon Radowicki;1933;1999;1999;LWR;Man of the People;High;kaiserreich szradowicki;x
+1610080;Minister of Security;Steponas Kairys;1933;1999;1999;SD;Man of the People;Medium;kaiserreich skairys;x
+1610081;Minister of Security;Zygmunt Zaremba;1933;1999;1999;SD;Prince of Terror;Medium;kaiserreich zzaremba;x
+1610082;Minister of Security;Mieczyslaw Niedzialkowski;1933;1999;1999;SD;Crime Fighter;Medium;M13095;x
+1610083;Minister of Security;Mykolas Sleževièius;1933;1999;1999;SL;Crime Fighter;Medium;M28085;x
+1610084;Minister of Security;Mieczyslaw Bilek;1933;1999;1999;ML;Crime Fighter;Medium;kaiserreich mbilek;x
+1610085;Minister of Security;Pranas Dovydaitis;1933;1999;1999;SC;Silent Lawyer;Medium;M28091;x
+1610086;Minister of Security;Kazys Bizauskas;1933;1999;1999;SC;Crooked Kleptocrat;Medium;kaiserreich kbizauskas;x
+1610087;Minister of Security;Karol Popiel;1933;1999;1999;SC;Silent Lawyer;High;M13098;x
+1610088;Minister of Security;Zdzislaw Lubomirski;1933;1999;1999;PA;Compassionate Gentleman;Very High;kaiserreich zlubomirski;x
+1610089;Minister of Security;Stanislaw Bukowiecki;1933;1999;1999;PA;Crime Fighter;Very High;kaiserreich StanislawBukowiecki;x
+1610090;Minister of Security;Franciszek Salezy Potocki;1938;1999;1999;PA;Man of the People;Medium;kaiserreich fpotocki;x
+1610091;Minister of Security;Seweryn Czetwertynski;1933;1999;1999;NS;Crooked Kleptocrat;Medium;kaiserreich sczetwertynski;x
+1610092;Minister of Security;Mieczyslaw Trajdos;1938;1999;1999;NS;Silent Lawyer;Medium;M13101;x
+1610093;Minister of Security;Tadeusz Bielecki;1933;1999;1999;NS;Prince of Terror;Medium;M13051;x
+1610094;Head of Military Intelligence;Vincentas Leskys;1938;1999;1999;ST;Industrial Specialist;Medium;M28109;x
+1610095;Head of Military Intelligence;Waclaw Komar;1933;1999;1999;ST;Logistics Specialist;Medium;kaiserreich wkomar;x
+1610096;Head of Military Intelligence;Stanislaw Dubois;1933;1999;1999;SD;Technical Specialist;Medium;M13026;x
+1610097;Head of Military Intelligence;Walery Slawek;1933;1999;1999;SD;Dismal Enigma;High;kaiserreich wslawek;x
+1610098;Head of Military Intelligence;Jurgis Saulys;1933;1999;1999;SC;Technical Specialist;Medium;M28107;x
+1610099;Head of Military Intelligence;Adam Tarnowski;1939;1999;1999;SC;Dismal Enigma;High;M13061;x
+1610100;Head of Military Intelligence;Marian Rejewski;1933;1999;1999;PA;Technical Specialist;High;kaiserreich MarianRejewski;x
+1610101;Head of Military Intelligence;Jan Kowalewski;1933;1999;1999;PA;Logistics Specialist;Medium;kaiserreich jkowalewski;x
+1610102;Head of Military Intelligence;Feliks Koneczny;1933;1999;1999;NS;Technical Specialist;High;M13108;x
+1610103;Head of Military Intelligence;Kazimierz Bartel;1938;1999;1999;SL;Political Specialist;Medium;M13105;x
+1610104;Chief of Staff;Karol Swierczewski;1933;1999;1999;ST;School of Fire Support;Medium;M13028;x
+1610105;Chief of Staff;Aleksandras Guzevicius;1941;1999;1999;ST;School of Defence;Medium;M28030;x
+1610106;Chief of Staff;Pawel Lew Marek;1933;1999;1999;LWR;School of Psychology;Medium;kaiserreich plmarek;x
+1610107;Chief of Staff;Herman Lieberman;1938;1999;1999;SD;School of Psychology;Medium;M13027;x
+1610108;Chief of Staff;Tadeusz Kutrzeba;1933;1999;1999;ML;School of Manoeuvre;High;L8070;x
+1610109;Chief of Staff;Juoza Barzda-Bradauskas;1933;1999;1999;SC;School of Psychology;Medium;M28017;x
+1610110;Chief of Staff;Antoni Szylling;1933;1999;1999;SC;School of Defence;High;L8140;x
+1610111;Chief of Staff;Wladyslaw Bortnowski;1933;1999;1999;SC;School of Fire Support;High;L8008;x
+1610112;Chief of Staff;Jonas Cernius;1933;1999;1999;PA;School of Manoeuvre;High;M28014;x
+1610113;Chief of Staff;Marian Januszajtis-¯egota;1933;1999;1999;NS;School of Psychology;Medium;kaiserreich mjanuszajtiszegota;x
+1610114;Chief of Staff;Stasys Rastikis;1933;1999;1999;PA;School of Fire Support;Medium;M28008;x
+1610115;Chief of Army;Karol Swierczewski;1933;1999;1999;ST;Decisive Battle doctrine;Medium;M13028;x
+1610116;Chief of Army;Jurgis Terleckas;1933;1999;1999;ST;Guns and Butter Doctrine;Medium;M28098;x
+1610117;Chief of Army;Pawel Lew Marek;1933;1999;1999;LWR;Guns and Butter Doctrine;Very high;kaiserreich plmarek;x
+1610118;Chief of Army;Wladyslaw Anders;1933;1999;1999;ML;Decisive Battle Doctrine;Medium;M13125;x
+1610119;Chief of Army;Wladyslaw Bortnowski;1933;1999;1999;SC;Static Defence Doctrine;High;L8008;x
+1610120;Chief of Army;Antoni Szylling;1933;1999;1999;SC;Elastic Defence Doctrine;High;L8140;x
+1610121;Chief of Army;Stanislaw Maczek;1933;1999;1999;SC;Armoured Spearhead Doctrine;High;L8075;x
+1610122;Chief of Army;Kazys Musteikis;1933;1999;1999;SC;Guns and Butter Doctrine;Medium;M28125;x
+1610123;Chief of Army;Marian Januszajtis-¯egota;1933;1999;1999;NS;elastic defence doctrine;Medium;kaiserreich mjanuszajtiszegota;x
+1610124;Chief of Army;Wladyslaw Sikorski;1933;1999;1999;PA;Guns and Butter Doctrine;Medium;M13043;x
+1610125;Chief of Navy;Adam Mohuczy;1933;1999;1999;LE;Base Control Doctrine;Medium;kaiserreich amohuczy;x
+1610126;Chief of Navy;Tadeusz Morgenstern-Podjazd;1938;1999;1999;SD;Open Seas Doctrine;Medium;unknown;x
+1610127;Chief of Air Force;Aleksandras Guzevicius;1933;1999;1999;ST;Vertical Envelopment Doctrine;Medium;M28030;x
+1610128;Chief of Air Force;Juozas Baukarskas;1945;1999;1999;ST;Army Aviation Doctrine;Medium;M28145;x
+1610129;Chief of Air Force;Witold Urbanowicz;1939;1999;1999;ML;Air Superiority Doctrine;Medium;kaiserriech wurbanowicz;x
+1610130;Chief of Air Force;Stanislaw Pawluc;1939;1999;1999;SC;Vertical Envelopment Doctrine;Medium;M13135;x
+1610131;Chief of Air Force;Wladyslaw Kalkus;1938;1999;1999;PA;Air Superiority Doctrine;Medium;M13136;x
+1610132;Chief of Air Force;Ludomil Rayski;1933;1999;1999;PA;Army Aviation Doctrine;Medium;M13134;

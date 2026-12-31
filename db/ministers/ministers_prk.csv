@@ -30,3 +30,154 @@ PRK;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 735028;Chief of Army;Kim Il Sung;1985;1995;1995;ST;Decisive Battle Doctrine;Very High;NKOR2;X
 735029;Chief of Navy;O Kuk-ryol;1985;1995;1995;ST;Indirect Approach Doctrine;Very High;NKOR3;X
 735030;Chief of Air Force;O Kuk-ryol;1985;1995;1995;ST;Army Aviation Doctrine;Very High;NKOR3;X
+9513666;Head of State;Lala Lajpat Rai;1936;1964;1999;LWR;Weary Stiffneck;High;PRKTil;X
+9513667;Head of Government;Narendra Deva;1936;1964;1999;LWR;Ambitious Union Boss;High;PRKNar;X
+9513668;Foreign Minister;Subhas Chandra Bose;1936;1964;1999;ST;General Staffer;High;KRSubhas;X
+9513669;Minister of Armament;Lal Bahadur Shastri;1936;1964;1966;LE;Administrative Genius;High;PRKSha;X
+9513670;Head of Government;Lal Bahadur Shastri;1940;1966;1966;LE;Silent Workhorse;Very High;PRKSha;X
+9513671;Head of Government;Panjabrao Deshmukh;1940;1965;1965;LWR;Ambitious Union Boss;Very High;PRKDes;X
+9513672;Minister of Armament;Panjabrao Deshmukh;1938;1965;1965;LWR;Theoretical Scientist;Very High;PRKDes;X
+9513673;Minister of Security;Rafi Ahmed Kidwai;1936;1964;1999;LWR;Crime Fighter;Medium;M59068;X
+9513674;Head of Military Intelligence;Jagjivan Ram;1936;1964;1999;LWR;Political Specialist;Very High;PRKJag;X
+9513675;Chief of Staff;Subhas Chandra Bose;1936;1964;1999;ST;School of Manoeuvre;Medium;KRSubhas;X
+9513676;Chief of Navy;Bhaskar Soman;1944;1970;1999;LWR;Power Projection Doctrine;Medium;unknownminister;X
+9513677;Chief of Army;M.P.T. Acharya;1936;1964;1999;LWR;Guns and Butter Doctrine;Very High;PRKAch;X
+9513678;Chief of Air Force;Subroto Mukherjee;1939;1970;1999;LWR;Army Aviation Doctrine;Medium;M59115;X
+9513679;Head of Government;Mohandas Karamchand Gandhi;1936;1964;1999;LWR;Silent Workhorse;High;PRKGandhi;X
+9513680;Foreign Minister;Ananthasayanam Ayyangar;1936;1964;1999;LWR;Great Compromiser;Low;unknownminister;X
+9513681;Foreign Minister;Sarat Chandra Bose;1936;1964;1999;ST;The Cloak N Dagger Schemer;Very High;unknownminister;X
+9513682;Minister of Armament;Vallabhbhai Jhaverbhai Patel;1936;1964;1999;LE;Mixed Economy;High;PRKPat;X
+9513683;Minister of Armament;Dr. John Mathai;1936;1964;1999;LWR;Balanced Budget Economy;Very High;M59039;X
+9513684;Minister of Armament;Hitendra Desai;1936;1964;1999;SL;Resource Industrialist;Very High;unknownminister;X
+9513685;Head of Military Intelligence;Rafi Ahmed Kidwai;1936;1964;1999;LWR;Dismal Enigma;Medium;M59068;X
+9513686;Chief of Staff;Barindra Kumar Ghosh;1936;1959;1999;LWR;School of Mass Combat;High;PRKBar;X
+9513687;Minister of Security;Subhas Chandra Bose;1936;1964;1999;ST;Compassionate Gentleman;Medium;KRSubhas;X
+9513688;Minister of Security;Mohandas Karamchand Gandhi;1936;1964;1999;LWR;Great Soul;High;PRKGandhi;X
+9513689;Head of Government;Shri Aurobindo;1936;1964;1999;LWR;Naive Optimist;Medium;KRAuro;X
+9513690;Head of Government;Rabindranath Tagore;1936;1942;1942;LWR;Silent Workhorse;Medium;KRTagore;X
+9513691;Foreign Minister;Sardul Singh Caveeshar;1936;1964;1999;ST;Biased Intellectual;Medium;PRKCav;X
+9513692;Minister of Armament;Syama Prasad Mookerjee;1936;1964;1999;SC;Theoretical Scientist;Medium;Syama_Prasad_Mookerjee;X
+9513693;Minister of Security;A.C. Bhaktivedanta Swami Prabhupada;1936;1964;1999;PA;Compassionate Gentleman;Medium;AC_Bhaktivedanta_Swami_Prabhupada;X
+9513694;Head of Military Intelligence;M.A.G. Osmani;1947;1970;1999;LE;Logistics Specialist;Medium;MAG_Osmani;X
+9513695;Chief of Staff;Rash Behari Bose;1936;1960;1999;LE;School of Psychology;Medium;PRKReh;X
+9513696;Chief of Army;Tarak Nath Das;1936;1959;1999;LE;Elastic Defence Doctrine;Medium;Tarak_Nath_Das;X
+9513697;Chief of Navy;M.A.G. Osmani;1947;1970;1999;LE;Base Control Doctrine;Medium;MAG_Osmani;X
+9513698;Chief of Air Force;Padmanabha Krishnamurti;1944;1970;1999;LE;Air Defence Doctrine;Medium;PRKPkr;X
+9513699;Head of State;A.K. Fazlul Huq;1936;1962;1962;LE;Tiger Of Bengal;High;PRKHuq;X
+9513700;Head of Government;Muhammad Ali Bogra;1952;1964;1999;SD;Ambitious Union Boss;Medium;Muhammad_Ali_Bogra;X
+9513701;Foreign Minister;Alexandra David-Néel;1936;1964;1999;ST;Ideological Crusader;Medium;PRKAlex;X
+9513702;Minister of Armament;Jnananjan Niyogi;1936;1956;1956;LWR;Administrative Genius;Medium;Jnananjan_Niyogi;X
+9513703;Minister of Security;Maulana Bhashani;1936;1964;1999;LWR;Man of the People;Medium;Maulana_Bhashani;X
+9513704;Head of Military Intelligence;Rash Behari Bose;1936;1960;1999;LE;Political Specialist;Medium;PRKReh;X
+9513705;Chief of Staff;Tarak Nath Das;1936;1959;1999;LE;School of Manoeuvre;Medium;Tarak_Nath_Das;X
+9513706;Chief of Army;Baba Prithvi Singh Azad;1936;1970;1999;SD;Elastic Defence Doctrine;Medium;Baba_Prithvi_Singh_Azad;X
+9513707;Chief of Army;Subhas Chandra Bose;1936;1964;1999;ST;Armoured Spearhead Doctrine;Very High;KRSubhas;X
+9513708;Chief of Staff;A.D. Loganadan;1936;1955;1999;ST;School of Fire Support;Very High;PRKLog;X
+9513709;Head of State;Nawab Khwaja Habibullah;1936;1964;1999;PA;Pig-headed Isolationist;Medium;Nawab_Khwaja_Habibullah;X
+9513710;Head of Government;Huseyn Shaheed Suhrawardy;1936;1964;1999;ML;Ambitious Union Boss;Medium;Huseyn_Shaheed_Suhrawardy;X
+9513711;Foreign Minister;Sisir Kumar Maitra;1936;1964;1999;ML;Biased Intellectual;Medium;Sisir_Kumar_Maitra;X
+9513712;Minister of Security;Bhupal Bose;1936;1964;1999;SL;Silent Lawyer;Medium;Bhupal_Bose;X
+9513713;Chief of Staff;Pandit Parmanand;1936;1964;1999;LWR;School of Defence;Medium;Pandit_Parmanand;X
+9513714;Chief of Army;Pandit Parmanand;1936;1964;1999;LWR;Elastic Defence Doctrine;Medium;Pandit_Parmanand;X
+9513715;Head of State;Iskander Mirza;1952;1964;1999;SD;Weary Stiffneck;Medium;Iskander_Mirza;X
+9513716;Head of Government;Khawaja Nazimuddin;1936;1964;1999;SC;Political Protege;Medium;Khawaja_Nazimuddin;X
+9513717;Foreign Minister;Paramhansa Yogananda;1936;1964;1999;SD;Great Compromiser;Medium;Paramhansa_Yogananda;X
+9513718;Minister of Security;Narayan Roy;1936;1964;1999;SD;Crime Fighter;Medium;Narayan_Roy;X
+9513719;Minister of Security;Bidhan Chandra Roy;1936;1964;1999;SD;Compassionate Gentleman;Very High;Bidhan_Chandra_Roy;X
+9513720;Chief of Army;Rash Behari Bose;1936;1960;1999;LE;Elastic Defence Doctrine;Medium;PRKReh;X
+9513721;Head of Government;Sucheta Kriplani;1936;1964;1999;SL;Political Protege;Medium;Sucheta_Kriplani;X
+9513722;Foreign Minister;Sri Anandamoyi Ma;1936;1964;1999;SL;Great Compromiser;Medium;Sri_Anandamoyi_Ma;X
+9513723;Minister of Armament;Prafulla Chandra Roy;1936;1964;1999;LWR;Theoretical Scientist;Medium;Prafulla_Chandra_Roy;X
+9513724;Chief of Staff;M.A.G. Osmani;1947;1970;1999;LE;School of Mass Combat;Medium;MAG_Osmani;X
+9513725;Chief of Army;M.A.G. Osmani;1947;1970;1999;LE;Doctrine of Autonomy;Medium;MAG_Osmani;X
+9513726;Minister of Security;Chandrasekhar Azad;1936;1964;1999;ST;Efficient Sociopath;High;PRKCha;X
+9513727;Head of Government;Bidhan Chandra Roy;1944;1970;1999;SD;Happy Amateur;Very High;Bidhan_Chandra_Roy;X
+9513728;Minister of Armament;Gulzarilal Nanda;1940;1970;1998;LE;Industrialiser;Very High;PRKGul;X
+9513729;Chief of Army;Bhagat Singh;1936;1970;1999;ST;Doctrine of Autonomy;High;KRBhagat_Singh;X
+9513730;Foreign Minister;A.C.N. Nambiar;1936;1964;1986;ST;Great Compromiser;Very High;PRKNam;X
+9513731;Head of State;Sarojini Naidu;1936;1964;1999;LE;Benevolent Gentleman;High;KRNaidu;X
+9513732;Minister of Security;Sarojini Naidu;1936;1964;1999;LE;Man of the People;High;KRNaidu;X
+9513733;Foreign Minister;Sohan Singh Bhakna;1936;1964;1999;LE;General Staffer;High;KRSohan;X
+9513734;Chief of Staff;Virendranath Chattopadhyaya;1936;1955;1999;ST;School of Fire Support;High;KRVirendranath;X
+9513735;Minister of Armament;Prasanta C. Mahalanobis;1936;1964;1999;LWR;Industrialiser;Very High;PRKMaha;X
+9513736;Head of Military Intelligence;Rahul Sankrityayan;1936;1964;1999;LE;Industrial Specialist;High;KRRahul;X
+9513737;Minister of Security;Vinayak Damodar Savarkar;1936;1964;1999;LE;Prince of Terror;High;PRKVin;X
+9513738;Minister of Armament;Bhupendra Kumar Datta;1936;1964;1999;LE;Resource Industrialist;High;KRDatta;X
+9513739;Chief of Army;Bhupendra Kumar Datta;1936;1970;1999;LE;Guns and Butter Doctrine;High;KRDatta;X
+9513740;Chief of Navy;Lala Har Dayal;1936;1964;1999;LWR;Merchant Navy Focus;High;KRLar;X
+9513741;Chief of Air Force;Pulin Behari Das;1936;1949;1999;LWR;Vertical Envelopment Doctrine;High;KRDas;X
+9513742;Minister of Security;Puran Chand Joshi;1937;1970;1980;LE;Crime Fighter;Very High;PRKPcj;X
+9513743;Head of Government;Puran Chand Joshi;1944;1970;1980;LE;Reformist Soldierhog;Very High;PRKPcj;X
+9513744;Head of Military Intelligence;Manabendra Nath Roy;1936;1964;1999;LE;Logistics Specialist;High;KRNath;X
+9513745;Head of Government;Manabendra Nath Roy;1936;1964;1999;LE;Reformist Soldierhog;Very High;KRNath;X
+9513746;Chief of Staff;Bhagwan Singh Gyanee;1936;1963;1999;LE;School of Mass Combat;High;KRBhag;X
+9513747;Foreign Minister;Bhavabhushan Mitra;1936;1964;1999;LE;Ideological Crusader;High;KRMitra;X
+9513748;Head of Government;Jawaharlal Nehru;1936;1964;1999;LE;Flamboyant Tough Guy;High;PRKNeh;X
+9513749;Head of State;Jawaharlal Nehru;1936;1964;1999;LE;Stern Imperialist;Very High;PRKNeh;X
+9513750;Minister of Security;V. M. Tarkunde;1936;1964;1999;LE;Crime Fighter;Very High;PRKVmt;X
+9513751;Minister of Armament;Jawaharlal Nehru;1936;1964;1999;LE;Industrialiser;High;PRKNeh;X
+9513752;Head of Government;Hemanta Kumar Sarkar;1936;1964;1999;ST;Ambitious Union Boss;Very High;PRKHem;X
+9513753;Minister of Security;U. Muthuramalingam Thevar;1936;1964;1999;ST;Secret Police Chief;Very High;PRKMut;X
+9513754;Minister of Armament;Nalini Ranjan Sarkar ;1936;1964;1999;ST;Administrative Genius;Very High;PRKNal;X
+9513755;Chief of Staff;Sahajanand Saraswati;1936;1950;1999;LE;School of Mass Combat;Very High;PRKSah;X
+9513756;Head of Military Intelligence;Muzaffar Ahmed;1936;1964;1999;ST;Logistics Specialist;Very High;PRKMuz;X
+9513757;Head of Government;Jayaprakash Narayan;1936;1964;1979;LE;Naive Optimist;Very High;PRKJay;X
+9513758;Foreign Minister;Jayaprakash Narayan;1936;1964;1979;LE;Great Compromiser;Very High;PRKJay;X
+9513759;Minister of Armament;Bhogaraju Pattabhi Sitaramayya;1936;1964;1999;LWR;Keynesian Economy;High;PRKBho;X
+9513760;Minister of Security;Rajkumari Amrit Kaur;1936;1964;1999;LWR;Health and Safety;High;PRKAmr;X
+9513761;Head of Military Intelligence;J.B. Kripalani;1936;1964;1999;LWR;Logistics Specialist;High;PRKKri;X
+9513762;Chief of Air Force;Vernon Shib Chunder Bonarjee;1942;1970;1999;LE;Naval Aviation Doctrine;High;LVernon_Shib_Chunder_Bonarjee;X
+9513763;Chief of Air Force;Syed Naseem Haider;1942;1970;1999;LE;Air Superiority Doctrine;High;PRKHai;X
+9513764;Chief of Army;Surya Sen;1936;1964;1999;LE;Guerilla Warfare Doctrine;Very High;PRKSen;X
+9513765;Minister of Armament;Surya Sen;1936;1964;1999;LE;Reformer;Very High;PRKSen;X
+9513766;Head of State;Nirmal Kumar Bose;1936;1970;1972;LWR;Popular Figurehead;Very High;PRKNirmal;X
+9513767;Chief of Air Force;Erroll Chunder Sen;1936;1964;1999;LWR;Carpet Bombing Doctrine;High;LErroll_Chunder_Sen;X
+9513768;Minister of Armament;Leela Roy;1936;1964;1999;ST;Planned Economy Proponent;Medium;PRKLee;X
+9513769;Head of State;Subhas Chandra Bose;1936;1964;1999;ST;Red Netaji;High;KRSubhas;X
+9513770;Foreign Minister;Vallabhbhai Jhaverbhai Patel;1936;1964;1999;LE;Iron Fisted Brute;High;PRKPat;X
+9513771;Foreign Minister;Mahadev Desai;1936;1964;1999;LWR;Great Compromiser;High;PRKMah;X
+9513772;Head of State;Mohandas Karamchand Gandhi;1936;1964;1999;LWR;Great Soul2;Very High;PRKGandhi;X
+9513773;Chief of Air Force;Niranjan Prasad;1940;1970;1999;LWR;Army Aviation Doctrine;High;PRKNir;X
+9513774;Chief of Staff;Ba Cho;1936;1964;1999;LWR;School of Defence;High;BURBoc;X
+9513775;Foreign Minister;U Nu;1936;1964;1999;LWR;The Cloak N Dagger Schemer;High;BURUnu;X
+9513776;Foreign Minister;Aung San;1936;1964;1999;LWR;Ideological Crusader;High;BURAun;X
+9513777;Minister of Armament;Ba Win;1936;1964;1999;LWR;Resource Industrialist;High;BURWin;X
+9513778;Minister of Security;Thakin Mya;1936;1964;1999;LWR;Compassionate Gentleman;High;BURMayt;X
+9513779;Head of Military Intelligence;Abdul Razak;1936;1964;1999;LWR;Dismal Enigma;High;BURAbd;X
+9513780;Chief of Staff;Thakin Soe;1936;1964;1999;LE;School of Manoeuvre;High;BURSoe;X
+9513781;Chief of Army;Than Tun;1936;1964;1999;LE;Guns and Butter Doctrine;High;BURTun;X
+9513782;Chief of Staff;Chempakaraman Pillai;1936;1964;1999;LE;School of Defence;High;INDChem;X
+9513783;Chief of Army;Chempakaraman Pillai;1936;1964;1999;LE;Decisive Battle Doctrine;High;INDChem;X
+9513784;Chief of Navy;Sannappa Parameshwar Gaonkar;1936;1964;1999;LE;Decisive Naval Battle Doctrine;High;INDPara;X
+9513785;Chief of Air Force;P. Krishna Pillai;1936;1964;1999;LE;Aviation Organizer;High;INDPPil;X
+9513786;Chief of Staff;Mahendra Pratap;1936;1970;1999;LE;School of Fire Support;Medium;PRKPra;X
+9513787;Chief of Army;Mahendra Pratap;1936;1970;1999;LE;Elastic Defence Doctrine;Medium;PRKPra;X
+9513788;Chief of Staff;Shripad Amrit Dange;1936;1970;1999;LE;Commando Doctrine Staff;Very High;PRKDan;X
+9513789;Chief of Army;Shripad Amrit Dange;1936;1970;1999;LE;Commando Doctrine Army;Very High;PRKDan;X
+9513790;Head of Government;Shripad Amrit Dange;1936;1964;1999;LE;Ambitious Union Boss;Very High;PRKDan;X
+9513791;Head of State;Shripad Amrit Dange;1936;1964;1999;LE;Die-hard Reformer;Very High;PRKDan;X
+9513792;Head of Military Intelligence;V. Subbiah;1938;1964;1999;LE;Political Specialist;Very High;PRKSub;X
+9513793;Minister of Armament;Army Reform Committee;1936;1970;1999;LE;Army Reform Committee;Very High;PRKRef;X
+9513794;Chief of Navy;Muzaffar Hassan;1947;1970;1999;SD;Open Seas Doctrine;Very High;LMuzaffar_Hassan;X
+9513795;Chief of Navy;Balai Chandra Dutt;1949;1970;1999;LWR;Indirect Approach Doctrine;Very High;LBalai_Chandra_Dutt;X
+9513796;Chief of Air Force;Eric Gordon Hall;1949;1970;1999;LE;Vertical Envelopment Doctrine;Very High;LEric_Gordon_Hall;X
+9513797;Minister of Armament;Eric Gordon Hall;1949;1970;1999;LE;Air to Ground Proponent;Very High;LEric_Gordon_Hall;X
+9513798;Minister of Armament;Subroto Mukherjee;1939;1970;1999;LWR;Air Superiority Proponent;High;M59115;X
+9513799;Minister of Armament;Khwaja Wasiuddin;1948;1970;1999;LWR;Military Entrepreneur;High;LKhwaja_Wasiuddin;X
+9513800;Chief of Staff;Khwaja Wasiuddin;1948;1970;1999;LWR;School of Fire Support;High;LKhwaja_Wasiuddin;X
+9513801;Chief of Army;Khwaja Wasiuddin;1948;1970;1999;LWR;Static Defence Doctrine;High;LKhwaja_Wasiuddin;X
+9513802;Chief of Staff;J.F.R. Jacob;1950;1970;1999;LE;Strategic Missile Focus;High;LJack_Farj_Rafael_Jacob;X
+9513803;Chief of Army;J.F.R. Jacob;1950;1970;1999;LE;Decisive Battle Doctrine;High;LJack_Farj_Rafael_Jacob;X
+9513804;Chief of Army;T.B. Henderson Brooks;1949;1970;1999;LWR;Armoured Spearhead Doctrine;High;LTB_Henderson_Brooks;X
+9513805;Chief of Staff;T.B. Henderson Brooks;1949;1970;1999;LWR;School of Manoeuvre;High;LTB_Henderson_Brooks;X
+9513806;Chief of Air Force;Anushilan Samiti Air Command;1936;1970;1999;ST;Air Defence Doctrine;High;MAnushilan_Samiti;X
+9513807;Head of Military Intelligence;Syed Ahmed Quadri;1939;1970;1999;SD;Industrial Specialist;High;MSyed_Ahmed_Quadri;X
+9513808;Minister of Security;Syed Ahmed Quadri;1939;1970;1999;SD;Man of the People;High;MSyed_Ahmed_Quadri;X
+9513809;Minister of Armament;Syed Ahmed Quadri;1939;1970;1999;SD;Administrative Genius;High;MSyed_Ahmed_Quadri;X
+9513810;Chief of Staff;Premindra Singh Bhagat;1948;1970;1999;SD;School of Defence;High;PAK_Bhagat;X
+9513811;Chief of Army;Premindra Singh Bhagat;1948;1970;1999;SD;Combat Engineering Doctrine;High;PAK_Bhagat;X
+9513812;Head of Military Intelligence;Premindra Singh Bhagat;1948;1970;1999;SD;Logistics Specialist;High;PAK_Bhagat;X
+9513813;Chief of Staff;Prem Singh Gyani;1947;1970;1999;SD;School of Fire Support;High;LPrem_Singh_Gyani;X
+9513814;Chief of Army;Prem Singh Gyani;1947;1970;1999;SD;Static Defence Doctrine;High;LPrem_Singh_Gyani;X
+9513815;Chief of Army;Hira Lal Atal;1946;1970;1999;SD;Armoured Spearhead Doctrine;High;LHira_Lal_Atal;X
+9513816;Head of Military Intelligence;Bhaskar Soman;1944;1970;1999;LWR;Naval Intelligence Specialist;Medium;unknownminister;X

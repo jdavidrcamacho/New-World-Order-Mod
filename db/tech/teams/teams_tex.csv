@@ -18,3 +18,11 @@ TEX;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 780017;Edwin Anderson Walker;100622;4;1944;2000;centralized_execution;combined_arms_focus;training;small_unit_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 780018;Douglas Corrigan;100623;5;1934;1950;mechanics;aeronautics;aircraft_testing;piloting;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 780019;Audie Leon Murphy;100624;5;1950;2000;decentralized_execution;infantry_focus;individual_courage;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001055;Fairchild Aviation;Z_T_TEX_FAIRCHILD;6;1925;2000;aeronautics;bomber_design;mechanics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001056;Waterman Steamship Corporation;T_TEX_Gulf_Shipbuilding;5;1919;2000;naval_engineering;naval_artillery;mechanics;technical_efficiency;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001057;Remington Arms;remington;7;1816;2000;artillery;general_equipment;munitions;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001058;St. Louis Arsenal;T_TEX_St_Louis_Arsenal;5;1871;2000;mechanics;chemistry;general_equipment;munitions;medicine;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001059;Schering-Plough;T_TEX_Schering-Plough;5;1941;2000;chemistry;industrial_engineering;medicine;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001060;Courtney Hodges;T_TEX_Courtney_Hodges;7;1936;1952;small_unit_tactics;large_unit_tactics;infantry_focus;combined_arms_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001061;Redstone Arsenal;redstone;6;1943;2000;rocketry;aeronautics;munitions;chemistry;technical_efficiency;management;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001062;Boeing Airplane Company;Z_T_TEX_MARIETTA;6;1929;2000;aeronautics;bomber_design;technical_efficiency;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

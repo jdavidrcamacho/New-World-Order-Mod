@@ -10,3 +10,57 @@ U43;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 1030008;Chief of Army;Fedor von Bock;1933;1964;1999;NS;Static Defence Doctrine;Very High;L279;X
 1030009;Chief of Navy;Erich Raeder;1933;1964;1999;NS;Decisive Naval Battle Doctrine;High;2642;X
 1030010;Chief of Air Force;Hermann Göring;1933;1964;1999;NS;The Iron Knight;Very High;2643;X
+9520947;Head of State;Tapa Tchermoeff;1936;1950;1999;PA;The Hero Of Caucasus;Very High;kai_u34ppchrn;X
+9520948;Head of State;Ali Mitayev;1936;1964;1999;LWR;Benevolent Gentleman;High;kai_u43allmtyie;X
+9520949;Head of State;Lazar Bicherakhov;1936;1964;1999;ML;Resigned Generalissimo;Very High;kai_u43lzrbchr;X
+9520950;Head of State;Sayd Shamyl;1936;1964;1999;SC;Stern Imperialist;Very High;AWM_Shamyl;X
+9520951;Head of State;Shaykh Uzun-Hadji;1936;1964;1999;FA;Ruthless Powermonger;Very High;AWM_Uzun;X
+9520952;Head of State;Georgiy Bicherakov;1936;1964;1999;SD;Autocratic Charmer;High;AWM_Bicherakov;X
+9520953;Head of State;Gapor Akhriyev;1936;1964;1999;LE;Benevolent Gentleman;Medium;AWM_Gapor;X
+9520954;Head of Government;Khasan Israilov;1936;1964;1999;PA;Flamboyant Tough Guy;High;kai_u34kshisr;X
+9520955;Head of Government;Sultan K. Girei;1936;1964;1999;FA;Old General;Very High;kai_u43klkgri;X
+9520956;Head of Government;Avraam Azorgivich Rubin;1936;1964;1999;LE;Happy Amateur;High;;X
+9520957;Head of Government;Ahmet Tsalikov;1936;1964;1999;SC;Political Protege;Medium;AWM_Tsalikov;X
+9520958;Head of Government;Alikhan Kantemir;1936;1964;1999;NS;Flamboyant Tough Guy;Medium;AWM_Alikhan;X
+9520959;Head of Government;Georgiy Bicherakov;1936;1964;1999;SD;Silent Workhorse;High;AWM_Bicherakov;X
+9520960;Head of Government;Ibriss Beysultanovich Zyazkov;1936;1964;1999;LE;Smiling Oilman;Medium;AWM_Zyazkov;X
+9520961;Foreign Minister;Ali-Khaji Akusha;1936;1964;1999;PA;Iron Fisted Brute;High;AWM_Akusha;X
+9520962;Foreign Minister;Abdurakhman Avtorkhanov;1936;1964;1999;LWR;Biased Intellectual;High;kai_u43abdravt;X
+9520963;Foreign Minister;Osman Gube;1936;1964;1999;SC;Ideological Crusader;High;kai_u43osmgb;X
+9520964;Foreign Minister;Abdul Rashid Katkhanov;1936;1964;1999;FA;Iron Fisted Brute;Medium;AWM_Katkhanov;X
+9520965;Foreign Minister;Ahmet Nabi Magoma;1936;1964;1999;SD;Biased Intellectual;Medium;AWM_Nagoma;X
+9520966;Foreign Minister;Ahmet Tsalikov;1936;1964;1999;ML;Ideological Crusader;Medium;AWM_Tsalikov;X
+9520967;Foreign Minister;Alikhan Kantemir;1936;1964;1999;NS;Great Compromiser;Medium;AWM_Alikhan;X
+9520968;Foreign Minister;Inapuk Malsaghov;1936;1964;1999;LE;Apologetic Clerk;Medium;AWM_Inapuk;X
+9520969;Minister of Armament;Yan V. Poluyan;1936;1964;1999;LWR;Military Entrepreneur;High;kai_u43yanvslpl;X
+9520970;Minister of Armament;Haidar Bamat;1936;1964;1999;PA;Administrative Genius;High;AWM_Haidar;X
+9520971;Minister of Armament;Hassan Haidarjak;1936;1964;1999;PA;Theoretical Scientist;Medium;AWM_Haidarjak;X
+9520972;Minister of Armament;Barasby Batughan;1936;1964;1999;NS;Strategic Air Proponent;High;AWM_Barasby;X
+9520973;Minister of Security;Aslanbek Sheripov;1936;1964;1999;LWR;Compassionate Gentleman;High;kai_u43aslnbkshrp;X
+9520974;Minister of Security;Zaurbeq Akhushkov;1936;1964;1999;PA;Crooked Kleptocrat;Medium;AWM_Zaurbeq;X
+9520975;Minister of Security;Tashtemir Eldarkhanov;1936;1964;1999;LE;Prince of Terror;Medium;AWM_Tashtemir;X
+9520976;Head of Military Intelligence;Sultan K. Girei;1936;1964;1999;FA;Logistics Specialist;High;kai_u43klkgri;X
+9520977;Head of Military Intelligence;Georgiy Karaev;1936;1964;1999;SC;Political Specialist;High;kai_u43grgkrev;X
+9520978;Head of Military Intelligence;Khadzi-Umar Mamsurov;1936;1970;1999;LWR;Logistics Specialist;High;kai_u43mamsrkhz;X
+9520979;Head of Military Intelligence;Ibragim Ibragimbegov;1936;1964;1999;SC;Dismal Enigma;Medium;AWM_Ibragim;X
+9520980;Head of Military Intelligence;Aytek Namitok;1936;1964;1999;PA;Logistics Specialist;Medium;AWM_Aytek;X
+9520981;Head of Military Intelligence;Barasby Batughan;1936;1964;1999;NS;Technical Specialist;High;AWM_Barasby;X
+9520982;Chief of Staff;Tapa Tchermoeff;1936;1950;1999;PA;School of Mass Combat;High;kai_u34ppchrn;X
+9520983;Chief of Staff;Lazar Bicherakhov;1936;1953;1999;ML;School of Psychology;Very High;kai_u43lzrbchr;X
+9520984;Chief of Staff;Kazbeg Karsanov;1939;1970;1999;LE;School of Fire Support;High;AWM_Karsanov;X
+9520985;Chief of Army;Jamaldin Alborgachiyev;1936;1964;1999;SC;Decisive Battle Doctrine;Very High;AWM_Jamaldin;X
+9520986;Chief of Army;Movlid Visaitov;1936;1964;1999;PA;Doctrine of Autonomy;High;kai_u43movldvsd;X
+9520987;Chief of Army;Kady Bayramukov;1940;1970;1999;SC;Doctrine of Autonomy;High;kai_u43brmk;X
+9520988;Chief of Army;Sultan K. Girei;1936;1964;1999;FA;Elastic Defence Doctrine;Very High;kai_u43klkgri;X
+9520989;Chief of Army;Khadzi-Umar Mamsurov;1936;1970;1999;LWR;Commando Doctrine Army;High;AWM_Hajjumar;X
+9520990;Chief of Air Force;Murad Ozdoev;1943;1970;1999;PA;Army Aviation Doctrine;High;kai_u43mrdozd;X
+9520991;Chief of Army;Kazbeg Karsanov;1939;1970;1999;LE;Guns and Butter Doctrine;High;AWM_Karsanov;X
+9520992;Chief of Air Force;Ibragim Dzusov;1936;1970;1999;SD;Air Superiority Doctrine;High;kai_u43ibrdzs;X
+9520993;Chief of Air Force;Alexei Ostayev;1936;1964;1999;SC;Vertical Envelopment Doctrine;High;AWM_Ostayev;X
+9520994;Chief of Navy;Tsallagov Panteley;1941;1970;1999;PA;Base Control Doctrine;High;kai_u43tsgpnt;X
+9520995;Chief of Navy;Astan Kesayev;1936;1964;1999;SC;Indirect Approach Doctrine;Medium;AWM_Astan;X
+9520996;Chief of Staff;Khadzi-Umar Mamsurov;1936;1970;1999;LWR;Commando Doctrine Staff;High;AWM_Hajjumar;X
+9520997;Chief of Staff;Georgiy Khetagurov;1944;1970;1999;SD;School of Fire Support;High;LGeorgiy_Khetagurov;X
+9520998;Chief of Army;Georgiy Khetagurov;1944;1970;1999;SD;Decisive Battle Doctrine;High;LGeorgiy_Khetagurov;X
+9520999;Chief of Staff;Issa Aleksandrovich Pliev;1944;1970;1999;SD;School of Manoeuvre;High;LIssa_Aleksandrovich_Pliev;X
+9521000;Chief of Army;Issa Aleksandrovich Pliev;1944;1970;1999;SD;Armoured Spearhead Doctrine;High;LIssa_Aleksandrovich_Pliev;X

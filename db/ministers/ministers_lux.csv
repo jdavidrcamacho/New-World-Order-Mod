@@ -110,3 +110,43 @@ LUX;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 385209;Head of Government;Jacques Santer;1974;2020;2020;SL;Old General;Medium;M385209;X
 385210;Head of Government;Colette Flesch;1984;2020;2020;ML;Happy Amateur;Medium;M385210;X
 385211;Head of Government;Charles Goerens;1989;2020;2020;ML;Flamboyant Tough Guy;Medium;M385211;X
+9510877;Head of State;HRH Charlotte vu Lëtzebuerg;1936;1970;1999;SC;Popular Figurehead;High;M66001;X
+9510878;Minister of Armament;Etienne Schmit;1926;1937;1999;SC;Laissez-Faire Capitalist;High;unknownminister;X
+9510879;Chief of Navy;Etienne Schmit;1926;1937;1999;SC;Merchant Navy Focus;High;unknownminister;X
+9510880;Head of Government;Pierre Werner;1959;1970;1999;SC;Silent Workhorse;High;MPierre_Werner;X
+9510881;Foreign Minister;Pierre Werner;1953;1970;1999;SC;Great Compromiser;High;MPierre_Werner;X
+9510882;Minister of Armament;Pierre Werner;1953;1970;1999;SC;Bank President;High;MPierre_Werner;X
+9510883;Minister of Armament;Joseph Bech;1926;1970;1999;SC;Laissez-Faire Capitalist;High;M66002;X
+9510884;Minister of Security;Pierre Dupong;1926;1953;1999;SC;Man of the People;High;M66004;X
+9510885;Head of State;Auguste Liesch;1936;1949;1999;ML;Insignificant Layman;High;MAuguste_Liesch;X
+9510886;Minister of Security;Auguste Liesch;1936;1949;1999;ML;Silent Lawyer;High;MAuguste_Liesch;X
+9510887;Head of Government;Pierre Prüm;1925;1950;1999;ML;Happy Amateur;High;MPierre_Prum;X
+9510888;Foreign Minister;Pierre Prüm;1925;1950;1999;ML;Apologetic Clerk;High;MPierre_Prum;X
+9510889;Head of Government;Eugène Schaus;1950;1970;1999;ML;Backroom Backstabber;High;M66114;X
+9510890;Foreign Minister;Eugène Schaus;1950;1970;1999;ML;The Cloak N Dagger Schemer;High;M66114;X
+9510891;Minister of Armament;Emile Hamilius;1940;1970;1999;ML;Infantry Proponent;High;LEmile_Hamilius;X
+9510892;Head of Military Intelligence;Emile Hamilius;1940;1970;1999;ML;Logistics Specialist;High;LEmile_Hamilius;X
+9510893;Chief of Army;Emile Hamilius;1940;1970;1999;ML;Elastic Defence Doctrine;High;LEmile_Hamilius;X
+9510894;Minister of Security;Nik Welter;1918;1951;1999;ML;Media Magnate;High;MNikolaus_Welter;X
+9510895;Head of Government;Paul Wilwertz;1951;1970;1999;SD;Political Protege;High;MPaul_Wilwertz;X
+9510896;Minister of Armament;Paul Wilwertz;1951;1970;1999;SD;Mixed Economy;High;MPaul_Wilwertz;X
+9510897;Minister of Armament;Nicolas Biever;1940;1965;1999;SD;Steel Magnate;High;MNicolas_Biever;X
+9510898;Head of Military Intelligence;Nicolas Biever;1940;1965;1999;SD;Industrial Specialist;High;MNicolas_Biever;X
+9510899;Minister of Armament;Victor Bodson;1940;1970;1999;SD;Construction Magnate;High;M66064;X
+9510900;Chief of Navy;Victor Bodson;1940;1970;1999;SD;Merchant Navy Focus;High;M66064;X
+9510901;Head of State;HRH Marie-Adélaïde vu Lëtzebuerg;1918;1964;1999;SC;Autocratic Charmer;High;MMarie-Adelheid_Wilhelmine;X
+9510902;Minister of Security;Pierre Krier;1936;1947;1999;SD;Compassionate Gentleman;High;M66045;X
+9510903;Minister of Security;Victor Bodson;1940;1970;1999;SD;Man of the People;High;M66064;X
+9510904;Head of Military Intelligence;Guillaume Soisson;1936;1938;1999;PA;Logistics Specialist;High;M66016;X
+9510905;Chief of Air Force;Guillaume Soisson;1936;1938;1999;PA;Air Superiority Doctrine;High;M66016;X
+9510906;Head of State;HRH Marie-Adélaïde vu Lëtzebuerg;1918;1964;1999;FA;Autocratic Charmer;High;MMarie-Adelheid_Wilhelmine;X
+9510907;Minister of Security;Eugène Schaus;1947;1970;1999;ML;Silent Lawyer;High;M66114;X
+9510908;Head of State;HRH Charlotte vu Lëtzebuerg;1936;1970;1999;ML;Popular Figurehead;High;M66001;X
+9510909;Head of Government;Hubert Loutsch;1915;1946;1999;SC;Backroom Backstabber;High;MHubert_Loutsch;X
+9510910;Foreign Minister;Hubert Loutsch;1915;1946;1999;SC;The Cloak N Dagger Schemer;High;MHubert_Loutsch;X
+9510911;Minister of Armament;Aloyse Meyer;1928;1952;1999;SC;Steel Magnate;High;MAloyse_Meyer;X
+9510912;Minister of Armament;Jean Koppes;1936;1956;1999;SC;Theoretical Scientist;High;MJean_Koppes;X
+9510913;Minister of Armament;Alphonse Willems;1945;1970;1999;SC;Theoretical Scientist;High;MAlphonse_Willems;X
+9510914;Head of Government;Léon Kauffman;1917;1952;1999;PA;Naive Optimist;High;MLeon_Kauffman;X
+9510915;Minister of Armament;Léon Kauffman;1917;1952;1999;PA;Bank President;High;MLeon_Kauffman;X
+9510916;Minister of Security;Damian Kratzenberg;1936;1949;1999;FA;Back Stabber;High;M66011;X

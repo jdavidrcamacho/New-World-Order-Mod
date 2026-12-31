@@ -9,3 +9,7 @@ ICL;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 360008;Kai Hammerich;T22007;4;1930;2000;centralized_execution;small_unit_tactics;combined_arms_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 360009;August Arendrup;T22008;3;1930;2000;submarine_tactics;naval_training;seamanship;small_taskforce_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 360010;Asger E.V. Grandjean;T22009;3;1930;1948;bomber_tactics;fighter_tactics;piloting;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000624;Her Flugvél Factory;T2501;3;1930;2000;aeronautics;fighter_design;bomber_design;aircraft_testing;avionics;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000625;Íslenska Navy dockyards;T10401;4;1930;2000;naval_engineering;naval_artillery;electronics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000626;Háskóli Íslands;T10401;3;1930;2000;management;chemistry;mechanics;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000627;Reykjavik iðnaðar sameina;T1414;4;1930;2000;industrial_engineering;chemistry;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

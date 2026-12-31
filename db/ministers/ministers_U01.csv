@@ -92,3 +92,105 @@ U01;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 820090;Head of State;Vincent Auriol;1942;1964;1999;SC;Autocratic Charmer;Medium;5901;X
 820091;Chief of Navy;Émile Muselier;1918;1946;1966;SC;Base Control Doctrine;High;9891;X
 820092;Chief of Army;Charles de Gaulle;1933;1964;1999;SC;Armoured Spearhead Doctrine;High;2562;X
+9516692;Head of State;Gabriel Terra;1936;1964;1999;PA;Powerhungry Demagogue;High;unknownminister;x
+9516693;Head of Government;Gabriel Terra;1936;1964;1999;PA;Smiling Oilman;High;unknownminister;x
+9516694;Foreign Minister;José Espalter;1936;1964;1999;PA;Iron Fisted Brute;Medium;unknownminister;x
+9516695;Minister of Armament;Alfredo Baldomir;1936;1964;1999;PA;Military Entrepreneur;Medium;unknownminister;x
+9516696;Minister of Security;Heinz Glockenberger;1936;1964;1999;PA;Prince of Terror;Medium;unknownminister;x
+9516697;Head of Military Intelligence;Cristiano Piraguy Trellés;1936;1964;1999;PA;Logistics Specialist;Medium;unknownminister;x
+9516698;Chief of Staff;Manuel Heinz Azpurua;1936;1964;1999;PA;School of Fire Support;Medium;unknownminister;x
+9516699;Chief of Army;Jorge Eloi Mendoza;1936;1964;1999;PA;Static Defence Doctrine;Medium;unknownminister;x
+9516700;Chief of Navy;Carlos Jackson Urribé;1936;1964;1999;PA;Decisive Naval Battle Doctrine;Medium;unknownminister;x
+9516701;Chief of Air Force;Cosme Alvaréz Berisso;1936;1964;1999;PA;Air Superiority Doctrine;Medium;unknownminister;x
+9516702;Head of State;Alfredo Baldomir;1938;1964;1999;SC;Resigned Generalissimo;High;unknownminister;x
+9516703;Head of State;A. Dres Gustavo;1938;1964;1999;SD;Insignificant Layman;High;unknownminister;x
+9516704;Head of State;Juan de Amezaga;1943;1964;1999;ML;Benevolent Gentleman;High;unknownminister;x
+9516705;Head of State;Baltasar Brun;1943;1964;1999;SD;Weary Stiffneck;High;unknownminister;x
+9516706;Head of State;Tomas Beretta Gandolfo;1947;1964;1999;SL;Die-hard Reformer;High;unknownminister;x
+9516707;Head of State;Luis Conrado Batlle Beres;1944;1964;1999;SL;Popular Figurehead;High;unknownminister;x
+9516708;Head of Government;Alfredo Baldomir;1938;1964;1999;SC;Old General;High;unknownminister;x
+9516709;Head of Government;A. Dres Gustavo;1938;1964;1999;SD;Happy Amateur;High;unknownminister;x
+9516710;Head of Government;Juan de Amezaga;1943;1964;1999;ML;Corporate Suit;High;unknownminister;x
+9516711;Head of Government;Baltasar Brun;1943;1964;1999;SD;Old Admiral;High;unknownminister;x
+9516712;Head of Government;Tomas Beretta Gandolfo;1947;1964;1999;SL;Flamboyant Tough Guy;High;unknownminister;x
+9516713;Head of Government;Luis Conrado Batlle Beres;1944;1964;1999;SL;Naive Optimist;High;unknownminister;x
+9516714;Foreign Minister;Alberto Guani;1938;1964;1999;SC;The Cloak N Dagger Schemer;Medium;unknownminister;x
+9516715;Foreign Minister;Baltasar Brun;1938;1964;1999;SD;Biased Intellectual;Medium;unknownminister;x
+9516716;Foreign Minister;Hector Alberto Gerona;1943;1964;1999;ML;Iron Fisted Brute;Medium;unknownminister;x
+9516717;Foreign Minister;Washington Beltran;1943;1964;1999;SD;Ideological Crusader;Medium;unknownminister;x
+9516718;Foreign Minister;José Serrato;1947;1964;1999;SL;Apologetic Clerk;Medium;unknownminister;x
+9516719;Foreign Minister;Eduardo Rodriguez Larreta;1947;1964;1999;SD;Great Compromiser;Medium;unknownminister;x
+9516720;Foreign Minister;Emilio Frugoni;1947;1964;1999;LWR;The Cloak N Dagger Schemer;Medium;unknownminister;x
+9516721;Minister of Armament;Ignacio Justé Morales;1937;1964;1999;PA;laissez-faire capitalist;Medium;unknownminister;x
+9516722;Minister of Armament;Valentín Gomez;1938;1964;1999;SC;Strategic Air Proponent;Medium;unknownminister;x
+9516723;Minister of Armament;Leopoldo C. Agorio;1938;1964;1999;SD;Theoretical Scientist;Medium;unknownminister;x
+9516724;Minister of Armament;Vittorio Amato Masso;1939;1964;1999;ML;Tank Proponent;Medium;unknownminister;x
+9516725;Minister of Armament;Jorge Elio Mendoza;1942;1964;1999;SC;Infantry Proponent;Medium;unknownminister;x
+9516726;Minister of Armament;Joaquin Garcia Sanchéz;1943;1964;1999;ML;Air to Ground Proponent;Medium;unknownminister;x
+9516727;Minister of Armament;Carlos Jackson Urribé;1943;1964;1999;SD;Battle Fleet Proponent;Medium;unknownminister;x
+9516728;Minister of Armament;Ernesto Sanchez Elizondo;1944;1964;1999;SL;Air Superiority Proponent;Medium;unknownminister;x
+9516729;Minister of Armament;Julio Cesar Grauer;1947;1964;1999;SL;Resource Industrialist;Medium;unknownminister;x
+9516730;Minister of Armament;Carlos Neves Ochoa;1937;1964;1999;LWR;Submarine Proponent;Medium;unknownminister;x
+9516731;Minister of Security;Paulo Ortega Fruscí;1937;1964;1999;PA;Back Stabber;Medium;unknownminister;x
+9516732;Minister of Security;Horacio Arredondo;1938;1964;1999;SC;Man of the People;Medium;unknownminister;x
+9516733;Minister of Security;A. Dres Gustavo;1938;1964;1999;SD;Prince of Terror;Medium;unknownminister;x
+9516734;Minister of Security;Mario Cassinoni;1943;1964;1999;ML;Silent Lawyer;Medium;unknownminister;x
+9516735;Minister of Security;Juan Carlos Blanco;1943;1964;1999;SD;Compassionate Gentleman;Medium;unknownminister;x
+9516736;Minister of Security;Alberto Dominguez Campora;1944;1964;1999;SL;Prince of Terror;Medium;unknownminister;x
+9516737;Minister of Security;Andres Pacheco;1947;1964;1999;SL;Efficient Sociopath;Medium;unknownminister;x
+9516738;Minister of Security;Jose Pedro Varela;1947;1964;1999;SD;Crime Fighter;Medium;unknownminister;x
+9516739;Head of Military Intelligence;Antonio de Lara Rivas;1936;1964;1999;PA;Industrial Specialist;Medium;unknownminister;x
+9516740;Head of Military Intelligence;Julio T. Fernandéz;1937;1964;1999;SC;Technical Specialist;Medium;unknownminister;x
+9516741;Head of Military Intelligence;Enrique Moutisch;1938;1964;1999;SC;Industrial Specialist;Medium;unknownminister;x
+9516742;Head of Military Intelligence;Enrique Isoba Álvarez;1938;1964;1999;SD;Technical Specialist;Medium;unknownminister;x
+9516743;Head of Military Intelligence;Julio Escalona Vasquez;1943;1964;1999;ML;Dismal Enigma;Medium;unknownminister;x
+9516744;Head of Military Intelligence;Hippolito Gallinal;1943;1964;1999;SD;Logistics Specialist;Medium;unknownminister;x
+9516745;Head of Military Intelligence;Andres Trueba;1942;1964;1999;SL;Technical Specialist;Medium;unknownminister;x
+9516746;Head of Military Intelligence;James McFarlane Rubio;1947;1964;1999;LWR;Industrial Specialist;Medium;unknownminister;x
+9516747;Chief of Staff;Cantido Quintio Reyes;1938;1964;1999;SD;School of Defence;Medium;unknownminister;x
+9516748;Chief of Staff;Juan Franki Franque;1943;1964;1999;ML;School of Manoeuvre;Medium;unknownminister;x
+9516749;Chief of Staff;Julio Cesar Vadora;1947;1964;1999;SL;School of Psychology;Medium;unknownminister;x
+9516750;Chief of Army;Enrico Amancias Rodriguez;1938;1964;1999;SC;Elastic Defence Doctrine;Medium;unknownminister;x
+9516751;Chief of Army;Cantido Quintio Reyes;1938;1964;1999;SD;Static Defence Doctrine;Medium;unknownminister;x
+9516752;Chief of Army;Hector Lopez Camara;1943;1964;1999;ML;Guns and Butter Doctrine;Medium;unknownminister;x
+9516753;Chief of Army;Eleazar Díaz Caminate;1947;1964;1999;SL;Decisive Battle Doctrine;Medium;unknownminister;x
+9516754;Chief of Navy;Rafael Marques Ayala;1938;1964;1999;SD;Base Control Doctrine;Medium;unknownminister;x
+9516755;Chief of Navy;Francisco Suaréz Villablanco;1943;1964;1999;ML;Open Seas Doctrine;Medium;unknownminister;x
+9516756;Chief of Navy;Carlos Neves Ochoa;1943;1964;1999;SD;Indirect Approach Doctrine;Medium;unknownminister;x
+9516757;Chief of Navy;A. Martín de la Flores;1947;1964;1999;SL;Power Projection Doctrine;Medium;unknownminister;x
+9516758;Chief of Navy;Claudio Vio Valdéz;1947;1964;1999;SD;Open Seas Doctrine;Medium;unknownminister;x
+9516759;Chief of Air Force;Valentín Gomez;1938;1964;1999;SC;Carpet Bombing Doctrine;Medium;unknownminister;x
+9516760;Chief of Air Force;Alvaro Ledon Gutierrez;1938;1964;1999;SD;Air Superiority Doctrine;Medium;unknownminister;x
+9516761;Chief of Air Force;Olindo Ojeto Varela;1943;1964;1999;ML;Army Aviation Doctrine;Medium;unknownminister;x
+9516762;Chief of Air Force;Ernesto Sanchez Elizondo;1943;1964;1999;SD;Army Aviation Doctrine;Medium;unknownminister;x
+9516763;Chief of Air Force;A. Martín de la Flores;1947;1964;1999;SL;Naval Aviation Doctrine;Medium;unknownminister;x
+9516764;Chief of Air Force;Manuel Redondo Galván;1947;1964;1999;LWR;Vertical Envelopment Doctrine;Medium;unknownminister;x
+9516765;Head of State;Abelardo Martínez;1936;1964;1999;FA;Stern Imperialist;High;unknownminister;x
+9516766;Head of Government;Abelardo Martínez;1936;1964;1999;FA;Old Admiral;High;unknownminister;x
+9516767;Foreign Minister;Luís Santiago Reguera;1936;1964;1999;FA;The Cloak N Dagger Schemer;Medium;unknownminister;x
+9516768;Minister of Armament;Abelardo Díaz Alvarez;1936;1964;1999;FA;Infantry Proponent;Medium;unknownminister;x
+9516769;Minister of Security;Roberto Acosta Díez;1936;1964;1999;FA;Crime Fighter;Medium;unknownminister;x
+9516770;Head of Military Intelligence;Lui Soro Contioni;1936;1964;1999;FA;Industrial Specialist;Medium;unknownminister;x
+9516771;Chief of Staff;Teo Bucardí Ramos;1936;1964;1999;FA;School of Manoeuvre;Medium;unknownminister;x
+9516772;Chief of Army;Teo Bucardí Ramos;1936;1964;1999;FA;Elastic Defence Doctrine;Medium;unknownminister;x
+9516773;Chief of Navy;Hector Bonilla Gomez;1936;1964;1999;FA;Base Control Doctrine;Medium;unknownminister;x
+9516774;Chief of Air Force;Francisco Castilla Paredes;1936;1964;1999;FA;Army Aviation Doctrine;Medium;unknownminister;x
+9516775;Head of State;Emilio Frugoni;1936;1964;1999;LWR;Autocratic Charmer;High;unknownminister;x
+9516776;Head of Government;Emilio Frugoni;1936;1964;1999;LWR;Ambitious Union Boss;High;unknownminister;x
+9516777;Foreign Minister;Calixto Aroyo Tabaorda;1936;1964;1999;LE;Great Compromiser;Medium;unknownminister;x
+9516778;Minister of Armament;Ramón Menendez Súris;1936;1964;1999;LE;Infantry Proponent;Medium;unknownminister;x
+9516779;Minister of Security;Jesús Menendez Súris;1936;1964;1999;LWR;Back Stabber;Medium;unknownminister;x
+9516780;Head of State;Andres Trueba;1942;1964;1999;SL;Pig-headed Isolationist;Medium;unknownminister;x
+9516781;Head of State;Luis Giannattasio Finocchetti;1936;1964;1999;SC;Weary Stiffneck;High;unknownminister;x
+9516782;Head of Government;Luis Giannattasio Finocchetti;1936;1964;1999;SC;Silent Workhorse;High;unknownminister;x
+9516783;Head of Government;Andres Trueba;1942;1964;1999;SL;Flamboyant Tough Guy;Medium;unknownminister;x
+9516784;Head of State;Daniel Fernández Crespo;1946;1964;1999;SC;Benevolent Gentleman;Low;unknownminister;x
+9516785;Head of Government;Daniel Fernández Crespo;1946;1964;1999;SC;Naive Optimist;Low;unknownminister;x
+9516786;Head of State;Arturo Lezama Bagez;1946;1964;1999;SL;Insignificant Layman;Low;unknown;x
+9516787;Head of Government;Arturo Lezama Bagez;1946;1964;1999;SL;Happy Amateur;Low;unknown;x
+9516788;Head of State;Benito Nardone Cetrulo;1946;1964;1999;SC;Barking Buffoon;Low;unknownminister;x
+9516789;Head of Government;Benito Nardone Cetrulo;1946;1964;1999;SC;Corporate Suit;Low;unknownminister;x
+9516790;Head of State;Alberto Fermín Zubiría;1946;1964;1999;ML;Pig-headed Isolationist;Low;unknown;x
+9516791;Head of Government;Alberto Fermín Zubiría;1946;1964;1999;ML;Silent Workhorse;Low;unknown;x
+9516792;Head of State;Martín Recaredo Echegoyen;1946;1964;1999;SC;Autocratic Charmer;Low;unknownminister;x
+9516793;Head of Government;Martín Recaredo Echegoyen;1946;1964;1999;SC;Naive Optimist;Low;unknownminister;x

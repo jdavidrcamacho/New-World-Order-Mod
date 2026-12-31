@@ -23,9 +23,17 @@ FIN;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 145022;Karl Fredrik Wilkama;100754;3;1918;1928;small_unit_tactics;infantry_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 1450000;Valtiollinen poliisi;T1450000;5;1937;1949;rt_user_2;individual_courage;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 1450001;Etsivä keskuspoliisi;T1450000;4;1919;1937;rt_user_2;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
-1450002;Suojelupoliisi;T1450002;7;1949;2013;rt_user_2;individual_courage;training;small_unit_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
-1450003;Erkki Laurila;T1450003;4;1955;1983;mathematics;nuclear_engineering;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1450002;Suojelupoliisi;T1450002;7;1949;2013;rt_user_2;individual_courage;training;small_unit_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1450003;Erkki Laurila;T1450003;4;1955;1983;mathematics;nuclear_engineering;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 1450004;Lauri Pekuri;T1450004;5;1950;1968;centralized_execution;fighter_tactics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
-1450005;Mårten Brenner;T1450005;3;1966;1990;nuclear_physics;nuclear_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1450005;Mårten Brenner;T1450005;3;1966;1990;nuclear_physics;nuclear_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 1450006;Lauri Sutela;T1450006;5;1974;1984;combined_arms_focus;decentralized_execution;small_unit_tactics;individual_courage;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 1450007;Nokia;T1450007;7;1980;2013;chemistry;industrial_engineering;electronics;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000515;Arvo Ylinen;T_FIN_Arvo_Ylinen;6;1940;2000;aeronautics;technical_efficiency;management;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000516;Kone- ja Siltarakennus;T_FIN_Kone_Siltarakennus;4;1930;2000;naval_engineering;submarine_design;mechanics;technical_efficiency;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000517;Väinö Vainio;T_FIN_Vaino_Vainio;5;1946;2000;chemistry;general_equipment;training;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000518;Edvard Hanell;T_FIN_Edvard_Hanell;5;1930;1946;mechanics;general_equipment;training;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000519;Hugo Malmi;T_FIN_Hugo_Malmi;4;1930;1941;electronics;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000520;Kai Savonjousi;T_FIN_Kai_Savonjousi;6;1946;2000;small_unit_tactics;decentralized_execution;combined_arms_focus;maneuver_tactics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000521;Valmet Oy Lentokonetehdas;T_FIN_Lentokonetehdas;5;1946;2000;aeronautics;bomber_design;fighter_design;rocketry;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000522;Jarl Lundqvist;T_FIN_Jarl_Lundqvist;4;1930;1946;fighter_tactics;bomber_tactics;centralized_execution;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

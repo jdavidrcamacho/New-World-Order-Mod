@@ -12,3 +12,13 @@ PRK;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 735011;Ministry of Shipping;T11001;4;1900;2000;naval_engineering;naval_artillery;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 735012;National Military Academy;T10401;3;1900;2000;centralized_execution;decentralized_execution;large_unit_tactics;infantry_focus;training;rt_user_3;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 7350120;Ministry of State Security;T7350120;6;1900;2000;rt_user_2;training;small_unit_tactics;individual_courage;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000882;Rajputana Avionics Centre;T12510;4;1969;2000;aeronautics;bomber_design;munitions;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000883;Dockyard and Engineering Works;Irrawaddytech;3;1930;2000;naval_engineering;mechanics;electronics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000884;Khwaja Wasiuddin;T_PRK_Khwaja_Wasiuddin;5;1948;2000;small_unit_tactics;combined_arms_focus;static_defense_tactics;general_equipment;training;management;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000885;Cossipore Gun & Shell Factory;T_PRK_Cossipore;3;1930;2000;artillery;mechanics;chemistry;general_equipment;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000886;Bengal Chemical & Pharmaceutical Works;T_PRK_BCPW;3;1892;2000;chemistry;industrial_engineering;medicine;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000887;Bhupendra Kumar Datta;Dattatech;4;1936;1948;small_unit_tactics;centralized_execution;individual_courage;maneuver_tactics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000888;Gadicherla V.R. Rao;T_PRK_Gadicherla_VR_Rao;4;1948;2000;rocketry;aeronautics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000889;Hindustan Aircraft Bureau;T_IND_HAL2;5;1969;2000;aeronautics;fighter_design;bomber_design;electronics;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000890;Karachi Shipyard & Engineering Works;T12500;3;1969;2000;naval_engineering;naval_artillery;submarine_design;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000891;Smith Dun;T_PRK_Smith_Dun;4;1940;2000;mountain_training;small_unit_tactics;decentralized_execution;infantry_focus;artillery;training;;;;;;;;;;;;;;;;;;;;;;;;;;;x

@@ -11,3 +11,13 @@ SLO;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 280010;Jur Hronec;100314;7;1920;2000;mathematics;industrial_engineering;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 280011;Komarnanske Lodenice;100315;2;1920;2000;naval_engineering;naval_artillery;mechanics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 280012;Rudolf Bozik;100316;4;1940;2000;piloting;fighter_tactics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000991;Trencin Aviation Workshops;T_SLO_Trencin_Aviation;3;1930;1947;aeronautics;fighter_design;mechanics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000992;Komarno Shipyards;T88893;3;1930;2000;naval_engineering;mechanics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000993;Viliam Talský;T_SLO_Viliam_Talsky;4;1940;1969;small_unit_tactics;general_equipment;management;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000994;Povazska Bystrica Ammunition Plant;T_SLO_PB_Ammunition_Plant;3;1930;2000;artillery;mechanics;general_equipment;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000995;Jan Paskan;T_SLO_Jan_Paskan;5;1945;2000;medicine;electronics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000996;Stefan Cani;T_SLO_Stefan_Cani;4;1944;1965;small_unit_tactics;decentralized_execution;combined_arms_focus;maneuver_tactics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000997;Ján Ambrus;T_SLO_Jan_Ambrus;4;1936;1947;fighter_tactics;centralized_execution;piloting;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000998;Ludovít Simko;T_SLO_Ludovit_Simko;4;1936;1955;mountain_training;small_unit_tactics;artillery;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000999;ZOS Zvolen;T_SLO_ZOS_Zvolen;3;1930;1952;mechanics;technical_efficiency;vehicle_engineering;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001000;Karol Pekník;T_SLO_Karol_Peknik;5;1940;1965;small_unit_tactics;large_unit_tactics;centralized_execution;combined_arms_focus;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

@@ -35,3 +35,12 @@ SWE;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 40034;Carl Gustaf Hammarskjöld;100467;5;1922;1930;centralized_execution;large_unit_tactics;infantry_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 400340;IB;T400340;5;1965;1994;rt_user_2;individual_courage;small_unit_tactics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 400341;MUST;T400341;7;1994;2000;rt_user_2;individual_courage;small_unit_tactics;training;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001046;Kungliga Flygförvaltningen;T_SWE_KFF;5;1936;2000;aeronautics;fighter_design;general_equipment;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001047;Carl Gustafs Gevärsfaktori;T_SWE_Carl_Gustafs;5;1813;1943;artillery;general_equipment;munitions;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001048;Husqvarna;100331;5;1689;2000;artillery;mechanics;general_equipment;training;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001049;Astra AB;T_SWE_Astra;5;1913;2000;chemistry;management;industrial_engineering;medicine;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001050;Arméns Fallskärmsjägarskola;T_SWE_Army_Paratroop_School;5;1951;2000;airborne_training;small_unit_tactics;decentralized_execution;infantry_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001051;Svenska Aeroplan AB;T_SWE_SAAB;7;1947;2000;aeronautics;fighter_design;bomber_design;rocketry;technical_efficiency;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001052;Centrala Flygverkstaden;T_SWE_Central_Aviation_Workshops;6;1926;2000;aeronautics;mechanics;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001053;Förenade Fabriksverken;T_SWE_Defense_Factory;6;1943;2000;artillery;general_equipment;munitions;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+40035;Statens Industrikommission;T40035;4;1900;2100;industrial_engineering;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

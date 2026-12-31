@@ -42,3 +42,135 @@ RSI;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 750041;Chief of Air Force;Arrigo Tessari;1933;1964;1964;FA;Army Aviation Doctrine;Medium;L6283;X
 750042;Chief of Air Force;Manlio Molfese;1943;1970;1970;FA;air superiority doctrine;Medium;9117;X
 750043;Chief of Air Force;Ruggero Bonomi;1940;1974;1974;FA;Vertical Envelopment Doctrine;Medium;M508027;X
+9513915;Head of State;Palmiro Togliatti;1936;1964;1999;LE;Syndicalist Demagogue;High;M3021;X
+9513916;Head of Government;Antonio Gramsci;1936;1964;1999;LE;Silent Workhorse;High;kaiserreich antoniogramsci;X
+9513917;Foreign Minister;Pietro Nenni;1936;1964;1999;LE;Ideological Crusader;High;M3062;X
+9513918;Minister of Armament;Vittorio Vidali;1936;1964;1999;LE;Infantry Proponent;High;unknownminister;X
+9513919;Minister of Security;Ruggiero Grieco;1936;1964;1999;LE;Man of the People;High;kaiserreich_RSI_Greco;X
+9513920;Head of Military Intelligence;Giuseppe di Vittorio;1936;1964;1999;LE;Political Specialist;High;unknownminister;X
+9513921;Chief of Staff;Camillo Berneri;1936;1964;1999;LE;School of Defence;High;kaiserreich_RSI_Berneri;X
+9513922;Chief of Army;Umberto Marzocchi;1936;1964;1999;LE;Elastic Defence Doctrine;High;kaiserreich_RSI_Marzocchi;X
+9513923;Chief of Navy;Francesco Maugeri;1936;1964;1999;LE;Base Control Doctrine;High;kaiserreich_RSI_Maugeri;X
+9513924;Chief of Air Force;Mario Ajmone Cat;1936;1964;1999;LE;Air Superiority Doctrine;High;kaiserreich_RSI_Ajmone_Cat;X
+9513925;Head of Government;Amadeo Bordiga;1936;1964;1999;LE;Naive Optimist;High;kaiserreich_RSI_Amedeo_Bordiga;X
+9513926;Minister of Armament;Fausto Gullo;1936;1964;1999;LE;Military Entrepreneur;High;kaiserreich_RSI_Gullo;X
+9513927;Minister of Security;Antonio Gramsci;1938;1964;1999;LE;Crime Fighter;High;kaiserreich antoniogramsci;X
+9513928;Head of Military Intelligence;Palmiro Togliatti;1938;1964;1999;LE;Technical Specialist;High;M3021;X
+9513929;Minister of Armament;Mauro Scoccimarro;1940;1964;1999;LE;Air Superiority Proponent;High;unknownminister;X
+9513930;Head of Government;Pietro Ingrao;1946;1964;1999;LE;Ambitious Union Boss;High;kaiserreich_RSI_Ingrao;X
+9513931;Minister of Security;Pietro Secchia;1948;1964;1999;LE;Back Stabber;High;kaiserreich_RSI_Secchia;X
+9513932;Head of Military Intelligence;Giorgo Napolitano;1938;1964;1999;LE;Political Specialist;High;kaiserreich_RSI_Napolitano;X
+9513933;Head of State;Filippo Turati;1936;1964;1999;LWR;Benevolent Gentleman;High;kaiserreich_RSI_Turati;X
+9513934;Head of Government;Giacomo Matteotti;1936;1964;1999;LWR;Silent Workhorse;High;kaiserreich_RSI_Matteotti;X
+9513935;Foreign Minister;Luigi Longo;1936;1964;1999;LWR;Ideological Crusader;High;M3022;X
+9513936;Minister of Armament;Carlo Rosselli;1936;1964;1999;LWR;Administrative Genius;High;kaiserreich_RSI_Rosselli;X
+9513937;Minister of Security;Giuseppe Romita;1936;1964;1999;LWR;Compassionate Gentleman;High;unknownminister;X
+9513938;Head of Military Intelligence;Antonio Pesenti;1936;1964;1999;LWR;Technical Specialist;High;unknownminister;X
+9513939;Chief of Staff;Luigi Longo;1936;1964;1999;LWR;School of Mass Combat;High;M3022;X
+9513940;Chief of Army;Alfredo Pizzoni;1936;1964;1999;LWR;Doctrine of Autonomy;High;kaiserreich_RSI_Pizzoni;X
+9513941;Chief of Navy;Angelo Corsi;1936;1964;1999;LWR;Power Projection Doctrine;High;kaiserreich_RSI_Corsi;X
+9513942;Chief of Air Force;Renato Sandalli;1936;1964;1999;LWR;Army Aviation Doctrine;High;unknownminister;X
+9513943;Head of State;Sandro Pertini;1946;1964;1999;LWR;Benevolent Gentleman;High;kaiserreich_RSI_Pertini;X
+9513944;Head of Government;Luigi Longo;1936;1964;1999;LWR;Political Protege;High;M3022;X
+9513945;Foreign Minister;Giacomo Matteotti;1936;1964;1999;LWR;Biased Intellectual;High;kaiserreich_RSI_Matteotti;X
+9513946;Minister of Armament;Antonio Pesenti;1940;1964;1999;LWR;Resource Industrialist;High;unknownminister;X
+9513947;Head of Military Intelligence;Elio Vittorini;1938;1964;1999;LWR;Political Specialist;High;Elio_Vittorini;X
+9513948;Chief of Navy;Raffaele de Courten;1936;1964;1999;LWR;Open Seas Doctrine;High;unknownminister;X
+9513949;Head of Government;Gaetano Salvemini;1940;1964;1999;LWR;Political Protege;High;kaiserreich_RSI_Salvemini;X
+9513950;Head of Government;Giorgio Amendola;1946;1964;1999;LWR;Silent Workhorse;High;kaiserreich_RSI_Amendola;X
+9513951;Foreign Minister;Giuseppe Saragat;1940;1964;1999;LWR;Great Compromiser;High;kaiserreich_RSI_Saragat;X
+9513952;Minister of Security;Francesco De Martino;1951;1964;1999;LWR;Compassionate Gentleman;High;kaiserreich_RSI_De_Martino;X
+9513953;Head of Military Intelligence;Giacomo Mancini;1949;1964;1999;LWR;Political Specialist;High;kaiserreich_RSI_Mancini;X
+9513954;Head of State;Benito Mussolini;1936;1964;1999;ST;Totalist President;High;kaiserreich_RSI_Benito_Mussolini;X
+9513955;Head of Government;Michele Bianchi;1936;1964;1999;ST;Silent Workhorse;High;kaiserreich_RSI_Bianchi;X
+9513956;Foreign Minister;Dino Grandi;1936;1964;1999;ST;Great Compromiser;High;M3056;X
+9513957;Minister of Armament;Giuseppe Bottai;1936;1964;1999;ST;Infantry Proponent;High;kaiserreich_RSI_Bottai;X
+9513958;Minister of Security;Cesare Maria De Vecchi;1936;1964;1999;ST;Prince of Terror;High;kaiserreich_RSI_De_Vecchi;X
+9513959;Head of Military Intelligence;Emilio De Bono;1936;1964;1999;ST;Logistics Specialist;High;kaiserreich_RSI_De_Bono;X
+9513960;Chief of Staff;Renato Ricci;1936;1964;1999;ST;School of Mass Combat;High;kaiserreich_RSI_renato_ricci;X
+9513961;Chief of Army;Emilio De Bono;1936;1964;1999;ST;Decisive Battle Doctrine;High;kaiserreich_RSI_De_Bono;X
+9513962;Chief of Navy;Domenico Cavagnari;1936;1964;1999;ST;Decisive Naval Battle Doctrine;High;unknownminister;X
+9513963;Chief of Air Force;Italo Balbo;1936;1964;1999;ST;Vertical Envelopment Doctrine;High;kaiserreich_RSI_Balbo;X
+9513964;Head of Government;Luigi Federzoni;1936;1964;1999;ST;Ambitious Union Boss;High;kaiserreich_RSI_Federzoni;X
+9513965;Minister of Armament;Guido Jung;1936;1964;1999;ST;Administrative Genius;High;unknownminister;X
+9513966;Minister of Security;Benito Mussolini;1938;1964;1999;ST;Man of the People;High;kaiserreich_RSI_Benito_Mussolini;X
+9513967;Head of Military Intelligence;Dino Grandi;1938;1964;1999;ST;Technical Specialist;High;M3056;X
+9513968;Chief of Navy;Dino Grandi;1938;1964;1999;ST;Power Projection Doctrine;High;unknownminister;X
+9513969;Head of Government;Benito Mussolini;1937;1964;1999;ST;Old General;High;kaiserreich_RSI_Benito_Mussolini;X
+9513970;Head of Military Intelligence;Umberto Ricci;1940;1964;1999;ST;Industrial Specialist;High;kaiserreich_RSI_umberto_ricci;X
+9513971;Head of State;Enrico De Nicola;1936;1964;1999;SL;Popular Figurehead;High;unknownminister;X
+9513972;Head of Government;Guglielmo Giannini;1944;1964;1999;SL;Naive Optimist;High;kaiserreich_RSI_Giannini;X
+9513973;Foreign Minister;Francesco Saverio Nitti;1936;1964;1999;SL;General Staffer;High;kaiserreich_RSI_Nitti;X
+9513974;Minister of Armament;Epicarmo Corbino;1936;1964;1999;SL;Balanced Budget Economy;High;kaiserreich_RSI_Corbino;X
+9513975;Minister of Security;Enrico De Nicola;1936;1964;1999;SL;Crime Fighter;High;unknownminister;X
+9513976;Head of Military Intelligence;Benedetto Croce;1936;1964;1999;SL;Technical Specialist;High;kaiserreich_RSI_Croce;X
+9513977;Chief of Staff;Giuseppe Spataro;1936;1964;1999;SL;School of Defence;High;kaiserreich_RSI_Spataro;X
+9513978;Chief of Navy;Emilio Ferreri;1936;1964;1999;SL;Indirect Approach Doctrine;High;kaiserreich_RSI_Ferreri;X
+9513979;Chief of Air Force;Carlo Scialoja;1936;1964;1999;SL;Army Aviation Doctrine;High;unknownminister;X
+9513980;Head of Government;Enrico De Nicola;1936;1964;1999;SL;Ambitious Union Boss;High;unknownminister;X
+9513981;Minister of Armament;Alberto Beneduce;1936;1964;1999;SL;Military Entrepreneur;High;kaiserreich_RSI_Beneduce;X
+9513982;Minister of Security;Vincenzo Arangio-Ruiz;1936;1964;1999;SL;Silent Lawyer;High;kaiserreich_RSI_Arangio_Ruiz;X
+9513983;Chief of Staff;Cipriano Facchinetti;1937;1964;1999;SL;School of Manoeuvre;High;unknownminister;X
+9513984;Chief of Army;Giancarlo Pajetta;1942;1964;1999;SL;Static Defence Doctrine;High;unknownminister;X
+9513985;Chief of Navy;Giancarlo Pajetta;1942;1964;1999;SL;Power Projection Doctrine;High;unknownminister;X
+9513986;Minister of Armament;Cipriano Facchinetti;1937;1964;1999;SL;Resource Industrialist;High;unknownminister;X
+9513987;Head of State;Mario Scelba;1936;1964;1999;SC;Autocratic Charmer;High;unknownminister;X
+9513988;Head of Government;Giuseppe Alessi;1936;1964;1999;SC;Backroom Backstabber;High;Giuseppe_Alessi;X
+9513989;Foreign Minister;Gaetano Martino;1936;1964;1999;SC;Ideological Crusader;High;kaiserreich_RSI_Martino;X
+9513990;Minister of Armament;Silvio Milazzo;1936;1964;1999;SC;Resource Industrialist;High;kaiserreich_RSI_Milazzo;X
+9513991;Minister of Security;Mario Scelba;1936;1964;1999;SC;Back Stabber;High;unknownminister;X
+9513992;Head of Military Intelligence;Giacomo Acerbo;1936;1964;1999;SC;Industrial Specialist;High;unknownminister;X
+9513993;Chief of Staff;Gennaro Cassiani;1936;1964;1999;SC;School of Defence;High;kaiserreich_RSI_Cassiani;X
+9513994;Chief of Army;Luigi Rizzo;1936;1964;1999;SC;Guns and Butter Doctrine;High;kaiserreich_RSI_Rizzo;X
+9513995;Chief of Navy;Luigi Rizzo;1936;1964;1999;SC;Open Seas Doctrine;High;kaiserreich_RSI_Rizzo;X
+9513996;Head of Government;Gennaro Cassiani;1938;1964;1999;SC;Political Protege;High;kaiserreich_RSI_Cassiani;X
+9513997;Minister of Armament;Giacomo Acerbo;1938;1964;1999;SC;Resource Industrialist;High;unknownminister;X
+9513998;Head of State;Vito Cascio Ferro;1936;1964;1999;NS;Autocratic Charmer;High;kaiserreich_RSI_Vito_Cascio_Ferro;X
+9513999;Head of Government;Vito Cascio Ferro;1936;1964;1999;NS;Backroom Backstabber;High;kaiserreich_RSI_Vito_Cascio_Ferro;X
+9514000;Foreign Minister;Salvatore Lucky Luciano Lucania;1936;1964;1999;NS;Iron Fisted Brute;High;kaiserreich_RSI_Lucania;X
+9514001;Minister of Armament;Vito Genovese;1936;1964;1999;NS;Corrupt Kleptocrat;High;kaiserreich_RSI_Vito_Genovese;X
+9514002;Minister of Security;Vito Genovese;1936;1964;1999;NS;Prince of Terror;High;kaiserreich_RSI_Vito_Genovese;X
+9514003;Head of Military Intelligence;Salvatore Lucky Luciano Lucania;1936;1964;1999;NS;Dismal Enigma;High;kaiserreich_RSI_Lucania;X
+9514004;Chief of Staff;Calogero Vizzini;1936;1964;1999;NS;School of Mass Combat;High;kaiserreich_RSI_Vizzini;X
+9514005;Chief of Army;Giuseppe Genco Russo;1936;1964;1999;NS;Static Defence Doctrine;High;kaiserreich_RSI_Genco_Russo;X
+9514006;Head of Government;Salvatore Giuliano;1944;1964;1999;NS;Old General;High;kaiserreich_RSI_Giuliano;X
+9514007;Head of Military Intelligence;Salvatore Giuliano;1943;1964;1999;NS;Logistics Specialist;High;kaiserreich_RSI_Giuliano;X
+9514008;Head of State;Roberto Farinacci;1936;1964;1999;PA;Stern Imperialist;High;unknownminister;X
+9514009;Head of Government;Achille Starace;1936;1964;1999;PA;Old General;High;M3126;X
+9514010;Foreign Minister;Filippo Anfuso;1936;1964;1999;PA;Ideological Crusader;High;kaiserreich_RSI_Anfuso;X
+9514011;Minister of Armament;Domenico Pellegrini Giampietro;1936;1964;1999;PA;Military Entrepreneur;High;kaiserreich_RSI_Pellegrini_Giampietro;X
+9514012;Minister of Security;Roberto Farinacci;1936;1964;1999;PA;Efficient Sociopath;High;unknownminister;X
+9514013;Head of Military Intelligence;Bruno Spampanato;1936;1964;1999;PA;Political Specialist;High;kaiserreich_RSI_Spampanato;X
+9514014;Chief of Staff;Federico Baistrocchi;1936;1964;1999;PA;School of Defence;High;unknownminister;X
+9514015;Chief of Army;Achille Starace;1936;1964;1999;PA;Static Defence Doctrine;High;M3126;X
+9514016;Chief of Air Force;Adriano Visconti;1936;1964;1999;SL;Air Superiority Doctrine;High;kaiserreich_RSI_Visconti;X
+9514017;Head of State;S.M.R. Ferdinand Pius di Borbone-Due Sicilie;1936;1964;1999;PA;Autocratic Charmer;High;ferdinandopius;X
+9514018;Head of State;S.M.R. Ferdinand Pius di Borbone-Due Sicilie;1936;1964;1999;SC;Benevolent Gentleman;High;ferdinandopius;X
+9514019;Head of State;S.M.R. Alfonso Maria di Borbone-Due Sicilie;1940;1964;1999;PA;Autocratic Charmer;High;mariadenapoles;X
+9514020;Head of State;S.M.R. Alfonso Maria di Borbone-Due Sicilie;1940;1964;1999;SC;Benevolent Gentleman;High;mariadenapoles;X
+9514021;Head of Government;Ranieri di Borbone-Due Sicilie;1936;1964;1999;PA;Political Protege;High;ranieri;X
+9514022;Head of State;Calogero Vizzini;1936;1964;1999;NS;Popular Figurehead;High;kaiserreich_RSI_Vizzini;X
+9514023;Head of Government;Calogero Vizzini;1936;1964;1999;NS;Flamboyant Tough Guy;High;kaiserreich_RSI_Vizzini;X
+9514024;Head of State;Lucio Tasca Lanza;1936;1964;1999;PA;Weary Stiffneck;High;RSI_lucio_tasca;X
+9514025;Head of Government;Lucio Tasca Lanza;1936;1964;1999;PA;Happy Amateur;High;RSI_lucio_tasca;X
+9514026;Head of State;S.A. Giovanni Alliata di Montereale;1936;1964;1999;PA;Pig-headed Isolationist;High;RSI_montereale;X
+9514027;Head of State;S.A. Giuseppe Tomasi di Lampedusa;1936;1964;1999;PA;Weary Stiffneck;High;RSI_lampedusa;X
+9514028;Head of State;S.A. Fulco Ruffo di Calabria;1936;1964;1999;FA;Powerhungry Demagogue;High;RSI_calabria;X
+9514029;Head of Government;S.A. Fulco Ruffo di Calabria;1936;1964;1999;FA;Old Airmarshal;High;RSI_calabria;X
+9514030;Chief of Air Force;Ruggero Bonomi;1940;1964;1999;LE;Naval Aviation Doctrine;High;unknownminister;X
+9514031;Chief of Air Force;Arrigo Tessari;1933;1964;1999;SC;Air Superiority Doctrine;High;L6283;X
+9514032;Chief of Air Force;Silvio Napoli;1948;1964;1999;SC;Army Aviation Doctrine;High;LSilvio_Napoli;X
+9514033;Chief of Navy;Ferdinando Casardi;1945;1964;1999;SD;Indirect Approach Doctrine;High;LFerdinando_Casardi;X
+9514034;Chief of Staff;Gastone Gambara;1927;1964;1999;LE;School of Manoeuvre;High;unknownminister;X
+9514035;Chief of Staff;Rodolfo Graziani;1930;1956;1999;ST;School of Fire Support;High;unknownminister;X
+9514036;Chief of Army;Rodolfo Graziani;1930;1956;1999;ST;Decisive Battle Doctrine;High;unknownminister;X
+9514037;Chief of Army;Gastone Gambara;1927;1964;1999;LE;Armoured Spearhead Doctrine;High;unknownminister;X
+9514038;Chief of Army;Giuseppe Pizzorno;1947;1964;1999;SD;Elastic Defence Doctrine;High;LGiuseppe_Pizzorno;X
+9514039;Head of Military Intelligence;Rodolfo Graziani;1930;1956;1999;ST;Logistics Specialist;Medium;unknownminister;X
+9514040;Head of Military Intelligence;Francesco Maugeri;1936;1964;1999;LE;Naval Intelligence Specialist;High;kaiserreich_RSI_Maugeri;X
+9514041;Minister of Armament;Rodolfo Graziani;1930;1956;1999;ST;Infantry Proponent;High;unknownminister;X
+9514042;Minister of Armament;Angelo Tarchi;1939;1964;1999;ST;Industrial Chemist;High;9113;X
+9514043;Minister of Armament;Giuseppe Spinelli;1943;1964;1999;ST;Planned Economy Proponent;High;9114;X
+9514044;Minister of Armament;Ferdinando Casardi;1948;1964;1999;SD;Submarine Proponent;High;LFerdinando_Casardi;X
+9514045;Head of Military Intelligence;Giovanni de Lorenzo;1946;1964;1999;PA;Political Specialist;High;MGiovanni_de_Lorenzo;X
+9514046;Chief of Staff;Giovanni de Lorenzo;1950;1964;1999;PA;School of Psychology;High;MGiovanni_de_Lorenzo;X

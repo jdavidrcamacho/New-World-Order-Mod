@@ -11,3 +11,13 @@ CRO;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 275010;Vladimir Kren;T31010;4;1930;1945;fighter_tactics;bomber_tactics;piloting;decentralized_execution;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 275011;University of Zagreb;T31011;3;1900;2000;mechanics;chemistry;management;electronics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 275012;Rafael Boban;100607;3;1947;2000;infantry_focus;small_unit_tactics;centralized_execution;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000380;Ungarische-Kroatien Flugzeugfabrik;T3800;4;1918;2000;aeronautics;fighter_design;bomber_design;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000381;Kvarnersko Shipyard;T_HUN_Fiumei_Hajogyar;4;1892;2000;naval_engineering;naval_artillery;submarine_design;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000382;Djuro Dragicevic;T_BOS_Georg_Dragicevic;4;1936;1948;centralized_execution;decentralized_execution;combined_arms_focus;artillery;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000383;Zagreb Mechanical Workshops;T3800;3;1852;2000;artillery;mechanics;general_equipment;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000384;Hrvatska Elektroprivreda;T_CRO_HEP;4;1895;2000;electronics;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000385;Viktor Pavicic;T_CRO_Viktor_Pavicic;4;1941;1948;small_unit_tactics;large_unit_tactics;individual_courage;infantry_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000386;Miroslav Stumberger;T3819;3;1936;1958;rocketry;electronics;submarine_design;technical_efficiency;submarine_tactics;naval_training;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000387;Rudolf Fizir;T_CRO_Rudolf_Fizir;4;1930;1960;aeronautics;fighter_design;mechanics;technical_efficiency;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000388;Uljanik Shipyard;T_CRO_Uljanik_Shipyard;4;1856;2000;naval_engineering;naval_artillery;electronics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000389;Ivan Haris;T_CRO_Ivan_Haris;5;1946;2000;small_unit_tactics;decentralized_execution;individual_courage;general_equipment;training;management;;;;;;;;;;;;;;;;;;;;;;;;;;;x

@@ -16,3 +16,11 @@ HUN;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 105015;Zoltán Bay;T1614;5;1930;1948;electronics;management;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 105016;Airforce Research Department;100406;3;1930;2000;aeronautics;bomber_design;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 105017;Tungsram;T1603;5;1896;2000;electronics;management;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000616;Ungarische Flugzeugfabrik;T3800;4;1915;1940;aeronautics;fighter_design;bomber_design;mechanics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000617;Óbudai Hajógyár;kaiserreich_hajo;4;1835;2000;naval_engineering;naval_artillery;submarine_design;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000618;Kucher József;T_HUN_Jozsef_Kucher;7;1942;2000;artillery;general_equipment;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000619;Magyar Kir. Haditechnikai Intézet;haditechnika_hun;5;1920;2000;artillery;mechanics;electronics;general_equipment;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000620;Richter Gedeon Vegyészeti Gyár;T_HUN_Gedeon_Richter;5;1901;2000;medicine;chemistry;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000621;Major Jeno;T_HUN_Major_Jeno;4;1938;1949;small_unit_tactics;decentralized_execution;combined_arms_focus;maneuver_tactics;blitzkrieg_tactics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000622;Fonó Albert;fonoalbert_hun;5;1930;2000;rocketry;aeronautics;mechanics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000623;WM Repülogép és Motorgyár;T_HUN_WM_Solyom;5;1928;2000;aeronautics;fighter_design;bomber_design;munitions;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

@@ -100,3 +100,92 @@ IDC;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 480098;Chief of Air Force;Norodom Sihanouk;1933;1964;1999;PA;Army Aviation Doctrine;Medium;M541058;X
 480099;Chief of Air Force;Duong Van Minh;1933;1964;1999;FA;Naval Aviation Doctrine;Medium;M542046;X
 480100;Chief of Air Force;Sourith Sasorith;1933;1964;1999;NS;Carpet Bombing Doctrine;Medium;M540043;X
+9508967;Head of State;H.R.H. Rama VIII;1936;1964;1999;PA;Popular Figurehead;High;M62001;x
+9508968;Head of Government;Phot Bhahalyodin;1936;1964;1999;PA;Happy Amateur;High;unknownminister;x
+9508969;Foreign Minister;Ha Samptasiri;1936;1964;1999;PA;Apologetic Clerk;Medium;unknownminister;x
+9508970;Minister of Armament;Phot Bhahalyodin;1936;1964;1999;PA;Corrupt Kleptocrat;Medium;unknownminister;x
+9508971;Minister of Security;Pridi Phanomyong;1936;1964;1999;PA;Back Stabber;Low;M62005;x
+9508972;Head of Military Intelligence;Pridi Phanomyong;1936;1964;1999;PA;Industrial Specialist;Medium;M62005;x
+9508973;Chief of Staff;Luang Phibunsongkhram;1936;1964;1999;PA;School of Mass Combat;Medium;M62007;x
+9508974;Chief of Army;Luang Phibunsongkhram;1936;1964;1999;PA;Guns and Butter Doctrine;High;M62007;x
+9508975;Chief of Navy;Pridi Phanomyong;1936;1964;1999;PA;Base Control Doctrine;Medium;M62005;x
+9508976;Chief of Air Force;Phra Vechayanrangsarit;1936;1964;1999;PA;Army Aviation Doctrine;High;unknownminister;x
+9508977;Head of State;H.R.H. Prince Rangsit of Chainand;1942;1964;1999;PA;Autocratic Charmer;High;unknownminister;x
+9508978;Head of State;H.R.H. Rama VIII;1945;1964;1999;SC;Popular Figurehead;High;M62001;x
+9508979;Head of State;H.R.H. Rama IX;1946;1964;1999;PA;Benevolent Gentleman;High;M62011;x
+9508980;Head of Government;Luang Phibunsongkhram;1938;1964;1999;FA;Old General;High;M62007;x
+9508981;Head of Government;Kuang Abhayavongsa;1944;1964;1999;PA;Silent Workhorse;High;unknownminister;x
+9508982;Head of Government;Thawee Punyaketu;1945;1964;1999;SC;Smiling Oilman;High;unknownminister;x
+9508983;Head of Government;Seni Pramoja;1946;1964;1999;SC;Corporate Suit;High;unknownminister;x
+9508984;Head of Government;Kuang Abhayavongsa;1946;1964;1999;ML;Silent Workhorse;High;unknownminister;x
+9508985;Head of Government;Pridi Phanomyong;1946;1964;1999;PA;Old Admiral;High;M62005;x
+9508986;Head of Government;Thawon Thamrongnawasawat;1946;1964;1999;PA;Political Protege;High;unknownminister;x
+9508987;Head of Government;Phot Bhahalyodin;1939;1964;1999;SC;Happy Amateur;High;unknownminister;x
+9508988;Foreign Minister;Phraya Chitnasongkhla;1938;1964;1999;FA;Apologetic Clerk;Medium;unknownminister;x
+9508989;Foreign Minister;Wichit Wichitwathakarn;1942;1964;1999;FA;Ideological Crusader;Very High;unknownminister;x
+9508990;Foreign Minister;Luang Phibunsongkhram;1943;1964;1999;FA;General Staffer;High;M62007;x
+9508991;Foreign Minister;Pridi Phanomyong;1943;1964;1999;FA;Iron Fisted Brute;Low;M62005;x
+9508992;Foreign Minister;Atthakitti Banomyong;1944;1964;1999;PA;Biased Intellectual;Medium;unknownminister;x
+9508993;Foreign Minister;Thawee Punyaketu;1945;1964;1999;SC;General Staffer;Medium;unknownminister;x
+9508994;Foreign Minister;Seni Pramoja;1945;1964;1999;SC;Ideological Crusader;Medium;unknownminister;x
+9508995;Foreign Minister;Direk Phajayanama;1945;1964;1999;ML;Great Compromiser;Low;unknownminister;x
+9508996;Foreign Minister;Tianliang Huntrakool;1946;1964;1999;PA;Apologetic Clerk;Medium;unknownminister;x
+9508997;Foreign Minister;Thawon Thamrongnawasawat;1946;1964;1999;PA;The Cloak N Dagger Schemer;Medium;unknownminister;x
+9508998;Minister of Armament;Phya Bidadhkosha;1937;1964;1999;PA;Administrative Genius;Medium;unknownminister;x
+9508999;Minister of Armament;Phraya Wichcitcholathai;1937;1964;1999;PA;Battle Fleet Proponent;Medium;unknownminister;x
+9509000;Minister of Armament;Pridi Phanomyong;1938;1964;1999;FA;Tank Proponent;Low;M62005;x
+9509001;Minister of Armament;Serm Khrishnamra;1939;1964;1999;SC;Air Superiority Proponent;Medium;unknownminister;x
+9509002;Minister of Armament;Phra Vechayanrangsarit;1941;1964;1999;FA;Air to Ground Proponent;High;unknownminister;x
+9509003;Minister of Armament;Phya Burinavarasth;1941;1964;1999;SC;Resource Industrialist;Medium;unknownminister;x
+9509004;Minister of Armament;H.R.H. Prince Charoon;1943;1964;1999;FA;Military Entrepreneur;Medium;unknownminister;x
+9509005;Minister of Armament;Phraya Chalermarkiart;1943;1964;1999;FA;Strategic Air Proponent;Medium;M62061;x
+9509006;Minister of Armament;Phraya Preechacholayudha;1944;1964;1999;ML;Submarine Proponent;Medium;unknownminister;x
+9509007;Minister of Armament;Phraya Thayarnpikart;1944;1964;1999;PA;Air Superiority Proponent;Medium;unknownminister;x
+9509008;Minister of Armament;Direk Phajayanama;1945;1964;1999;SC;Laissez-Faire Capitalist;Low;unknownminister;x
+9509009;Minister of Armament;Pridi Phanomyong;1945;1964;1999;SC;Air to Ground Proponent;Low;M62005;x
+9509010;Minister of Armament;Kuang Abhayavongsa;1946;1964;1999;ML;Infantry Proponent;Medium;unknownminister;x
+9509011;Minister of Armament;A.G. Ellis;1939;1964;1999;SC;Theoretical Scientist;Medium;unknownminister;x
+9509012;Minister of Armament;Tianliang Huntrakool;1946;1964;1999;PA;Tank Proponent;Medium;unknownminister;x
+9509013;Minister of Armament;Luang Sinthusongkhramchai;1946;1964;1999;PA;Air to Sea Proponent;Medium;unknownminister;x
+9509014;Minister of Armament;Phao Peeralert;1946;1964;1999;PA;laissez-faire capitalist;Medium;unknownminister;x
+9509015;Minister of Security;Chuei Maghaviphulaya;1936;1964;1999;PA;Efficient Sociopath;Medium;unknownminister;x
+9509016;Minister of Security;Luang Phibunsongkhram;1938;1964;1999;FA;Efficient Sociopath;High;M62007;x
+9509017;Minister of Security;Phot Bhahalyodin;1939;1964;1999;SC;Crime Fighter;Medium;unknownminister;x
+9509018;Minister of Security;Srisena Sampatisiri;1943;1964;1999;FA;Silent Lawyer;Medium;unknownminister;x
+9509019;Minister of Security;Ha Samptasiri;1944;1964;1999;PA;Back Stabber;Medium;unknownminister;x
+9509020;Minister of Security;Seni Pramoja;1944;1964;1999;SC;Compassionate Gentleman;Medium;unknownminister;x
+9509021;Minister of Security;Thawee Punyaketu;1945;1964;1999;SC;Man of the People;Medium;unknownminister;x
+9509022;Minister of Security;Chit Munsilpa Sinadyodharaksa;1945;1964;1999;SC;Prince of Terror;Medium;unknownminister;x
+9509023;Minister of Security;Chuang Chawengsangsongkram;1946;1964;1999;PA;Silent Lawyer;Medium;unknownminister;x
+9509024;Minister of Security;Thawon Thamrongnawasawat;1946;1964;1999;PA;Crime Fighter;Medium;unknownminister;x
+9509025;Minister of Security;Bung Suphachahlasai;1946;1964;1999;PA;Compassionate Gentleman;Medium;unknownminister;x
+9509026;Head of Military Intelligence;A.G. Ellis;1937;1964;1999;SC;Technical Specialist;Medium;unknownminister;x
+9509027;Head of Military Intelligence;Luang Phibunsongkhram;1938;1964;1999;FA;Logistics Specialist;Medium;M62007;x
+9509028;Head of Military Intelligence;Sawat Phutianands;1943;1964;1999;FA;Naval Intelligence Specialist;Medium;unknownminister;x
+9509029;Head of Military Intelligence;Serm Khrishnamra;1944;1964;1999;PA;Industrial Specialist;Medium;unknownminister;x
+9509030;Head of Military Intelligence;Phraya Chitnasongkhla;1945;1964;1999;SC;Political Specialist;Medium;unknownminister;x
+9509031;Head of Military Intelligence;Chuang Chawengsangsongkram;1945;1964;1999;ML;Dismal Enigma;Medium;unknownminister;x
+9509032;Chief of Staff;Mangkon Phromyothi;1938;1964;1999;FA;School of Mass Combat;Medium;unknownminister;x
+9509033;Chief of Staff;Sindhu Kamalanavin;1944;1964;1999;PA;School of Psychology;Low;unknownminister;x
+9509034;Chief of Staff;Chit Munsilpa Sinadyodharaksa;1945;1964;1999;SC;School of Defence;Low;unknownminister;x
+9509035;Chief of Staff;Jiri Wichitsongkram;1945;1964;1999;ML;School of Manoeuvre;Low;unknownminister;x
+9509036;Chief of Staff;Suk Nakrob;1946;1964;1999;PA;School of Fire Support;Medium;unknownminister;x
+9509037;Chief of Staff;Thawon Thamrongnawasawat;1946;1964;1999;PA;School of Manoeuvre;Medium;unknownminister;x
+9509038;Chief of Army;Manphya Khanphialong;1938;1964;1999;FA;Static Defence Doctrine;Medium;unknownminister;x
+9509039;Chief of Army;Thawi Bunyaket;1944;1964;1999;PA;Guns and Butter Doctrine;Very High;unknownminister;x
+9509040;Chief of Army;Sindhu Kamalanavin;1945;1964;1999;SC;Elastic Defence Doctrine;Low;unknownminister;x
+9509041;Chief of Army;Phraya Chitnasongkhla;1945;1964;1999;ML;Decisive Battle Doctrine;Low;unknownminister;x
+9509042;Chief of Army;Tianliang Huntrakool;1946;1964;1999;PA;Armoured Spearhead Doctrine;Medium;unknownminister;x
+9509043;Chief of Navy;Sawat Phutianands;1938;1964;1999;FA;Power Projection Doctrine;Medium;unknownminister;x
+9509044;Chief of Navy;Phraya Wichcitcholathai;1944;1964;1999;PA;Decisive Naval Battle Doctrine;Medium;unknownminister;x
+9509045;Chief of Navy;Phraya Preechacholayudha;1945;1964;1999;SC;Indirect Approach Doctrine;Medium;unknownminister;x
+9509046;Chief of Navy;Luang Chamnanarthayutha;1945;1964;1999;ML;Base Control Doctrine;Medium;unknownminister;x
+9509047;Chief of Navy;Thawon Thamrongnawasawat;1946;1964;1999;PA;Open Seas Doctrine;Medium;unknownminister;x
+9509048;Chief of Air Force;Luang Sinthusongkhramchai;1938;1964;1999;FA;Naval Aviation Doctrine;Medium;unknownminister;x
+9509049;Chief of Air Force;Phraya Chalermarkiart;1944;1964;1999;PA;Carpet Bombing Doctrine;Medium;M62061;x
+9509050;Chief of Air Force;Phraya Thayarnpikart;1945;1964;1999;SC;Air Superiority Doctrine;Medium;unknownminister;x
+9509051;Chief of Air Force;Phra Silpasakrakorn;1945;1964;1999;ML;Vertical Envelopment Doctrine;Medium;unknownminister;x
+9509052;Chief of Air Force;Luang Kajsongkram;1946;1964;1999;PA;Army Aviation Doctrine;Medium;unknownminister;x
+9509053;Head of State;H.R.H. Rama VIII;1936;1964;1999;FA;Popular Figurehead;High;M62001;x
+9509054;Head of Government;Luang Phibunsongkhram;1948;1964;1999;SC;BAckroom Backstabber;High;M62007;x
+9509055;Foreign Minister;Pote Sarasin;1948;1964;1999;SC;Great Compromiser;Medium;unknownminister;x

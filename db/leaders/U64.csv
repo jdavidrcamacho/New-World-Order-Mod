@@ -1,0 +1,7 @@
+Name;ID;Country;Rank 3 Year;Rank 2 Year;Rank 1 Year;Rank 0 Year;Ideal Rank;Max Skill;Traits;Skill;Experience;Loyalty;Type;Picture;Start Year;End Year;Retirement Year;x
+Adolf Hitler;1593101;U64;1933;1938;1945;1955;3;5;0;2;0;4;0;L1;1933;1999;1999;x
+Rudolf Hess;1593102;U64;1933;1938;1945;1955;3;5;0;2;0;4;0;L2;1933;1999;1999;x
+Joachim von Ribbentrop;1593103;U64;1933;1938;1945;1955;3;5;0;2;0;4;1;L3;1933;1999;1999;x
+Hjalmar Schacht;1593104;U64;1933;1938;1945;1955;3;5;0;2;0;4;1;L4;1933;1999;1999;x
+Wilhelm Frick;1593105;U64;1933;1938;1945;1955;3;5;0;2;0;4;2;L5;1933;1999;1999;x
+Wilhelm Canaris;1593106;U64;1933;1938;1945;1955;3;5;0;2;0;4;2;L6;1933;1999;1999;x

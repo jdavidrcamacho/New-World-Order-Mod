@@ -15,3 +15,11 @@ ARA;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 560014;Garyounis University;T6504;5;1945;2000;mechanics;chemistry;management;industrial_engineering;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 560015;Arabian Naval Yards;T1;5;1945;2000;naval_engineering;naval_artillery;electronics;technical_efficiency;seamanship;naval_training;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 560016;Air Forces & Air Defence;T7110;4;1945;2000;centralized_execution;fighter_tactics;bomber_tactics;piloting;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000222;Arabic Aircraft Industries;T1409;3;1930;2000;aeronautics;technical_efficiency;avionics;aircraft_testing;fighter_design;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000223;The Cairo Yards;1;3;1930;2000;naval_engineering;technical_efficiency;electronics;naval_artillery;mechanics;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000224;ABU QIR;T9800;3;1930;2000;artillery;general_equipment;training;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000225;El Nasr Automotive;1;4;1930;2000;mechanics;industrial_engineering;technical_efficiency;artillery;vehicle_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000226;Arab National Bank;1;4;1930;2000;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000227;Jerusalem Military Academy;T10401;4;1930;2000;centralized_execution;decentralized_execution;large_unit_tactics;individual_courage;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000228;Suez Canal Company;1;4;1930;2000;technical_efficiency;management;general_equipment;naval_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000229;EEA;100392;5;1941;2000;mechanics;vehicle_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

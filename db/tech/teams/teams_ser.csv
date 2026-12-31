@@ -21,3 +21,11 @@ SER;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 415020;Branko Vukosavljevic;100308;2;1916;1919;fighter_tactics;piloting;individual_courage;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 415021;Kosta Miletic;100309;2;1912;1923;bomber_tactics;piloting;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 415022;Mihailo Petrovic Alas;100468;3;1894;1938;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000972;Aeronautical Technical Institute;T_SER_VTI_Zarkovo;5;1946;2000;aeronautics;fighter_design;technical_efficiency;avionics;aircraft_testing;management;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000973;Brodosplit;T_CRO_Brodosplit;3;1969;2000;naval_engineering;mechanics;electronics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000974;Kompanija Sloboda;T_SER_Kompanija_Sloboda;4;1948;2000;mechanics;chemistry;general_equipment;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000975;Rafinerija Nafte Bosanski Brod;T_BOS_Rafinerija_Bosanski_Brod;4;1969;2000;chemistry;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000976;Zarko Majstorovic;T_SER_Zarko_Majstorovic;4;1936;1945;small_unit_tactics;decentralized_execution;combined_arms_focus;maneuver_tactics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000977;Miroslav Stumberger;T3819;3;1969;2000;rocketry;electronics;submarine_design;technical_efficiency;naval_training;submarine_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000978;Jovan Jugovic;T_SER_Jovan_Jugovic;3;1925;1945;bomber_tactics;centralized_execution;piloting;combined_arms_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000979;Kvarnersko Shipyard;T_HUN_Fiumei_Hajogyar;3;1969;2000;naval_engineering;naval_artillery;electronics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

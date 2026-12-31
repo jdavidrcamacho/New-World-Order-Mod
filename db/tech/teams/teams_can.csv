@@ -38,3 +38,13 @@ CAN;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 2200001;CSIS;T2200001;7;1984;2013;rt_user_2;training;individual_courage;small_unit_tactics;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 2200002;Diemaco;T2200002;6;1974;2000;rt_user_3;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 2200003;Longbranch Arsenal;T2200003;4;1940;1946;rt_user_3;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000334;Canadian Federal Aircraft Ltd.;victory;6;1937;1944;aeronautics;bomber_design;technical_efficiency;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000335;Burrard Dry Dock;T_CAN_BurrardDryDock;5;1921;2000;naval_engineering;naval_artillery;carrier_design;general_equipment;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000336;Dominion Arsenals;T_CAN_Dominion_Arsenal;5;1882;1945;artillery;chemistry;general_equipment;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000337;John Inglis and Company;T_CAN_JohnInglisCompany;6;1913;2000;artillery;mechanics;general_equipment;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000338;Polymer Corporation;T_CAN_Polycorp;5;1942;2000;mathematics;chemistry;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000339;Royal Canadian Military College;Tech_RMC;4;1876;2000;small_unit_tactics;large_unit_tactics;centralized_execution;decentralized_execution;individual_courage;training;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000340;Ricardo Engine Patents Ltd.;T_ENG_Harry_Ricardo;6;1936;1945;rocketry;aeronautics;chemistry;technical_efficiency;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000341;Fairchild Aircraft of Canada;T_CAN_Fairchild_Aircraft;6;1920;1944;aeronautics;bomber_design;naval_artillery;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+13000002;Tony Barringer;T2200003;10;1925;2009;industrial_engineering;mechanics;electronics;general_equipment;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+2200004;Bombadier;T2200004;7;1942;2050;mechanics;general_equipment;electronics;artillery;vehicle_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

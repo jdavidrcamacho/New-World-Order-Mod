@@ -7,3 +7,13 @@ EST;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 130006;Tallinn Military Arsenal;T2001;4;1900;2000;artillery;mechanics;general_equipment;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 130007;Paldiski Docks;T3802;3;1900;2000;naval_engineering;naval_artillery;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 130008;Estonian Navy Staff Academy;T1207;3;1900;2000;seamanship;naval_training;small_taskforce_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000485;Voldemar Post;T_EST_Voldemar_Post;3;1936;2000;aeronautics;fighter_design;bomber_design;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000486;Noblessneri Laevatehas;T_EST_Noblessner;3;1930;2000;naval_engineering;naval_artillery;submarine_design;chemistry;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000487;Voldemar Rieberg;T_EST_Voldemar_Rieberg;3;1930;1948;centralized_execution;general_equipment;training;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000488;Tallinna Arsenal;T3802;4;1930;2000;artillery;mechanics;general_equipment;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000489;Paul Kogerman;T_EST_Kogerman;4;1930;1952;chemistry;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000490;Johannes Remmel;T_EST_Johannes_Remmel;3;1936;1947;decentralized_execution;combined_arms_focus;maneuver_tactics;blitzkrieg_tactics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000491;Aviotehas;T3802;4;1930;2000;aeronautics;fighter_design;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000492;Vene-Balti Laevaehitustehas;T_EST_Russo-Baltic_Shipyard;4;1930;2000;naval_engineering;naval_artillery;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000493;Paul Maitla;T_EST_Paul_Maitla;3;1948;2000;small_unit_tactics;chemistry;general_equipment;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000494;AS Franz Krull;T_EST_Franz_Krull;3;1930;2000;mechanics;technical_efficiency;vehicle_engineering;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

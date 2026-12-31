@@ -3287,4 +3287,53 @@ technology =
       command = { type = scrap_model which = light_cag value = 11 }
     }
   }
+  # Intercontinental Air Transport
+  application =
+  { id        = 16100
+    name      = TECH_APP_AIRCRAFT_900_NAME
+    position  = { x = 562 y = 425 }
+    picture   = "15280"
+    year      = 1960
+    # High-Bypass Turbofan Engines
+    component = { id = 16101 name = TECH_CMP_AIRCRAFT_900_1_NAME type = aeronautics difficulty = 10 }
+    # Pressurized Long-Range Airframe
+    component = { id = 16102 name = TECH_CMP_AIRCRAFT_900_2_NAME type = aircraft_testing difficulty = 10 }
+    # Heavy Cargo Floor Design
+    component = { id = 16103 name = TECH_CMP_AIRCRAFT_900_3_NAME type = technical_efficiency difficulty = 10 }
+    # Strategic Airlift Planning
+    component = { id = 16104 name = TECH_CMP_AIRCRAFT_900_4_NAME type = management difficulty = 10 }
+    # Prototype Endurance Trials
+    component = { id = 16105 name = TECH_CMP_AIRCRAFT_900_5_NAME type = aircraft_testing difficulty = 10 double_time = yes }
+    required  = { 4650 53080 }
+    effects =
+    { command = { type = range which = transport_plane value = 500 }
+      command = { type = build_time which = transport_plane when = on_upgrade where = relative value = -5 }
+      command = { type = supply_dist_mod value = 2 }
+    }
+  }
+  # Unmanned Combat Air Systems
+  application =
+  { id        = 16110
+    name      = TECH_APP_AIRCRAFT_901_NAME
+    position  = { x = 562 y = 443 }
+    picture   = "15280"
+    year      = 1998
+    # Composite Low-Observable Airframe
+    component = { id = 16111 name = TECH_CMP_AIRCRAFT_901_1_NAME type = aeronautics difficulty = 15 }
+    # Remote Flight Control
+    component = { id = 16112 name = TECH_CMP_AIRCRAFT_901_2_NAME type = electronics difficulty = 15 }
+    # Synthetic Aperture Radar Payload
+    component = { id = 16113 name = TECH_CMP_AIRCRAFT_901_3_NAME type = avionics difficulty = 15 }
+    # Precision Guided Stores Integration
+    component = { id = 16114 name = TECH_CMP_AIRCRAFT_901_4_NAME type = munitions difficulty = 15 }
+    # Autonomous Recovery Testing
+    component = { id = 16115 name = TECH_CMP_AIRCRAFT_901_5_NAME type = aircraft_testing difficulty = 15 double_time = yes }
+    required  = { 16100 27610 }
+    effects =
+    { command = { type = air_detection which = air value = 4 }
+      command = { type = soft_attack which = cas value = 1 }
+      command = { type = soft_attack which = tactical_bomber value = 1 }
+      command = { type = task_efficiency which = ground_attack value = 0.2 }
+    }
+  }
 }

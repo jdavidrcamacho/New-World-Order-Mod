@@ -81,3 +81,60 @@ BOS;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 570128;Head of Government;Jure Pelivan;1990;2001;2001;SC;Old Admiral;Medium;M570128;X
 570129;Head of State;S.K.u.K.M. Otto von Habsburg;1980;2011;2012;PA;Popular Figurehead;High;M115219;X
 570130;Head of Government;Alija Izetbegoviæ;1990;2004;2004;PA;Flamboyant Tough Guy;High;M570127;X
+9501245;Head of State;Ademaga Mesic;1936;1945;1999;NS;Weary Stiffneck;High;BOS-KR_Ademaga_Mesic;X
+9501246;Head of Government;Dzafer Kulenovic;1939;1956;1999;FA;Naive Optimist;High;BOS-KR_Dzafer_Kulenovic;X
+9501247;Foreign Minister;Mehmed Alajbegovic;1941;1970;1999;FA;Ideological Crusader;High;BOS-KR_Alajbegovic;X
+9501248;Minister of Armament;Nesad Topcic;1936;1964;1999;NS;Military Entrepreneur;High;unknownminister;X
+9501249;Minister of Security;Hakija Hadzic;1936;1953;1999;NS;Prince of Terror;High;M546007;X
+9501250;Foreign Minister;Hakija Hadzic;1936;1953;1999;NS;Iron Fisted Brute;High;M546007;X
+9501251;Chief of Staff;Ibrahim Pjanic;1936;1964;1999;FA;School of Mass Combat;High;BOS-KR_Ibrahim_Pjanic;X
+9501252;Chief of Army;Muhamed Hadziefendic;1941;1968;1999;FA;Guns and Butter Doctrine;High;BOS-KR_Muhamed_Hadziefendic;X
+9501253;Chief of Navy;Muhamed Hadziefendic;1936;1964;1999;FA;Riverine Warfare Doctrine;High;BOS-KR_Muhamed_Hadziefendic;X
+9501254;Chief of Air Force;Cvitan Galic;1936;1964;1999;NS;Army Aviation Doctrine;High;BOS-KR_Cvitan_Galic;X
+9501255;Head of State;Safvet-beg Basagic;1918;1934;1999;SC;Popular Figurehead;High;BOS-KR_Safvet-beg_Basagic;X
+9501256;Head of State;Djuro Djakovic;1936;1964;1999;LE;Die-hard Reformer;High;BOS-KR_Djuro_Djakovic;X
+9501257;Head of Government;Djuro Pucar;1936;1964;1999;LE;Ambitious Union Boss;High;BOS-KR_Pucar_Djuro_Stari;X
+9501258;Head of Military Intelligence;Dzafer Kulenovic;1936;1956;1999;FA;Political Specialist;High;BOS-KR_Dzafer_Kulenovic;X
+9501259;Foreign Minister;Dzemaludin ef. Causevic;1936;1938;1999;SC;Great Compromiser;High;unknownminister;X
+9501260;Foreign Minister;Veselin Maslesa;1936;1964;1999;LE;Ideological Crusader;High;BOS-KR_VMaslesa;X
+9501261;Minister of Armament;Osman Vilovic;1936;1964;1999;SC;Resource Industrialist;High;BOS-KR_Osman_Vilovic;X
+9501262;Minister of Armament;Barisa Smoljan;1936;1964;1999;SC;Resource Industrialist;High;BOS-KR_Barisa_Smoljan;X
+9501263;Minister of Armament;Avdo Humo;1936;1964;1999;LE;Infantry Proponent;High;BOS-KR_Avdo_Humo;X
+9501264;Minister of Armament;Nikola Mandic;1936;1948;1999;FA;Bank President;High;BOS-KR_Nikola_Mandic;X
+9501265;Minister of Security;Halid-beg Hrasnica;1936;1964;1999;SC;Silent Lawyer;High;BOS-KR_Halid-Beg_Hrasnica;X
+9501266;Minister of Security;Danilo Dimovic;1936;1964;1999;SC;Silent Lawyer;High;BOS-KR_Danilo_Dimovic;X
+9501267;Minister of Security;Fehim ef. Spaho;1936;1964;1999;SC;Compassionate Gentleman;High;unknownminister;X
+9501268;Minister of Security;Ibrahim ef. Fejic;1936;1964;1999;SC;Man of the People;High;unknownminister;X
+9501269;Head of Military Intelligence;Ibrahim Pjanic;1936;1964;1999;FA;Logistics Specialist;High;BOS-KR_Ibrahim_Pjanic;X
+9501270;Head of Military Intelligence;Muhamed Hadziefendic;1936;1964;1999;FA;Logistics Specialist;High;BOS-KR_Muhamed_Hadziefendic;X
+9501271;Chief of Staff;Ivan Markulj;1936;1959;1999;FA;School of Psychology;High;BOS-KR_Ivan_Markulj;X
+9501272;Chief of Staff;Sulejman Filipovic;1936;1964;1999;LWR;School of Mass Combat;High;BOS-KR_Sulejman_Filipovic;X
+9501273;Chief of Army;Djuro Dragicevic;1936;1960;1999;PA;Decisive Battle Doctrine;High;kaiserreich GeorgDragicevic;X
+9501274;Chief of Air Force;Djuro Dragicevic;1936;1960;1999;PA;Air Defence Doctrine;High;kaiserreich GeorgDragicevic;X
+9501275;Chief of Air Force;Franjo Dzal;1936;1964;1999;FA;Air Superiority Doctrine;High;BOS-KR_Franjo_Dzal;X
+9501276;Chief of Staff;Djuro Dragicevic;1936;1960;1999;PA;School of Fire Support;High;kaiserreich GeorgDragicevic;X
+9501277;Head of State;S.K.u.K.M. Otto I von Habsburg;1936;1964;1999;PA;Young Kaiser;High;unknownminister;X
+9501278;Head of State;Vladimir Laxa;1936;1947;1999;PA;Resigned Generalissimo;High;M30017;X
+9501279;Foreign Minister;Jovan Ducic;1936;1964;1999;SC;Ideological Crusader;High;kai_jvndc;X
+9501280;Head of Government;Vladimir Corovic;1936;1961;1999;SC;Silent Workhorse;High;kai_vdmcr;X
+9501281;Head of Government;Vladimir Laxa;1936;1947;1999;PA;Naive Optimist;High;M30017;X
+9501282;Head of State;Jovan Ducic;1936;1943;1999;SC;Stern Imperialist;High;kai_jvndc;X
+9501283;Minister of Security;Ivo Andric;1936;1964;1999;SL;Crime Fighter;Medium;kai_ivadr;X
+9501284;Foreign Minister;Ivo Andric;1936;1964;1999;SL;Biased Intellectual;High;kai_ivadr;X
+9501285;Minister of Armament;Dimitrije Mitrinovic;1936;1964;1999;ML;Administrative Genius;Medium;kai_dmtrmtrm;X
+9501286;Minister of Security;Nurija Pozderac;1936;1964;1999;SD;Man of the People;High;BOS-KR_Nurija_Pozderac;X
+9501287;Minister of Security;Dzemal Bijedic;1944;1964;1999;LE;Silent Lawyer;High;BOS-KR_Dzemal_Bijedic;X
+9501288;Chief of Army;Vlado Segrt;1936;1964;1999;LE;Decisive Battle Doctrine;High;BOS-KR_Vlado_Segrt;X
+9501289;Chief of Navy;Josip Mazar;1936;1970;1999;LE;Merchant Navy Focus;High;BOS-KR_Josip_Mazar;X
+9501290;Chief of Air Force;Rudi Cajavec;1936;1964;1999;LE;Army Aviation Doctrine;High;BOS-KR_Rudi_Cajavec;X
+9501291;Head of State;Rodoljub Colakovic;1936;1964;1999;LE;Powerhungry Demagogue;High;BOS-KR_Rodoljub_Colakovic;X
+9501292;Head of State;Nikola Mandic;1936;1948;1999;FA;Barking Buffoon;High;BOS-KR_Nikola_Mandic;X
+9501293;Foreign Minister;Osman Kulenovic;1936;1959;1999;FA;Biased Intellectual;High;MOsman_Kulenovic;X
+9501294;Minister of Security;Osman Kulenovic;1936;1959;1999;FA;Silent Lawyer;High;MOsman_Kulenovic;X
+9501295;Head of State;Kasim Dobraca;1948;1970;1999;PA;Benevolent Gentleman;High;MKasim_Dobraca;X
+9501296;Head of Government;Mehmed Alajbegovic;1956;1970;1999;FA;Happy Amateur;High;BOS-KR_Alajbegovic;X
+9501297;Minister of Security;Mehmed Alajbegovic;1941;1970;1999;FA;Compassionate Gentleman;High;BOS-KR_Alajbegovic;X
+9501298;Chief of Army;Gojkomir von Glogovac;1936;1946;1999;FA;Elastic Defence Doctrine;High;LGojkomir_von_Glogovac;X
+9501299;Chief of Staff;Rade Hamovic;1944;1970;1999;ML;School of Manoeuvre;High;LRatomir_Rade_Hamovic;X
+9501300;Chief of Army;Rade Hamovic;1944;1970;1999;ML;Elastic Defence Doctrine;High;LRatomir_Rade_Hamovic;X
+9501301;Head of Military Intelligence;Rade Hamovic;1944;1970;1999;ML;Logistics Specialist;High;LRatomir_Rade_Hamovic;X

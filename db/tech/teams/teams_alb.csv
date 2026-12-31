@@ -7,3 +7,9 @@ ALB;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 285006;Dutch Military Mission;100006;4;1913;1924;small_unit_tactics;large_unit_tactics;individual_courage;general_equipment;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 285007;Albanian Narrow-Guage Railways;100007;2;1917;2000;industrial_engineering;mechanics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 285008;Albanian Agriculture Machines;100008;1;1890;2000;industrial_engineering;mechanics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000210;Ganz Albania;kais_ganz_albania;4;1930;2000;aeronautics;mechanics;electronics;industrial_engineering;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000211;Royal Albanian Shipyard;T3802;3;1930;2000;naval_engineering;naval_artillery;electronics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000212;Royal Albanian Army Industries;T13;3;1930;2000;artillery;mechanics;general_equipment;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000213;Skanderbeg Officer College;100004;4;1930;2000;large_unit_tactics;centralized_execution;infantry_focus;individual_courage;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000214;Austro-Hungarian Naval Mission;kais_aushun_navymission;5;1930;2000;naval_engineering;small_taskforce_tactics;centralized_execution;naval_training;seamanship;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000215;Wilhelm zu Wied;kais_wilhelm_wied;5;1930;2000;small_unit_tactics;decentralized_execution;infantry_focus;combined_arms_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

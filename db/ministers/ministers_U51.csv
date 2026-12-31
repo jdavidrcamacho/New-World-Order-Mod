@@ -11,3 +11,227 @@ U51;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 1070010;Chief of Army;Percy Zachariah Cox;1914;1932;1999;PA;Static Defence Doctrine;Very High;6057;X
 1070011;Chief of Staff;Percy Zachariah Cox;1914;1932;1999;PA;School of Defence;Very High;6057;X
 1070012;Chief of Navy;Percy Zachariah Cox;1914;1932;1999;PA;Base Control Doctrine;Very High;6057;X
+9521227;Head of State;James Burr V. Allred;1936;1970;1999;PA;Ruthless Powermonger;Medium;M571001;X
+9521228;Head of State;James Fechet;1936;1970;1999;PA;Resigned Generalissimo;Medium;James_Fechet;X
+9521229;Head of State;Ross S. Sterling;1936;1970;1999;SC;Benevolent Gentleman;Medium;Ross_Shaw_Sterling;X
+9521230;Head of State;James Burr V. Allred;1936;1970;1999;ML;Die-hard Reformer;Medium;M571001;X
+9521231;Head of State;Pat Morris Neff;1936;1948;1999;SL;Die-hard Reformer;Medium;Pat Morris Neff;X
+9521232;Head of State;Maury Maverick;1936;1970;1999;SD;Benevolent Gentleman;Medium;Maury_Maverick;X
+9521233;Head of State;J. Frank Dobie;1944;1970;1999;LE;Popular Figurehead;Medium;J Frank Dobie;X
+9521234;Head of State;Homer Brooks;1936;1970;1999;ST;Ruthless Powermonger;Medium;Homer_Brooks;X
+9521235;Head of State;Walton Walker;1948;1970;1999;PA;Resigned Generalissimo;High;L60361;X
+9521236;Head of State;Allan Shivers;1948;1970;1999;SC;Popular Figurehead;Medium;Allan_Shivers;X
+9521237;Head of State;Lyndon B. Johnson;1948;1970;1999;SL;Stern Imperialist;Medium;Lyndon_B_Johnson;X
+9521238;Head of State;Price Daniel Sr.;1956;1970;1999;ML;Stern Imperialist;Medium;Marion_Price_Daniel;X
+9521239;Head of State;William A. Blakley;1956;1970;1999;SC;Pig-headed Isolationist;Medium;William_Arvis_Blakley;X
+9521240;Head of State;Edwin Walker;1959;1970;1999;NS;Resigned Generalissimo;High;Edwin A Walker;X
+9521241;Head of State;Jack Coe;1959;1970;1999;FA;Barking Buffoon;Medium;Jack Coe;X
+9521242;Head of State;Wilbert Lee O'Daniel;1959;1970;1999;PA;Autocratic Charmer;Medium;Wilbert_Lee_ODaniel;X
+9521243;Head of State;Audie Murphy;1959;1970;1999;SC;Benevolent Gentleman;Medium;Audie Murphy;X
+9521244;Head of State;John Bowden Connally Jr.;1962;1970;1999;SC;Die-hard Reformer;Medium;John_Bowden_Connally;X
+9521245;Head of Government;William Lee O'Daniel;1936;1970;1999;PA;Political Protege;Medium;unknownminister;X
+9521246;Head of Government;James Fechet;1936;1970;1999;PA;Old Airmarshal;Medium;James_Fechet;X
+9521247;Head of Government;Coke R. Stevenson;1936;1970;1999;SC;Silent Workhorse;Medium;unknownminister;X
+9521248;Head of Government;Walter Frank Woodul;1936;1970;1999;ML;Silent Workhorse;Medium;Walter_Woodul;X
+9521249;Head of Government;Wright Patman;1936;1970;1999;SL;Flamboyant Tough Guy;Medium;Wright Patman;X
+9521250;Head of Government;Juanita Craft;1936;1970;1999;SD;Ambitious Union Boss;Medium;Juanita_Craft;X
+9521251;Head of Government;Laura V. Hamner;1936;1970;1999;LE;Happy Amateur;Medium;Laura V Hamner;X
+9521252;Head of Government;Emma Tenayuca;1936;1970;1999;ST;Naive Optimist;Medium;Emma_Tenayuca;X
+9521253;Head of Government;Walton Walker;1948;1970;1999;PA;Old General;High;L60361;X
+9521254;Head of Government;Ben Ramsey;1948;1970;1999;SC;Backroom Backstabber;Medium;Ben Ramsey;X
+9521255;Head of Government;Ralph Yarborough;1948;1970;1999;SL;Flamboyant Tough Guy;Medium;Ralph_Webster_Yarborough;X
+9521256;Head of Government;Price Daniel Sr.;1956;1970;1999;ML;Happy Amateur;Medium;Marion_Price_Daniel;X
+9521257;Head of Government;William Clements Jr.;1958;1970;1999;ML;Smiling Oilman;Medium;William_Perry_Clements;X
+9521258;Head of Government;Edwin Walker;1959;1970;1999;NS;Old General;High;Edwin A Walker;X
+9521259;Head of Government;Jack Coe;1959;1970;1999;FA;Spiritual Leader;Medium;Jack Coe;X
+9521260;Head of Government;Preston Smith;1962;1970;1999;SC;Silent Workhorse;Medium;Preston_Earnest_Smith;X
+9521261;Foreign Minister;Omicron Pi Lockhart;1936;1970;1999;PA;The Cloak N Dagger Schemer;Medium;Omicron Pi Lockhart;X
+9521262;Foreign Minister;Oliver P. Smith;1936;1970;1999;PA;General Staffer;High;Oliver_Smith;X
+9521263;Foreign Minister;Andrew Jackson Houston;1936;1970;1999;SC;Apologetic Clerk;Medium;Andrew Jackson Houston;X
+9521264;Foreign Minister;Martin Dies Jr.;1938;1970;1999;SC;Iron Fisted Brute;Medium;Martin Dies Jr;X
+9521265;Foreign Minister;J. Evetts Haley;1948;1970;1999;SC;Biased Intellectual;Medium;J Evetts Haley;X
+9521266;Foreign Minister;John Ben Shepperd;1950;1970;1999;SC;Great Compromiser;Medium;John Ben Shepperd;X
+9521267;Foreign Minister;Sam Rayburn;1936;1970;1999;ML;Great Compromiser;Medium;Sam_Rayburn;X
+9521268;Foreign Minister;Morris Sheppard;1936;1970;1999;ML;Ideological Crusader;Medium;Morris Sheppard;X
+9521269;Foreign Minister;Lloyd Bentsen;1948;1970;1999;ML;Biased Intellectual;Medium;Lloyd Bentsen;X
+9521270;Foreign Minister;Jesse H. Jones;1936;1970;1999;SL;The Cloak N Dagger Schemer;Medium;unknownminister;X
+9521271;Foreign Minister;Tom Connally;1936;1970;1999;SL;Ideological Crusader;Medium;unknownminister;X
+9521272;Foreign Minister;John Marvin Jones;1936;1970;1999;SL;Apologetic Clerk;Medium;John Marvin Jones;X
+9521273;Foreign Minister;Frank Willis Mayborn;1936;1970;1999;SL;Great Compromiser;Medium;Frank_W_Mayborn;X
+9521274;Foreign Minister;Don Yarborough;1956;1970;1999;SL;Great Compromiser;Medium;Don_Yarborough;X
+9521275;Foreign Minister;Jovita Idar;1936;1970;1999;SD;Ideological Crusader;Medium;Jovita_Idar;X
+9521276;Foreign Minister;James Frank Dobie;1936;1970;1999;SD;Great Compromiser;Medium;James_Frank_Dobie;X
+9521277;Foreign Minister;Ezequiel David Salinas Sr.;1936;1970;1999;SD;Great Compromiser;Medium;Ezequiel David Salinas Sr;X
+9521278;Foreign Minister;William A. Owens;1936;1970;1999;LE;Ideological Crusader;Medium;William A Owens;X
+9521279;Foreign Minister;Homer Brooks;1936;1970;1999;ST;Ideological Crusader;Medium;Homer_Brooks;X
+9521280;Minister of Armament;Torkild Rieber;1936;1970;1999;PA;Oil Baron;Medium;torkild_rieber;X
+9521281;Chief of Navy;George F. Moore;1941;1951;1999;PA;Coastal Defence Doctrine;High;Moore_GF;X
+9521282;Minister of Armament;Chester Nimitz;1936;1956;1999;PA;Submarine Proponent;High;L60448;X
+9521283;Minister of Armament;Arthur Tenney Emerson;1943;1970;1999;PA;Battle Fleet Proponent;Medium;unknownminister;X
+9521284;Minister of Armament;John E. Anderson;1946;1970;1999;PA;Military Entrepreneur;Medium;unknownminister;X
+9521285;Minister of Armament;William Lewis Moody Jr.;1936;1970;1999;SC;Military Entrepreneur;Medium;William Lewis Moody Jr;X
+9521286;Minister of Armament;William A. Blakley;1936;1970;1999;SC;Laissez-Faire Capitalist;Medium;William_Arvis_Blakley;X
+9521287;Minister of Armament;James H. Davis;1936;1970;1999;SC;Keynesian Economy;Medium;James H Davis;X
+9521288;Minister of Armament;Beauford Jester;1942;1970;1999;SC;Resource Industrialist;Medium;Beauford_Jester;X
+9521289;Minister of Armament;Roy Hofheinz;1944;1970;1999;SC;Administrative Genius;Medium;unknownminister;X
+9521290;Minister of Armament;Ben Ramsey;1948;1970;1999;SC;Industrialiser;Medium;Ben Ramsey;X
+9521291;Minister of Armament;Bill Noël;1956;1970;1999;SC;Bank President;Medium;Bill Noël;X
+9521292;Minister of Armament;William P. Hobby;1936;1970;1999;ML;Resource Industrialist;Medium;William P Hobby;X
+9521293;Minister of Armament;Pattillo Higgins;1936;1970;1999;ML;Oil Baron;Medium;Pattillo Higgins;X
+9521294;Minister of Armament;Robert L. Dillard;1939;1970;1999;ML;Theoretical Scientist;Medium;unknownminister;X
+9521295;Minister of Armament;Dolph Briscoe Jr.;1946;1970;1999;ML;Military Entrepreneur;Medium;Dolph_Briscoe;X
+9521296;Minister of Armament;Malouf Abraham Sr.;1953;1970;1999;ML;Oil Baron;Medium;Malouf Abraham Sr;X
+9521297;Minister of Armament;John Goodwin Tower, Jr.;1956;1970;1999;ML;Laissez-Faire Capitalist;Medium;John_Goodwin_Tower;X
+9521298;Minister of Armament;Robert B. Anderson;1950;1970;1999;ML;Resource Industrialist;Medium;USA Robert Anderson;X
+9521299;Minister of Armament;Jesse H. Jones;1936;1970;1999;SL;Construction Magnate;Medium;unknownminister;X
+9521300;Minister of Armament;William R. Poage;1936;1970;1999;SL;Administrative Genius;Medium;William R Poage;X
+9521301;Minister of Armament;Frank Willis Mayborn;1936;1970;1999;SL;Laissez-Faire Capitalist;Medium;Frank_W_Mayborn;X
+9521302;Minister of Armament;Lyndon B. Johnson;1936;1970;1999;SL;Resource Industrialist;Medium;Lyndon_B_Johnson;X
+9521303;Minister of Armament;Jack Brooks;1953;1970;1999;SL;Resource Industrialist;Medium;Jack Brooks;X
+9521304;Minister of Armament;John J. Herrera;1936;1970;1999;SD;Resource Industrialist;Medium;John_J_Herrera;X
+9521305;Minister of Armament;Bascom N. Timmons;1936;1970;1999;LE;Administrative Genius;Medium;Bascom N Timmons;X
+9521306;Minister of Armament;Moses Leroy;1936;1970;1999;ST;Battle Fleet Proponent;Medium;Moses_Leroy;X
+9521307;Minister of Armament;Francisca Reyes Esparza;1936;1970;1999;ST;Military Entrepreneur;Medium;Francisca Reyes Esparza;X
+9521308;Minister of Security;Edwin Walker;1944;1970;1999;NS;Prince of Terror;High;Edwin A Walker;X
+9521309;Minister of Security;Earle Bradford Mayfield;1936;1970;1999;PA;Silent Lawyer;Medium;Earle Bradford Mayfield;X
+9521310;Minister of Security;Oscar F. Holcombe;1936;1970;1999;PA;Man of the People;Medium;unknownminister;X
+9521311;Minister of Security;Walton Walker;1936;1970;1999;PA;Compassionate Gentleman;High;L60361;X
+9521312;Minister of Security;Cornelius Pickett;1937;1970;1999;PA;Efficient Sociopath;Medium;unknownminister;X
+9521313;Minister of Security;Woodall Rodgers;1944;1970;1999;PA;Compassionate Gentleman;Medium;unknownminister;X
+9521314;Minister of Security;Joseph Civello;1956;1970;1999;PA;Efficient Sociopath;Medium;Joseph Civello;X
+9521315;Minister of Security;James E. Ferguson;1936;1970;1999;SC;Crooked Kleptocrat;Medium;James E Ferguson;X
+9521316;Minister of Security;Frank Hamer;1936;1970;1999;SC;Crime Fighter;Medium;Frank Hamer;X
+9521317;Minister of Security;Roy Miller;1936;1970;1999;SC;Media Magnate;Medium;Roy Miller;X
+9521318;Minister of Security;John Lee Smith;1936;1970;1999;SC;Silent Lawyer;Medium;John Lee Smith;X
+9521319;Minister of Security;Hatton W. Sumners;1936;1970;1999;SC;Prince of Terror;Medium;Hatton_W_Sumners;X
+9521320;Minister of Security;Martin Dies Jr.;1938;1970;1999;SC;Back Stabber;Medium;Martin Dies Jr;X
+9521321;Minister of Security;William P. Hobby;1936;1970;1999;ML;Crime Fighter;Medium;William P Hobby;X
+9521322;Minister of Security;Oveta Culp Hobby;1936;1970;1999;ML;Man of the People;Medium;Oveta_Culp_Hobby;X
+9521323;Minister of Security;Tom C. Clark;1945;1970;1999;ML;Compassionate Gentleman;Medium;Tom_C_Clark;X
+9521324;Minister of Security;William Merritt Steger;1960;1970;1999;ML;Silent Lawyer;Medium;William_Merritt_Steger;X
+9521325;Minister of Security;Frank Willis Mayborn;1936;1970;1999;SL;Silent Lawyer;Medium;Frank_W_Mayborn;X
+9521326;Minister of Security;William R. Poage;1936;1970;1999;SL;Back Stabber;Medium;William R Poage;X
+9521327;Minister of Security;Ima Hogg;1936;1970;1999;SL;Compassionate Gentleman;Medium;Ima_Hogg;X
+9521328;Minister of Security;Sarah T. Hughes;1936;1970;1999;SL;Crime Fighter;Medium;Sarah T Hughes;X
+9521329;Minister of Security;George B. Parr;1936;1970;1999;SL;Crooked Kleptocrat;Medium;George B Parr;X
+9521330;Minister of Security;Harold Barefoot Sanders Jr.;1952;1970;1999;SL;Crime Fighter;Medium;Harold Barefoot Sanders Jr;X
+9521331;Minister of Security;Don Yarborough;1955;1970;1999;SL;Compassionate Gentleman;Medium;Don_Yarborough;X
+9521332;Minister of Security;Graham B. Purcell Jr.;1955;1970;1999;SL;Back Stabber;Medium;Graham B Purcell Jr;X
+9521333;Minister of Security;Jovita Idar;1936;1970;1999;SD;Man of the People;Medium;Jovita_Idar;X
+9521334;Minister of Security;John Henry Faulk;1946;1970;1999;SD;Compassionate Gentleman;Medium;John_Henry_Faulk;X
+9521335;Minister of Security;Walter Cronkite;1950;1970;1999;SD;Compassionate Gentleman;Medium;Walter_Cronkite;X
+9521336;Minister of Security;Henry Barbosa Gonzalez;1957;1970;1999;SD;Crime Fighter;Medium;Henry_Gonzalez;X
+9521337;Minister of Security;Barbara Charline Jordan;1960;1970;1999;SD;Silent Lawyer;Medium;Barbara_Charline_Jordan;X
+9521338;Minister of Security;Adina Emilia De Zavala;1936;1970;1999;LE;Compassionate Gentleman;Medium;Adina Emilia De Zavala;X
+9521339;Minister of Security;Liz Carpenter;1942;1970;1999;LE;Crime Fighter;Medium;Liz Carpenter;X
+9521340;Minister of Security;Emma Tenayuca;1936;1970;1999;ST;Man of the People;Medium;Emma_Tenayuca;X
+9521341;Minister of Security;Elizabeth Benson;1936;1970;1999;ST;Efficient Sociopath;Medium;Elizabeth_Benson;X
+9521342;Head of Military Intelligence;Otis Massey;1933;1970;1999;PA;Dismal Enigma;Medium;M571006;X
+9521343;Head of Military Intelligence;James Preston Marley;1936;1952;1999;SC;Logistics Specialist;High;LJames_Preston_Marley;X
+9521344;Head of Military Intelligence;James H. Polk;1948;1970;1999;PA;Logistics Specialist;High;James H Polk;X
+9521345;Head of Military Intelligence;James Earl Rudder;1950;1970;1999;SL;Logistics Specialist;High;James Earl Rudder;X
+9521346;Head of Military Intelligence;O. C. Fisher;1936;1970;1999;SC;Technical Specialist;Medium;O C Fisher;X
+9521347;Head of Military Intelligence;Miriam A. Ferguson;1936;1970;1999;SC;Political Specialist;Medium;Miriam_Ferguson;X
+9521348;Head of Military Intelligence;Walter E. Rogers;1951;1970;1999;SC;Dismal Enigma;Medium;Walter E Rogers;X
+9521349;Head of Military Intelligence;Sid Williams Richardson;1936;1970;1999;ML;Industrial Specialist;Medium;Sid_Richardson;X
+9521350;Head of Military Intelligence;Sam Rayburn;1936;1970;1999;ML;Political Specialist;Medium;Sam_Rayburn;X
+9521351;Head of Military Intelligence;William Clements Jr.;1945;1970;1999;ML;Industrial Specialist;Medium;William_Perry_Clements;X
+9521352;Head of Military Intelligence;Clark W. Thompson;1947;1970;1999;ML;Political Specialist;Medium;Clark W Thompson;X
+9521353;Head of Military Intelligence;Ross Perot;1960;1970;1999;ML;Technical Specialist;Medium;Henry_Ross_Perot;X
+9521354;Head of Military Intelligence;Jesse H. Jones;1936;1970;1999;SL;Technical Specialist;Medium;unknownminister;X
+9521355;Head of Military Intelligence;Joe H. Eagle;1936;1970;1999;SL;Political Specialist;Medium;Joe H Eagle;X
+9521356;Head of Military Intelligence;Lauro Fred Cavazos Jr.;1960;1970;1999;SL;Technical Specialist;Medium;Lauro_Cavazos;X
+9521357;Head of Military Intelligence;Juanita Craft;1936;1970;1999;SD;Political Specialist;Medium;Juanita_Craft;X
+9521358;Head of Military Intelligence;Paul Patterson;1936;1970;1999;LE;Political Specialist;Medium;Paul Patterson;X
+9521359;Head of Military Intelligence;Homer Brooks;1936;1970;1999;ST;Political Specialist;Medium;Homer_Brooks;X
+9521360;Chief of Staff;Claude Birkhead;1936;1950;1999;ML;School of Fire Support;High;L60035;X
+9521361;Chief of Staff;George F. Moore;1941;1951;1999;PA;School of Defence;High;Moore_GF;X
+9521362;Chief of Staff;Walton Walker;1938;1959;1999;PA;School of Manoeuvre;High;L60361;X
+9521363;Chief of Staff;Innis P. Swift;1936;1952;1999;PA;School of Manoeuvre;High;LInnis_Palmer_Swift;X
+9521364;Chief of Staff;Clyde D. Eddleman;1950;1970;1999;SC;School of Psychology;High;L60143;X
+9521365;Chief of Staff;Ernest O. Thompson;1936;1962;1999;ML;School of Psychology;High;LErnest_Othmer_Thompson;X
+9521366;Chief of Staff;Thomas W. Dunn;1950;1970;1999;ML;School of Fire Support;High;LThomas_Weldon_Dunn;X
+9521367;Chief of Army;Thomas W. Dunn;1950;1970;1999;ML;Decisive Battle Doctrine;High;LThomas_Weldon_Dunn;X
+9521368;Chief of Staff;Bruce Palmer Jr.;1956;1970;1999;ML;Commando Doctrine Staff;High;TEX_Palmer;X
+9521369;Chief of Staff;Preston Weatherred;1936;1949;1999;SL;School of Mass Combat;High;LPreston_Alonzo_Weatherred;X
+9521370;Chief of Staff;Eligio de la Garza;1952;1970;1999;SD;School of Fire Support;Medium;Kika;X
+9521371;Chief of Army;Claude Birkhead;1936;1950;1999;ML;Decisive Battle Doctrine;High;L60035;X
+9521372;Chief of Army;William H. Simpson;1941;1958;1999;PA;Elastic Defence Doctrine;High;L60331;X
+9521373;Chief of Army;Walton Walker;1938;1959;1999;PA;Decisive Battle Doctrine;High;L60361;X
+9521374;Chief of Army;James F. McKinley;1933;1941;1999;SC;Old Cavalry General;High;LJames_Fuller_McKinley;X
+9521375;Chief of Staff;William H. Simpson;1938;1958;1999;PA;School of Psychology;High;L60331;X
+9521376;Chief of Army;James H. Polk;1956;1970;1999;PA;Armoured Spearhead Doctrine;High;James H Polk;X
+9521377;Chief of Army;Robert Henry Lewis;1936;1954;1999;ML;Static Defence Doctrine;High;LRobert_Henry_Lewis;X
+9521378;Chief of Staff;Delk M. Oden;1946;1970;1999;SC;School of Manoeuvre;High;LDelk_McCorkle_Oden;X
+9521379;Chief of Army;Preston Weatherred;1936;1949;1999;SL;Elastic Defence Doctrine;High;LPreston_Alonzo_Weatherred;X
+9521380;Chief of Army;James Earl Rudder;1950;1970;1999;SL;Commando Doctrine Army;High;Rudder;X
+9521381;Chief of Army;Romus Burgin;1950;1970;1999;SD;Static Defence Doctrine;Medium;Romus Burgin;X
+9521382;Chief of Army;Euell Theophilus Gibbons;1936;1970;1999;ST;Guns and Butter Doctrine;Medium;Euell_Gibbons;X
+9521383;Chief of Navy;David F. Sellers;1933;1944;1999;PA;Open Seas Doctrine;High;SellersTX;X
+9521384;Chief of Navy;Chester Nimitz;1936;1955;1999;PA;Indirect Approach Doctrine;High;L60448;X
+9521385;Chief of Navy;Harry Asher Badt;1936;1954;1999;SC;Hydrographic Service Proponent;High;LHarry_Asher_Badt;X
+9521386;Minister of Armament;Samuel M. Robinson;1931;1952;1999;ML;Brilliant Marine Engineer;High;Samuel Murray Robinson;X
+9521387;Chief of Navy;Stuart S. Murray;1941;1967;1999;ML;Indirect Approach Doctrine;High;MurrayTX;X
+9521388;Chief of Navy;Homer Brooks;1936;1970;1999;ST;Base Control Doctrine;Medium;Homer_Brooks;X
+9521389;Chief of Air Force;Gabriel Disosway;1948;1970;1999;SC;Tactical Aviation Doctrine;High;LGabriel_Poillon_Disosway;X
+9521390;Chief of Air Force;Claire Chennault;1936;1958;1999;PA;Air Superiority Doctrine;High;Claire_Lee_Chennault;X
+9521391;Chief of Air Force;Barney M. Giles;1938;1962;1999;SC;Carpet Bombing Doctrine;High;L60517;X
+9521392;Chief of Air Force;David 'Tex' Hill;1948;1970;1999;ML;Air Superiority Doctrine;High;Tex_Hill;X
+9521393;Chief of Air Force;Archie J. Old Jr.;1950;1970;1999;ML;Carpet Bombing Doctrine;High;LArchie_J_Old_Jr;X
+9521394;Chief of Air Force;Ira Eaker;1938;1965;1999;PA;Army Aviation Doctrine;High;Ira_C_Eaker;X
+9521395;Chief of Air Force;Paul Patterson;1936;1970;1999;LE;Army Aviation Doctrine;Medium;Paul Patterson;X
+9521396;Chief of Air Force;Homer Brooks;1936;1970;1999;ST;Army Aviation Doctrine;Medium;Homer_Brooks;X
+9521397;Head of Government;Ernest O. Thompson;1938;1966;1999;ML;Smiling Oilman;High;Thompson EO;X
+9521398;Foreign Minister;Russell Vittrup;1952;1970;1999;ML;General Staffer;High;LRussell_Lowell_Vittrup;X
+9521399;Minister of Armament;Walter Braxton Pyron;1936;1951;1999;SL;Oil Baron;High;LWalter_Braxton_Pyron;X
+9521400;Minister of Armament;John R. Perry;1941;1963;1999;ML;Battle Fleet Proponent;High;John R Perry;X
+9521401;Minister of Armament;James Kerr Crain;1936;1949;1999;ML;Military Entrepreneur;High;LJames_Kerr_Crain;X
+9521402;Minister of Security;James Earl Rudder;1950;1970;1999;SL;Man of the People;High;James Earl Rudder;X
+9521403;Head of Military Intelligence;Forrest Rosecrans Biard;1953;1970;1999;ML;Naval Intelligence Specialist;High;MForrest_Rosecrans_Biard;X
+9521404;Head of Military Intelligence;Gerald Alford Counts;1942;1959;1999;SC;Industrial Specialist;High;LGerald_Alford_Counts;X
+9521405;Head of Military Intelligence;William H. Simpson;1937;1958;1999;PA;Logistics Specialist;High;L60331;X
+9521406;Chief of Staff;Albert S. Johnson;1943;1962;1999;ML;School of Manoeuvre;High;LAlbert_Sidney_Johnson;X
+9521407;Chief of Staff;Joseph S. Bleymaier;1958;1970;1999;ML;Strategic Missile Focus;High;LJoseph_Sylvester_Bleymaier;X
+9521408;Chief of Staff;Kearie Lee Berry;1947;1961;1999;SC;School of Defence;High;LKearie_Lee_Berry;X
+9521409;Chief of Staff;Albert B. Crowther;1947;1962;1999;SC;School of Fire Support;High;LAlbert_Bartlett_Crowther;X
+9521410;Chief of Staff;Andrew Davis Bruce;1942;1964;1999;SC;School of Fire Support;High;L60068;X
+9521411;Chief of Army;Andrew Davis Bruce;1943;1964;1999;SC;Doctrine of Autonomy;High;L60068;X
+9521412;Minister of Armament;Andrew Davis Bruce;1943;1964;1999;SC;Reformer;High;L60068;X
+9521413;Chief of Staff;Alvin Luedecke;1951;1970;1999;SC;Strategic Missile Focus;High;LuedeckeTX;X
+9521414;Head of Military Intelligence;Alvin Luedecke;1943;1970;1999;SC;Technical Specialist;High;LuedeckeTX;X
+9521415;Chief of Staff;Samuel T. Williams;1945;1967;1999;PA;School of Mass Combat;High;ST Williams;X
+9521416;Chief of Army;Samuel T. Williams;1951;1967;1999;PA;Guns and Butter Doctrine;High;ST Williams;X
+9521417;Chief of Staff;John C. Oakes;1954;1970;1999;PA;School of Fire Support;High;Oakes;X
+9521418;Chief of Army;Harry H. Johnson;1943;1965;1999;SL;Old Cavalry General;High;L60224;X
+9521419;Chief of Army;Clayton P. Kerr;1947;1970;1999;SL;Armoured Spearhead Doctrine;High;Kerr;X
+9521420;Minister of Armament;Clayton P. Kerr;1947;1970;1999;SL;Reformer;High;Kerr;X
+9521421;Chief of Army;Jack Whitehead Heard;1939;1957;1999;ML;Armoured Spearhead Doctrine;High;LJack_Whitehead_Heard;X
+9521422;Minister of Armament;Jack Whitehead Heard;1939;1957;1999;ML;Tank Proponent;High;LJack_Whitehead_Heard;X
+9521423;Chief of Army;Robert W. Colglazier Jr.;1951;1970;1999;ML;Guns and Butter Doctrine;High;Colglazier;X
+9521424;Head of Military Intelligence;Robert W. Colglazier Jr.;1951;1970;1999;ML;Logistics Specialist;High;Colglazier;X
+9521425;Chief of Army;Richard B. Dunbar;1938;1954;1999;SC;Combat Engineering Doctrine;High;LRichard_B_Dunbar;X
+9521426;Chief of Army;John B. Coulter;1946;1961;1999;SC;Old Cavalry General;High;L60110;X
+9521427;Head of Military Intelligence;John B. Coulter;1941;1961;1999;SC;Logistics Specialist;High;L60110;X
+9521428;Chief of Army;John H. Collier;1946;1968;1999;SC;Armoured Spearhead Doctrine;High;L60103;X
+9521429;Chief of Army;Clyde D. Eddleman;1950;1970;1999;SC;Elastic Defence Doctrine;High;L60143;X
+9521430;Chief of Army;Carl L. Phinney;1953;1970;1999;SC;Guns and Butter Doctrine;High;LCarl_L_Phinney;X
+9521431;Chief of Navy;Glynn Donaho;1949;1970;1999;SL;Indirect Approach Doctrine;High;Donaho;X
+9521432;Chief of Navy;Dick H. Guinn;1951;1970;1999;SL;Power Projection Doctrine;High;LDick_Henry_Guinn;X
+9521433;Chief of Air Force;Dick H. Guinn;1951;1970;1999;SL;Naval Aviation Doctrine;High;LDick_Henry_Guinn;X
+9521434;Chief of Navy;William R. Munroe;1938;1956;1999;ML;Coastal Defence Doctrine;High;LWilliam_Robert_Munroe;X
+9521435;Head of Military Intelligence;William R. Munroe;1936;1956;1999;ML;Naval Intelligence Specialist;High;LWilliam_Robert_Munroe;X
+9521436;Chief of Navy;John T. Walker;1940;1957;1999;ML;Base Control Doctrine;High;Walker JT;X
+9521437;Chief of Navy;Adolphus Andrews;1935;1949;1999;SC;Decisive Naval Battle Doctrine;High;LAdolphus_Andrews;X
+9521438;Chief of Navy;Oliver P. Smith;1940;1957;1999;PA;Base Control Doctrine;High;Oliver_Smith;X
+9521439;Chief of Navy;William Raborn;1949;1970;1999;PA;Power Projection Doctrine;High;Raborn;X
+9521440;Chief of Air Force;Douglas Corrigan;1936;1970;1999;SL;Vertical Envelopment Doctrine;High;MDouglas_Corrigan;X
+9521441;Chief of Air Force;Davenport Johnson;1940;1960;1999;ML;Army Aviation Doctrine;High;LDavenport_Johnson;X
+9521442;Chief of Air Force;Ford O. Rogers;1942;1964;1999;ML;Naval Aviation Doctrine;High;LFord_Ovid_Rogers;X
+9521443;Chief of Air Force;Walter Todd;1952;1970;1999;ML;Tactical Aviation Doctrine;High;LWalter_Edwin_Todd;X
+9521444;Head of Military Intelligence;Walter Todd;1947;1970;1999;ML;Dismal Enigma;High;LWalter_Edwin_Todd;X
+9521445;Chief of Air Force;Gerald Keeling;1954;1970;1999;ML;Aviation Organizer;High;LGerald_Fay_Keeling;X
+9521446;Chief of Air Force;Benjamin F. Giles;1939;1956;1999;SC;Vertical Envelopment Doctrine;High;LBenjamin_Franklin_Giles;X
+9521447;Chief of Air Force;Charles C. Chauncey;1936;1959;1999;SC;Aviation Organizer;High;LCharles_Carl_Chauncey;X
+9521448;Chief of Air Force;Frank Lackland;1936;1943;1999;PA;Army Aviation Doctrine;High;LFrank_Dorwin_Lackland;X
+9521449;Chief of Air Force;Roger M. Ramey;1947;1970;1999;PA;Naval Aviation Doctrine;High;LRoger_Maxwell_Ramey;X
+9521450;Chief of Air Force;Arthur C. Agan Jr.;1948;1970;1999;PA;Air Superiority Doctrine;High;Agan;X

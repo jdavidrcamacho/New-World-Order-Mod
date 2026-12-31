@@ -35,3 +35,76 @@ CXB;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 610121;Minister of Security;Ma Hongkui;1923;1949;1949;PA;Prince of Terror;Medium;947;X
 610122;Chief of Staff;Ma Hongkui;1923;1949;1949;PA;School of Defence;Medium;947;X
 610123;Chief of Army;Ma Hongkui;1923;1949;1949;PA;Guns and Butter Doctrine;Medium;947;X
+9504218;Head of State;Ma Lin;1936;1945;1999;SC;Insignificant Layman;High;M750058;X
+9504219;Head of Government;Ma Lin;1936;1945;1999;SC;Silent Workhorse;High;M750058;X
+9504220;Minister of Security;Ma Lin;1936;1945;1999;SC;Man of the People;High;M750058;X
+9504221;Head of State;Hu Songshan;1936;1956;1999;SC;Benevolent Gentleman;High;kai_husongshan;X
+9504222;Head of Government;Hu Songshan;1936;1956;1999;SC;Spiritual Leader;High;kai_husongshan;X
+9504223;Foreign Minister;Hu Songshan;1936;1956;1999;SC;Great Compromiser;High;kai_husongshan;X
+9504224;Minister of Security;Hu Songshan;1936;1956;1999;SC;Health and Safety;High;kai_husongshan;X
+9504225;Head of Government;Ma Fuxiang;1936;1942;1999;PA;Respected War Hero;High;M750059;X
+9504226;Head of State;Ma Hongbin;1936;1961;1999;PA;Stern Imperialist;High;L50236;X
+9504227;Minister of Armament;Ma Hongkui;1936;1970;1999;PA;Corrupt Kleptocrat;High;M750054;X
+9504228;Head of State;Ma Bufang;1936;1970;1999;FA;Ruthless Powermonger;High;M750052;X
+9504229;Head of Government;Ma Bufang;1936;1970;1999;FA;Flamboyant Tough Guy;High;M750052;X
+9504230;Minister of Armament;Ma Bufang;1936;1970;1999;FA;Planned Economy Proponent;High;M750052;X
+9504231;Chief of Navy;Ma Bufang;1936;1970;1999;FA;Coastal Defence Doctrine;High;M750052;X
+9504232;Chief of Air Force;Ma Bufang;1936;1970;1999;FA;Aviation Organizer;High;M750052;X
+9504233;Head of State;Liu Zhidan;1936;1970;1999;LWR;Die-hard Reformer;High;L76325;X
+9504234;Head of Government;Liu Zhidan;1936;1970;1999;LWR;Reformist Soldierhog;High;L76325;X
+9504235;Head of Military Intelligence;Liu Zhidan;1936;1970;1999;LWR;Political Specialist;High;L76325;X
+9504236;Chief of Staff;Liu Zhidan;1936;1970;1999;LWR;School of Psychology;High;L76325;X
+9504237;Chief of Army;Liu Zhidan;1936;1970;1999;LWR;Doctrine of Autonomy;High;L76325;X
+9504238;Head of Government;Ma Shaowu;1936;1949;1999;PA;Backroom Backstabber;High;M750062;X
+9504239;Minister of Armament;Ma Shaowu;1936;1949;1999;PA;Military Entrepreneur;High;M750062;X
+9504240;Minister of Security;Ma Shaowu;1936;1949;1999;PA;Efficient Sociopath;High;M750062;X
+9504241;Head of Government;Ma Zhongying;1936;1970;1999;PA;Old General;High;L153003;X
+9504242;Minister of Security;Ma Zhongying;1936;1970;1999;PA;Prince of Terror;High;L153003;X
+9504243;Head of Military Intelligence;Ma Zhongying;1936;1970;1999;PA;Dismal Enigma;High;L153003;X
+9504244;Chief of Army;Ma Zhongying;1936;1970;1999;PA;Decisive Battle Doctrine;High;L153003;X
+9504245;Chief of Air Force;Ma Zhongying;1936;1970;1999;PA;Army Aviation Doctrine;High;L153003;X
+9504246;Head of Government;Yulbars Khan;1936;1970;1999;FA;Backroom Backstabber;High;M72017;X
+9504247;Chief of Staff;Yulbars Khan;1936;1970;1999;FA;School of Defence;High;M72017;X
+9504248;Foreign Minister;Zhang Fengjiu;1936;1952;1999;SD;Biased Intellectual;High;MZhang_Fengjiu;X
+9504249;Minister of Armament;Zhang Fengjiu;1936;1952;1999;SD;Resource Industrialist;High;MZhang_Fengjiu;X
+9504250;Minister of Security;Zhang Fengjiu;1936;1952;1999;SD;Silent Lawyer;High;MZhang_Fengjiu;X
+9504251;Foreign Minister;Han Youwen;1949;1970;1999;SL;General Staffer;High;LHan_Youwen;X
+9504252;Minister of Security;Han Youwen;1949;1970;1999;SL;Crime Fighter;High;LHan_Youwen;X
+9504253;Foreign Minister;Ma Liangjun;1936;1957;1999;SC;Apologetic Clerk;High;MMa_Liangjun;X
+9504254;Foreign Minister;Ma Xizhen;1940;1970;1999;SC;General Staffer;High;LMa_Xizhen;X
+9504255;Minister of Armament;Ma Fuchen;1936;1969;1999;SC;Administrative Genius;High;MMa_Fuchen;X
+9504256;Minister of Security;Ma Fuchen;1936;1969;1999;SC;Man of the People;High;MMa_Fuchen;X
+9504257;Head of Military Intelligence;Ma Fuchen;1936;1969;1999;SC;Industrial Specialist;High;MMa_Fuchen;X
+9504258;Minister of Armament;Tian Jiongjin;1936;1970;1999;SC;Theoretical Scientist;High;MTien_Chung-chin;X
+9504259;Minister of Security;Tian Jiongjin;1936;1970;1999;SC;Compassionate Gentleman;High;MTien_Chung-chin;X
+9504260;Minister of Armament;Dalelkhan Sugirbayev;1940;1970;1999;SC;Industrialiser;High;LDalelkhan_Sugirbayev;X
+9504261;Minister of Security;Dalelkhan Sugirbayev;1940;1970;1999;SC;Man of the People;High;LDalelkhan_Sugirbayev;X
+9504262;Head of Military Intelligence;Dalelkhan Sugirbayev;1940;1970;1999;SC;Industrial Specialist;High;LDalelkhan_Sugirbayev;X
+9504263;Minister of Armament;Yang Feixia;1936;1961;1999;FA;Construction Magnate;High;MYang_Feixia;X
+9504264;Minister of Security;Yang Feixia;1936;1961;1999;FA;Compassionate Gentleman;High;MYang_Feixia;X
+9504265;Minister of Security;Ma Tingxian;1936;1966;1999;PA;Back Stabber;High;MMa_Tingxian;X
+9504266;Chief of Staff;Ma Quanliang;1936;1966;1999;SC;School of Mass Combat;High;LMa_Quanliang;X
+9504267;Minister of Security;Ma Quanliang;1936;1966;1999;SC;Crime Fighter;High;LMa_Quanliang;X
+9504268;Chief of Staff;Lu Zhongliang;1936;1970;1999;SC;School of Fire Support;High;LLu_Zhongliang;X
+9504269;Chief of Staff;Ma Jiyuan;1944;1970;1999;SC;School of Manoeuvre;High;M750061;X
+9504270;Chief of Army;Ma Jiyuan;1944;1970;1999;SC;Armoured Spearhead Doctrine;High;M750061;X
+9504271;Chief of Staff;Ma Dongjing;1941;1970;1999;PA;School of Fire Support;High;LMa_Dunjing1910;X
+9504272;Chief of Air Force;Ma Dongjing;1941;1970;1999;PA;Air Defence Doctrine;High;LMa_Dunjing1910;X
+9504273;Head of Military Intelligence;Ma Dongjing;1941;1970;1999;PA;Technical Specialist;High;LMa_Dunjing1910;X
+9504274;Chief of Staff;Ma Chengxiang;1949;1970;1999;PA;School of Manoeuvre;High;LMa_Chengxiang;X
+9504275;Foreign Minister;Ma Chengxiang;1949;1970;1999;PA;The Cloak N Dagger Schemer;High;LMa_Chengxiang;X
+9504276;Chief of Staff;Ma Buqing;1936;1970;1999;FA;School of Defence;High;M750053;X
+9504277;Chief of Army;Ma Buqing;1936;1970;1999;FA;Guns and Butter Doctrine;High;M750053;X
+9504278;Minister of Armament;Ma Buqing;1936;1970;1999;FA;Industrialiser;High;M750053;X
+9504279;Minister of Security;Ma Buqing;1936;1970;1999;FA;Crooked Kleptocrat;High;M750053;X
+9504280;Chief of Army;Zhang Peiyuan;1936;1965;1999;SC;Doctrine of Autonomy;High;LZhang_Peiyuan;X
+9504281;Head of Military Intelligence;Zhang Peiyuan;1936;1965;1999;SC;Logistics Specialist;High;LZhang_Peiyuan;X
+9504282;Chief of Army;Ma Dunjing;1943;1970;1999;SC;Elastic Defence Doctrine;High;LMa_Dunjing1906;X
+9504283;Chief of Navy;Ma Dunjing;1943;1970;1999;SC;Riverine Warfare Doctrine;High;LMa_Dunjing1906;X
+9504284;Chief of Army;Wang Zhiqi;1943;1970;1999;PA;Static Defence Doctrine;High;LWang_Zhiqi;X
+9504285;Chief of Army;Ma Biao;1936;1955;1999;PA;Old Cavalry General;High;LMa_Biao;X
+9504286;Minister of Security;Ma Biao;1936;1955;1999;PA;Secret Police Chief;High;LMa_Biao;X
+9504287;Chief of Army;Sheng Shicai;1936;1964;1999;PA;Guns and Butter Doctrine;High;unknownminister;X
+9504288;Foreign Minister;Ma Hetian;1935;1962;1999;SL;Biased Intellectual;High;MMa_Hetian;X
+9504289;Minister of Security;Ma Hetian;1935;1962;1999;SL;Man of the People;High;MMa_Hetian;X
+9504290;Head of Military Intelligence;Ma Hetian;1935;1962;1999;SL;Political Specialist;High;MMa_Hetian;X

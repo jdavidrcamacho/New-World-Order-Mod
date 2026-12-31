@@ -84,3 +84,8 @@ MAL;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 695133;Chief of Army;Moussa Traoré;1985;1992;2020;PA;Guns and Butter Doctrine;Medium;MAL1;X
 695134;Chief of Navy;Moussa Traoré;1985;1992;2020;PA;Open Seas Doctrine;Medium;MAL1;X
 695135;Chief of Air Force;Moussa Traoré;1985;1992;2020;PA;Vertical Envelopment Doctrine;Medium;MAL1;X
+9510966;Chief of Staff;Pierre Charles Cournaire;1936;1964;1999;SL;School of Fire Support;Medium;unknownminister;x
+9510967;Chief of Army;Jean-Louis Beyries;1936;1964;1999;SL;Guns and Butter Doctrine;Medium;unknownminister;x
+9510968;Head of State;Pierre Charles Cournaire;1943;1964;1999;SL;Insignificant Layman;High;unknownminister;x
+9510969;Head of Government;Jean-Louis Beyries;1938;1964;1999;SL;Naive Optimist;High;unknownminister;x
+9510970;Foreign Minister;Jean-Louis Beyries;1936;1964;1999;PA;General Staffer;High;unknownminister;x

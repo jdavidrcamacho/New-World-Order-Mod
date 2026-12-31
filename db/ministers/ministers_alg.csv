@@ -78,3 +78,52 @@ ALG;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 450126;Chief of Army;Abdellah Belhouchet;1980;2013;2013;LWR;Decisive Battle Doctrine;High;ALG4;X
 450127;Chief of Navy;Abdellah Belhouchet;1980;2013;2013;LWR;Indirect Approach Doctrine;High;ALG4;X
 450128;Chief of Air Force;Abdellah Belhouchet;1980;2013;2013;LWR;Air Superiority Doctrine;High;ALG4;X
+9500110;Head of State;Akhemuk ag Ihemma;1936;1964;1999;PA;Pig-headed Isolationist;High;Ihemma;x
+9500111;Head of Government;Dassine Oult Yemma;1936;1964;1999;PA;Flamboyant Tough Guy;High;Yemma;x
+9500112;Head of Government;Rabnala Oult Lekal;1940;1964;1999;PA;Old General;High;KaiserreichRabnala;x
+9500113;Foreign Minister;Mokhtar Kodogo;1936;1964;1999;PA;Apologetic Clerk;Very High;unknown;x
+9500114;Foreign Minister;Attaher ag Illi;1936;1964;1999;PA;The Cloak N Dagger Schemer;High;Illi;x
+9500115;Foreign Minister;Akhemuk ag Ihemma;1936;1964;1999;PA;Ideological Crusader;Very High;Ihemma;x
+9500116;Foreign Minister;Bayy ag Akhemuk;1936;1964;1999;PA;Biased Intellectual;High;KaiserreichTuareg6;x
+9500117;Foreign Minister;Rabnala Oult Lekal;1939;1964;1999;PA;General Staffer;Very High;KaiserreichRabnala;x
+9500118;Foreign Minister;Dassine Oult Yemma;1936;1964;1999;PA;Great Compromiser;High;Yemma;x
+9500119;Foreign Minister;Zodi Ikhia;1939;1964;1999;PA;iron fisted brute;Very High;unknown;x
+9500120;Minister of Armament;Dassine Oult Yemma;1936;1964;1999;PA;Laissez-Faire Capitalist;Very High;Yemma;x
+9500121;Minister of Armament;Akhemuk ag Ihemma;1936;1964;1999;PA;Administrative Genius;High;Ihemma;x
+9500122;Minister of Armament;Bayy ag Akhemuk;1936;1964;1999;PA;Theoretical Scientist;High;KaiserreichTuareg6;x
+9500123;Minister of Armament;Rabnala Oult Lekal;1939;1964;1999;PA;Military Entrepreneur;Very High;KaiserreichRabnala;x
+9500124;Minister of Armament;Ag Mohammed Wau Teguidda Kaocen;1936;1964;1999;PA;Tank Proponent;Very High;Kaocen;x
+9500125;Minister of Armament;Meslar ag Amayas;1936;1964;1999;PA;Infantry Proponent;Very High;KaiserreichTuareg3;x
+9500126;Minister of Armament;Mokhtar Kodogo;1936;1964;1999;PA;Strategic Air Proponent;Very High;unknown;x
+9500127;Minister of Armament;Zodi Ikhia;1939;1964;1999;PA;Resource Industrialist;Very High;unknown;x
+9500128;Minister of Armament;Attaher ag Illi;1936;1964;1999;PA;Corrupt Kleptocrat;High;Illi;x
+9500129;Minister of Armament;`Umaru Agg-Ibrahim;1936;1964;1999;PA;Submarine Proponent;Very High;unknown;x
+9500130;Minister of Armament;Intalla ag Attaher;1936;1964;1999;PA;air to ground proponent;Very High;KaiserreichTuareg7;x
+9500131;Minister of Security;Intalla ag Attaher;1936;1964;1999;PA;Crime Fighter;High;KaiserreichTuareg5;x
+9500132;Minister of Security;Dassine Oult Yemma;1936;1964;1999;PA;Man of the People;High;Yemma;x
+9500133;Minister of Security;Rabnala Oult Lekal;1936;1964;1999;PA;Efficient Sociopath;High;KaiserreichRabnala;x
+9500134;Minister of Security;Zodi Ikhia;1939;1964;1999;PA;Prince of Terror;Very High;unknown;x
+9500135;Minister of Security;Akhemuk ag Ihemma;1936;1964;1999;PA;Silent Lawyer;Very High;Ihemma;x
+9500136;Minister of Security;Attaher ag Illi;1936;1964;1999;PA;Crooked Kleptocrat;High;Illi;x
+9500137;Minister of Security;Bayy ag Akhemuk;1936;1964;1999;PA;Compassionate Gentleman;Very High;KaiserreichTuareg6;x
+9500138;Minister of Security;Ag Mohammed Wau Teguidda Kaocen;1936;1964;1999;PA;Back Stabber;Very High;Kaocen;x
+9500139;Head of Military Intelligence;Dassine Oult Yemma;1936;1964;1999;PA;Political Specialist;Very High;Yemma;x
+9500140;Head of Military Intelligence;Bayy ag Akhemuk;1936;1964;1999;PA;Technical Specialist;High;KaiserreichTuareg6;x
+9500141;Head of Military Intelligence;Attaher ag Illi;1936;1964;1999;PA;Dismal Enigma;High;Illi;x
+9500142;Head of Military Intelligence;Rabnala Oult Lekal;1939;1964;1999;PA;Logistics Specialist;Very High;KaiserreichRabnala;x
+9500143;Head of Military Intelligence;Zodi Ikhia;1939;1964;1999;PA;Industrial Specialist;Very High;unknown;x
+9500144;Chief of Staff;Akhemuk ag Ihemma;1936;1964;1999;PA;School of Manoeuvre;High;Ihemma;x
+9500145;Chief of Staff;Meslar ag Amayas;1936;1964;1999;PA;School of Mass Combat;Very High;KaiserreichTuareg3;x
+9500146;Chief of Staff;Ag Mohammed Wau Teguidda Kaocen;1936;1964;1999;PA;School of Fire Support;Very High;Kaocen;x
+9500147;Chief of Staff;Intalla ag Attaher;1936;1964;1999;PA;School of Defence;Very High;KaiserreichTuareg7;x
+9500148;Chief of Staff;Rabnala Oult Lekal;1939;1964;1999;PA;School of Psychology;High;KaiserreichRabnala;x
+9500149;Chief of Army;Akhemuk ag Ihemma;1936;1964;1999;PA;Elastic Defence Doctrine;High;Ihemma;x
+9500150;Chief of Army;Meslar ag Amayas;1936;1964;1999;PA;Decisive Battle Doctrine;Very High;KaiserreichTuareg3;x
+9500151;Chief of Army;Ag Mohammed Wau Teguidda Kaocen;1936;1964;1999;PA;Armoured Spearhead Doctrine;Very High;Kaocen;x
+9500152;Chief of Army;Intalla ag Attaher;1936;1964;1999;PA;Static Defence Doctrine;Very High;KaiserreichTuareg7;x
+9500153;Chief of Army;Rabnala Oult Lekal;1939;1964;1999;PA;Guns and Butter Doctrine;Very High;KaiserreichRabnala;x
+9500154;Chief of Navy;`Umaru Agg-Ibrahim;1936;1964;1999;PA;Indirect Approach Doctrine;Very High;unknown;x
+9500155;Chief of Navy;Axamuk ag lhemma;1936;1964;1999;PA;Base Control Doctrine;High;KaiserreichTuareg8;x
+9500156;Chief of Air Force;Intalla ag Attaher;1936;1964;1999;PA;Army Aviation Doctrine;High;KaiserreichTuareg7;x
+9500157;Chief of Air Force;Mokhtar Kodogo;1936;1964;1999;PA;Carpet Bombing Doctrine;Very High;unknown;x
+9500158;Chief of Air Force;Axamuk ag lhemma;1936;1964;1999;PA;Vertical Envelopment Doctrine;High;KaiserreichTuareg8;x

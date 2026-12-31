@@ -7,3 +7,13 @@ AZB;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 460006;Sahmid Bey Mehmandarov Naval College;T9605;2;1900;2000;small_taskforce_tactics;submarine_tactics;seamanship;naval_training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 460007;Sahmid Bey Mehmandarov College of Air Warfare;T9605;3;1930;2000;bomber_tactics;piloting;fighter_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 460008;Samad bey Mehmandarov;100264;3;1913;1931;small_unit_tactics;individual_courage;infantry_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000256;Azerbaijani Air Force;T_AZB_AirForce;3;1930;2000;aeronautics;fighter_design;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000257;Caucasus and Mercury Shipping Co.;T_AZB_Caspian_Shipping_Company;4;1858;2000;naval_engineering;general_equipment;technical_efficiency;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000258;Aslan Vezirov;T_AZB_Aslan_Vezirov;4;1946;2000;small_unit_tactics;individual_courage;infantry_focus;chemistry;general_equipment;training;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000259;Azerbaijani Central Arsenal;T_AZB_Arsenal;3;1930;2000;artillery;mechanics;general_equipment;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000260;Hasan Abdullayev;T_AZB_Hasan_Abdullayev;5;1948;2000;mathematics;electronics;chemistry;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000261;Habib bey Salimov;T_AZB_Habib_Salimov;3;1930;1946;small_unit_tactics;decentralized_execution;maneuver_tactics;cavalry_tactics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000262;Kerim Kerimov;T_AZB_Kerim_Kerimov;5;1945;2000;rocketry;aeronautics;mechanics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000263;Zuleykha Seyidmammadova;T_AZB_Zuleykha_Seyidmammadova;3;1938;1955;fighter_tactics;bomber_tactics;piloting;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000264;Baku Maritime College;T_AZB_Azerbaijan_Marine_Academy;2;1921;1944;naval_engineering;small_taskforce_tactics;seamanship;naval_training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000265;Rüstam Shikhlinski;T_AZB_Rustam_Shikhlinski;5;1920;1943;centralized_execution;infantry_focus;artillery;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

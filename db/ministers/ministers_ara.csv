@@ -123,3 +123,26 @@ ARA;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 560123;Head of State;Nazim al-Kudsi;1961;1964;1964;SD;Powerhungry Demagogue;Medium;M430210;X
 560124;Head of Government;Maarouf al-Dawalibi;1961;1964;1964;SD;Political Protege;Medium;M430211;X
 560125;Head of Government;Bashir al-Azma;1962;1964;1964;SD;Political Protege;Medium;M430212;X
+9500183;Head of State;M.M. Paruq I;1936;1964;1999;NS;Insignificant Layman;High;unknownminister;x
+9500184;Head of Government;MustaPa an-Nahhas Pasha;1936;1964;1999;NS;Flamboyant Tough Guy;High;M512005;x
+9500185;Foreign Minister;Ali Mahir Pasha;1936;1964;1999;NS;Great Compromiser;High;M512002;x
+9500186;Minister of Armament;Muhammad Mahmoud Pasha;1936;1964;1999;NS;Resource Industrialist;High;M512017;x
+9500187;Minister of Security;Romarcos Hanna Pasha;1936;1964;1999;NS;Crime Fighter;Medium;unknownminister;x
+9500188;Head of Military Intelligence;Mohammed Hilmi Issa;1936;1964;1999;NS;Dismal Enigma;Medium;unknownminister;x
+9500189;Chief of Staff;Hassan Sabry Pasha;1936;1964;1999;NS;School of Defence;Medium;M512007;x
+9500190;Chief of Army;Mohammed Naguib;1936;1964;1999;NS;Decisive Battle Doctrine;High;M512088;x
+9500191;Chief of Navy;Abdallah Ziwar Pasha;1936;1964;1999;NS;Indirect Approach Doctrine;Medium;unknownminister;x
+9500192;Chief of Air Force;Abdelhamid Soliman;1936;1964;1999;NS;Air Superiority Doctrine;Medium;unknownminister;x
+9500193;Head of State;Emile Eddeh;1936;1964;1999;FA;Pig-headed Isolationist;High;unknownminister;x
+9500194;Head of State;M.M. Abdullah I;1936;1964;1999;SD;Autocratic Charmer;High;unknownminister;x
+9500195;Head of Government;Kayreddin al-Ahdab;1936;1964;1999;FA;Naive Optimist;High;unknownminister;x
+9500196;Foreign Minister;Abdallah Aref al-Yafi;1936;1964;1999;FA;General Staffer;High;unknownminister;x
+9500197;Foreign Minister;Samir al-RiPai;1936;1964;1999;SD;Apologetic Clerk;High;unknownminister;x
+9500198;Minister of Armament;Kayreddin al-Ahdab;1936;1964;1999;FA;laissez-faire capitalist;Medium;unknownminister;x
+9500199;Minister of Security;Nassim Majdalany;1936;1964;1999;FA;ComPassionate Gentleman;Medium;unknownminister;x
+9500200;Head of Military Intelligence;Kayreddin al-Ahdab;1936;1964;1999;FA;Technical Specialist;Medium;unknownminister;x
+9500201;Chief of Staff;Antoine Harb;1936;1964;1999;FA;School of Mass Combat;Medium;unknownminister;x
+9500202;Chief of Army;Jamil Lahoud;1936;1964;1999;FA;Armoured Spearhead Doctrine;Medium;unknownminister;x
+9500203;Chief of Army;Nair al-JaPaar;1936;1964;1999;SD;Guns and Butter Doctrine;Medium;unknownminister;x
+9500204;Chief of Navy;Nabil Jad;1936;1964;1999;FA;Open Seas Doctrine;Medium;unknownminister;x
+9500205;Chief of Air Force;Slimane NaouPai;1936;1964;1999;FA;Army Aviation Doctrine;Medium;unknownminister;x

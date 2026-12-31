@@ -15,3 +15,11 @@ TUR;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 45014;Istanbul University;T3513;4;1900;2000;mechanics;chemistry;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 450140;National Security Service;T450140;5;1926;1965;rt_user_2;training;individual_courage;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 450141;National Intelligence Organization;T450140;6;1965;2000;rt_user_2;training;individual_courage;small_unit_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001081;Nuri Demirag;T450140;3;1930;1947;aeronautics;mechanics;electronics;avionics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001082;Istanbul Taskizak Tersanesi;T_TUR_Istanbul_Tersanesi;4;1930;2000;naval_engineering;naval_artillery;mechanics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001083;Military Industries General Directorate;T_TUR_Military_Industries;5;1930;1960;artillery;mechanics;general_equipment;munitions;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001084;Petrol Ofisi;T_TUR_Petrol_Ofisi;4;1930;2000;chemistry;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001085;Nuri Yamut;T_TUR_Nuri_Yamut;4;1930;1954;small_unit_tactics;decentralized_execution;combined_arms_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001086;Kayseri Tayyare Fabrikasi;T_TUR_Kayseri_Tayyare_Fabrikasi;4;1930;2000;aeronautics;bomber_design;munitions;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001087;Gölcük Tersanesi;T_TUR_Golcuk_Tersanesi;5;1930;2000;naval_engineering;naval_artillery;general_equipment;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001088;Uzel;T_TUR_Uzel;3;1937;1950;mechanics;general_equipment;industrial_engineering;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

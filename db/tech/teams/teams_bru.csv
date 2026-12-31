@@ -2,3 +2,11 @@ BRU;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 335001;University of Darussalam;T30000;1;1900;2000;mechanics;chemistry;electronics;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 335002;Army of Brunei;team_noimage;1;1900;2000;large_unit_tactics;centralized_execution;combined_arms_focus;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 3350000;Brunei Research Department;T3350000;1;1888;2013;rt_user_2;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+9000300;Hanoi Aerospace Company;T9800;2;1930;2000;aeronautics;fighter_design;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000301;Vietnam Maritime University;T3350000;4;1930;2000;naval_training;management;mechanics;naval_engineering;seamanship;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000302;Hanoi Arsenal;T9800;3;1930;2000;mechanics;artillery;general_equipment;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000303;Ho Chi Min;Ho_Chi_MinhT;6;1930;2000;centralized_execution;individual_courage;small_unit_tactics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000304;Kampot Docks;T3802;1;1930;2000;naval_engineering;naval_artillery;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000305;Saigon;T3350000;2;1945;2000;management;chemistry;mechanics;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000306;Phnom Penh Military Depot;T10401;3;1930;2000;artillery;mechanics;general_equipment;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000307;Hanoi University of Technology;T3350000;3;1930;2000;management;chemistry;mechanics;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

@@ -472,3 +472,471 @@ USA;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 240481;Minister of Security;William Ruckelshaus;1970;1974;1974;SL;Silent Lawyer;High;USA30;X
 240482;Foreign Minister;Alexander Haig;1980;1982;1982;SC;General Staffer;Very High;USA31;X
 240483;Head of State;Joint Chiefs of Staff;1985;2020;2020;PA;Weary Stiffneck;High;M_USA_JCS;X
+9522022;Minister of Security;Fielding Lewis Wright;1941;1956;1999;PA;Back Stabber;High;Fielding_Lewis_Wright;X
+9522023;Minister of Security;Martin Luther King Jr.;1960;1999;1999;SD;Great Soul;Medium;USA MLK jr;X
+9522024;Minister of Armament;Alvin Victor Donahey;1936;1946;1999;SC;Construction Magnate;Medium;USA Alvin Donahey;X
+9522025;Head of Government;Frank Lausche;1944;1970;1999;ML;Silent Workhorse;High;USA Frank Lausche;X
+9522026;Minister of Security;Frank Lausche;1944;1970;1999;ML;Silent Lawyer;High;USA Frank Lausche;X
+9522027;Minister of Armament;George Humphrey;1946;1970;1999;SC;Balanced Budget Economy;High;USA George Hunphrey;X
+9522028;Minister of Armament;Happy Chandler;1939;1970;1999;SC;Laissez-Faire Capitalist;High;USA Happy Chandler;X
+9522029;Minister of Security;Jim Rhodes;1942;1970;1999;PA;Efficient Sociopath;High;USA Jim Rhodes;X
+9522030;Foreign Minister;John Bricker;1939;1970;1999;ML;Biased Intellectual;High;USA John Bricker;X
+9522031;Foreign Minister;John Sherman Cooper;1947;1970;1999;SL;Apologetic Clerk;High;USA John Sherman Cooper;X
+9522032;Head of Government;John William Brown;1950;1970;1999;ML;Flamboyant Tough Guy;High;USA John William Brown;X
+9522033;Minister of Armament;Albert Gore Sr.;1952;1970;1999;ML;Resource Industrialist;High;Albert_Gore_Sr;X
+9522034;Chief of Army;Walter Krueger;1940;1945;1999;ML;Elastic Defence Doctrine;High;L60233;X
+9522035;Minister of Security;Michael DiSalle;1950;1970;1999;ML;Man of the People;High;USA Michael DiSalle;X
+9522036;Head of Military Intelligence;Stetson Kennedy;1945;1970;1999;LWR;Political Specialist;High;Stetson_Kennedy;X
+9522037;Foreign Minister;Adlai Stevenson II;1948;1965;1999;SL;Ideological Crusader;High;kai_adlstvn;X
+9522038;Head of State;Adlai Stevenson II;1948;1965;1999;SL;Benevolent Gentleman;High;kai_adlstvn;X
+9522039;Head of Government;William G. Stratton;1950;1964;1999;ML;Silent Workhorse;Medium;M44513;X
+9522040;Head of Government;George W. Romney;1960;1964;1999;ML;Corporate Suit;Medium;M44527;X
+9522041;Minister of Armament;Arthur Japy Hepburn;1936;1945;1999;SC;Submarine Proponent;Medium;M44635;X
+9522042;Chief of Navy;Arthur Japy Hepburn;1933;1945;1999;SC;Indirect Approach Doctrine;High;M44635;X
+9522043;Chief of Navy;Jimmy Carter;1955;1964;1999;SD;Open Seas Doctrine;High;TEX Jimmy Carter;X
+9522044;Minister of Security;Jimmie Davis;1935;1970;1999;SL;Media Magnate;High;USA Jimmie Davis;X
+9522045;Chief of Navy;Charles Lockwood;1943;1954;1999;ML;Indirect Approach Doctrine;High;L60432;X
+9522046;Minister of Armament;Donald Richberg;1936;1952;1999;SL;Industrialiser;High;CSA Donald Richberg;X
+9522047;Chief of Air Force;Herbert 'Bert' Dargue;1941;1950;1999;SL;Army Aviation Doctrine;High;LHerbert_Arthur_Dargue;X
+9522048;Minister of Armament;Henry Morgenthau Jr.;1934;1967;1999;ML;Balanced Budget Economy;High;M6077;X
+9522049;Chief of Staff;Malin Craig;1933;1939;1999;ML;School of Manoeuvre;High;L60112;X
+9522050;Chief of Army;Malin Craig;1933;1939;1999;ML;Elastic Defence Doctrine;High;L60112;X
+9522051;Chief of Navy;Edward Kalbfus;1934;1946;1999;SL;Decisive Naval Battle Doctrine;High;L60423;X
+9522052;Chief of Air Force;Oscar Westover;1936;1947;1999;ML;Army Aviation Doctrine;High;M6010;X
+9522053;Head of State;Scott W. Lucas;1948;1968;1999;ML;Insignificant Layman;High;MScott_Wike_Lucas;X
+9522054;Head of Government;Scott W. Lucas;1944;1968;1999;ML;Political Protege;High;MScott_Wike_Lucas;X
+9522055;Head of Government;Arthur James;1940;1948;1999;ML;Corporate Suit;High;MArthur_Horace_James;X
+9522056;Head of State;James F. Byrnes;1936;1952;1999;ML;Die-hard Reformer;High;James_Francis_Byrnes;X
+9522057;Head of Government;Harold Stassen;1948;1970;1999;ML;Pragmatic Statesman;High;MHarold_Stassen;X
+9522058;Head of Government;George Van Horn Moseley;1936;1960;1999;FA;Old General;High;M6052;X
+9522059;Head of Government;Edward Martin;1936;1959;1999;ML;Pragmatic Statesman;High;MEdward_Martin;X
+9522060;Head of Government;Jack Reed;1936;1964;1999;LE;Ambitious Union Boss;High;kaiserreich jackreed;X
+9522061;Head of Government;Huey Long;1936;1964;1999;FA;Backroom Backstabber;High;kaiserreich hueylong;X
+9522062;Foreign Minister;Edward Stettinius Jr.;1940;1950;1999;SL;The Cloak N Dagger Schemer;High;M6060;X
+9522063;Minister of Security;James F. Byrnes;1936;1965;1999;ML;Back Stabber;High;James_Francis_Byrnes;X
+9522064;Foreign Minister;John Bassett Moore;1936;1948;1999;ML;Biased Intellectual;High;M6065;X
+9522065;Foreign Minister;Earnest King;1936;1947;1999;PA;General Staffer;High;Kaiserreich EarnestKing;X
+9522066;Minister of Armament;Harry I. Hopkins;1938;1964;1999;SL;Laissez-Faire Capitalist;High;M6078;X
+9522067;Foreign Minister;Norman H. Davis;1924;1945;1999;ML;Apologetic Clerk;High;M6093;X
+9522068;Minister of Armament;William Leahy;1933;1949;1999;ML;Battle Fleet Proponent;High;Kaiserreich Leahy;X
+9522069;Minister of Armament;Jack Reed;1936;1964;1999;LE;Administrative Genius;High;kaiserreich jackreed;X
+9522070;Minister of Security;Virgil Chapman;1936;1960;1999;SC;Silent Lawyer;High;USA Virgil Chapman;X
+9522071;Minister of Security;Henry A. Wallace;1936;1965;1999;SL;Man of the People;High;M6032;X
+9522072;Minister of Security;William 'Wild Bill' Langer;1940;1959;1999;ML;Man of the People;High;MWilliam_Langer;X
+9522073;Minister of Security;Dwight Eisenhower;1940;1969;1999;PA;Compassionate Gentleman;High;M6137;X
+9522074;Minister of Security;F. Trubee Davison;1926;1970;1999;SC;Crime Fighter;High;MFrederick_Trubee_Davison;X
+9522075;Minister of Security;John L. DeWitt;1936;1944;1999;SC;Prince of Terror;High;L60130;X
+9522076;Minister of Armament;Robert B. Anderson;1950;1970;1999;SC;Administrative Genius;High;USA Robert Anderson;X
+9522077;Head of Military Intelligence;Alexander Sachs;1936;1970;1999;SL;Industrial Specialist;High;MAlexander_Sachs;X
+9522078;Head of Military Intelligence;J. Edgar Hoover;1924;1970;1999;ML;Counterintelligence Specialist;High;M6005;X
+9522079;Head of Military Intelligence;Hoyt Vandenberg;1945;1954;1999;SC;Logistics Specialist;High;L60358;X
+9522080;Head of Military Intelligence;Arthur Japy Hepburn;1926;1945;1999;SC;Naval Intelligence Specialist;High;M44635;X
+9522081;Head of Military Intelligence;Carl Spaatz;1939;1955;1999;ML;Logistics Specialist;High;KRSpaatz;X
+9522082;Chief of Staff;Dwight Eisenhower;1942;1954;1999;SC;School of Manoeuvre;High;L60145;X
+9522083;Chief of Staff;George Van Horn Moseley;1933;1938;1999;FA;School of Manoeuvre;High;M6052;X
+9522084;Chief of Army;Robert W. Grow;1948;1959;1999;ML;Armoured Spearhead Doctrine;High;L60184;X
+9522085;Chief of Army;Jacob Devers;1942;1951;1999;SL;Decisive Battle Doctrine;High;L60128;X
+9522086;Head of Government;Arthur Vandenberg;1940;1952;1999;ML;Naive Optimist;High;M6066;X
+9522087;Chief of Army;Dwight Eisenhower;1942;1954;1999;SC;Decisive Battle Doctrine;High;L60145;X
+9522088;Chief of Army;Daniel Van Voorhis;1936;1942;1999;ML;Armoured Spearhead Doctrine;High;L60356;X
+9522089;Chief of Army;Oliver Law;1936;1964;1999;LE;Decisive Battle Doctrine;High;M6149;X
+9522090;Chief of Army;Steve Nelson;1940;1964;1999;LWR;Static Defence Doctrine;High;M6150;X
+9522091;Minister of Security;Stephen M. Young;1936;1970;1999;ML;Silent Lawyer;High;USA Stephen Young;X
+9522092;Chief of Navy;Richard S. Edwards;1941;1949;1999;SL;Indirect Approach Doctrine;High;L60400;X
+9522093;Chief of Navy;Francis S. Low;1946;1958;1999;SL;Open Seas Doctrine;High;LFrancis_Stuart_Low;X
+9522094;Chief of Navy;Wilder DuPuy Baker;1943;1954;1999;SC;Open Seas Doctrine;High;LWilder_DuPuy_Baker;X
+9522095;Chief of Navy;Joseph 'Bull' Reeves;1934;1941;1999;SL;Power Projection Doctrine;High;L60458;X
+9522096;Foreign Minister;William C. Bullitt Jr.;1936;1961;1999;SL;Great Compromiser;High;M6157;X
+9522097;Chief of Navy;Royal Ingersoll;1940;1948;1999;SC;Open Seas Doctrine;High;LRoyal_Eason_Ingersoll;X
+9522098;Chief of Navy;Harold Stark;1939;1946;1999;SL;Open Seas Doctrine;High;L60470;X
+9522099;Chief of Navy;James Harvey Tomb;1927;1943;1999;SC;Merchant Navy Focus;High;MJames_Harvey_Tomb;X
+9522100;Minister of Armament;Andrew W. Hockenhull;1936;1950;1999;ML;Bank President;High;USA Andrew Hockenhull;X
+9522101;Chief of Navy;John W. Greenslade;1938;1945;1999;ML;Base Control Doctrine;High;LJohn_Wills_Greenslade;X
+9522102;Chief of Navy;Joseph Taussig;1933;1947;1999;PA;Open Seas Doctrine;High;LJoseph_Knefler_Taussig;X
+9522103;Chief of Navy;Earnest King;1933;1947;1999;PA;Power Projection Doctrine;High;Kaiserreich EarnestKing;X
+9522104;Chief of Navy;William Leahy;1933;1939;1999;ML;Open Seas Doctrine;High;Kaiserreich Leahy;X
+9522105;Chief of Navy;John Abt;1936;1964;1999;LE;Base Control Doctrine;Medium;M6029;X
+9522106;Chief of Air Force;William E. Gillmore;1926;1943;1999;SC;Aviation Organizer;High;LWilliam_Eugene_Gillmore;X
+9522107;Foreign Minister;Walter H. Judd;1943;1970;1999;SC;Ideological Crusader;High;MWalter_Henry_Judd;X
+9522108;Minister of Security;Walter H. Judd;1943;1970;1999;SC;Health and Safety;High;MWalter_Henry_Judd;X
+9522109;Foreign Minister;Hugh Scott;1948;1970;1999;ML;Biased Intellectual;High;MHugh_Doggett_Scott;X
+9522110;Minister of Security;Hugh Scott;1948;1970;1999;ML;Compassionate Gentleman;High;MHugh_Doggett_Scott;X
+9522111;Chief of Air Force;Raynal Bolling;1931;1941;1999;ML;Aviation Organizer;High;LRaynal_Cawthorne_Bolling;X
+9522112;Chief of Air Force;Harold 'Pursuit' George;1936;1956;1999;SC;Air Superiority Doctrine;High;LHarold_Huston_George;X
+9522113;Chief of Air Force;James E. Chaney;1937;1949;1999;PA;Army Aviation Doctrine;High;LJames_Eucene_Chaney;X
+9522114;Chief of Air Force;Marc Mitscher;1939;1947;1999;SC;Naval Aviation Doctrine;High;L60539;X
+9522115;Chief of Air Force;John Abt;1936;1964;1999;LE;Aviation Organizer;High;M6029;X
+9522116;Minister of Armament;Charles F. Adams III;1929;1938;1999;ML;Battle Fleet Proponent;High;kaiserreich CharlesFAdams;X
+9522117;Minister of Armament;W. Averell Harriman;1946;1970;1999;SL;Resource Industrialist;High;M6177;X
+9522118;Chief of Air Force;Carl Spaatz;1944;1955;1999;ML;Army Aviation Doctrine;High;KRSpaatz;X
+9522119;Chief of Air Force;Hugh J. Knerr;1938;1951;1999;ML;Carpet Bombing Doctrine;High;LHugh_Johnston_Knerr;X
+9522120;Chief of Staff;Douglas MacArthur;1930;1949;1999;SC;School of Manoeuvre;High;L60250a;X
+9522121;Chief of Army;Douglas MacArthur;1930;1949;1999;SC;Decisive Battle Doctrine;High;L60250a;X
+9522122;Chief of Navy;Claude Bloch;1933;1942;1999;ML;Decisive Naval Battle Doctrine;High;LClaude_Charles_Bloch;X
+9522123;Minister of Security;Harold Ickes;1936;1953;1999;SL;Compassionate Gentleman;High;M6199;X
+9522124;Head of Government;William F. Lemke;1932;1951;1999;PA;Naive Optimist;High;M6097;X
+9522125;Head of Military Intelligence;Charles Willoughby;1942;1956;1999;FA;Dismal Enigma;High;USA_Charles Willoughby;X
+9522126;Minister of Security;Robert E. Wood;1936;1969;1999;PA;Man of the People;High;M6190;X
+9522127;Chief of Staff;Walter Bedell Smith;1944;1959;1999;ML;School of Mass Combat;High;L60031;X
+9522128;Chief of Army;Lesley McNair;1937;1947;1999;ML;Innovative Artillery Officer;High;L60268;X
+9522129;Chief of Staff;Lesley McNair;1937;1947;1999;ML;School of Fire Support;High;L60268;X
+9522130;Chief of Army;Joseph Stilwell;1941;1946;1999;PA;Doctrine of Autonomy;High;L60341;X
+9522131;Chief of Navy;Frederick Horne;1938;1949;1999;SC;Power Projection Doctrine;High;LFrederick_Joseph_Horne;X
+9522132;Minister of Security;Burton K. Wheeler;1936;1964;1999;PA;Efficient Sociopath;Medium;unknownminister;X
+9522133;Foreign Minister;Thomas Connally;1936;1963;1999;SC;The Cloak N Dagger Schemer;High;unknownminister;X
+9522134;Head of State;Douglas MacArthur;1936;1964;1999;PA;American Tyrant;High;MDouglas_MacArthur2;X
+9522135;Head of State;Huey Long;1936;1964;1999;FA;Southern Demagogue;High;kaiserreich hueylong;X
+9522136;Head of State;Jack Reed;1936;1964;1999;LE;All-American Worker;High;unknownminister;X
+9522137;Head of Government;Norman Thomas;1936;1964;1999;SD;Happy Amateur;Very High;unknownminister;X
+9522138;Head of Government;Max Shachtman;1936;1964;1999;LWR;Silent Workhorse;High;kaiserreich maxschachtman;X
+9522139;Head of Government;Paul Mattick;1936;1964;1999;LE;Ambitious Union Boss;High;kaiserreich paulmattick;X
+9522140;Head of Government;Charles Lindbergh;1936;1964;1999;SC;Happy Amateur;Very High;M6020;X
+9522141;Head of Government;Father Charles Coughlin;1936;1964;1999;FA;Spiritual Leader;High;M6013;X
+9522142;Minister of Armament;Huey Long;1936;1964;1999;FA;Resource Industrialist;High;kaiserreich hueylong;X
+9522143;Foreign Minister;Jack Reed;1936;1964;1999;LE;Ideological Crusader;High;unknownminister;X
+9522144;Head of Military Intelligence;Norman Thomas;1936;1964;1999;SD;Logistics Specialist;Very High;unknownminister;X
+9522145;Foreign Minister;Max Shachtman;1936;1964;1999;LWR;Great Compromiser;High;kaiserreich maxschachtman;X
+9522146;Minister of Armament;Paul Mattick;1936;1964;1999;LE;Administrative Genius;High;kaiserreich paulmattick;X
+9522147;Minister of Security;William Z. Foster;1936;1964;1999;ST;Silent Lawyer;High;M6055;X
+9522148;Head of Military Intelligence;Gerald K. Smith;1936;1964;1999;PA;Political Specialist;High;M6040;X
+9522149;Head of State;Herbert Hoover;1936;1964;1999;ML;Unpopular President;High;kaiserreich herberthoover;X
+9522150;Head of Government;Charles Curtis;1936;1964;1999;ML;Backroom Backstabber;High;kaiserreich charlescurtis;X
+9522151;Minister of Armament;Roy D. Chapin;1936;1937;1999;ML;Laissez-Faire Capitalist;High;kaiserreich robertchapin;X
+9522152;Minister of Security;Ray L. Wilbur;1929;1950;1999;ML;Compassionate Gentleman;High;kaiserreich raylwilbur;X
+9522153;Minister of Armament;Patrick J. Hurley;1929;1958;1999;ML;Military Entrepreneur;High;kaiserreich patrickjhurley;X
+9522154;Chief of Navy;Charles F. Adams III;1929;1955;1999;ML;Merchant Navy Focus;High;kaiserreich CharlesFAdams;X
+9522155;Head of State;Charles Curtis;1936;1964;1999;ML;Pig-headed Isolationist;High;kaiserreich charlescurtis;X
+9522156;Head of State;John Nance Garner;1936;1964;1999;SL;Weary Stiffneck;High;M6002;X
+9522157;Chief of Air Force;Gerald C. Brant;1936;1944;1999;SC;Army Aviation Doctrine;High;LGerald_Clark_Brant;X
+9522158;Minister of Security;Douglas MacArthur;1936;1964;1999;SC;Man of the People;High;L60250a;X
+9522159;Head of State;Frank Knox;1936;1964;1999;ML;Insignificant Layman;High;M6048;X
+9522160;Minister of Armament;Alf M. Landon;1936;1967;1999;ML;Balanced Budget Economy;High;M6035;X
+9522161;Head of Government;Thomas E. Dewey;1936;1970;1999;ML;Silent Workhorse;High;M6038;X
+9522162;Head of State;Cordell Hull;1936;1944;1999;SL;Benevolent Gentleman;High;M6003;X
+9522163;Head of State;Robert Taft;1936;1953;1999;SC;Weary Stiffneck;High;kai_usrobttft;X
+9522164;Minister of Security;Allan Dulles;1940;1969;1999;ML;Crime Fighter;High;kai_alldlls;X
+9522165;Head of Government;W. Averell Harriman;1946;1970;1999;SL;Silent Workhorse;High;M6177;X
+9522166;Minister of Armament;Harry S. Truman;1944;1970;1999;SL;Laissez-Faire Capitalist;High;unknownminister;X
+9522167;Minister of Security;William J. Donovan;1940;1964;1999;ML;Crime Fighter;High;M6128;X
+9522168;Head of State;John Bricker;1944;1970;1999;ML;Die-hard Reformer;High;USA John Bricker;X
+9522169;Head of Government;Adlai Stevenson II;1948;1965;1999;SL;Political Protege;High;kai_adlstvn;X
+9522170;Head of State;Alben W. Barkley;1944;1956;1999;SL;Die-hard Reformer;High;M6047;X
+9522171;Minister of Security;Henry Cabot Lodge Jr.;1944;1970;1999;ML;Crime Fighter;High;M6131;X
+9522172;Head of State;W. Averell Harriman;1946;1970;1999;SL;Benevolent Gentleman;High;M6177;X
+9522173;Head of State;Strom Thurmond;1945;1970;1999;SC;Autocratic Charmer;High;unknownminister;X
+9522174;Head of State;Dwight Eisenhower;1938;1969;1999;PA;Resigned Generalissimo;High;M6137;X
+9522175;Head of Government;Dwight Eisenhower;1938;1969;1999;PA;Reformist Soldierhog;High;M6137;X
+9522176;Head of State;William Dudley Pelley;1936;1964;1999;NS;His Eyes Have Seen The Glory;Very High;Pelley;X
+9522177;Head of State;Hanford MacNider;1936;1960;1999;PA;Stern Imperialist;High;MHanford_MacNider;X
+9522178;Head of Government;Hanford MacNider;1936;1960;1999;PA;Respected War Hero;High;MHanford_MacNider;X
+9522179;Foreign Minister;Hanford MacNider;1936;1960;1999;PA;Biased Intellectual;High;MHanford_MacNider;X
+9522180;Head of State;Alfred Gruenther;1952;1970;1999;PA;Autocratic Charmer;High;L60185;X
+9522181;Head of Government;Alfred Gruenther;1952;1970;1999;PA;Political Protege;High;L60185;X
+9522182;Chief of Staff;Alfred Gruenther;1947;1963;1999;SC;School of Fire Support;High;L60185;X
+9522183;Chief of Army;Alfred Gruenther;1953;1963;1999;SC;Doctrine of Autonomy;High;L60185;X
+9522184;Head of State;Lyman Lemnitzer;1952;1970;1999;PA;Die-hard Reformer;High;L60244;X
+9522185;Head of Government;Lyman Lemnitzer;1952;1970;1999;PA;Reformist Soldierhog;High;L60244;X
+9522186;Foreign Minister;Lyman Lemnitzer;1946;1970;1999;PA;Great Compromiser;High;L60244;X
+9522187;Chief of Staff;Lyman Lemnitzer;1952;1970;1999;PA;School of Fire Support;High;L60244;X
+9522188;Chief of Army;Lyman Lemnitzer;1952;1970;1999;PA;Decisive Battle Doctrine;High;L60244;X
+9522189;Head of Government;Robert S. Kerr;1944;1963;1999;ML;Smiling Oilman;High;MRobert_Samuel_Kerr;X
+9522190;Minister of Armament;Robert S. Kerr;1942;1963;1999;ML;Oil Baron;High;MRobert_Samuel_Kerr;X
+9522191;Head of Government;Thomas C. O'Brien;1936;1951;1999;PA;Happy Amateur;High;MThomas_Charles_OBrien;X
+9522192;Foreign Minister;Sumner Welles;1937;1961;1999;SL;Biased Intellectual;High;MBenjamin_Sumner_Welles;X
+9522193;Foreign Minister;Ralph Bunche;1944;1970;1999;SL;Ideological Crusader;High;MRalph_Bunche;X
+9522194;Minister of Security;Ralph Bunche;1944;1970;1999;SL;Man of the People;High;MRalph_Bunche;X
+9522195;Foreign Minister;Charles E. Bohlen;1947;1970;1999;SL;Great Compromiser;High;MCharles_Eustis_Bohlen;X
+9522196;Head of Military Intelligence;Charles E. Bohlen;1942;1970;1999;SL;Political Specialist;High;MCharles_Eustis_Bohlen;X
+9522197;Foreign Minister;William Phillips;1922;1947;1999;ML;Biased Intellectual;High;MWilliam_Phillips;X
+9522198;Foreign Minister;Joseph Grew;1932;1955;1999;ML;Great Compromiser;High;MJoseph_Clark_Grew;X
+9522199;Foreign Minister;Patrick J. Hurley;1929;1958;1999;ML;General Staffer;High;kaiserreich patrickjhurley;X
+9522200;Minister of Security;Patrick J. Hurley;1929;1958;1999;ML;Silent Lawyer;High;kaiserreich patrickjhurley;X
+9522201;Foreign Minister;Walter Bedell Smith;1946;1959;1999;ML;Iron Fisted Brute;High;L60031;X
+9522202;Head of Military Intelligence;Walter Bedell Smith;1942;1959;1999;ML;Logistics Specialist;High;L60031;X
+9522203;Foreign Minister;Loy W. Henderson;1943;1960;1999;ML;The Cloak N Dagger Schemer;High;MLoy_Wesley_Henderson;X
+9522204;Foreign Minister;Anthony J.D. Biddle Jr.;1936;1961;1999;ML;Ideological Crusader;High;MAnthony_Joseph_Drexel_BiddleJr;X
+9522205;Foreign Minister;Leon W. Johnson;1946;1968;1999;ML;General Staffer;High;LLeon_William_Johnson;X
+9522206;Foreign Minister;William R. Castle Jr.;1931;1945;1999;SC;Ideological Crusader;High;MWilliam_Richards_CastleJr;X
+9522207;Foreign Minister;Breckinridge Long;1933;1946;1999;SC;Iron Fisted Brute;High;MSamuel_Breckinridge_Long;X
+9522208;Foreign Minister;David K.E. Bruce;1947;1970;1999;SC;Great Compromiser;High;MDavid_Kirkpatrick_Este_Bruce;X
+9522209;Head of Military Intelligence;David K.E. Bruce;1943;1970;1999;SC;Political Specialist;High;MDavid_Kirkpatrick_Este_Bruce;X
+9522210;Foreign Minister;Bonner Fellers;1936;1970;1999;PA;Biased Intellectual;High;MBonner_Frank_Fellers;X
+9522211;Head of Military Intelligence;Bonner Fellers;1940;1960;1999;PA;Political Specialist;High;MBonner_Frank_Fellers;X
+9522212;Foreign Minister;Paul Caraway;1945;1970;1999;PA;Iron Fisted Brute;High;LPaul_Wyatt_Caraway;X
+9522213;Minister of Security;Paul Caraway;1945;1970;1999;PA;Efficient Sociopath;High;LPaul_Wyatt_Caraway;X
+9522214;Foreign Minister;R.W. Scott McLeod;1953;1970;1999;PA;Iron Fisted Brute;High;MRobert_Walter_Scott_McLeod;X
+9522215;Minister of Armament;Robert Oppenheimer;1940;1969;1999;SD;Theoretical Scientist;High;MRobert_Oppenheimer;X
+9522216;Minister of Armament;Rexford Tugwell;1933;1970;1999;SD;Planned Economy Proponent;High;Rexford_Tugwell;X
+9522217;Minister of Armament;John McAuley Palmer;1926;1946;1999;SL;Infantry Proponent;High;MJohn_McAuley_Palmer;X
+9522218;Minister of Armament;Milburn L. Wilson;1937;1949;1999;SL;Mixed Economy;High;MMilburn_Lincoln_Wilson;X
+9522219;Minister of Security;Milburn L. Wilson;1937;1949;1999;SL;Compassionate Gentleman;High;MMilburn_Lincoln_Wilson;X
+9522220;Minister of Armament;Edward Stettinius Jr.;1939;1949;1999;SL;Resource Industrialist;High;M6060;X
+9522221;Minister of Armament;George H. Brett;1936;1950;1999;SL;Air to Ground Proponent;High;L60490;X
+9522222;Minister of Armament;Marriner Eccles;1936;1954;1999;SL;Keynesian Economy;High;MMarriner_Stoddard_Eccles;X
+9522223;Minister of Armament;John L. Savage;1924;1960;1999;SL;Construction Magnate;High;MJohn_Lucian_Savage;X
+9522224;Minister of Armament;T.S. Fitch;1942;1969;1999;SL;Steel Magnate;High;MTecumseh_Sherman_Fitch;X
+9522225;Minister of Armament;Corwin D. Edwards;1936;1970;1999;SL;Mixed Economy;High;MCorwin_D_Edwards;X
+9522226;Minister of Armament;Vannevar Bush;1936;1970;1999;SL;Theoretical Scientist;High;MVannevar_Bush;X
+9522227;Minister of Armament;James B. Conant;1941;1970;1999;SL;Theoretical Scientist;High;MJames_Bryant_Conant;X
+9522228;Minister of Armament;Stuart Symington III;1945;1970;1999;SL;Administrative Genius;High;MWilliam_Stuart_Symington_III;X
+9522229;Minister of Armament;Leon Keyserling;1949;1970;1999;SL;Keynesian Economy;High;MLeon_Keyserling;X
+9522230;Minister of Armament;William H. Tschappat;1934;1938;1999;ML;Artillery Proponent;High;LWilliam_H_Tschappat;X
+9522231;Minister of Armament;James K. Parsons;1930;1941;1999;ML;Reformer;High;LJames_Kelly_Parsons;X
+9522232;Minister of Armament;Julius A. Furer;1935;1945;1999;ML;Brilliant Marine Engineer;High;MJulius_Augustus_Furer;X
+9522233;Minister of Armament;Holden C. Richardson;1925;1946;1999;ML;Air to Sea Proponent;High;LHolden_Chester_Richardson;X
+9522234;Minister of Armament;Eugene Meyer;1930;1946;1999;ML;Bank President;High;MEugene_Isaac_Meyer;X
+9522235;Minister of Armament;Emory S. Land;1932;1946;1999;ML;Submarine Proponent;High;L60428;X
+9522236;Minister of Armament;Alexander H. Van Keuren;1936;1946;1999;ML;Battle Fleet Proponent;High;MAlexander_H_Van_Keuren;X
+9522237;Minister of Armament;Charles F. Thompson;1937;1946;1999;ML;Infantry Proponent;High;L60350;X
+9522238;Minister of Armament;Bernard Mannes Baruch;1930;1947;1999;ML;Administrative Genius;High;MBernard_Mannes_Baruch;X
+9522239;Minister of Armament;Lesley McNair;1936;1947;1999;ML;Artillery Proponent;High;L60268;X
+9522240;Minister of Armament;Ira Joralemon;1936;1951;1999;ML;Industrial Chemist;High;MIra_Beaman_Joralemon;X
+9522241;Minister of Armament;Hugh J. Knerr;1932;1951;1999;ML;Strategic Air Proponent;High;LHugh_Johnston_Knerr;X
+9522242;Minister of Armament;James A. Rafferty;1936;1951;1999;ML;Industrial Chemist;High;MJames_A_Rafferty;X
+9522243;Minister of Armament;K.T. Keller;1936;1956;1999;ML;Motorisation Proponent;High;MKaufman_Thuma_Keller;X
+9522244;Minister of Armament;Thomas Harris MacDonald;1919;1957;1999;ML;Construction Magnate;High;MThomas_Harris_MacDonald;X
+9522245;Minister of Armament;Joseph M. Colby;1936;1959;1999;ML;Tank Proponent;High;MJoseph_M_Colby;X
+9522246;Minister of Armament;William L. Clayton;1933;1960;1999;ML;Laissez-Faire Capitalist;High;MWilliam_Lockhart_Clayton;X
+9522247;Minister of Armament;Menc Szymczak;1933;1961;1999;ML;Bank President;High;MMenc_Stephen_Szymczak;X
+9522248;Minister of Armament;Benjamin Chidlaw;1947;1964;1999;ML;Air Superiority Proponent;High;L60499;X
+9522249;Minister of Armament;Robert Nicholas Young;1952;1964;1999;ML;Infantry Proponent;High;L60571;X
+9522250;Minister of Armament;Armistead Davis Mead;1949;1965;1999;ML;Infantry Proponent;High;LArmistead_Davis_Mead;X
+9522251;Minister of Armament;Lewis Williams Douglas;1933;1966;1999;ML;Laissez-Faire Capitalist;High;MLewis_Williams_Douglas;X
+9522252;Minister of Armament;Henry 'Packy' Schade;1941;1968;1999;ML;Carrier Proponent;High;MHenry_Adrian_Schade;X
+9522253;Minister of Armament;Ferdinand A. Eberstadt;1942;1969;1999;ML;Administrative Genius;High;MFerdinand_Eberstadt;X
+9522254;Head of Military Intelligence;Ferdinand A. Eberstadt;1942;1969;1999;ML;Industrial Specialist;High;MFerdinand_Eberstadt;X
+9522255;Minister of Armament;J. Howard Marshall;1941;1970;1999;ML;Oil Baron;High;MJames_Howard_Marshall_II;X
+9522256;Minister of Armament;William Henry Draper Jr.;1942;1970;1999;ML;Bank President;High;MWilliam_Henry_DraperJr;X
+9522257;Minister of Armament;Edwin R. Gilliland;1944;1970;1999;ML;Oil Baron;High;MEdwin_Richard_Gilliland;X
+9522258;Minister of Armament;Thomas B. McCabe;1945;1970;1999;ML;Laissez-Faire Capitalist;High;MThomas_Bayard_McCabe;X
+9522259;Minister of Armament;George Eccles;1945;1970;1999;ML;Bank President;High;MGeorge_Stoddard_Eccles;X
+9522260;Minister of Armament;John Wesley Snyder;1946;1970;1999;ML;Mixed Economy;High;MJohn_Wesley_Snyder;X
+9522261;Minister of Armament;Walter Zinn;1947;1970;1999;ML;Theoretical Scientist;High;MWalter_Henry_Zinn;X
+9522262;Minister of Armament;William M. Martin Jr.;1951;1970;1999;ML;Bank President;High;MWilliam_McChesney_MartinJr;X
+9522263;Minister of Armament;Isidor Isaac Rabi;1952;1970;1999;ML;Theoretical Scientist;High;MIsidor_Isaac_Rabi;X
+9522264;Minister of Armament;Paul Frailey Yount;1953;1970;1999;ML;Construction Magnate;High;LPaul_Frailey_Yount;X
+9522265;Minister of Armament;John H. Hughes;1933;1940;1999;SC;Infantry Proponent;High;LJohn_Hendricken_Hughes;X
+9522266;Minister of Armament;Alexander Garfield Gillespie;1934;1945;1999;SC;Artillery Proponent;High;MAlexander_Garfield_Gillespie;X
+9522267;Minister of Armament;William S. Knudsen;1936;1945;1999;SC;Administrative Genius;High;MWilliam_Signius_Knudsen;X
+9522268;Minister of Armament;John J. Raskob;1928;1950;1999;SC;Laissez-Faire Capitalist;High;MJohn_Jakob_Raskob;X
+9522269;Minister of Armament;Eugene Eubank;1942;1956;1999;SC;Air to Ground Proponent;High;LEugene_Lowry_Eubank;X
+9522270;Minister of Armament;Harold E. Talbott Jr.;1940;1957;1999;SC;Military Entrepreneur;High;MHarold_Elstner_TalbottJr;X
+9522271;Minister of Armament;Donald A. Quarles;1940;1959;1999;SC;Theoretical Scientist;High;MDonald_Aubrey_Quarles;X
+9522272;Minister of Armament;Warren K. Lewis;1936;1960;1999;SC;Oil Baron;High;MWarren_Kendall_Lewis;X
+9522273;Minister of Armament;Francis V. du Pont;1936;1962;1999;SC;Construction Magnate;High;MFrancis_Victor_DuPont;X
+9522274;Minister of Armament;Benjamin Fairless;1936;1962;1999;SC;Steel Magnate;High;MBenjamin_Franklin_Fairless;X
+9522275;Minister of Armament;Joseph N. Pew Jr.;1936;1963;1999;SC;Oil Baron;High;MJoseph_Newton_PewJr;X
+9522276;Minister of Armament;Joseph Dodge;1941;1964;1999;SC;Balanced Budget Economy;High;MJoseph_Morrell_Dodge;X
+9522277;Minister of Armament;John J. McCloy;1947;1968;1999;SC;Bank President;High;MJohn_Jay_McCloy;X
+9522278;Minister of Armament;Leif Sverdrup;1943;1970;1999;SC;Construction Magnate;High;LLeif_Johan_Sverdrup;X
+9522279;Head of Military Intelligence;Leif Sverdrup;1943;1970;1999;SC;Industrial Specialist;High;LLeif_Johan_Sverdrup;X
+9522280;Minister of Armament;Augustus Braun Kinzel;1940;1970;1999;SC;Industrial Chemist;High;MAugustus_Braun_Kinzel;X
+9522281;Minister of Armament;Charles W. Sawyer;1948;1970;1999;SC;Mixed Economy;High;MCharles_W_Sawyer;X
+9522282;Minister of Armament;Lee Alvin DuBridge;1952;1970;1999;SC;Theoretical Scientist;High;MLee_Alvin_DuBridge;X
+9522283;Minister of Armament;Arthur F. Burns;1953;1970;1999;SC;Keynesian Economy;High;MArthur_Frank_Burns;X
+9522284;Minister of Armament;Jessie Sumner;1939;1970;1999;PA;Bank President;High;MJessie_Sumner;X
+9522285;Minister of Security;Jessie Sumner;1939;1970;1999;PA;Back Stabber;High;MJessie_Sumner;X
+9522286;Minister of Security;Rolla Dyer;1942;1957;1999;SD;Health and Safety;High;MRolla_Eugene_Dyer;X
+9522287;Minister of Security;Robert F. Wagner;1933;1949;1999;SL;Man of the People;High;MRobert_WagnerSr;X
+9522288;Minister of Security;Bailey Barton Burritt;1918;1954;1999;SL;Health and Safety;High;MBailey_Barton_Burritt;X
+9522289;Minister of Security;Wendell Berge;1941;1955;1999;SL;Crime Fighter;High;MWendell_Berge;X
+9522290;Minister of Security;Jerome N. Frank;1939;1957;1999;SL;Silent Lawyer;High;MJerome_New_Frank;X
+9522291;Minister of Security;Elmer Holmes Davis;1942;1958;1999;SL;Media Magnate;High;MElmer_Holmes_Davis;X
+9522292;Minister of Security;Joseph B. Keenan;1936;1954;1999;ML;Silent Lawyer;High;MJoseph_Berry_Keenan;X
+9522293;Minister of Security;Henry Morgenthau Jr.;1934;1967;1999;ML;Crime Fighter;High;M6077;X
+9522294;Minister of Security;James Farley;1936;1970;1999;ML;Man of the People;High;MJames_Aloysius_Farley;X
+9522295;Head of Military Intelligence;James Farley;1936;1970;1999;ML;Political Specialist;High;MJames_Aloysius_Farley;X
+9522296;Minister of Security;Byron Price;1942;1970;1999;ML;Media Magnate;High;MByron_Price;X
+9522297;Minister of Security;Milton Eisenhower;1943;1970;1999;ML;Man of the People;High;MMilton_Stover_Eisenhower;X
+9522298;Minister of Security;John R. Steelman;1946;1970;1999;ML;Compassionate Gentleman;High;MJohn_Roy_Steelman;X
+9522299;Head of Military Intelligence;John R. Steelman;1946;1970;1999;ML;Industrial Specialist;High;MJohn_Roy_Steelman;X
+9522300;Minister of Security;A. Robert Ginsburgh;1942;1970;1999;SC;Media Magnate;High;L60176;X
+9522301;Minister of Security;Whitfield P. Shepard;1949;1958;1999;SC;Crime Fighter;High;LWhitfield_Putman_Shepard;X
+9522302;Minister of Security;Courtney Whitney;1940;1969;1999;PA;Silent Lawyer;High;MCourtney_Whitney;X
+9522303;Head of Military Intelligence;Walter S. Anderson;1934;1946;1999;SL;Naval Intelligence Specialist;High;L60379;X
+9522304;Head of Military Intelligence;Oscar Koch;1943;1961;1999;SL;Dismal Enigma;High;LOscar_Koch;X
+9522305;Head of Military Intelligence;Thomas D. White;1948;1965;1999;SL;Logistics Specialist;High;L60567;X
+9522306;Head of Military Intelligence;Laurence Hugh Frost;1956;1967;1999;SL;Naval Intelligence Specialist;High;LLaurence_Hugh_Frost;X
+9522307;Head of Military Intelligence;Walter C. Sweeney Sr.;1935;1943;1999;ML;Logistics Specialist;High;LWalter_Campbell_SweeneySr;X
+9522308;Head of Military Intelligence;William D. Puleston;1934;1945;1999;ML;Naval Intelligence Specialist;High;MWilliam_Dilworth_Puleston;X
+9522309;Head of Military Intelligence;Joseph Mauborgne;1937;1945;1999;ML;Technical Specialist;High;MJoseph_Oswald_Mauborgne;X
+9522310;Head of Military Intelligence;Harry C. Ingles;1947;1952;1999;ML;Technical Specialist;High;LHarry_Clyde_Ingles;X
+9522311;Head of Military Intelligence;Stephen J. Chamberlin;1946;1953;1999;ML;Logistics Specialist;High;L60093;X
+9522312;Head of Military Intelligence;Alexander Bolling;1946;1959;1999;ML;Dismal Enigma;High;L60045;X
+9522313;Head of Military Intelligence;Felix L. Johnson;1945;1961;1999;ML;Naval Intelligence Specialist;High;LFelix_Leslie_Johnson;X
+9522314;Head of Military Intelligence;John Bugas;1944;1970;1999;ML;Industrial Specialist;High;MJohn_Stephen_Bugas;X
+9522315;Head of Military Intelligence;James Jesus Angleton;1952;1970;1999;ML;Counterintelligence Specialist;High;MJames_Jesus_Angleton;X
+9522316;Head of Military Intelligence;George Sabin Gibbs;1928;1939;1999;SC;Technical Specialist;High;L60173;X
+9522317;Head of Military Intelligence;Alfred W. Johnson;1927;1945;1999;SC;Naval Intelligence Specialist;High;LAlfred_Wilkinson_Johnson;X
+9522318;Head of Military Intelligence;Spencer Ball Akin;1941;1953;1999;SC;Technical Specialist;High;MSpencer_Ball_Akin;X
+9522319;Head of Military Intelligence;Lester Whitlock;1942;1956;1999;SC;Logistics Specialist;High;LLester_Johnson_Whitlock;X
+9522320;Head of Military Intelligence;Robert LeGrow Walsh;1946;1958;1999;SC;Logistics Specialist;High;LRobert_LeGrow_Walsh;X
+9522321;Head of Military Intelligence;George V. Keyser;1946;1959;1999;SC;Counterintelligence Specialist;High;LGeorge_Vernon_Keyser;X
+9522322;Head of Military Intelligence;George S. Smith;1949;1964;1999;SC;Logistics Specialist;High;LGeorge_Stanley_Smith;X
+9522323;Head of Military Intelligence;Carl F. Espe;1952;1964;1999;SC;Naval Intelligence Specialist;High;LCarl_F_Espe;X
+9522324;Head of Military Intelligence;Norman Holmes Pearson;1945;1970;1999;SC;Counterintelligence Specialist;High;MNorman_Holmes_Pearson;X
+9522325;Head of Military Intelligence;Amos Alfred Fries;1920;1937;1999;PA;Industrial Specialist;High;LAmos_Alfred_Fries;X
+9522326;Head of Military Intelligence;Hugh S. Johnson;1932;1942;1999;PA;Industrial Specialist;High;MHugh_Samuel_Johnson;X
+9522327;Head of Military Intelligence;Robert A. McClure;1943;1957;1999;PA;Political Specialist;High;MRobert_Alexis_McClure;X
+9522328;Chief of Staff;Leon Kromer;1934;1940;1999;SL;School of Manoeuvre;High;LLeon_Benjamin_Kromer;X
+9522329;Chief of Army;Leon Kromer;1934;1940;1999;SL;Old Cavalry General;High;LLeon_Benjamin_Kromer;X
+9522330;Chief of Staff;Pelham Glassford;1937;1947;1999;SL;School of Fire Support;High;LPelham_Davis_Glassford;X
+9522331;Chief of Staff;Jacob Devers;1942;1951;1999;SL;School of Fire Support;High;L60128;X
+9522332;Minister of Armament;Jacob Devers;1936;1951;1999;SL;Reformer;High;L60128;X
+9522333;Chief of Staff;John Shirley Wood;1942;1952;1999;SL;School of Manoeuvre;High;L60375;X
+9522334;Chief of Army;John Shirley Wood;1942;1952;1999;SL;Armoured Spearhead Doctrine;High;L60375;X
+9522335;Chief of Staff;George Arthur Lincoln;1949;1970;1999;SL;School of Psychology;High;LGeorge_Arthur_Lincoln;X
+9522336;Foreign Minister;George Arthur Lincoln;1949;1970;1999;SL;General Staffer;High;LGeorge_Arthur_Lincoln;X
+9522337;Chief of Staff;James F. Collins;1954;1969;1999;SL;School of Fire Support;High;LJames_Francis_Collins;X
+9522338;Chief of Army;James F. Collins;1954;1969;1999;SL;Innovative Artillery Officer;High;LJames_Francis_Collins;X
+9522339;Chief of Staff;Charles D. Herron;1936;1941;1999;ML;School of Fire Support;High;LCharles_Douglas_Herron;X
+9522340;Chief of Staff;Stanley D. Embick;1936;1941;1999;ML;School of Defence;High;L60149;X
+9522341;Chief of Army;Stanley D. Embick;1936;1941;1999;ML;Static Defence Doctrine;High;L60149;X
+9522342;Chief of Staff;Robert M. Danford;1938;1943;1999;ML;School of Fire Support;High;LRobert_Melville_Danford;X
+9522343;Chief of Staff;George Arthur Lynch;1937;1944;1999;ML;Commando Doctrine Staff;High;LGeorge_Arthur_Lynch;X
+9522344;Minister of Armament;George Arthur Lynch;1937;1944;1999;ML;Motorisation Proponent;High;LGeorge_Arthur_Lynch;X
+9522345;Chief of Staff;Frank W. Rowell;1939;1944;1999;ML;School of Defence;High;LFrank_Wheaton_Rowell;X
+9522346;Chief of Staff;Bradford Chynoweth;1943;1954;1999;ML;School of Manoeuvre;High;L60097;X
+9522347;Chief of Staff;John Edwin Hull;1945;1959;1999;ML;School of Psychology;High;L604073;X
+9522348;Chief of Staff;Williston Palmer;1947;1963;1999;ML;School of Fire Support;High;L60288;X
+9522349;Chief of Army;Williston Palmer;1947;1963;1999;ML;Innovative Artillery Officer;High;L60288;X
+9522350;Chief of Staff;Clovis E. Byers;1952;1963;1999;ML;Commando Doctrine Staff;High;L60081;X
+9522351;Chief of Staff;Cortlandt V. R. Schuyler;1953;1964;1999;ML;School of Defence;High;LCortlandt_Van_Rensselaer_Schuyler;X
+9522352;Chief of Staff;Holger Toftoy;1951;1966;1999;ML;Strategic Missile Focus;High;MHolger_Nelson_Toftoy;X
+9522353;Chief of Staff;Thomas J.H. Trapnell;1954;1966;1999;ML;School of Psychology;High;LThomas_John_Hall_Trapnell;X
+9522354;Chief of Army;Thomas J.H. Trapnell;1954;1966;1999;ML;Doctrine of Autonomy;High;LThomas_John_Hall_Trapnell;X
+9522355;Chief of Staff;Charles D. Palmer;1954;1966;1999;ML;School of Manoeuvre;High;LCharles_Day_Palmer;X
+9522356;Chief of Army;Charles D. Palmer;1958;1966;1999;ML;Decisive Battle Doctrine;High;LCharles_Day_Palmer;X
+9522357;Chief of Staff;Hamilton Howze;1955;1970;1999;ML;School of Manoeuvre;High;LHamilton_Hawkins_Howze;X
+9522358;Chief of Army;Hamilton Howze;1955;1970;1999;ML;Commando Doctrine Army;High;LHamilton_Hawkins_Howze;X
+9522359;Chief of Air Force;Hamilton Howze;1955;1970;1999;ML;Vertical Envelopment Doctrine;High;LHamilton_Hawkins_Howze;X
+9522360;Chief of Staff;Fox Conner;1930;1938;1999;SC;School of Psychology;High;M5573000;X
+9522361;Chief of Army;Fox Conner;1930;1938;1999;SC;Guns and Butter Doctrine;High;M5573000;X
+9522362;Minister of Armament;Fox Conner;1930;1938;1999;SC;Reformer;High;M5573000;X
+9522363;Chief of Staff;Andrew Moses;1931;1938;1999;SC;School of Fire Support;High;LAndrew_Moses;X
+9522364;Chief of Army;Andrew Moses;1931;1938;1999;SC;Static Defence Doctrine;High;LAndrew_Moses;X
+9522365;Chief of Staff;George S. Simonds;1933;1938;1999;SC;School of Mass Combat;High;LGeorge_Sherwin_Simonds;X
+9522366;Chief of Staff;Hugh Aloysius Drum;1935;1943;1999;SC;School of Mass Combat;High;L60135;X
+9522367;Chief of Staff;John L. DeWitt;1939;1944;1999;SC;School of Defence;High;L60130;X
+9522368;Chief of Army;John L. DeWitt;1939;1944;1999;SC;Elastic Defence Doctrine;High;L60130;X
+9522369;Chief of Staff;William G. Everson;1929;1945;1999;SC;School of Psychology;High;LWilliam_Graham_Everson;X
+9522370;Chief of Staff;John O'Daniel;1945;1958;1999;SC;School of Mass Combat;High;L60286;X
+9522371;Chief of Army;John O'Daniel;1951;1958;1999;SC;Elastic Defence Doctrine;High;L60286;X
+9522372;Chief of Staff;Richard J. Marshall;1945;1959;1999;SC;School of Fire Support;High;LRichard_Jaquelin_Marshall;X
+9522373;Chief of Staff;William C. Chase;1948;1959;1999;SC;School of Manoeuvre;High;L60095;X
+9522374;Chief of Army;William C. Chase;1948;1959;1999;SC;Decisive Battle Doctrine;High;L60095;X
+9522375;Chief of Staff;Samuel D. Sturgis III;1953;1961;1999;SC;School of Defence;High;L604107;X
+9522376;Chief of Staff;Albert Pierson;1945;1963;1999;SC;Commando Doctrine Staff;High;LAlbert_Pierson;X
+9522377;Chief of Air Force;Albert Pierson;1945;1963;1999;SC;Vertical Envelopment Doctrine;High;LAlbert_Pierson;X
+9522378;Chief of Staff;Henry I. Hodes;1952;1963;1999;SC;School of Defence;High;L60215;X
+9522379;Chief of Army;Henry I. Hodes;1952;1963;1999;SC;Elastic Defence Doctrine;High;L60215;X
+9522380;Chief of Staff;Bernard Schriever;1951;1970;1999;SC;Strategic Missile Focus;High;MBernard_Adolph_Schriever;X
+9522381;Chief of Staff;Gerald Higgins;1952;1970;1999;SC;Commando Doctrine Staff;High;LGerald_Joseph_Higgins;X
+9522382;Chief of Army;Gerald J. Higgins;1952;1970;1999;SC;Doctrine of Autonomy;High;LGerald_Joseph_Higgins;X
+9522383;Chief of Staff;Edward Lansdale;1953;1970;1999;PA;School of Psychology;High;MEdward_Geary_Lansdale;X
+9522384;Head of Military Intelligence;Edward Lansdale;1949;1970;1999;PA;Dismal Enigma;High;MEdward_Geary_Lansdale;X
+9522385;Chief of Army;William Edgar Shedd;1941;1949;1999;SL;Static Defence Doctrine;High;LWilliam_Edgar_Shedd;X
+9522386;Chief of Navy;William Edgar Shedd;1941;1949;1999;SL;Coastal Defence Doctrine;High;LWilliam_Edgar_Shedd;X
+9522387;Chief of Air Force;William Edgar Shedd;1941;1949;1999;SL;Air Defence Doctrine;High;LWilliam_Edgar_Shedd;X
+9522388;Chief of Army;Roscoe Campbell Crawford;1944;1951;1999;SL;Combat Engineering Doctrine;High;LRoscoe_Campbell_Crawford;X
+9522389;Chief of Army;LeRoy Lutes;1945;1954;1999;SL;Guns and Butter Doctrine;High;LLeRoy_Lutes;X
+9522390;Chief of Army;Anthony McAuliffe;1950;1962;1999;SL;Elastic Defence Doctrine;High;L60260;X
+9522391;Chief of Army;Ridgely Gaither;1949;1967;1999;SL;Commando Doctrine Army;High;LRidgely_Gaither;X
+9522392;Head of Military Intelligence;Ridgely Gaither;1949;1967;1999;SL;Logistics Specialist;High;LRidgely_Gaither;X
+9522393;Chief of Army;William D. Connor;1927;1938;1999;ML;Combat Engineering Doctrine;High;LWilliam_Durward_Connor;X
+9522394;Chief of Army;Guy Vernor Henry Jr.;1930;1939;1999;ML;Old Cavalry General;High;LGuy_Vernor_HenryJr;X
+9522395;Foreign Minister;Guy Vernor Henry Jr.;1936;1947;1999;ML;General Staffer;High;LGuy_Vernor_HenryJr;X
+9522396;Chief of Army;Bruce Palmer Sr.;1938;1942;1999;ML;Old Cavalry General;High;LBruce_PalmerSr;X
+9522397;Chief of Army;Julian Larcombe Schley;1936;1944;1999;ML;Combat Engineering Doctrine;High;L60322;X
+9522398;Head of Military Intelligence;Julian Larcombe Schley;1936;1944;1999;ML;Industrial Specialist;High;L60322;X
+9522399;Chief of Army;Edmund B. Gregory;1940;1946;1999;ML;Guns and Butter Doctrine;High;L60179;X
+9522400;Chief of Army;Eugene Reybold;1942;1948;1999;ML;Static Defence Doctrine;High;L60308;X
+9522401;Chief of Army;Elbridge Chapman;1942;1954;1999;ML;Commando Doctrine Army;High;L60094;X
+9522402;Chief of Army;Brehon Somervell;1942;1955;1999;ML;Guns and Butter Doctrine;High;L60336;X
+9522403;Chief of Army;Daniel Noce;1946;1959;1999;ML;Guns and Butter Doctrine;High;LDaniel_Noce;X
+9522404;Chief of Army;William K. Harrison Jr.;1949;1959;1999;ML;Elastic Defence Doctrine;High;L60199;X
+9522405;Chief of Army;Stanley R. Mickelsen;1952;1959;1999;ML;Static Defence Doctrine;High;LStanley_Raymond_Mickelsen;X
+9522406;Chief of Navy;Stanley R. Mickelsen;1950;1959;1999;ML;Coastal Defence Doctrine;High;LStanley_Raymond_Mickelsen;X
+9522407;Chief of Air Force;Stanley R. Mickelsen;1950;1959;1999;ML;Air Defence Doctrine;High;LStanley_Raymond_Mickelsen;X
+9522408;Chief of Army;Bruce C. Clarke;1956;1965;1999;ML;Armoured Spearhead Doctrine;High;L60099;X
+9522409;Chief of Army;Arthur Trudeau;1951;1966;1999;ML;Combat Engineering Doctrine;High;LArthur_Gilbert_Trudeau;X
+9522410;Head of Military Intelligence;Arthur Trudeau;1953;1966;1999;ML;Logistics Specialist;High;LArthur_Gilbert_Trudeau;X
+9522411;Chief of Army;Kenyon Ashe Joyce;1939;1943;1999;SC;Armoured Spearhead Doctrine;High;L60228;X
+9522412;Chief of Army;Robert C. Richardson Jr.;1938;1946;1999;SC;Decisive Battle Doctrine;High;LRobert_Charlwood_RichardsonJr;X
+9522413;Head of Military Intelligence;Robert C. Richardson Jr.;1935;1946;1999;SC;Logistics Specialist;High;LRobert_Charlwood_RichardsonJr;X
+9522414;Chief of Army;Robert Eichelberger;1944;1950;1999;SC;Doctrine of Autonomy;High;L60144;X
+9522415;Chief of Army;John C.H. Lee;1942;1951;1999;SC;Combat Engineering Doctrine;High;L573030;X
+9522416;Head of Military Intelligence;John C.H. Lee;1942;1951;1999;SC;Industrial Specialist;High;L573030;X
+9522417;Chief of Army;Willis Crittenberger;1943;1954;1999;SC;Armoured Spearhead Doctrine;High;L60114;X
+9522418;Chief of Army;Hugh John Casey;1948;1962;1999;SC;Combat Engineering Doctrine;High;L60090;X
+9522419;Chief of Army;Charles E. Hart;1952;1964;1999;SC;Innovative Artillery Officer;High;LCharles_Edward_Hart;X
+9522420;Chief of Air Force;Charles E. Hart;1952;1964;1999;SC;Air Defence Doctrine;High;LCharles_Edward_Hart;X
+9522421;Chief of Army;George H. Decker;1955;1966;1999;SC;Guns and Butter Doctrine;High;L60127;X
+9522422;Chief of Army;Johnson Hagood;1933;1937;1999;PA;Guns and Butter Doctrine;High;LJohnson_Hagood;X
+9522423;Chief of Navy;Johnson Hagood;1933;1937;1999;PA;Coastal Defence Doctrine;High;LJohnson_Hagood;X
+9522424;Chief of Army;John Knowles Herr;1938;1942;1999;PA;Old Cavalry General;High;LJohn_Knowles_Herr;X
+9522425;Chief of Army;George Van Horn Moseley;1933;1938;1999;FA;Old Cavalry General;High;M6052;X
+9522426;Chief of Navy;James C. Breckinridge;1935;1941;1999;SL;Base Control Doctrine;High;LJames_Carson_Breckinridge;X
+9522427;Chief of Navy;Charles Momsen;1948;1960;1999;SL;Indirect Approach Doctrine;High;L60444;X
+9522428;Chief of Navy;Sherwood Cheney;1929;1937;1999;ML;Riverine Warfare Doctrine;High;LSherwood_Alfred_Cheney;X
+9522429;Chief of Navy;John W. Gulick;1930;1938;1999;ML;Coastal Defence Doctrine;High;LJohn_Wiley_Gulick;X
+9522430;Chief of Air Force;John W. Gulick;1930;1938;1999;ML;Air Defence Doctrine;High;LJohn_Wiley_Gulick;X
+9522431;Chief of Navy;Robert H. Dunlap;1934;1943;1999;ML;Base Control Doctrine;High;LRobert_Henry_Dunlap;X
+9522432;Chief of Navy;Joseph A. Green;1940;1945;1999;ML;Coastal Defence Doctrine;High;LJoseph_Andrew_Green;X
+9522433;Chief of Air Force;Joseph A. Green;1940;1945;1999;ML;Air Defence Doctrine;High;LJoseph_Andrew_Green;X
+9522434;Chief of Navy;Joseph Patrick Kennedy Sr.;1933;1946;1999;ML;Merchant Navy Focus;High;MJoseph_Patrick_KennedySr;X
+9522435;Chief of Navy;Howard Leroy Vickery;1942;1948;1999;ML;Merchant Navy Focus;High;MHoward_Leroy_Vickery;X
+9522436;Chief of Navy;Leo Otis Colbert;1938;1950;1999;ML;Hydrographic Service Proponent;High;MLeo_Otis_Colbert;X
+9522437;Chief of Navy;Keller E. Rockey;1945;1952;1999;ML;Base Control Doctrine;High;L60314;X
+9522438;Chief of Navy;Robert H. Pepper;1952;1959;1999;ML;Base Control Doctrine;High;LRobert_Houston_Pepper;X
+9522439;Chief of Navy;Vincent R. Murphy;1945;1960;1999;ML;Decisive Naval Battle Doctrine;High;LVincent_Raphael_Murphy;X
+9522440;Chief of Navy;Vernon Megee;1956;1964;1999;ML;Base Control Doctrine;High;LVernon_Edgar_Megee;X
+9522441;Chief of Air Force;Vernon E. Megee;1953;1964;1999;ML;Army Aviation Doctrine;High;LVernon_Edgar_Megee;X
+9522442;Chief of Navy;Henry Arnold Karo;1950;1967;1999;ML;Hydrographic Service Proponent;High;MHenry_Arnold_Karo;X
+9522443;Chief of Navy;Gordon McLintock;1948;1970;1999;ML;Merchant Navy Focus;High;LGeorge_Gordon_McLintock;X
+9522444;Chief of Navy;Ignatius J. Galantin;1953;1970;1999;ML;Indirect Approach Doctrine;High;LIgnatius_Joseph_Galantin;X
+9522445;Chief of Navy;David L. McDonald;1958;1970;1999;ML;Open Seas Doctrine;High;LDavid_Lamar_McDonald;X
+9522446;Chief of Navy;Archibald Sunderland;1936;1940;1999;SC;Coastal Defence Doctrine;High;LArchibald_Henry_Sunderland;X
+9522447;Chief of Air Force;Archibald Sunderland;1936;1940;1999;SC;Air Defence Doctrine;High;LArchibald_Henry_Sunderland;X
+9522448;Chief of Navy;Thomas Holcomb;1936;1943;1999;SC;Base Control Doctrine;High;L60218;X
+9522449;Chief of Navy;Gilbert T. Rude;1931;1945;1999;SC;Hydrographic Service Proponent;High;MGilbert_T_Rude;X
+9522450;Chief of Navy;Alexander Vandegrift;1943;1951;1999;SC;Base Control Doctrine;High;L60357;X
+9522451;Chief of Navy;Lemuel C. Shepherd Jr.;1952;1960;1999;SC;Base Control Doctrine;High;L60327;X
+9522452;Chief of Staff;Lemuel C. Shepherd Jr.;1952;1960;1999;SC;School of Psychology;High;L60327;X
+9522453;Chief of Navy;Arthur W. Radford;1948;1960;1999;PA;Power Projection Doctrine;High;LArthur_William_Radford;X
+9522454;Chief of Navy;Harry D. Felt;1954;1966;1999;PA;Open Seas Doctrine;High;LHarry_Donald_Felt;X
+9522455;Chief of Navy;John S. McCain Jr.;1953;1970;1999;PA;Indirect Approach Doctrine;High;L604011;X
+9522456;Chief of Air Force;John Rodgers;1935;1945;1999;SL;Naval Aviation Doctrine;High;LJohn_Rodgers1881;X
+9522457;Chief of Air Force;Willis Henry Hale;1942;1957;1999;SL;Carpet Bombing Doctrine;High;LWillis_Henry_Hale;X
+9522458;Chief of Air Force;Robert Ward Berry;1955;1966;1999;SL;Air Defence Doctrine;High;LRobert_Ward_Berry;X
+9522459;Chief of Air Force;Elwood Quesada;1951;1968;1999;SL;Tactical Aviation Doctrine;High;L60548;X
+9522460;Chief of Air Force;Benjamin S. Kelsey;1952;1970;1999;SL;Air Superiority Doctrine;High;LBenjamin_Scovill_Kelsey;X
+9522461;Minister of Armament;Benjamin S. Kelsey;1952;1970;1999;SL;Air Superiority Proponent;High;LBenjamin_Scovill_Kelsey;X
+9522462;Chief of Air Force;Hiram Bingham III;1931;1939;1999;ML;Vertical Envelopment Doctrine;High;LHiram_Bingham_III;X
+9522463;Chief of Air Force;Arthur B. Cook;1936;1946;1999;ML;Naval Aviation Doctrine;High;LArthur_Byron_Cook;X
+9522464;Chief of Air Force;George Kenney;1944;1953;1999;ML;Tactical Aviation Doctrine;High;L60527;X
+9522465;Chief of Air Force;Ernest E. Harmon;1939;1957;1999;ML;Vertical Envelopment Doctrine;High;LErnest_Emery_Harmon;X
+9522466;Chief of Air Force;John Taylor Lewis;1952;1958;1999;ML;Air Defence Doctrine;High;L60246;X
+9522467;Chief of Air Force;Clayton C. Jerome;1948;1965;1999;ML;Naval Aviation Doctrine;High;LClayton_Charles_Jerome;X
+9522468;Minister of Armament;Nathan F. Twining;1946;1961;1999;ML;Strategic Air Proponent;High;L60560;X
+9522469;Chief of Air Force;Gordon Saville;1949;1966;1999;ML;Air Superiority Doctrine;High;LGordon_Philip_Saville;X
+9522470;Chief of Air Force;Lauris Norstad;1950;1970;1999;ML;Tactical Aviation Doctrine;High;L60543;X
+9522471;Chief of Air Force;William Kepner;1948;1957;1999;SC;Air Superiority Doctrine;High;L60528;X
+9522472;Chief of Air Force;Ennis Whitehead;1949;1959;1999;SC;Tactical Aviation Doctrine;High;L60568;X
+9522473;Chief of Air Force;Orvil Anderson;1944;1959;1999;SC;Carpet Bombing Doctrine;High;LOrvil_Orson_Anderson;X
+9522474;Minister of Armament;Orvil Anderson;1938;1959;1999;SC;Strategic Air Proponent;High;LOrvil_Orson_Anderson;X
+9522475;Chief of Air Force;William Marquat;1944;1959;1999;SC;Air Defence Doctrine;High;LWilliam_Frederic_Marquat;X
+9522476;Minister of Armament;William Marquat;1944;1959;1999;SC;Industrialiser;High;LWilliam_Frederic_Marquat;X
+9522477;Chief of Air Force;Joseph Smith;1949;1965;1999;SC;Vertical Envelopment Doctrine;High;LJoseph_Smith1901;X
+9522478;Chief of Air Force;Frederick M. Trapnell;1951;1966;1999;SC;Naval Aviation Doctrine;High;LFrederick_Mackay_Trapnell;X
+9522479;Chief of Air Force;Frank F. Everest;1951;1968;1999;SC;Army Aviation Doctrine;High;LFrank_Fort_Everest;X
+9522480;Chief of Air Force;Laurence S. Kuter;1955;1970;1999;SC;Carpet Bombing Doctrine;High;L60531;X
+9522481;Chief of Air Force;Christian F. Schilt;1945;1959;1999;PA;Naval Aviation Doctrine;High;LChristian_Frank_Schilt;X
+9522482;Chief of Air Force;Thomas S. Power;1954;1969;1999;PA;Carpet Bombing Doctrine;High;LThomas_Sarsfield_Power;X
+9522483;Minister of Armament;Thomas S. Power;1954;1969;1999;PA;Strategic Air Proponent;High;LThomas_Sarsfield_Power;X
+9522484;Head of State;Gerald Nye;1944;1970;1999;PA;Pig-headed Isolationist;High;M6068;X
+9522485;Head of Government;Archibald Roosevelt;1944;1970;1999;PA;Corporate Suit;High;MArchibald_Roosevelt;X
+9522486;Minister of Armament;Howard Buffett;1944;1970;1999;PA;Laissez-Faire Capitalist;High;MHoward_Homan_Buffett;X
+9522487;Minister of Armament;Henry Schultz;1939;1963;1999;ML;Pioneer Of Econometrics;High;MHenry_Schultz;X
+9522488;Minister of Armament;Clarence Willard Avery;1936;1949;1999;ML;Scientific Management Proponent;High;MClarence_Willard_Avery;X
+9599011;Minister of Armament;George C. Marshall;1940;1960;1999;SL;rearmament industrialist;High;M6064;X

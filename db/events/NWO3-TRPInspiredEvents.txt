@@ -1,0 +1,993 @@
+# NWO3 - TRP-inspired events
+# Adapted from Total Realism Project 1.04 concepts with new IDs and NWO3-safe effects.
+
+#########################################################################
+#  Battle of Cable Street
+#########################################################################
+event = {
+	id = 2099000
+	random = no
+	country = ENG
+
+	trigger = {
+		atwar = no
+		NOT = { local_flag = nwo3_trp_cable_street }
+	}
+
+	name = NWO3_TRP_0001
+	desc = NWO3_TRP_0002
+	style = 2
+	picture = "eng_event_battle_of_cable_street"
+
+	date = { day = 3 month = october year = 1936 }
+	offset = 1
+	deathdate = { day = 29 month = december year = 1936 }
+
+	action_a = {
+		name = NWO3_TRP_0003
+		ai_chance = 95
+		command = { type = dissent value = 1 }
+		command = { type = money value = -125 }
+		command = { type = domestic which = political_left value = -1 }
+		command = { type = local_setflag which = nwo3_trp_cable_street }
+	}
+	action_b = {
+		name = NWO3_TRP_0004
+		ai_chance = 5
+		command = { type = dissent value = 1 }
+		command = { type = money value = -250 }
+		command = { type = domestic which = political_left value = 1 }
+		command = { type = local_setflag which = nwo3_trp_cable_street }
+	}
+}
+
+#########################################################################
+#  Australian Tariff Increase
+#########################################################################
+event = {
+	id = 2099001
+	random = no
+	country = AST
+
+	trigger = {
+		atwar = no
+		NOT = { local_flag = nwo3_trp_australian_tariffs }
+	}
+
+	name = NWO3_TRP_0005
+	desc = NWO3_TRP_0006
+	style = 2
+	picture = "ast_event_tariff_increase"
+
+	date = { day = 22 month = may year = 1936 }
+	offset = 3
+	deathdate = { day = 29 month = december year = 1936 }
+
+	action_a = {
+		name = NWO3_TRP_0007
+		command = { type = money value = 150 }
+		command = { type = relation which = JAP value = -25 }
+		command = { type = local_setflag which = nwo3_trp_australian_tariffs }
+		command = { type = trigger which = 2099002 }
+	}
+}
+
+event = {
+	id = 2099002
+	random = no
+	country = JAP
+
+	name = NWO3_TRP_0005
+	desc = NWO3_TRP_0008
+	style = 2
+	picture = "ast_event_tariff_increase"
+
+	action_a = {
+		name = NWO3_TRP_0009
+		command = { type = relation which = AST value = -25 }
+	}
+}
+
+#########################################################################
+#  The Saadabad Pact
+#########################################################################
+event = {
+	id = 2099003
+	random = no
+	country = TUR
+
+	trigger = {
+		atwar = no
+		exists = AFG
+		exists = IRQ
+		exists = PER
+		NOT = { local_flag = nwo3_trp_saadabad_pact }
+	}
+
+	name = NWO3_TRP_0010
+	desc = NWO3_TRP_0011
+	style = 2
+	picture = "tur_event_islamic_alliance"
+
+	date = { day = 9 month = july year = 1937 }
+	offset = 7
+	deathdate = { day = 29 month = december year = 1937 }
+
+	action_a = {
+		name = NWO3_TRP_0012
+		ai_chance = 98
+		command = { type = supplies value = -500 }
+		command = { type = money value = -20 }
+		command = { type = relation which = AFG value = 25 }
+		command = { type = relation which = IRQ value = 25 }
+		command = { type = relation which = PER value = 25 }
+		command = { type = non_aggression which = TUR where = AFG }
+		command = { type = non_aggression which = TUR where = IRQ }
+		command = { type = non_aggression which = TUR where = PER }
+		command = { type = local_setflag which = nwo3_trp_saadabad_pact }
+	}
+	action_b = {
+		name = NWO3_TRP_0013
+		ai_chance = 2
+		command = { type = money value = -100 }
+		command = { type = relation which = AFG value = -35 }
+		command = { type = relation which = IRQ value = -35 }
+		command = { type = relation which = PER value = -35 }
+		command = { type = dissent value = 2 }
+		command = { type = local_setflag which = nwo3_trp_saadabad_pact }
+	}
+}
+
+#########################################################################
+#  Austrian State Visit to Italy
+#########################################################################
+event = {
+	id = 2099004
+	random = no
+	country = AUS
+
+	trigger = {
+		exists = ITA
+		NOT = { war = { country = ITA country = AUS } }
+		NOT = { local_flag = nwo3_trp_italian_state_visit }
+	}
+
+	name = NWO3_TRP_0014
+	desc = NWO3_TRP_0015
+	style = 2
+	picture = "aus_event_ita_state_visit"
+
+	date = { day = 21 month = april year = 1937 }
+	offset = 3
+	deathdate = { day = 29 month = december year = 1937 }
+
+	action_a = {
+		name = NWO3_TRP_0016
+		command = { type = dissent value = 1 }
+		command = { type = relation which = ITA value = 10 }
+		command = { type = local_setflag which = nwo3_trp_italian_state_visit }
+		command = { type = trigger which = 2099005 }
+	}
+}
+
+event = {
+	id = 2099005
+	random = no
+	country = ITA
+
+	name = NWO3_TRP_0014
+	desc = NWO3_TRP_0017
+	style = 2
+	picture = "aus_event_ita_state_visit"
+
+	action_a = {
+		name = NWO3_TRP_0018
+		command = { type = dissent value = -1 }
+		command = { type = relation which = AUS value = 10 }
+	}
+}
+
+#########################################################################
+#  French economic reforms
+#########################################################################
+event = {
+	id = 2099006
+	random = no
+	country = FRA
+
+	trigger = {
+		atwar = no
+		NOT = { local_flag = nwo3_trp_banque_de_france }
+	}
+
+	name = NWO3_TRP_0019
+	desc = NWO3_TRP_0020
+	style = 2
+	picture = "fra_event_banque_de_france"
+
+	date = { day = 23 month = july year = 1936 }
+	offset = 5
+	deathdate = { day = 29 month = january year = 1940 }
+
+	action_a = {
+		name = NWO3_TRP_0021
+		command = { type = industrial_modifier which = total value = 1 }
+		command = { type = money value = 250 }
+		command = { type = dissent value = -1 }
+		command = { type = local_setflag which = nwo3_trp_banque_de_france }
+	}
+}
+
+event = {
+	id = 2099007
+	random = no
+	country = FRA
+
+	trigger = {
+		atwar = no
+		NOT = { local_flag = nwo3_trp_french_nationalization }
+	}
+
+	name = NWO3_TRP_0022
+	desc = NWO3_TRP_0023
+	style = 2
+	picture = "fra_event_nationalization"
+
+	date = { day = 16 month = july year = 1936 }
+	offset = 5
+	deathdate = { day = 29 month = january year = 1940 }
+
+	action_a = {
+		name = NWO3_TRP_0024
+		command = { type = industrial_modifier which = supplies value = 2 }
+		command = { type = money value = -150 }
+		command = { type = local_setflag which = nwo3_trp_french_nationalization }
+	}
+}
+
+event = {
+	id = 2099008
+	random = no
+	country = FRA
+
+	trigger = {
+		atwar = no
+		NOT = { local_flag = nwo3_trp_franc_devaluation }
+	}
+
+	name = NWO3_TRP_0025
+	desc = NWO3_TRP_0026
+	style = 2
+	picture = "fra_event_devaluation"
+
+	date = { day = 1 month = october year = 1936 }
+	offset = 5
+	deathdate = { day = 29 month = january year = 1940 }
+
+	action_a = {
+		name = NWO3_TRP_0027
+		command = { type = industrial_modifier which = total value = 1 }
+		command = { type = money value = 250 }
+		command = { type = dissent value = -1 }
+		command = { type = local_setflag which = nwo3_trp_franc_devaluation }
+	}
+}
+
+#########################################################################
+#  United States air and Philippine policy
+#########################################################################
+event = {
+	id = 2099009
+	random = no
+	country = USA
+
+	trigger = {
+		random = 20
+		NOT = { local_flag = nwo3_trp_bomber_mafia }
+	}
+
+	name = NWO3_TRP_0028
+	desc = NWO3_TRP_0029
+	style = 2
+	picture = "usa_event_bomber_mafia"
+
+	date = { day = 19 month = march year = 1936 }
+	offset = 14
+	deathdate = { day = 0 month = january year = 1945 }
+
+	action_a = {
+		name = NWO3_TRP_0030
+		command = { type = money value = -150 }
+		command = { type = gain_tech which = -2 }
+		command = { type = research_mod value = 1 }
+		command = { type = local_setflag which = nwo3_trp_bomber_mafia }
+	}
+}
+
+event = {
+	id = 2099010
+	random = no
+	country = USA
+
+	trigger = {
+		NOT = { local_flag = nwo3_trp_usaaf_birth }
+	}
+
+	name = NWO3_TRP_0031
+	desc = NWO3_TRP_0032
+	style = 2
+	picture = "usa_event_usaaf"
+
+	date = { day = 19 month = june year = 1941 }
+	offset = 1
+	deathdate = { day = 0 month = january year = 1970 }
+
+	action_a = {
+		name = NWO3_TRP_0033
+		command = { type = money value = -250 }
+		command = { type = dissent value = -2 }
+		command = { type = research_mod value = 1 }
+		command = { type = local_setflag which = nwo3_trp_usaaf_birth }
+	}
+}
+
+event = {
+	id = 2099011
+	random = no
+	country = USA
+
+	trigger = {
+		exists = PHI
+		NOT = { local_flag = nwo3_trp_philippine_commission }
+	}
+
+	name = NWO3_TRP_0034
+	desc = NWO3_TRP_0035
+	style = 2
+	picture = "usa_event_jpc_affairs"
+
+	date = { day = 13 month = april year = 1937 }
+	offset = 3
+	deathdate = { day = 0 month = january year = 1938 }
+
+	action_a = {
+		name = NWO3_TRP_0036
+		ai_chance = 95
+		command = { trigger = { ai = no } type = supplies value = -1000 }
+		command = { type = relation which = PHI value = 25 }
+		command = { type = local_setflag which = nwo3_trp_philippine_commission }
+		command = { type = trigger which = 2099012 }
+	}
+	action_b = {
+		name = NWO3_TRP_0037
+		ai_chance = 5
+		command = { type = money value = -100 }
+		command = { type = relation which = PHI value = -30 }
+		command = { type = local_setflag which = nwo3_trp_philippine_commission }
+	}
+}
+
+event = {
+	id = 2099012
+	random = no
+	country = PHI
+
+	name = NWO3_TRP_0034
+	desc = NWO3_TRP_0038
+	style = 2
+	picture = "usa_event_jpc_affairs"
+
+	action_a = {
+		name = NWO3_TRP_0039
+		command = { type = construct which = ic where = 1565 value = 1 }
+		command = { type = supplies value = 500 }
+		command = { type = relation which = USA value = 25 }
+	}
+}
+
+#########################################################################
+#  Italian diplomacy and finance
+#########################################################################
+event = {
+	id = 2099013
+	random = no
+	country = ITA
+
+	trigger = {
+		atwar = no
+		NOT = { local_flag = nwo3_trp_lire_devaluation }
+	}
+
+	name = NWO3_TRP_0040
+	desc = NWO3_TRP_0041
+	style = 2
+	picture = "ita_event_devaluation"
+
+	date = { day = 4 month = october year = 1936 }
+	offset = 5
+	deathdate = { day = 29 month = december year = 1990 }
+
+	action_a = {
+		name = NWO3_TRP_0042
+		command = { trigger = { ai = no } type = dissent value = 2 }
+		command = { type = domestic which = free_market value = -1 }
+		command = { trigger = { ai = no } type = money value = 75 }
+		command = { trigger = { ai = yes } type = money value = 250 }
+		command = { type = local_setflag which = nwo3_trp_lire_devaluation }
+	}
+}
+
+event = {
+	id = 2099014
+	random = no
+	country = ITA
+
+	trigger = {
+		exists = ALB
+		NOT = { war = { country = ITA country = ALB } }
+		NOT = { local_flag = nwo3_trp_italian_albanian_trade }
+	}
+
+	name = NWO3_TRP_0043
+	desc = NWO3_TRP_0044
+	style = 2
+	picture = "ita_event_ita_alb_trade"
+
+	date = { day = 18 month = march year = 1936 }
+	offset = 5
+	deathdate = { day = 29 month = december year = 1936 }
+
+	action_a = {
+		name = NWO3_TRP_0045
+		command = { type = relation which = ALB value = 20 }
+		command = { type = money value = -50 }
+		command = { type = supplies value = 250 }
+		command = { type = local_setflag which = nwo3_trp_italian_albanian_trade }
+	}
+}
+
+event = {
+	id = 2099015
+	random = no
+	country = ITA
+
+	trigger = {
+		exists = YUG
+		NOT = { atwar = yes }
+		NOT = { war = { country = ITA country = YUG } }
+		NOT = { local_flag = nwo3_trp_italo_yugoslav_pact }
+	}
+
+	name = NWO3_TRP_0046
+	desc = NWO3_TRP_0047
+	style = 2
+	picture = "ita_event_non_aggression_yug"
+
+	date = { day = 24 month = march year = 1937 }
+	offset = 7
+	deathdate = { day = 29 month = december year = 1937 }
+
+	action_a = {
+		name = NWO3_TRP_0012
+		ai_chance = 95
+		command = { type = trade which = YUG where = ITA metal = -10 money = 0.5 when = 720 value = 1 }
+		command = { type = non_aggression which = ITA where = YUG }
+		command = { type = relation which = YUG value = 30 }
+		command = { type = relation which = HUN value = -30 }
+		command = { type = dissent value = -1 }
+		command = { type = local_setflag which = nwo3_trp_italo_yugoslav_pact }
+		command = { type = trigger which = 2099016 }
+	}
+	action_b = {
+		name = NWO3_TRP_0048
+		ai_chance = 5
+		command = { trigger = { ai = no } type = dissent value = 3 }
+		command = { type = relation which = HUN value = 25 }
+		command = { type = local_setflag which = nwo3_trp_italo_yugoslav_pact }
+	}
+}
+
+event = {
+	id = 2099016
+	random = no
+	country = YUG
+
+	name = NWO3_TRP_0046
+	desc = NWO3_TRP_0049
+	style = 2
+	picture = "ita_event_non_aggression_yug"
+
+	action_a = {
+		name = NWO3_TRP_0050
+		command = { type = relation which = ITA value = 30 }
+		command = { type = dissent value = -1 }
+	}
+}
+
+#########################################################################
+#  Swedish defense plans
+#########################################################################
+event = {
+	id = 2099017
+	random = no
+	country = SWE
+
+	trigger = {
+		atwar = no
+		NOT = { local_flag = nwo3_trp_swedish_defense_plan_1936 }
+	}
+
+	name = NWO3_TRP_0051
+	desc = NWO3_TRP_0052
+	style = 2
+	picture = "swe_event_forsvarsbeslutet1936"
+
+	date = { day = 16 month = june year = 1936 }
+	offset = 3
+	deathdate = { day = 29 month = december year = 1936 }
+
+	action_a = {
+		name = NWO3_TRP_0053
+		ai_chance = 95
+		command = { trigger = { ai = no } type = dissent value = 4 }
+		command = { trigger = { ai = no } type = money value = -250 }
+		command = { trigger = { ai = no } type = supplies value = -1000 }
+		command = { type = construct which = air_base where = 101 value = 1 }
+		command = { type = construct which = anti_air where = 101 value = 1 }
+		command = { type = gain_tech which = -2 }
+		command = { type = local_setflag which = nwo3_trp_swedish_defense_plan_1936 }
+		command = { type = event which = 2099018 where = SWE when = 390 }
+	}
+	action_b = {
+		name = NWO3_TRP_0054
+		ai_chance = 5
+		command = { trigger = { ai = no } type = dissent value = 1 }
+		command = { trigger = { ai = no } type = money value = -100 }
+		command = { type = local_setflag which = nwo3_trp_swedish_defense_plan_1936 }
+	}
+}
+
+event = {
+	id = 2099018
+	random = no
+	country = SWE
+
+	trigger = {
+		atwar = no
+		local_flag = nwo3_trp_swedish_defense_plan_1936
+		NOT = { local_flag = nwo3_trp_swedish_air_rearmament }
+	}
+
+	name = NWO3_TRP_0055
+	desc = NWO3_TRP_0056
+	style = 2
+	picture = "swe_event_forsvarsbeslutet1936_aircraft"
+
+	date = { day = 1 month = august year = 1937 }
+	offset = 14
+	deathdate = { day = 0 month = december year = 1941 }
+
+	action_a = {
+		name = NWO3_TRP_0057
+		command = { trigger = { ai = no } type = money value = -150 }
+		command = { trigger = { ai = no } type = supplies value = -1000 }
+		command = { type = add_division which = "F2 Flygflottilj" value = interceptor when = 1 }
+		command = { type = add_division which = "B2 Flygflottilj" value = tactical_bomber when = 1 }
+		command = { type = local_setflag which = nwo3_trp_swedish_air_rearmament }
+	}
+}
+
+#########################################################################
+#  Gustloff Assassination
+#########################################################################
+event = {
+	id = 2099019
+	random = no
+	country = SCH
+
+	trigger = {
+		atwar = no
+		exists = GER
+		NOT = { local_flag = nwo3_trp_gustloff_assassination }
+	}
+
+	name = NWO3_TRP_0058
+	desc = NWO3_TRP_0059
+	style = 2
+	picture = "sch_event_assassination_gustloff"
+
+	date = { day = 3 month = february year = 1936 }
+	offset = 1
+	deathdate = { day = 29 month = december year = 1936 }
+
+	action_a = {
+		name = NWO3_TRP_0060
+		command = { type = dissent value = 1 }
+		command = { type = relation which = GER value = -10 }
+		command = { type = local_setflag which = nwo3_trp_gustloff_assassination }
+		command = { type = trigger which = 2099020 }
+	}
+}
+
+event = {
+	id = 2099020
+	random = no
+	country = GER
+
+	name = NWO3_TRP_0058
+	desc = NWO3_TRP_0061
+	style = 2
+	picture = "sch_event_assassination_gustloff"
+
+	action_a = {
+		name = NWO3_TRP_0062
+		command = { type = relation which = SCH value = -15 }
+		command = { type = domestic which = democratic value = -1 }
+	}
+}
+
+#########################################################################
+#  Balkan diplomacy and rearmament
+#########################################################################
+event = {
+	id = 2099021
+	random = no
+	country = BUL
+
+	trigger = {
+		atwar = no
+		exists = YUG
+		NOT = { local_flag = nwo3_trp_bul_yug_friendship }
+	}
+
+	name = NWO3_TRP_0063
+	desc = NWO3_TRP_0064
+	style = 2
+	picture = "bul_event_bul_yug_friendship"
+
+	date = { day = 23 month = january year = 1937 }
+	offset = 3
+	deathdate = { day = 29 month = december year = 1937 }
+
+	action_a = {
+		name = NWO3_TRP_0065
+		command = { type = dissent value = -1 }
+		command = { type = money value = 50 }
+		command = { type = relation which = YUG value = 30 }
+		command = { type = non_aggression which = BUL where = YUG }
+		command = { type = local_setflag which = nwo3_trp_bul_yug_friendship }
+		command = { type = trigger which = 2099022 }
+	}
+}
+
+event = {
+	id = 2099022
+	random = no
+	country = YUG
+
+	name = NWO3_TRP_0063
+	desc = NWO3_TRP_0066
+	style = 2
+	picture = "bul_event_bul_yug_friendship"
+
+	action_a = {
+		name = NWO3_TRP_0067
+		command = { type = dissent value = -1 }
+		command = { type = money value = 50 }
+		command = { type = relation which = BUL value = 30 }
+	}
+}
+
+event = {
+	id = 2099023
+	random = no
+	country = BUL
+
+	trigger = {
+		atwar = no
+		exists = GRE
+		NOT = { local_flag = nwo3_trp_bul_gre_agreement }
+	}
+
+	name = NWO3_TRP_0068
+	desc = NWO3_TRP_0069
+	style = 2
+	picture = "bul_event_bul_gre_agreement"
+
+	date = { day = 29 month = july year = 1938 }
+	offset = 3
+	deathdate = { day = 29 month = december year = 1938 }
+
+	action_a = {
+		name = NWO3_TRP_0070
+		command = { type = relation which = GRE value = 25 }
+		command = { type = non_aggression which = BUL where = GRE }
+		command = { type = local_setflag which = nwo3_trp_bul_gre_agreement }
+		command = { type = trigger which = 2099024 }
+	}
+}
+
+event = {
+	id = 2099024
+	random = no
+	country = GRE
+
+	name = NWO3_TRP_0068
+	desc = NWO3_TRP_0071
+	style = 2
+	picture = "bul_event_bul_gre_agreement"
+
+	action_a = {
+		name = NWO3_TRP_0072
+		command = { type = relation which = BUL value = 25 }
+	}
+}
+
+event = {
+	id = 2099025
+	random = no
+	country = ROM
+
+	trigger = {
+		atwar = no
+		random = 80
+		NOT = { local_flag = nwo3_trp_vickers_aa_license }
+	}
+
+	name = NWO3_TRP_0073
+	desc = NWO3_TRP_0074
+	style = 2
+	picture = "rom_event_vickers_resita_flak"
+
+	date = { day = 1 month = march year = 1936 }
+	offset = 7
+	deathdate = { day = 29 month = december year = 1939 }
+
+	action_a = {
+		name = NWO3_TRP_0075
+		ai_chance = 95
+		command = { trigger = { ai = no } type = money value = -25 }
+		command = { type = construct which = ic where = 295 value = 1 }
+		command = { type = construct which = flak where = 295 value = 1 }
+		command = { type = local_setflag which = nwo3_trp_vickers_aa_license }
+	}
+	action_b = {
+		name = NWO3_TRP_0076
+		ai_chance = 5
+		command = { type = dissent value = -1 }
+		command = { type = local_setflag which = nwo3_trp_vickers_aa_license }
+	}
+}
+
+event = {
+	id = 2099026
+	random = no
+	country = EGY
+
+	trigger = {
+		atwar = no
+		NOT = { local_flag = nwo3_trp_egyptian_armament_program }
+	}
+
+	name = NWO3_TRP_0077
+	desc = NWO3_TRP_0078
+	style = 2
+	picture = "independence_to_egypt"
+
+	date = { day = 18 month = november year = 1938 }
+	offset = 7
+	deathdate = { day = 29 month = december year = 1938 }
+
+	action_a = {
+		name = NWO3_TRP_0079
+		command = { trigger = { ai = no } type = money value = -50 }
+		command = { type = dissent value = -1 }
+		command = { type = supplies value = 500 }
+		command = { type = construct which = ic where = 787 value = 1 }
+		command = { type = local_setflag which = nwo3_trp_egyptian_armament_program }
+	}
+}
+
+#########################################################################
+#  Allied wartime coordination
+#########################################################################
+event = {
+	id = 2099027
+	random = no
+	country = USA
+
+	decision = {
+		ai = no
+		war = { country = GER country = ENG }
+		NOT = { alliance = { country = USA country = ENG } }
+		NOT = { war = { country = USA country = GER } }
+	}
+
+	decision_trigger = {
+		money = 500
+	}
+
+	trigger = {
+		war = { country = GER country = ENG }
+		NOT = { alliance = { country = USA country = ENG } }
+		NOT = { war = { country = USA country = GER } }
+		random = 20
+		NOT = { local_flag = nwo3_trp_eagle_squadrons }
+	}
+
+	name = NWO3_TRP_0080
+	desc = NWO3_TRP_0081
+	style = 2
+	picture = "usa_event_us_eagle_sqdrs"
+	decision_picture = "usa_decision_us_eagle_sqdrs"
+
+	date = { day = 0 month = january year = 1940 }
+	offset = 14
+	deathdate = { day = 29 month = december year = 1942 }
+
+	action_a = {
+		name = NWO3_TRP_0082
+		ai_chance = 95
+		command = { trigger = { ai = no } type = money value = -500 }
+		command = { type = relation which = ENG value = 25 }
+		command = { type = relation which = GER value = -25 }
+		command = { type = local_setflag which = nwo3_trp_eagle_squadrons }
+		command = { type = trigger which = 2099028 }
+	}
+	action_b = {
+		name = NWO3_TRP_0083
+		ai_chance = 5
+		command = { type = relation which = ENG value = -10 }
+		command = { type = local_setflag which = nwo3_trp_eagle_squadrons }
+	}
+}
+
+event = {
+	id = 2099028
+	random = no
+	country = ENG
+
+	name = NWO3_TRP_0080
+	desc = NWO3_TRP_0084
+	style = 2
+	picture = "usa_event_us_eagle_sqdrs"
+
+	action_a = {
+		name = NWO3_TRP_0085
+		command = { type = add_division which = "No. 71 Eagle Squadron" value = interceptor when = 1 }
+		command = { type = manpowerpool value = -1 }
+		command = { type = relation which = USA value = 25 }
+	}
+}
+
+event = {
+	id = 2099029
+	random = no
+	country = USA
+
+	decision = {
+		ai = no
+		control = { province = 1739 data = USA }
+		control = { province = 1734 data = USA }
+		NOT = { war = { country = JAP country = USA } }
+	}
+
+	decision_trigger = {
+		supplies = 1500
+		metal = 250
+		manpower = 8
+	}
+
+	trigger = {
+		control = { province = 1739 data = USA }
+		control = { province = 1734 data = USA }
+		NOT = { war = { country = JAP country = USA } }
+		NOT = { local_flag = nwo3_trp_pacific_island_defense }
+	}
+
+	name = NWO3_TRP_0086
+	desc = NWO3_TRP_0087
+	style = 2
+	picture = "usa_event_us_island_defense"
+	decision_picture = "usa_decision_us_island_defense"
+
+	date = { day = 0 month = january year = 1941 }
+	offset = 14
+	deathdate = { day = 0 month = january year = 1945 }
+
+	action_a = {
+		name = NWO3_TRP_0088
+		ai_chance = 95
+		command = { trigger = { ai = no } type = dissent value = 1 }
+		command = { trigger = { ai = no } type = supplies value = -1500 }
+		command = { trigger = { ai = no } type = metalpool value = -250 }
+		command = { trigger = { ai = no } type = manpowerpool value = -8 }
+		command = { type = construct which = coastal_fort where = 1739 value = 1 }
+		command = { type = construct which = coastal_fort where = 1734 value = 2 }
+		command = { type = construct which = flak where = 1739 value = 1 }
+		command = { type = construct which = flak where = 1734 value = 2 }
+		command = { type = add_corps which = "Midway Garrison" value = land where = 1739 }
+		command = { type = add_division which = "Midway Defense Battalion" value = garrison when = 1 }
+		command = { type = add_corps which = "Hawaiian Garrison" value = land where = 1734 }
+		command = { type = add_division which = "Hawaiian Defense Force" value = garrison when = 1 }
+		command = { type = local_setflag which = nwo3_trp_pacific_island_defense }
+	}
+	action_b = {
+		name = NWO3_TRP_0089
+		ai_chance = 5
+		command = { type = dissent value = -1 }
+		command = { type = local_setflag which = nwo3_trp_pacific_island_defense }
+	}
+}
+
+event = {
+	id = 2099030
+	random = no
+	country = ENG
+
+	decision = {
+		ai = no
+		war = { country = ENG country = GER }
+		exists = POR
+		owned = { province = 995 data = POR }
+		NOT = { war = { country = ENG country = POR } }
+	}
+
+	decision_trigger = {
+		OR = {
+			alliance = { country = ENG country = POR }
+			war = { country = GER country = SPA }
+			war = { country = GER country = SPR }
+			war = { country = ITA country = SPA }
+			war = { country = ITA country = SPR }
+		}
+	}
+
+	trigger = {
+		war = { country = ENG country = GER }
+		exists = POR
+		owned = { province = 995 data = POR }
+		NOT = { war = { country = ENG country = POR } }
+		OR = {
+			alliance = { country = ENG country = POR }
+			war = { country = GER country = SPA }
+			war = { country = GER country = SPR }
+			war = { country = ITA country = SPA }
+			war = { country = ITA country = SPR }
+		}
+		NOT = { local_flag = nwo3_trp_operation_alacrity }
+	}
+
+	name = NWO3_TRP_0090
+	desc = NWO3_TRP_0091
+	style = 2
+	picture = "eng_event_Alacrity"
+	decision_picture = "eng_decision_Alacrity"
+
+	date = { day = 0 month = january year = 1941 }
+	offset = 14
+	deathdate = { day = 29 month = december year = 1945 }
+
+	action_a = {
+		name = NWO3_TRP_0092
+		command = { type = local_setflag which = nwo3_trp_operation_alacrity }
+		command = { type = trigger which = 2099031 }
+	}
+}
+
+event = {
+	id = 2099031
+	random = no
+	country = POR
+
+	name = NWO3_TRP_0090
+	desc = NWO3_TRP_0093
+	style = 2
+	picture = "eng_event_Alacrity"
+
+	action_a = {
+		name = NWO3_TRP_0094
+		command = { type = secedeprovince which = ENG value = 995 }
+		command = { type = relation which = ENG value = -50 }
+	}
+}

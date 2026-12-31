@@ -311,3 +311,19 @@ GRE;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 90327;Chief of Army;N/A;1936;2020;2020;SL;Generic;Very High;Unknown;X
 90328;Chief of Navy;N/A;1936;2020;2020;SL;Generic;Very High;Unknown;X
 90329;Chief of Air Force;N/A;1936;2020;2020;SL;Generic;Very High;Unknown;X
+9507521;Head of State;H.R.H. Georgios II;1936;1964;1999;PA;Insignificant Layman;High;M18001;X
+9507522;Head of Government;Constantinos Demertzis;1936;1964;1999;PA;Naive Optimist;NA;M18002;X
+9507523;Foreign Minister;Constantinos Demertzis;1936;1964;1999;PA;Biased Intellectual;Very High;M18002;X
+9507524;Chief of Navy;Anastassio Sakellariou;1936;1964;1999;PA;Open Seas Doctrine;Medium;unknownminister;X
+9507525;Head of State;H.R.H. Georgios II;1936;1964;1999;SL;Insignificant Layman;High;M18001;X
+9507526;Head of State;H.R.H. Georgios II;1936;1964;1999;FA;Insignificant Layman;High;M18001;X
+9507527;Head of Government;Ioannis Metaxas;1936;1964;1999;FA;Old General;High;M18049;X
+9507528;Foreign Minister;Constantinos Rentis;1946;1964;1999;SL;Apologetic Clerk;Medium;unknownminister;X
+9507529;Foreign Minister;Ioannis Metaxas;1936;1964;1999;FA;General Staffer;Very High;M18049;X
+9507530;Foreign Minister;Konstantinos Tsaldaris;1946;1964;1999;SC;The Cloak N Dagger Schemer;Very High;M18053;X
+9507531;Minister of Armament;Alexiou Tsamotos;1936;1964;1999;FA;Submarine Proponent;High;unknownminister;X
+9507532;Head of Military Intelligence;Anastassios Bardivilias;1936;1964;1999;FA;Naval Intelligence Specialist;Medium;unknownminister;X
+9507533;Chief of Staff;Alexandros Papagos;1936;1964;1999;FA;School of Defence;Medium;unknownminister;X
+9507534;Chief of Air Force;Panagotis Papanikolaou;1936;1964;1999;FA;Carpet Bombing Doctrine;Medium;unknownminister;X
+9507535;Head of State;H.R.H. Georgios II;1946;1964;1999;SC;Insignificant Layman;High;M18001;X
+9507536;Minister of Security;Roberto Rastapopoulos;1936;1970;1999;FA;Prince of Terror;Very High;Kaiserreich Rasta;X

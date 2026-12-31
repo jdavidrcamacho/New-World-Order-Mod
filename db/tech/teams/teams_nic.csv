@@ -5,3 +5,13 @@ NIC;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 315004;United Fruit Company;T5209;2;1900;2000;mechanics;chemistry;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 315005;Luis Somoza;T5804;3;1956;1967;infantry_focus;training;small_unit_tactics;individual_courage;piloting;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 315006;Central American Common Market;T5906;2;1961;2000;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000793;ENTA;1;2;1930;2000;aeronautics;piloting;mechanics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000794;Comisión de Canal de Panamá;1;4;1969;2000;naval_engineering;technical_efficiency;industrial_engineering;general_equipment;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000795;Campo del Marte;1;2;1930;2000;general_equipment;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000796;Bonanza Mining Company;1;3;1930;2000;industrial_engineering;technical_efficiency;general_equipment;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000797;Facultad de San Jose de Medicina;1;2;1930;2000;medicine;chemistry;training;individual_courage;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000798;Academia Militar de Provincias;1;2;1930;1944;infantry_focus;training;centralized_execution;large_unit_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000799;TACA;1;3;1969;2000;aeronautics;bomber_design;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000800;La Academia Militar Naval;1;2;1969;2000;seamanship;naval_training;centralized_execution;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000801;Tropical Radiotelegraph Co.;1;3;1969;2000;mechanics;electronics;technical_efficiency;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000802;Academia Militar de Aviación;1;3;1969;2000;bomber_tactics;general_equipment;piloting;mechanics;centralized_execution;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

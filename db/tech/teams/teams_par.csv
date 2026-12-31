@@ -9,3 +9,13 @@ PAR;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 200008;Shell Oil Company;100417;4;1920;2000;industrial_engineering;chemistry;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 200009;Paraguayan Agriculture;100418;2;1890;2000;industrial_engineering;mechanics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 200010;Ejercito de Paraguay;100419;2;1890;2000;general_equipment;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000020;Compania Aviadora Paraguaya;T5402;2;1930;2000;aeronautics;fighter_design;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000021;Transporte Aereo Militar;T5402;3;1950;2000;aeronautics;bomber_design;mechanics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000022;Jose Alfredo Bozzano;T5402;4;1930;2000;naval_engineering;aeronautics;mechanics;management;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000023;Arsenales de Guerra y Marina;T5402;3;1930;2000;artillery;naval_engineering;mechanics;general_equipment;munitions;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000024;Administracion Nacional de Electricidad;100417;3;1948;2000;mechanics;electronics;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000025;Shell Oil Paraguay;100417;3;1930;2000;chemistry;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000026;Universidad Nacional de Asuncion;100418;2;1930;2000;mathematics;chemistry;management;medicine;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000027;Escuela Militar;100419;3;1930;2000;individual_courage;infantry_focus;combined_arms_focus;piloting;naval_training;training;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000028;Alfredo Stroessner Matiauda;T5403;4;1946;2000;large_unit_tactics;centralized_execution;combined_arms_focus;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000029;Rafael Franco Ojeda;T5403;4;1935;1960;small_unit_tactics;centralized_execution;infantry_focus;maneuver_tactics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

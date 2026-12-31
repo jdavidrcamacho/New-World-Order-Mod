@@ -12,3 +12,17 @@ RSI;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 750011;Societá Montecatini;T1820;4;1900;2000;chemistry;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 750012;Scuola Centrale di Alpinismo;100180;4;1900;2000;small_unit_tactics;mountain_training;airborne_training;artillery;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 7500000;OVRA;T7500000;6;1927;1943;rt_user_2;training;small_unit_tactics;individual_courage;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000913;I.M.A.M.;RSI_IMAM;4;1930;2000;aeronautics;fighter_design;bomber_design;mechanics;munitions;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000914;Cantieri Navali di Palermo;RSI_Palermo;4;1930;2000;naval_engineering;naval_artillery;mechanics;electronics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000915;Armigera Napoletana;RSI_Armigera;5;1930;2000;artillery;general_equipment;munitions;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000916;Fabbrica d'armi di Torre Annunziata;T_RSI_Fabbrica_Annunziata;4;1930;2000;mechanics;chemistry;general_equipment;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000917;Sapienza di Roma;ITA_Sapienza;5;1969;2000;mathematics;chemistry;training;medicine;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000918;Giovanni Messe;100176;6;1939;1968;small_unit_tactics;decentralized_execution;combined_arms_focus;blitzkrieg_tactics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000919;Industria Cooperativa Aeronautica;T_ITA_Aviazione2;6;1969;2000;aeronautics;fighter_design;mechanics;rocketry;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000920;Giuseppe Gabrielli;T_RSI_Giuseppe_Gabrielli;5;1936;2000;aeronautics;fighter_design;general_equipment;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000921;Arsenale Militare Marittimo di Taranto;T_RSI_Arsenale_Taranto2;5;1930;2000;naval_engineering;naval_artillery;electronics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000922;Gennaro de Matteis;T_RSI_Gennaro_De_Matteis;6;1930;2000;general_equipment;training;management;small_unit_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+13000015;F.I.A.T.;T_ITA_fiat;5;1900;1970;mechanics;artillery;management;technical_efficiency;vehicle_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+13000016;Giuseppe Sparzani;T_RSI_sparzani;3;1943;1970;centralized_execution;large_taskforce_tactics;seamanship;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+13000017;Società Montecatini;T_ITA_montecatini;4;1900;1970;chemistry;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+13000018;Officine Viberti;T_RSI_viberti;3;1935;1970;mechanics;electronics;technical_efficiency;general_equipment;vehicle_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

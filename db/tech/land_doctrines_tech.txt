@@ -117,7 +117,7 @@ technology =
     component = { id = 6585 name = TECH_CMP_LD_128_5_NAME type = training difficulty = 4 }
     required  = { 6530 }
     effects =
-    { command = { type = deactivate which = 6590 }
+    {
       command = { type = max_organization which = land value = 6 }
     }
   }
@@ -140,7 +140,7 @@ technology =
     component = { id = 6595 name = TECH_CMP_LD_129_5_NAME type = large_unit_tactics difficulty = 4 }
     required  = { 6530 }
     effects =
-    { command = { type = deactivate which = 6580 }
+    {
       command = { type = morale which = land value = 4 }
     }
   }
@@ -273,8 +273,6 @@ technology =
     required  = { 6620 }
     effects =
     { command = { type = delay value = 8 }
-      command = { type = deactivate which = 6690 }
-      command = { type = deactivate which = 6700 }
       command = { type = muddy_defense which = land value = 2.5 }
       command = { type = plain_defense which = land value = 2.5 }
       command = { type = desert_defense which = land value = 0.75 }
@@ -305,7 +303,7 @@ technology =
     component = { id = 6695 name = TECH_CMP_LD_139_5_NAME type = maneuver_tactics difficulty = 2 double_time = yes }
     required  = { 6620 }
     effects =
-    { command = { type = deactivate which = 6630 }
+    {
       command = { type = breakthrough value = 5 }
     }
   }
@@ -358,7 +356,7 @@ technology =
     component = { id = 6705 name = TECH_CMP_LD_140_5_NAME type = infantry_focus difficulty = 2 double_time = yes }
     required  = { 6690 }
     effects =
-    { command = { type = deactivate which = 6640 }
+    {
       command = { type = ground_def_eff value = 0.24 }
       command = { type = max_organization which = land value = 6 }
       command = { type = muddy_attack which = land value = 4 }
@@ -392,7 +390,7 @@ technology =
     component = { id = 6715 name = TECH_CMP_LD_141_5_NAME type = large_unit_tactics difficulty = 3 double_time = yes }
     required  = { 6650 }
     effects =
-    { command = { type = deactivate which = 6660 }
+    {
       command = { type = morale which = land value = 7 }
       command = { type = muddy_attack which = land value = 4 }
       command = { type = plain_attack which = land value = 5 }
@@ -529,8 +527,7 @@ technology =
     component = { id = 6546 name = TECH_CMP_LD_124_6_NAME type = training difficulty = 5 }
     required  = { 6670 6650 }
     effects =
-    { command = { type = deactivate which = 6600 }
-      command = { type = deactivate which = 6550 }
+    {
       command = { type = delay value = 8 }
       command = { type = muddy_defense which = land value = -5 }
       command = { type = plain_defense which = land value = -5 }
@@ -565,8 +562,7 @@ technology =
     component = { id = 6556 name = TECH_CMP_LD_125_6_NAME type = training difficulty = 5 }
     required  = { 6670 6710 }
     effects =
-    { command = { type = deactivate which = 6600 }
-      command = { type = deactivate which = 6540 }
+    {
       command = { type = muddy_attack which = land value = -8 }
       command = { type = plain_attack which = land value = -10 }
       command = { type = desert_attack which = land value = -2.5 }
@@ -600,7 +596,7 @@ technology =
     component = { id = 6915 name = TECH_CMP_LD_160_5_NAME type = training difficulty = 12 }
     required  = { 6670 6530 }
     effects =
-    { command = { type = deactivate which = 6600 }
+    {
       command = { type = ground_def_eff value = 0.75 }
       command = { type = counterattack value = -10 }
       command = { type = delay value = -10 }
@@ -709,10 +705,6 @@ technology =
       command = { type = scrap_model which = hq value = 1 }
       command = { type = new_model which = hq value = 2 }
       command = { type = sce_frequency value = 0.1 }
-      command = { type = deactivate which = 6390 }
-      command = { type = deactivate which = 6560 }
-      command = { type = deactivate which = 6570 }
-      command = { type = deactivate which = 6010 }
     }
   }
   # Spearhead Doctrine
@@ -1328,10 +1320,7 @@ technology =
     component = { id = 6575 name = TECH_CMP_LD_127_5_NAME type = training difficulty = 8 }
     required  = { 6910 }
     effects =
-    { command = { type = deactivate which = 6210 }
-      command = { type = deactivate which = 6390 }
-      command = { type = deactivate which = 6560 }
-      command = { type = deactivate which = 6010 }
+    {
       command = { type = scrap_model which = hq value = 1 }
       command = { type = new_model which = hq value = 2 }
       command = { type = sce_frequency value = 0.1 }
@@ -1398,7 +1387,6 @@ technology =
       command = { type = mountain_defense which = land value = -4 }
       command = { type = forest_defense which = land value = -4 }
       command = { type = jungle_defense which = land value = -4 }
-      command = { type = deactivate which = 14140 }
     }
   }
   # Pocket Defense Doctrine
@@ -1814,10 +1802,6 @@ technology =
       command = { type = morale which = land value = -0.74 }
       command = { type = scrap_model which = hq value = 1 }
       command = { type = new_model which = hq value = 2 }
-      command = { type = deactivate which = 6210 }
-      command = { type = deactivate which = 6390 }
-      command = { type = deactivate which = 6560 }
-      command = { type = deactivate which = 6570 }
     }
   }
   # Superior Firepower Doctrine
@@ -1846,7 +1830,6 @@ technology =
       command = { type = max_organization which = land value = 5 }
       command = { type = assault value = 2 }
       command = { type = hq_supply_eff value = 1 }
-      command = { type = deactivate which = 6030 }
     }
   }
   # Delay Doctrine
@@ -2067,7 +2050,7 @@ technology =
     component = { id = 6105 name = TECH_CMP_LD_10_5_NAME type = training difficulty = 8 }
     required  = { 6080 }
     effects =
-    { command = { type = deactivate which = 6090 }
+    {
       command = { type = ground_def_eff value = 0.8 }
       command = { type = morale which = land value = 9.2 }
       command = { type = max_organization which = land value = 5 }
@@ -2107,7 +2090,7 @@ technology =
     component = { id = 6095 name = TECH_CMP_LD_9_5_NAME type = training difficulty = 7 }
     required  = { 6080 }
     effects =
-    { command = { type = deactivate which = 6100 }
+    {
       command = { type = ground_def_eff value = 0.8 }
       command = { type = morale which = land value = 9.2 }
       command = { type = max_organization which = land value = 5 }
@@ -2342,10 +2325,7 @@ technology =
     component = { id = 6565 name = TECH_CMP_LD_126_5_NAME type = static_defense_tactics difficulty = 8 }
     required  = { 6910 }
     effects =
-    { command = { type = deactivate which = 6210 }
-      command = { type = deactivate which = 6390 }
-      command = { type = deactivate which = 6570 }
-      command = { type = deactivate which = 6010 }
+    {
       command = { type = ground_def_eff value = 0.71 }
       command = { type = max_organization which = land value = 25 }
       command = { type = morale which = land value = 0.53 }
@@ -2568,7 +2548,7 @@ technology =
     component = { id = 6155 name = TECH_CMP_LD_15_5_NAME type = training difficulty = 7 }
     required  = { 6140 }
     effects =
-    { command = { type = deactivate which = 6170 }
+    {
       command = { type = ground_def_eff value = 0.75 }
       command = { type = morale which = land value = 3.44 }
       command = { type = ambush value = 1 }
@@ -2595,7 +2575,7 @@ technology =
     component = { id = 6175 name = TECH_CMP_LD_17_5_NAME type = training difficulty = 7 }
     required  = { 6140 }
     effects =
-    { command = { type = deactivate which = 6150 }
+    {
       command = { type = tactical_withdrawal value = 2 }
       command = { type = delay value = 2 }
       command = { type = breakthrough value = 2 }
@@ -2738,10 +2718,6 @@ technology =
       command = { type = scrap_model which = hq value = 1 }
       command = { type = new_model which = hq value = 2 }
       command = { type = sce_frequency value = 0.1 }
-      command = { type = deactivate which = 6210 }
-      command = { type = deactivate which = 6560 }
-      command = { type = deactivate which = 6570 }
-      command = { type = deactivate which = 6010 }
       command = { type = muddy_move which = land value = 15 }
       command = { type = mountain_move which = land value = 10 }
       command = { type = forest_move which = land value = 30 }
@@ -2965,7 +2941,7 @@ technology =
     component = { id = 6455 name = TECH_CMP_LD_22_5_NAME type = training difficulty = 8 }
     required  = { 6410 6430 }
     effects =
-    { command = { type = deactivate which = 6160 }
+    {
       command = { type = ground_def_eff value = 1 }
       command = { type = max_organization which = land value = -19 }
       command = { type = morale which = land value = -11.6 }
@@ -3005,7 +2981,7 @@ technology =
     component = { id = 6165 name = TECH_CMP_LD_16_5_NAME type = training difficulty = 7 }
     required  = { 6440 }
     effects =
-    { command = { type = deactivate which = 6450 }
+    {
       command = { type = ground_def_eff value = 1 }
       command = { type = max_organization which = land value = -19 }
       command = { type = morale which = land value = -11.6 }
@@ -3183,7 +3159,6 @@ technology =
     effects =
     { command = { type = ground_def_eff value = 0.5 }
       command = { type = building_prod_mod which = land_fort value = 10 }
-      command = { type = deactivate which = 6310 }
       command = { type = tactical_withdrawal value = 4 }
       command = { type = hq_supply_eff value = 3 }
       command = { type = sce_frequency value = 0.1 }
@@ -3540,8 +3515,6 @@ technology =
     { command = { type = ground_def_eff value = 1 }
       command = { type = trickleback_mod value = 1 }
       command = { type = attrition_mod value = 1 }
-      command = { type = deactivate which = 14240 }
-      command = { type = deactivate which = 14250 }
       command = { type = surprise which = land value = 5 }
       command = { type = army_detection which = us value = 5 }
       command = { type = intelligence which = them value = -25 }
@@ -3587,8 +3560,6 @@ technology =
     { command = { type = ground_def_eff value = 1 }
       command = { type = trickleback_mod value = 1 }
       command = { type = attrition_mod value = 1 }
-      command = { type = deactivate which = 14230 }
-      command = { type = deactivate which = 14250 }
       command = { type = intelligence which = us value = 15 }
       command = { type = surprise which = land value = 15 }
       command = { type = army_detection which = us value = 5 }
@@ -3637,8 +3608,6 @@ technology =
     { command = { type = ground_def_eff value = 1.1 }
       command = { type = trickleback_mod value = 10 }
       command = { type = attrition_mod value = 5 }
-      command = { type = deactivate which = 14230 }
-      command = { type = deactivate which = 14240 }
       command = { type = new_model which = hq value = 7 }
       command = { type = scrap_model which = hq value = 6 }
       command = { type = surprise which = land value = 15 }
@@ -4340,6 +4309,60 @@ technology =
       command = { type = night_defense which = land value = 25 }
       command = { type = night_defense which = land value = 25 }
       command = { type = fort_attack which = land value = 25 }
+    }
+  }
+  # Network-Centric Operations
+  application =
+  { id        = 14380
+    name      = TECH_APP_LD_63_NAME
+    desc      = TECH_APP_LD_63_DESC
+    position  = { x = 551 y = 453 }
+    picture   = "14370"
+    year      = 1992
+    # Digital Command Posts
+    component = { id = 14381 name = TECH_CMP_LD_63_1_NAME type = centralized_execution difficulty = 14 }
+    # Tactical Data Networks
+    component = { id = 14382 name = TECH_CMP_LD_63_2_NAME type = electronics difficulty = 14 }
+    # Joint Fire Coordination
+    component = { id = 14383 name = TECH_CMP_LD_63_3_NAME type = combined_arms_focus difficulty = 14 }
+    # Rapid Intelligence Fusion
+    component = { id = 14384 name = TECH_CMP_LD_63_4_NAME type = mathematics difficulty = 14 }
+    # Distributed Staff Training
+    component = { id = 14385 name = TECH_CMP_LD_63_5_NAME type = training difficulty = 14 double_time = yes }
+    required  = { 14290 53110 }
+    effects =
+    { command = { type = max_organization which = land value = 5 }
+      command = { type = morale which = land value = 5 }
+      command = { type = supply_dist_mod value = 5 }
+      command = { type = hq_supply_eff value = 5 }
+      command = { type = surprise which = land value = 5 }
+    }
+  }
+  # Precision Expeditionary Warfare
+  application =
+  { id        = 14390
+    name      = TECH_APP_LD_64_NAME
+    desc      = TECH_APP_LD_64_DESC
+    position  = { x = 551 y = 471 }
+    picture   = "14370"
+    year      = 1997
+    # Expeditionary Logistics
+    component = { id = 14391 name = TECH_CMP_LD_64_1_NAME type = management difficulty = 15 }
+    # Precision Fire Planning
+    component = { id = 14392 name = TECH_CMP_LD_64_2_NAME type = artillery difficulty = 15 }
+    # Air-Ground Targeting Cells
+    component = { id = 14393 name = TECH_CMP_LD_64_3_NAME type = combined_arms_focus difficulty = 15 }
+    # Rapid Deployment Packages
+    component = { id = 14394 name = TECH_CMP_LD_64_4_NAME type = decentralized_execution difficulty = 15 }
+    # Joint Exercise Cycle
+    component = { id = 14395 name = TECH_CMP_LD_64_5_NAME type = training difficulty = 15 double_time = yes }
+    required  = { 14380 }
+    effects =
+    { command = { type = max_organization which = land value = 4 }
+      command = { type = morale which = land value = 6 }
+      command = { type = task_efficiency which = ground_attack value = 0.2 }
+      command = { type = task_efficiency which = interdiction value = 0.2 }
+      command = { type = max_amphib_mod which = land value = 5 }
     }
   }
 }

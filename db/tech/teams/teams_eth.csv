@@ -5,3 +5,14 @@ ETH;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 245004;Taezaz;T6503;2;1900;2000;training;small_unit_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 245005;Addis Abeba University;T6504;2;1940;2000;mechanics;chemistry;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 245006;Habte Giyorgis;100262;3;1909;1927;training;individual_courage;infantry_focus;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000495;Ethiopian Air Lines;ETH_Air;2;1945;2000;aeronautics;mechanics;technical_efficiency;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000496;Massawa Naval Yard;PoM;2;1930;2000;naval_engineering;naval_artillery;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000497;Imperial Gemgiabiet;100262;1;1930;2000;general_equipment;munitions;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000498;Melotti Industries Asmara;ETH_Melotti;2;1930;2000;mechanics;chemistry;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000499;Ethiopian Electric Power;T_ETH_Electricity;2;1930;2000;electronics;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000500;Hapte Mikael;100262;2;1930;2000;large_unit_tactics;centralized_execution;combined_arms_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000501;Ethiopian Air Force;T_ETH_Airforce;2;1930;2000;fighter_tactics;bomber_tactics;piloting;aircraft_testing;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000502;Ras Seyoum Mengesha;Rasseyoummengesha;2;1930;2000;small_taskforce_tactics;naval_training;seamanship;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000503;AMB;100262;2;1930;2000;general_equipment;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000504;Ogaden Oil;ETH_Oil;3;1969;2000;chemistry;industrial_engineering;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900054;Kitaw Ejigu;NWO3_TT_ENGINEER;6;1948;1999;technical_efficiency;management;aeronautics;rocketry;aircraft_testing;mechanics;;;;;;;;;;;;;;;;;;;;;;;;;;;x

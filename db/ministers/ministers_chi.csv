@@ -235,3 +235,241 @@ CHI;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 55513;Chief of Army;Hau Pei-tsun;1985;2013;2013;ML;Static Defence Doctrine;Very High;unknown;X
 55514;Chief of Navy;Qian Liu;1985;2013;2013;ML;Indirect Approach Doctrine;Very High;unknown;X
 55515;Chief of Air Force;Guo Rulin;1985;2013;2013;ML;Air Superiority Doctrine;Very High;unknown;X
+9502525;Head of State;Huang Xing;1936;1964;1999;PA;Popular Figurehead;High;Huang Xing;X
+9502526;Head of Government;Sun Li-Gen;1936;1964;1999;PA;Old General;High;Sun Li-Gen;X
+9502527;Foreign Minister;T. V. Soong;1936;1964;1999;PA;Biased Intellectual;Medium;T. V. Soong;X
+9502528;Minister of Security;Dai Li;1936;1964;1999;PA;Crime Fighter;Very High;Dai Li;X
+9502529;Head of Military Intelligence;Du Yuming;1936;1964;1999;PA;Political Specialist;Very High;Du Yuming;X
+9502530;Minister of Armament;Xue Yue;1936;1964;1999;SC;Military Entrepreneur;High;Xue Yue;X
+9502531;Chief of Navy;Chen Shaokuan;1936;1964;1999;SC;Power Projection Doctrine;Medium;Chen Shaokuan;X
+9502532;Chief of Air Force;Sun Li-Gen;1936;1964;1999;PA;Army Aviation Doctrine;Very High;Sun Li-Gen;X
+9502533;Foreign Minister;Chang Chun;1936;1964;1999;SC;Great Compromiser;Very High;unknownminister;X
+9502534;Minister of Armament;Xue-Zhong Yu;1936;1964;1999;PA;Air Superiority Proponent;High;CHIZhongyu;X
+9502535;Minister of Security;Chen Guofu;1936;1964;1999;PA;Crooked Kleptocrat;Very High;M52005;X
+9502536;Head of Military Intelligence;Chen Lifu;1936;1964;1999;PA;Political Specialist;Very High;unknownminister;X
+9502537;Head of State;Lin Sen;1936;1964;1999;SC;Die-hard Reformer;High;M52001;X
+9502538;Head of State;T. V. Soong;1943;1964;1999;SC;Autocratic Charmer;High;M52024;X
+9502539;Head of Government;Wang Chonghui;1936;1964;1999;SL;Flamboyant Tough Guy;High;unknownminister;X
+9502540;Head of Government;T. V. Soong;1936;1964;1999;ML;Political Protege;High;M52024;X
+9502541;Foreign Minister;Lin Wei;1936;1964;1999;PA;General Staffer;High;unknownminister;X
+9502542;Foreign Minister;Shen Zui;1940;1964;1999;PA;Apologetic Clerk;Very High;unknownminister;X
+9502543;Foreign Minister;Chen Guofu;1941;1964;1999;PA;Great Compromiser;Low;M52005;X
+9502544;Foreign Minister;Wang Shijie;1945;1964;1999;SL;Iron Fisted Brute;Medium;unknownminister;X
+9502545;Foreign Minister;Alfred Sao-ke Sze;1938;1964;1999;SC;Iron Fisted Brute;High;Alfred Sao-ke Sze;X
+9502546;Foreign Minister;Yang Luchang;1944;1964;1999;FA;Great Compromiser;Medium;unknownminister;X
+9502547;Minister of Armament;Huang Chenzuo;1939;1964;1999;PA;Military Entrepreneur;High;unknownminister;X
+9502548;Minister of Armament;Yu Ta-wei;1950;1964;1999;SC;Military Entrepreneur;High;Yu Ta-wei;X
+9502549;Minister of Armament;Chen Guofu;1940;1964;1999;PA;Laissez-Faire Capitalist;Low;M52005;X
+9502550;Minister of Armament;Cai Wenzhi;1941;1964;1999;PA;Tank Proponent;High;unknownminister;X
+9502551;Minister of Armament;He Guoguang;1942;1964;1999;PA;Air to Ground Proponent;High;unknownminister;X
+9502552;Minister of Armament;Chen Shaokuan;1942;1964;1999;SC;Battle Fleet Proponent;Medium;unknownminister;X
+9502553;Minister of Armament;Wang Shuming;1943;1964;1999;PA;Air to Sea Proponent;High;unknownminister;X
+9502554;Minister of Armament;Chiang Ching-kuo;1945;1964;1999;PA;Administrative Genius;High;unknownminister;X
+9502555;Minister of Armament;Du Jianshi;1946;1964;1999;PA;Strategic Air Proponent;High;unknownminister;X
+9502556;Minister of Armament;He Yingqin;1943;1964;1999;SC;Infantry Proponent;Medium;unknownminister;X
+9502557;Minister of Armament;Chen Gongbo;1949;1964;1999;FA;Laissez-Faire Capitalist;Medium;unknownminister;X
+9502558;Minister of Armament;Yang Luchang;1941;1964;1999;FA;Resource Industrialist;Medium;unknownminister;X
+9502559;Minister of Armament;Chan Chak;1943;1964;1999;SC;Submarine Proponent;High;unknownminister;X
+9502560;Foreign Minister;Fu Sinian;1936;1964;1999;SC;The Cloak N Dagger Schemer;High;CHIFu;X
+9502561;Minister of Security;Walther Stennes;1950;1964;1999;PA;Back Stabber;Very High;unknownminister;X
+9502562;Minister of Security;Liu Fei;1941;1964;1999;PA;Silent Lawyer;Medium;unknownminister;X
+9502563;Minister of Security;Chiang Ching-kuo;1943;1964;1999;PA;Man of the People;Very High;unknownminister;X
+9502564;Minister of Security;Chen Lifu;1939;1964;1999;SC;Back Stabber;Medium;unknownminister;X
+9502565;Minister of Security;Kong Xiangxi;1943;1964;1999;SC;Man of the People;High;unknownminister;X
+9502566;Minister of Security;Kang Ze;1944;1964;1999;SC;Prince of Terror;Medium;unknownminister;X
+9502567;Minister of Security;Cai Yuanpei;1945;1964;1999;SC;Compassionate Gentleman;Medium;unknownminister;X
+9502568;Minister of Security;Ding Motun;1939;1964;1999;FA;Crooked Kleptocrat;Medium;unknownminister;X
+9502569;Minister of Security;Wang Kemin;1941;1964;1999;FA;Man of the People;Medium;M52012;X
+9502570;Minister of Security;Chan Hon-sam;1943;1964;1999;FA;Prince of Terror;High;unknownminister;X
+9502571;Minister of Security;Chen Fake;1944;1964;1999;FA;Efficient Sociopath;High;unknownminister;X
+9502572;Head of Military Intelligence;He Yaozu;1939;1964;1999;PA;Industrial Specialist;Low;unknownminister;X
+9502573;Head of Military Intelligence;Yang Xuancheng;1941;1964;1999;SC;Naval Intelligence Specialist;Very High;unknownminister;X
+9502574;Head of Military Intelligence;Zheng Jiemin;1942;1964;1999;PA;Technical Specialist;Very High;M52083;X
+9502575;Head of Military Intelligence;Sun Yu;1939;1964;1999;LWR;Logistics Specialist;High;CHISunyu;X
+9502576;Head of Military Intelligence;Li Shiqun;1939;1964;1999;FA;Political Specialist;Medium;unknownminister;X
+9502577;Head of Military Intelligence;Chen Fake;1943;1964;1999;FA;Logistics Specialist;High;unknownminister;X
+9502578;Chief of Staff;Wei Lihuang;1938;1964;1999;SC;School of Mass Combat;High;CHILihuang;X
+9502579;Chief of Staff;Lin Wei;1943;1964;1999;PA;School of Manoeuvre;High;unknownminister;X
+9502580;Chief of Staff;Xiao Yishu;1945;1964;1999;PA;School of Fire Support;High;unknownminister;X
+9502581;Chief of Army;Li Zongren;1937;1964;1999;SC;Static Defence Doctrine;High;M52031;X
+9502582;Chief of Army;Jiang Baili;1938;1964;1999;PA;Guns and Butter Doctrine;High;unknownminister;X
+9502583;Chief of Army;He Yingqin;1939;1964;1999;SC;Elastic Defence Doctrine;High;unknownminister;X
+9502584;Chief of Navy;Ouyang Ge;1937;1964;1999;PA;Open Seas Doctrine;High;unknownminister;X
+9502585;Chief of Navy;Zeng Yiding;1939;1964;1999;PA;Base Control Doctrine;Medium;unknownminister;X
+9502586;Chief of Navy;Ren Shouxu;1939;1964;1999;SC;Open Seas Doctrine;Low;unknownminister;X
+9502587;Chief of Air Force;Shen Honglie;1941;1964;1999;PA;Naval Aviation Doctrine;Very High;unknownminister;X
+9502588;Chief of Air Force;Wang Shuming;1945;1964;1999;PA;Vertical Envelopment Doctrine;High;unknownminister;X
+9502589;Chief of Air Force;Qian Dajun;1939;1964;1999;SC;Carpet Bombing Doctrine;Very High;unknownminister;X
+9502590;Chief of Air Force;Chen Changchu;1939;1964;1999;FA;Army Aviation Doctrine;Low;unknownminister;X
+9502591;Head of Government;Ch'en Ch'eng;1950;1964;1999;PA;Political Protege;High;M52115;X
+9502592;Head of State;Soong Ching-ling;1936;1964;1999;SD;Madame Sun;High;CHIMadame;X
+9502593;Head of State;V.K. Wellington Koo;1936;1964;1999;ML;Insignificant Layman;High;CHIWelling;X
+9502594;Head of State;Hu Shih;1936;1964;1999;ML;Die-hard Reformer;High;CHIHu;X
+9502595;Minister of Armament;Liao Zhongkai;1936;1964;1999;SD;Resource Industrialist;High;CHIZhongkai;X
+9502596;Minister of Security;Liu Xiao;1936;1964;1999;SL;Man of the People;High;CHILiu;X
+9502597;Head of Military Intelligence;Woo Tsin-hang;1936;1964;1999;SL;Industrial Specialist;High;CHIWoo;X
+9502598;Chief of Staff;Sun Li-Gen;1936;1964;1999;SL;School of Manoeuvre;High;Sun Li-Gen;X
+9502599;Chief of Army;Li Mi;1936;1964;1999;SL;Elastic Defence Doctrine;High;CHILimi;X
+9502600;Foreign Minister;Tan Kah Kee;1936;1964;1999;SD;General Staffer;High;CHITan;X
+9502601;Head of Military Intelligence;He Zhonghan;1936;1964;1999;PA;Logistics Specialist;High;M52084;X
+9502602;Head of Government;Zhou Shuren;1936;1964;1999;SL;Flamboyant Tough Guy;High;CHIXun;X
+9502603;Minister of Security;Sheng Shicai;1936;1964;1999;PA;Prince of Terror;High;CHISheng;X
+9502604;Minister of Armament;Chang Ching-kiang;1936;1964;1999;SD;Administrative Genius;Very High;Chang Ching-kiang;X
+9502605;Foreign Minister;Chang Chi-yun;1936;1964;1999;ML;Apologetic Clerk;High;CHIChi-yun;X
+9502606;Minister of Armament;Chen Yinque;1936;1964;1999;ML;Laissez-Faire Capitalist;High;CHIYinque;X
+9502607;Foreign Minister;Ch'ien Mu;1936;1964;1999;SC;Great Compromiser;High;CHIMu;X
+9502608;Head of Government;Chen Tanqui;1936;1964;1999;LWR;Corporate Suit;High;CHITanqui;X
+9502609;Foreign Minister;Jian Bozan;1936;1964;1999;LWR;Ideological Crusader;High;CHIBozan;X
+9502610;Foreign Minister;Chang Chun-mai;1936;1964;1999;SL;Great Compromiser;High;CHIJunmai;X
+9502611;Minister of Armament;Chiang Wei-kuo;1948;1964;1999;ML;Tank Proponent;High;Chiang Wei-kuo;X
+9502612;Head of Military Intelligence;Lin Yutang;1936;1964;1999;ML;Logistics Specialist;High;CHIYutang;X
+9502613;Foreign Minister;Chang Tung-sun;1936;1964;1999;ML;Ideological Crusader;High;CHIDongsun;X
+9502614;Foreign Minister;K. C. Wu;1936;1964;1999;SL;Biased Intellectual;High;CHIKC;X
+9502615;Minister of Security;Jiang Tingfu;1936;1964;1999;ML;Compassionate Gentleman;High;CHITingfu;X
+9502616;Head of Government;Soong Ching-ling;1936;1964;1999;SD;Flamboyant Tough Guy;High;CHIMadame;X
+9502617;Minister of Armament;Liu Chi-Sheng;1942;1964;1999;ML;Air Superiority Proponent;High;M52132;X
+9502618;Head of Government;Tang Shaoyi;1936;1964;1999;SC;Political Protege;High;CHIShaoyi;X
+9502619;Minister of Armament;Chang Chun;1936;1964;1999;SC;Military Entrepreneur;High;CHIQun;X
+9502620;Chief of Army;Tai Chi-tao;1936;1964;1999;SD;Decisive Battle Doctrine;High;CHITai;X
+9502621;Head of State;Zeng Qi;1937;1964;1999;SC;Stern Imperialist;High;CHIZeng;X
+9502622;Head of Government;Zuo Shunsheng;1937;1964;1999;SC;Backroom Backstabber;High;CHIZuo;X
+9502623;Foreign Minister;He Luzhi;1937;1964;1999;SC;Great Compromiser;High;CHILuzhi;X
+9502624;Minister of Armament;Luo Longji;1937;1964;1999;SC;Administrative Genius;High;CHILongji;X
+9502625;Head of Military Intelligence;Kang Ze;1936;1964;1999;PA;Political Specialist;Medium;M52085;X
+9502626;Minister of Security;Wu Dingchang;1936;1964;1999;ML;Back Stabber;High;CHIWuding;X
+9502627;Chief of Staff;Chen Mingshu;1936;1964;1999;SD;School of Mass Combat;High;CHIMingshu;X
+9502628;Foreign Minister;Quo Tai-chi;1937;1964;1999;ML;Apologetic Clerk;High;unknownminister;X
+9502629;Head of Military Intelligence;Yu Youren;1936;1964;1999;SD;Technical Specialist;High;CHIYouren;X
+9502630;Minister of Armament;Robert Hotung;1936;1964;1999;SL;Laissez-Faire Capitalist;High;CHIHotung;X
+9502631;Minister of Security;Xu Shiying;1936;1964;1999;ML;Crime Fighter;High;CHIShiying;X
+9502632;Chief of Staff;Cai Tingkai;1936;1964;1999;LWR;School of Psychology;High;CHITingkai;X
+9502633;Chief of Army;Huang Qixiang;1936;1964;1999;ML;Static Defence Doctrine;High;CHIQixiang;X
+9502634;Minister of Security;Zhang Shizhao;1936;1964;1999;SC;Silent Lawyer;High;CHIShizhao;X
+9502635;Minister of Security;Shen Junru;1936;1964;1999;LWR;Efficient Sociopath;High;CHIJunru;X
+9502636;Minister of Security;Gu Zhenglun;1936;1964;1999;SD;Crime Fighter;High;CHIZhenglun;X
+9502637;Foreign Minister;Wang Ch'ung-hui;1936;1964;1999;SD;Apologetic Clerk;High;CHIChung;X
+9502638;Chief of Staff;Wang Jingwei;1937;1964;1999;SD;School of Fire Support;High;CHIWangjing;X
+9502639;Head of State;Chen Jiongming;1936;1964;1999;SC;Federalist Patriot;High;CHIMing;X
+9502640;Chief of Air Force;Feng Ru;1936;1964;1999;SD;Carpet Bombing Doctrine;High;CHIFeng;X
+9502641;Chief of Air Force;Chin Shui-Tin;1936;1964;1999;SL;Air Superiority Doctrine;High;CHIShui;X
+9502642;Chief of Air Force;Gao Zhihang;1936;1964;1999;SL;Vertical Envelopment Doctrine;High;CHIZhihang;X
+9502643;Chief of Air Force;Wang Kuang-Fu;1936;1964;1999;SC;Army Aviation Doctrine;High;CHIKuangfu;X
+9502644;Chief of Air Force;Wang Zhu;1936;1964;1999;ML;Naval Aviation Doctrine;High;CHIWangzhu;X
+9502645;Chief of Navy;Tang Xiangming;1936;1964;1999;SC;Base Control Doctrine;High;CHITangxiang;X
+9502646;Chief of Navy;Huang Tingxin;1936;1964;1999;SC;Indirect Approach Doctrine;High;CHIHuang;X
+9502647;Minister of Security;Kang Sheng;1936;1964;1999;LE;Prince of Terror;High;CHIKang;X
+9502648;Head of Military Intelligence;Deng Yanda;1936;1964;1999;LWR;Dismal Enigma;High;CHIYanda;X
+9502649;Chief of Air Force;Kwei-Tan Li;1936;1964;1999;SD;Air Superiority Doctrine;High;CHITsu;X
+9502650;Head of Military Intelligence;Lee Hoi-chuen;1936;1964;1999;ML;Technical Specialist;High;CHIBruce;X
+9502651;Chief of Army;Yip Kai-Man;1936;1964;1999;ML;Guns and Butter Doctrine;High;CHIYip;X
+9502652;Head of State;Liang Shuming;1940;1964;1999;SL;Popular Figurehead;High;CHIShuming;X
+9502653;Head of Government;Yan Yangchu;1940;1964;1999;SL;Ambitious Union Boss;High;CHIYangchu;X
+9502654;Foreign Minister;Tao Xingzhi;1940;1964;1999;SL;Great Compromiser;High;CHIXingzhi;X
+9502655;Minister of Armament;Fei Hsiao-Tung;1940;1964;1999;SL;Military Entrepreneur;High;CHIXiaotong;X
+9502656;Head of State;Liu Shaoqi;1936;1964;1999;LE;Powerhungry Demagogue;High;CHIShaoqi;X
+9502657;Head of Government;Xu Shichang;1920;1934;1935;PA;Backroom Backstabber;High;kaiserreich Xu Shichang;X
+9502658;Head of State;Hu Weide;1920;1934;1935;PA;Powerhungry Demagogue;High;kai_26huweide;X
+9502659;Head of Government;He Chengjun;1936;1964;1999;SC;Old General;Very High;He Chengjun;X
+9502660;Foreign Minister;Tsiang Tingfu;1940;1964;1999;SD;General Staffer;High;Tsiang Tingfu;X
+9502661;Foreign Minister;Wunsz King;1943;1964;1999;SC;Biased Intellectual;High;Wunsz King;X
+9502662;Foreign Minister;Hsu Mo;1936;1964;1999;ML;Ideological Crusader;High;Hsu Mo;X
+9502663;Chief of Staff;Bai Chongxi;1936;1964;1999;SC;School of Manoeuvre;High;L50247;X
+9502664;Chief of Army;He Chengjun;1936;1964;1999;SD;Guns and Butter Doctrine;Very High;He Chengjun;X
+9502665;Chief of Navy;Shen Honglie;1936;1964;1999;SC;Decisive Naval Battle Doctrine;High;CHIShen Honglie;X
+9502666;Chief of Air Force;Zhou Zhirou;1936;1964;1999;SC;Air Superiority Doctrine;Very High;unknownminister;X
+9502667;Chief of Army;Guan Linzheng;1945;1964;1999;SC;Decisive Battle Doctrine;Medium;unknownminister;X
+9502668;Chief of Army;Xu Yongchang;1945;1964;1999;SC;Guns and Butter Doctrine;High;CHIXu Yongchang;X
+9502669;Head of Government;Cheng Qian;1945;1964;1999;SD;Old General;Medium;CHICheng Qian;X
+9502670;Chief of Staff;Hsiung Shih-hui;1945;1964;1999;SD;School of Mass Combat;Very High;Xiong Shihui;X
+9502671;Chief of Army;Yu Hanmou;1945;1964;1999;PA;Static Defence Doctrine;High;Yu Hanmou;X
+9502672;Chief of Staff;Yang Chieh;1936;1964;1999;SD;School of Psychology;Medium;CHIYang Jie;X
+9502673;Chief of Staff;Zhu Shaoliang;1945;1964;1999;SC;School of Fire Support;Medium;unknownminister;X
+9502674;Head of Military Intelligence;Li Liejun;1936;1964;1999;SC;Logistics Specialist;Very High;Li Liejun;X
+9502675;Chief of Staff;Chiang Wei-kuo;1950;1964;1999;SD;School of Manoeuvre;High;Chiang Wei-kuo;X
+9502676;Chief of Army;Chiang Wei-kuo;1950;1964;1999;SD;Armoured Spearhead Doctrine;High;Chiang Wei-kuo;X
+9502677;Chief of Navy;Yang Shuzhuang;1936;1964;1999;SC;Base Control Doctrine;Medium;Yang Shuzhuang;X
+9502678;Minister of Armament;Lin Guogeng;1936;1964;1999;SC;Battle Fleet Proponent;Medium;Lin Guogeng;X
+9502679;Minister of Armament;She Zhenxing;1936;1964;1999;PA;Submarine Proponent;Medium;She Zhenxing;X
+9502680;Chief of Staff;Xue Yue;1940;1964;1999;SC;School of Mass Combat;Very High;Xue Yue;X
+9502681;Chief of Navy;Gao Rufeng;1948;1964;1999;SC;Power Projection Doctrine;High;Gao Rufeng;X
+9502682;Chief of Navy;Chen Xunyong;1938;1964;1999;PA;Indirect Approach Doctrine;Medium;Chen Xunyong;X
+9502683;Chief of Army;Sun Li-Gen;1936;1964;1999;ML;Armoured Spearhead Doctrine;High;Sun Li-Gen;X
+9502684;Chief of Navy;Guo Faao;1948;1964;1999;SD;Power Projection Doctrine;High;Guo Faao;X
+9502685;Head of State;Sun Fo;1945;1964;1999;SC;Benevolent Gentleman;Medium;CHISunfo;X
+9502686;Head of Government;Liao Zhongkai;1925;1964;1999;SD;Silent Workhorse;High;CHIZhongkai;X
+9502687;Head of Military Intelligence;Liao Chengzhi;1939;1964;1999;LE;Political Specialist;Very High;LiaoChengzhi;X
+9502688;Chief of Army;Li Jishen;1936;1964;1999;LWR;Decisive Battle Doctrine;High;kaiserreich_li jishen;X
+9502689;Head of State;Hu Hanmin;1936;1964;1999;PA;Stern Imperialist;High;CHIHu Hanmin;X
+9502690;Head of Government;Chang Chun-mai;1936;1964;1999;SD;Smiling Oilman;High;CHIJunmai;X
+9502691;Head of State;Chen Qiyou;1936;1964;1999;SC;Barking Buffoon;High;Chen Qiyou;X
+9502692;Head of Military Intelligence;Ye Gongchuo;1936;1964;1999;ML;Industrial Specialist;High;Ye Gongchuo;X
+9502693;Head of Military Intelligence;Li Shucheng;1936;1964;1999;SD;Technical Specialist;High;Li Shucheng;X
+9502694;Chief of Staff;Gao Kuiyuan;1942;1964;1999;SC;School of Defence;Very High;Gao Kuiyuan;X
+9502695;Chief of Staff;Li Jishen;1936;1964;1999;LWR;School of Fire Support;High;kaiserreich_li jishen;X
+9502696;Chief of Staff;Liao Yaoxiang;1940;1964;1999;PA;School of Defence;Medium;unknownminister;X
+9502697;Chief of Staff;Qiu Qingquan;1938;1964;1999;PA;School of Psychology;Very High;CHIQiu Qingquan;X
+9502698;Head of Government;Situ Meitang;1936;1964;1999;SC;Flamboyant Tough Guy;Medium;Situ Meitang;X
+9502699;Head of Government;Chen Mingshu;1936;1964;1999;SD;Smiling Oilman;High;Chen Mingshu;X
+9502700;Head of Government;Chen Yen-sheng;1936;1964;1999;SC;Political Protege;High;Chen Yen-sheng;X
+9502701;Head of Government;Chang Chun;1936;1964;1999;SC;Silent Workhorse;Very High;Chang Chun;X
+9502702;Head of Government;Wang Kunlun;1936;1964;1999;SD;Corporate Suit;High;Wang Kunlun;X
+9502703;Head of Government;Wang Shijie;1936;1964;1999;SL;Happy Amateur;High;Wang Shijie;X
+9502704;Head of Government;Lei Chen;1936;1964;1999;SL;Political Protege;Medium;Lei Chen;X
+9502705;Head of Government;Yen Chia-kan;1936;1964;1999;SC;Silent Workhorse;Very High;Yen Chia-kan;X
+9502706;Head of Government;Chen Lifu;1936;1964;1999;SC;Backroom Backstabber;Medium;unknownminister;X
+9502707;Head of Government;Li Jishen;1936;1964;1999;SD;Old General;High;kaiserreich_li jishen;X
+9502708;Head of State;Cheng Qian;1936;1964;1999;SD;Resigned Generalissimo;High;CHICheng Qian;X
+9502709;Head of State;Chang Tung-sun;1936;1964;1999;SD;Die-hard Reformer;Medium;CHIDongsun;X
+9502710;Head of State;Li Huang;1936;1964;1999;SC;Weary Stiffneck;High;Li Huang;X
+9502711;Head of Government;Chen Chi-tien;1936;1964;1999;SC;Smiling Oilman;Medium;Chen Chi-tien;X
+9502712;Foreign Minister;Eugene Chen;1936;1964;1999;LWR;Iron Fisted Brute;Very High;Eugene Chen;X
+9502713;Head of State;Li Liejun;1936;1964;1999;PA;Resigned Generalissimo;Very High;Li Liejun;X
+9502714;Chief of Staff;Li Liejun;1936;1964;1999;SD;School of Fire Support;Very High;Li Liejun;X
+9502715;Chief of Army;Li Liejun;1936;1964;1999;SD;Guns and Butter Doctrine;Very High;Li Liejun;X
+9502716;Chief of Army;Yu Ta-wei;1950;1964;1999;SC;Guns and Butter Doctrine;Very High;Yu Ta-wei;X
+9502717;Foreign Minister;V.K. Wellington Koo;1936;1964;1999;SL;Great Compromiser;Very High;CHIWelling;X
+9502718;Chief of Air Force;Zhang Jingyu;1936;1964;1999;SC;Army Aviation Doctrine;Medium;Zhang Jingyu;X
+9502719;Chief of Navy;Li Yuxi;1950;1964;1999;SC;Open Seas Doctrine;Very High;Li Yuxi;X
+9502720;Chief of Air Force;Lai Mingtang;1950;1964;1999;SC;Vertical Envelopment Doctrine;High;Lai Mingtang;X
+9502721;Foreign Minister;Frank W. Chinglun Lee;1936;1964;1999;ML;Ideological Crusader;High;Frank W. Chinglun Lee;X
+9502722;Foreign Minister;Chiang Tso-pin;1936;1964;1999;SC;General Staffer;Very High;Chiang Tso-pin;X
+9502723;Minister of Armament;Chiang Tso-pin;1936;1964;1999;SC;Infantry Proponent;Very High;Chiang Tso-pin;X
+9502724;Foreign Minister;C. T. Wang;1936;1964;1999;SL;Apologetic Clerk;High;C. T. Wang;X
+9502725;Foreign Minister;George K.C. Yeh;1945;1964;1999;SL;Iron Fisted Brute;High;George K.C. Yeh;X
+9502726;Head of Government;Hu Shih;1936;1964;1999;SL;Ambitious Union Boss;High;unknownminister;X
+9502727;Head of State;K. C. Wu;1945;1964;1999;SL;Die-hard Reformer;High;CHIKC;X
+9502728;Foreign Minister;Wei Tao-ming;1945;1964;1999;ML;Ideological Crusader;Medium;Wei Tao-ming;X
+9502729;Head of State;Liang Sou-ming;1936;1964;1999;SD;Autocratic Charmer;Medium;Liang Sou-ming;X
+9502730;Head of Government;Zhang Bojun;1936;1964;1999;SD;Political Protege;High;Zhang Bojun;X
+9502731;Head of State;Chen Chi-tien;1945;1964;1999;SD;Insignificant Layman;High;Chen Chi-tien;X
+9502732;Head of State;Wang Tsao-shih;1945;1964;1999;SC;Benevolent Gentleman;Medium;Wang Tsao-shih;X
+9502733;Head of Government;Chang Tao-fan;1945;1964;1999;SC;Corporate Suit;High;Chang Tao-fan;X
+9502734;Chief of Army;Huang Chieh;1950;1964;1999;SC;Decisive Battle Doctrine;Very High;Huang Chieh;X
+9502735;Head of Military Intelligence;Xu Enceng;1938;1964;1999;SC;Technical Specialist;Medium;Xu Enceng;X
+9502736;Minister of Security;Chu Cheng;1936;1964;1999;SD;Man of the People;Very High;Chu Cheng;X
+9502737;Head of Military Intelligence;Tang Wen-yi;1936;1964;1999;SC;Logistics Specialist;High;M52289;X
+9502738;Minister of Security;Peng Meng-ji;1945;1964;1999;FA;Prince of Terror;Very High;Peng Meng-ji;X
+9502739;Chief of Staff;Zhou Zhirou;1950;1964;1999;SC;School of Fire Support;High;CHIZhou Zhirou;X
+9502740;Chief of Staff;Gu Zhutong;1948;1964;1999;PA;School of Psychology;High;CHIGu Zhutong;X
+9502741;Chief of Staff;Peng Meng-ji;1954;1964;1999;FA;School of Mass Combat;High;Peng Meng-ji;X
+9502742;Chief of Staff;Wang Shuming;1957;1964;1999;PA;School of Mass Combat;High;Wang Shuming;X
+9502743;Head of State;Long Yun;1963;1964;1999;FA;Die-hard Reformer;High;M750056;X
+9502744;Head of Government;Long Yun;1963;1964;1999;FA;Political Protege;High;M750056;X
+9502745;Foreign Minister;Zhou Zhirou;1963;1964;1999;FA;Apologetic Clerk;High;M501003;X
+9502746;Minister of Armament;Liu Wenhui;1963;1964;1999;FA;Battle Fleet Proponent;Medium;M501004;X
+9502747;Minister of Security;Ding Zhipan;1963;1964;1999;FA;Crime Fighter;Medium;unknownminister;X
+9502748;Head of Military Intelligence;Mi Zaiming;1963;1964;1999;FA;Political Specialist;Medium;unknownminister;X
+9502749;Chief of Staff;Long Yun;1963;1964;1999;FA;School of Psychology;Medium;M750056;X
+9502750;Chief of Army;Long Yun;1963;1964;1999;FA;Guns and Butter Doctrine;Medium;M750056;X
+9502751;Chief of Navy;Lu Han;1963;1964;1999;FA;Open Seas Doctrine;Medium;M750055;X
+9502752;Chief of Air Force;Lu Han;1963;1964;1999;FA;Carpet Bombing Doctrine;Medium;M750055;X
+9502753;Head of Government;Tang Jiyao;1962;1964;1999;PA;Old General;High;Tang Jiyao;X
+9502754;Head of State;Lu Han;1964;1970;1999;FA;Resigned Generalissimo;Medium;M750055;X
+9502755;Head of Government;Lu Han;1964;1970;1999;FA;Old General;Medium;M750055;X
+9502756;Head of State;Chen Geng;1964;1970;1999;SL;Weary Stiffneck;Medium;unknownminister;X
+9502757;Head of Government;Chen Geng;1964;1970;1999;SL;Happy Amateur;Medium;unknownminister;X
+9502758;Chief of Staff;Chen Geng;1964;1970;1999;SL;School of Fire Support;Medium;unknownminister;X
+9502759;Chief of Army;Chen Geng;1964;1970;1999;SL;Static Defence Doctrine;Medium;unknownminister;X
+9502760;Head of State;Hu Ruoyu;1964;1970;1999;SC;Popular Figurehead;Medium;unknownminister;X
+9502761;Head of Government;Hu Ruoyu;1964;1970;1999;SC;Naive Optimist;Medium;unknownminister;X
+9502762;Head of Government;Chiang Kai-shek;1920;1928;1999;SC;Old General;Medium;Kaiserreich Chiang Kai-Shek 26;X

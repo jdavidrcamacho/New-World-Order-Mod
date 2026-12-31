@@ -1467,10 +1467,6 @@ event = {
 				money = 500
 				}	
 			}
-		OR = { 
-			NOT = { policy = { type = free_market value = 8 } }
-			headofstate = 240001 # FDR
-		}
 	}
 
 	decision_trigger = {
@@ -1496,10 +1492,6 @@ event = {
 		atwar = no
 		money = 6000
 		technology = 5800	#Early Construction Engineering - enables infrastructure construction
-		OR = { 
-			NOT = { policy = { type = free_market value = 8 } }
-			headofstate = 240001 # FDR
-		}
 	}
    
 	name = "9000021name"
@@ -2243,7 +2235,6 @@ event = {
 				money = 200
 				}	
 			}
-		NOT = { policy = { type = free_market value = 8 } }
 		NOT = { local_flag = infra_investment_1 }
 		NOT = { local_flag = infra_investment_2 }
 		NOT = { local_flag = infra_investment_3 }
@@ -2375,7 +2366,6 @@ event = {
 				money = 200
 				}	
 			}
-		NOT = { policy = { type = free_market value = 8 } }
 		NOT = { local_flag = research_investment_1 }
 		NOT = { local_flag = research_investment_2 }
 		NOT = { local_flag = research_investment_3 }		

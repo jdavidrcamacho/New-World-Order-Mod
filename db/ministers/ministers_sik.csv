@@ -34,3 +34,12 @@ SIK;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 420032;Head of Government;Sheng Shicai;1933;1964;1999;PA;Old General;High;3173;X
 420100;Head of State;Ali Khan Türe;1944;1964;1964;LE;Resigned Generalissimo;Medium;M420100;X
 420101;Head of Government;Ehmetjan Qasim;1944;1964;1964;LE;Backroom Backstabber;Medium;M420101;X
+9515358;Head of Government;Khoja Neyaze;1936;1964;1999;PA;Naive Optimist;High;unknownminister;X
+9515359;Head of State;The Tsar Of All Russians;1963;1964;1999;SC;Popular Figurehead;High;unknownminister;X
+9515360;Head of State;The Tsar Of All Russians;1963;1964;1999;PA;Popular Figurehead;High;unknownminister;X
+9515361;Head of State;Under Russian protectorate;1963;1964;1999;PA;Weary Stiffneck;High;rusprotectorate;X
+9515362;Head of State;Under Russian protectorate;1963;1964;1999;SC;Weary Stiffneck;High;rusprotectorate;X
+9515363;Head of Government;Anastasiy Vonsyacky;1963;1964;1999;SC;Old General;Very High;SikVonsyacki;X
+9515364;Head of Government;Anastasiy Vonsyacky;1963;1964;1999;PA;Old General;Very High;SikVonsyacki;X
+9515365;Head of State;Hoja Niyaz Haji;1936;1970;1999;FA;Stern Imperialist;Very High;SIK_Niyaz;X
+9515366;Head of Government;Hoja Niyaz Haji;1936;1970;1999;FA;Old General;Very High;SIK_Niyaz;X

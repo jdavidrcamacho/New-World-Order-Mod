@@ -2,3 +2,13 @@ MON;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 300001;Nalayh Coal Mine;T6800;2;1900;2000;industrial_engineering;mechanics;general_equipment;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 300002;Choybalsan Industrial Combine;T6801;2;1900;2000;industrial_engineering;general_equipment;management;technical_efficiency;munitions;rt_user_3;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 300003;Sukhe Bator Military Academy;T6802;2;1900;2000;small_unit_tactics;centralized_execution;combined_arms_focus;cavalry_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000778;Mongolian Airforce;1;2;1936;2000;aeronautics;fighter_design;mechanics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000779;Asiatic Cavalry Division;Asiatictech;4;1930;2000;artillery;general_equipment;training;cavalry_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000780;Central Munitions Production;1;3;1930;2000;artillery;mechanics;general_equipment;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000781;Züün Bayan Petroleum Factory;T_MON_Zuun_Bayan_Petroleum;3;1930;2000;chemistry;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000782;Mikhail G. Tornovsky;T_MON_Mikhail_Tornovsky;3;1930;1945;small_unit_tactics;decentralized_execution;maneuver_tactics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000783;Ulan-Ude Aviation Plant;1;4;1939;2000;aeronautics;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000784;Verkhneudinsk Locomotive Plant;T_SIB_Ulan-Ude_Locomotive;3;1936;2000;mechanics;technical_efficiency;vehicle_engineering;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000785;Urga University;1;2;1930;2000;mathematics;chemistry;management;medicine;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000786;Roman von Ungern-Sternberg;Kaiserreich tech Sternberg;4;1930;1950;large_unit_tactics;centralized_execution;combined_arms_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000787;Petr I. Bessonov;T_MON_Petr_Ivanovich_Bessonov;2;1930;1960;bomber_tactics;piloting;aeronautics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

@@ -135,3 +135,17 @@ CHI;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 555360;Bureau of Investigation and Statistics;T555360;4;1927;1955;rt_user_2;training;individual_courage;small_unit_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 555361;National Security Bureau;T555361;6;1955;2000;rt_user_2;training;individual_courage;small_unit_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 555362;AIDC;T555362;6;1969;2000;rt_user_1;fighter_design;aeronautics;rocketry;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000358;Dading Engine Factory;T1001;3;1930;1942;aeronautics;fighter_design;mechanics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000359;Kiangnan Dock and Engineering Works;100751;4;1930;2000;naval_engineering;naval_artillery;mechanics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000360;Shanghai Arsenal;Shangarsenaltech;4;1969;2000;artillery;general_equipment;munitions;training;marine_training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000361;Krupp China;T13;6;1969;2000;artillery;mechanics;chemistry;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000362;Chung Hing Coal Company;T1004;3;1930;1942;chemistry;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000363;William E. Fairbairn;Kaiserreich TFairbairn;4;1969;2000;small_unit_tactics;individual_courage;infantry_focus;combined_arms_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000364;Chengtu Aviation Bureau;TC_CHC_8313;4;1945;2000;aeronautics;fighter_design;technical_efficiency;rocketry;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000365;Aviation Industry Bureau;TC_CHC_8303;5;1942;2000;aeronautics;fighter_design;mechanics;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900076;Tsinghua University (Department of Physics);NWO3_TT_UNIVERSITY;7;1926;2000;nuclear_physics;electronics;technical_efficiency;management;mechanics;avionics;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900078;Chinese Academy of Sciences (CAS);NWO3_TT_LAB;7;1949;2000;mathematics;technical_efficiency;aeronautics;electronics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900084;TSMC (Taiwan Semiconductor Manufacturing Company);NWO3_TT_COMPANY;8;1987;2000;electronics;industrial_engineering;technical_efficiency;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900088;Qian Xuesen (Tsien Hsue-shen);NWO3_TT_SCIENTIST;7;1911;1999;aeronautics;rocketry;aircraft_testing;mathematics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900089;Yuan Longping;NWO3_TT_SCIENTIST;7;1930;1999;mathematics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900094;Charles K. Kao;NWO3_TT_ENGINEER;6;1933;1999;electronics;technical_efficiency;mechanics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

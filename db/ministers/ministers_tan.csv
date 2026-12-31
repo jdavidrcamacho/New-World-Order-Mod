@@ -15,3 +15,22 @@ TAN;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 435013;Foreign Minister;Sodmon Balchor;1938;1964;1999;ST;Great Compromiser;Medium;M71013;X
 435014;Minister of Armament;Vladimir Sokoline;1941;1964;1999;ST;Resource Industrialist;Medium;M71014;X
 435015;Minister of Security;Vladimir Oroskevich;1933;1964;1999;ST;Silent Lawyer;Low;M71015;X
+9516252;Head of State;Salchak Gyrmittai;1936;1964;1999;ST;Insignificant Layman;High;unknownminister;x
+9516253;Foreign Minister;Kemchik-ool;1936;1964;1999;PA;Ideological Crusader;Medium;unknownminister;x
+9516254;Minister of Armament;S.T. Perilenko;1936;1964;1999;PA;Corrupt Kleptocrat;Medium;unknownminister;x
+9516255;Minister of Security;A.D. Kravchenko;1936;1964;1999;PA;Back Stabber;Low;unknownminister;x
+9516256;Head of Military Intelligence;Valerie Mejlauk;1936;1964;1999;PA;Political Specialist;Low;unknownminister;x
+9516257;Chief of Staff;Tanchak Shoma;1936;1964;1999;PA;School of Defence;Medium;unknownminister;x
+9516258;Chief of Army;Tanchak Shoma;1936;1964;1999;PA;Static Defence Doctrine;Medium;unknownminister;x
+9516259;Chief of Navy;V.I. Kulikovskij;1936;1964;1999;PA;Indirect Approach Doctrine;Medium;unknownminister;x
+9516260;Chief of Air Force;I.P. Rugalinskij;1936;1964;1999;PA;Army Aviation Doctrine;Medium;unknownminister;x
+9516261;Foreign Minister;Vladimir Potemkine;1941;1964;1999;PA;Iron Fisted Brute;Medium;unknownminister;x
+9516262;Foreign Minister;Salchak Gyrmittai;1945;1964;1999;PA;Apologetic Clerk;High;unknownminister;x
+9516263;Foreign Minister;Sodmon Balchor;1938;1964;1999;PA;Great Compromiser;Medium;unknownminister;x
+9516264;Minister of Armament;Vladimir Sokoline;1941;1964;1999;PA;Resource Industrialist;Medium;unknownminister;x
+9516265;Minister of Security;Vladimir Oroskevich;1936;1964;1999;PA;Silent Lawyer;Low;M71015;x
+9516266;Head of State;Donduk Kuular;1936;1964;1999;PA;pig-headed isolationist;Medium;Kuular;x
+9516267;Head of Government;Belek Ondar;1936;1964;1999;PA;Silent Workhorse;Medium;Ondar;x
+9516268;Head of Military Intelligence;Belek Ondar;1936;1964;1999;PA;Political specialist;high;Ondar2;x
+9516269;Foreign Minister;Khertek Anchimaa-Toka;1936;1964;1999;ST;Great Compromiser;Medium;Khertek_Anchimaa-Toka;x
+9516270;Chief of Staff;Khertek Anchimaa-Toka;1936;1964;1999;ST;School of Psychology;Medium;Khertek_Anchimaa-Toka;x

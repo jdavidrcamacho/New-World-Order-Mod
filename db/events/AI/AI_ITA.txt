@@ -850,7 +850,7 @@ event = {
 deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
-		command = { type = ai which = "switch/ITA_Build_Land.ai" }
+		command = { type = ai which = "switch/ita_build_land.ai" }
 		command = { type = local_setflag which = ITABuildLand }
 		command = { type = local_clrflag which = ITABuildStandard }
 	}

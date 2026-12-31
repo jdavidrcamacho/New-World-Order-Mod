@@ -372,3 +372,244 @@ ENG;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 10414;Chief of Navy;Sir William Staveley;1980;2000;2013;ML;Decisive Naval Battle Doctrine;High;UK9;X
 10415;Chief of Air Force;Sir Keith Williamson;1980;2000;2013;ML;Air Superiority Doctrine;High;UK10;X
 10416;Foreign Minister;Francis Pym;1979;2008;2008;ML;The Cloak N Dagger Schemer;Medium;UK11;X
+9505751;Head of Government;Stanley Baldwin;1936;1964;1999;ML;Backroom Backstabber;High;unknownminister;X
+9505752;Foreign Minister;Anthony Eden;1936;1964;1999;ML;Ideological Crusader;Medium;unknownminister;X
+9505753;Minister of Armament;Oswald Mosley;1936;1964;1999;ST;Resource Industrialist;High;kaiserreich mosley1;X
+9505754;Head of Military Intelligence;Hugh Sinclair;1936;1964;1999;ML;Logistics Specialist;Very High;kaiserreich sinclair;X
+9505755;Head of State;Nye Bevan;1936;1964;1999;LWR;Pig-headed Isolationist;High;Kaiserreich Nye Bevan;X
+9505756;Head of Government;Neville Chamberlain;1936;1964;1999;ML;Naive Optimist;High;unknownminister;X
+9505757;Chief of Army;Nevil Brownjohn;1940;1964;1999;LWR;Guns and Butter Doctrine;High;ENG_Nevil_Brownjohn;X
+9505758;Head of Government;Clement Attlee;1937;1964;1999;SL;Silent Workhorse;High;kaiserreich attlee;X
+9505759;Head of Government;Oswald Mosley;1936;1964;1999;LE;Flamboyant Tough Guy;High;kaiserreich mosley1;X
+9505760;Foreign Minister;John Selwyn Lloyd;1944;1964;1999;ML;Biased Intellectual;High;unknownminister;X
+9505761;Foreign Minister;Ernest Bevin;1937;1964;1999;LWR;The Cloak N Dagger Schemer;High;kaiserreich bevin;X
+9505762;Foreign Minister;Herbert Morrison;1936;1964;1999;SL;Biased Intellectual;High;kaiserreich morrison;X
+9505763;Foreign Minister;William Joyce;1936;1964;1999;ST;General Staffer;Low;kaiserreich joyce;X
+9505764;Foreign Minister;Arthur Wellesley;1939;1964;1999;PA;Great Compromiser;Low;unknownminister;X
+9505765;Foreign Minister;Josslyn Erroll;1936;1964;1999;PA;The Cloak N Dagger Schemer;Medium;unknownminister;X
+9505766;Foreign Minister;Rajani Palme Dutt;1936;1964;1999;LE;Biased Intellectual;Medium;kaiserreich dutt;X
+9505767;Foreign Minister;Denis Nowell Pritt ;1943;1964;1999;ST;Apologetic Clerk;Medium;kaiserreich dpritt;X
+9505768;Minister of Armament;John Simon;1937;1964;1999;ML;Resource Industrialist;High;unknownminister;X
+9505769;Minister of Armament;John Anderson;1939;1964;1999;ML;Laissez-Faire Capitalist;High;unknownminister;X
+9505770;Minister of Armament;Kingsley Wood;1936;1964;1999;ML;Resource Industrialist;High;unknownminister;X
+9505771;Minister of Armament;Robert Butler;1945;1964;1999;ML;Theoretical Scientist;Very High;unknownminister;X
+9505772;Minister of Armament;Hugh Dalton;1937;1964;1999;SL;Resource Industrialist;Medium;unknownminister;X
+9505773;Minister of Armament;Clement Attlee;1936;1964;1999;LWR;Administrative Genius;Medium;kaiserreich attlee;X
+9505774;Minister of Armament;Neville Chamberlain;1936;1964;1999;ML;Laissez-Faire Capitalist;High;unknownminister;X
+9505775;Minister of Armament;Alliott Vernon-Roe;1938;1964;1999;PA;Air to Ground Proponent;High;unknownminister;X
+9505776;Minister of Armament;Jorian Jenks;1942;1964;1999;PA;Battle Fleet Proponent;High;unknownminister;X
+9505777;Minister of Armament;A.J.P. Taylor;1944;1964;1999;PA;Laissez-Faire Capitalist;High;unknownminister;X
+9505778;Minister of Armament;Arthur Horner;1936;1964;1999;ML;Resource Industrialist;Medium;unknownminister;X
+9505779;Minister of Armament;Jack Gaster;1963;1964;1999;LE;Submarine Proponent;Medium;unknownminister;X
+9505780;Minister of Armament;Abe Moffat;1936;1964;1999;LWR;Tank Proponent;Medium;unknownminister;X
+9505781;Minister of Security;Stanley Baldwin;1936;1964;1999;ML;Man of the People;Medium;unknownminister;X
+9505782;Minister of Security;Austen Chamberlain;1936;1964;1999;ML;Efficient Sociopath;High;unknownminister;X
+9505783;Minister of Security;Samuel Hoare;1937;1964;1999;ML;Man of the People;High;M1083;X
+9505784;Minister of Security;Neil Francis Hawkins;1936;1950;1951;ST;Efficient Sociopath;High;kaiserreich hawkins;X
+9505785;Minister of Security;David Maxwell Fyfe;1941;1964;1999;ML;Compassionate Gentleman;High;unknownminister;X
+9505786;Minister of Security;Donald Bradley Somervell;1945;1964;1999;ML;Crime Fighter;High;unknownminister;X
+9505787;Minister of Security;Brendan Bracken;1946;1964;1999;ML;Silent Lawyer;Very High;kaiserreich brendan;X
+9505788;Minister of Security;Herbert Morrison;1936;1964;1999;LWR;Man of the People;Very High;kaiserreich morrison;X
+9505789;Minister of Security;James Chuter Ede;1945;1964;1999;SL;Prince of Terror;Very High;unknownminister;X
+9505790;Minister of Security;Arthur Chesterton;1941;1964;1999;PA;Back Stabber;Medium;unknownminister;X
+9505791;Minister of Security;Jeffrey Hamm;1942;1964;1999;ST;Crime Fighter;Medium;unknownminister;X
+9505792;Minister of Security;Maxwell Knight;1943;1964;1999;PA;Man of the People;Medium;M1094;X
+9505793;Head of Military Intelligence;Robert Cecil;1937;1964;1999;ML;Industrial Specialist;Very High;kaiserreich cecil;X
+9505794;Head of Military Intelligence;Robert Menzies;1936;1964;1999;ML;Dismal Enigma;Very High;kaiserreich menzies;X
+9505795;Head of Military Intelligence;Kim Philby;1946;1964;1999;ML;Technical Specialist;Very Low;kaiserreich kimp;X
+9505796;Head of Military Intelligence;Brendan Bracken;1937;1964;1999;ML;Political Specialist;Very High;kaiserreich brendan;X
+9505797;Head of Military Intelligence;S.P. James;1936;1964;1999;PA;Industrial Specialist;High;unknownminister;X
+9505798;Head of Military Intelligence;Barry E. Domvile;1964;1964;1999;PA;Naval Intelligence Specialist;High;unknownminister;X
+9505799;Head of Military Intelligence;Maxwell Knight;1942;1964;1999;PA;Logistics Specialist;Medium;M1094;X
+9505800;Head of Military Intelligence;Nye Bevan;1943;1964;1999;LWR;Dismal Enigma;High;Kaiserreich Nye Bevan;X
+9505801;Chief of Staff;John Vereker;1936;1964;1999;ML;School of Manoeuvre;Very High;kaiserreich verker;X
+9505802;Chief of Staff;Alan Brooke;1936;1964;1999;SD;School of Mass Combat;Very High;unknownminister;X
+9505803;Chief of Staff;Archibald Nye;1941;1964;1999;LWR;School of Mass Combat;Very High;unknownminister;X
+9505804;Chief of Staff;Bernard Montgomery;1939;1964;1999;SD;School of Manoeuvre;Medium;unknownminister;X
+9505805;Chief of Staff;Barry E. Domvile;1964;1964;1999;PA;School of Psychology;High;unknownminister;X
+9505806;Chief of Staff;Tom Wintringham;1936;1964;1999;LE;School of Mass Combat;High;kaiserreich twitt;X
+9505807;Chief of Army;John Vereker;1937;1964;1999;ML;Armoured Spearhead Doctrine;Very High;kaiserreich verker;X
+9505808;Chief of Army;Alan Brooke;1936;1964;1999;SD;Decisive Battle Doctrine;Very High;unknownminister;X
+9505809;Chief of Army;Sir John Dill;1937;1964;1999;ML;Elastic Defence Doctrine;Very High;unknownminister;X
+9505810;Chief of Army;Bernard Montgomery;1936;1964;1999;SD;Armoured Spearhead Doctrine;Medium;unknownminister;X
+9505811;Chief of Army;Bill Alexander;1936;1964;1999;LE;Static Defence Doctrine;High;kaiserreich bill;X
+9505812;Chief of Navy;Barry E. Domvile;1964;1964;1999;PA;Power Projection Doctrine;High;unknownminister;X
+9505813;Chief of Navy;E.H. Cole;1942;1964;1999;FA;Open Seas Doctrine;High;unknownminister;X
+9505814;Chief of Navy;Fred Copeman;1936;1964;1999;LWR;Indirect Approach Doctrine;High;unknownminister;X
+9505815;Chief of Navy;Harry Pollitt;1939;1964;1999;LWR;Decisive Naval Battle Doctrine;High;kaiserreich pollitt1;X
+9505816;Chief of Air Force;Williams Sempill;1939;1964;1999;PA;Carpet Bombing Doctrine;High;unknownminister;X
+9505817;Chief of Air Force;Donald Marendaz;1941;1964;1999;PA;Air Superiority Doctrine;High;unknownminister;X
+9505818;Chief of Air Force;Railton Freeman;1943;1964;1999;PA;Naval Aviation Doctrine;High;unknownminister;X
+9505819;Foreign Minister;Samuel Hoare;1939;1964;1999;ML;Apologetic Clerk;High;M1083;X
+9505820;Minister of Security;John Anderson;1939;1964;1999;ML;Compassionate Gentleman;High;unknownminister;X
+9505821;Head of Government;David Lloyd George;1936;1964;1999;SL;Naive Optimist;Very High;unknownminister;X
+9505822;Foreign Minister;Archibald Sinclair;1936;1964;1999;SL;Great Compromiser;High;unknownminister;X
+9505823;Minister of Armament;Leslie Hore-Belisha;1937;1964;1999;SL;Infantry Proponent;Low;unknownminister;X
+9505824;Chief of Army;Richard O'Connor;1936;1964;1999;LWR;Armoured Spearhead Doctrine;High;unknownminister;X
+9505825;Chief of Air Force;Hugh Dowding;1936;1964;1999;LWR;Air Superiority Doctrine;Very High;unknownminister;X
+9505826;Chief of Air Force;Arthur Harris;1937;1964;1999;LWR;Carpet Bombing Doctrine;Very High;unknownminister;X
+9505827;Head of Military Intelligence;Stewart Menzies;1939;1964;1999;ML;Political Specialist;High;M1172;X
+9505828;Minister of Armament;Thomas Inskip;1936;1964;1999;ML;Air Superiority Proponent;Very High;M1174;X
+9505829;Minister of Armament;Andrew Duncan;1936;1964;1999;ML;Resource Industrialist;High;M1175;X
+9505830;Minister of Armament;John Moore-Brabazon;1941;1964;1999;ML;Air Superiority Proponent;Medium;unknownminister;X
+9505831;Minister of Armament;Hibbert Cross;1939;1964;1999;ML;Laissez-Faire Capitalist;High;M1177;X
+9505832;Minister of Armament;Alfred Duff Cooper;1936;1964;1999;ML;Battle Fleet Proponent;Medium;M1178;X
+9505833;Minister of Armament;Oliver Stanley;1936;1964;1999;ML;Military Entrepreneur;Very High;unknownminister;X
+9505834;Minister of Armament;Henry Margesson;1936;1964;1999;ML;Resource Industrialist;Very High;M1180;X
+9505835;Minister of Armament;Percy Grigg;1942;1964;1999;ML;Laissez-Faire Capitalist;High;M1181;X
+9505836;Chief of Army;Eric Blair;1936;1964;1999;LE;Guns and Butter Doctrine;Very High;kaiserreich ericblair;X
+9505837;Chief of Air Force;William Wedgewood Benn;1936;1957;1999;LWR;Army Aviation Doctrine;Very High;kaiserreich williamwedgewoodbenn;X
+9505838;Foreign Minister;Niclas y Glais;1936;1964;1999;LE;Great Compromiser;Very High;kaiserreich glais;X
+9505839;Head of Military Intelligence;Niclas y Glais;1936;1964;1999;LE;Political Specialist;Very High;kaiserreich glais;X
+9505840;Head of Government;Niclas y Glais;1936;1964;1999;LE;Flamboyant Tough Guy;Very High;kaiserreich glais;X
+9505841;Head of State;Niclas y Glais;1936;1964;1999;LE;Barking Buffoon;Very High;kaiserreich glais;X
+9505842;Head of Government;Arthur Horner;1936;1964;1999;LWR;Ambitious Union Boss;Very High;kaiserreich arthurhorner;X
+9505843;Head of Military Intelligence;Arthur Horner;1936;1964;1999;LWR;Logistics Specialist;Very High;kaiserreich arthurhorner;X
+9505844;Head of Government;James Maxton;1936;1964;1999;LWR;Backroom Backstabber;Very High;kaiserreich jamesmaxton;X
+9505845;Foreign Minister;James Maxton;1936;1964;1999;LWR;Biased Intellectual;Very High;kaiserreich jamesmaxton;X
+9505846;Head of State;Philip Snowden;1936;1964;1999;LWR;Pig-headed Isolationist;Very High;kaiserreich philipsnowden;X
+9505847;Minister of Armament;Philip Snowden;1936;1964;1999;LWR;Mixed Economy;Very High;kaiserreich philipsnowden;X
+9505848;Foreign Minister;David Kirkwood;1936;1964;1999;LE;Apologetic Clerk;Very High;kaiserreich davidkirkwood;X
+9505849;Minister of Armament;David Kirkwood;1936;1964;1999;LE;Infantry Proponent;Very High;kaiserreich davidkirkwood;X
+9505850;Chief of Staff;Frederick Bellenger;1936;1964;1999;LWR;School of Psychology;Very High;kaiserreich bellenger;X
+9505851;Minister of Security;Helen Crawfurd;1936;1964;1999;LE;Crime Fighter;Very High;kaiserreich helencrawfurd;X
+9505852;Minister of Armament;William Weir;1936;1964;1999;LWR;Air to Ground Proponent;High;kaiserreich williamweir;X
+9505853;Head of Government;William Gallacher;1936;1964;1999;LE;Silent Workhorse;High;kaiserreich gallacher;X
+9505854;Head of Military Intelligence;Patrick Dollan;1936;1954;1954;LWR;Political Specialist;High;kaiserreich dollan;X
+9505855;Head of State;Oswald Mosley;1936;1964;1999;ST;Totalist President;Very High;kaiserreich mosley1;X
+9505856;Head of State;Annie Kenney;1936;1964;1999;LWR;Die-hard Reformer;Very High;Kaiserreich Anne Kenney;X
+9505857;Head of Government;Eric Blair;1936;1964;1999;LE;Reformist Soldierhog;Very High;kaiserreich ericblair;X
+9505858;Head of State;Arthur Horner;1936;1964;1999;LWR;Die-hard Reformer;Very High;kaiserreich arthurhorner;X
+9505859;Head of Government;Christabel Pankhurst;1936;1964;1999;LWR;Ambitious Union Boss;Very High;kaiserreich pankhurst;X
+9505860;Head of Government;Annie Kenney;1936;1964;1999;LWR;Flamboyant Tough Guy;Very High;Kaiserreich Anne Kenney;X
+9505861;Head of Government;Lewis Jones;1936;1964;1999;LWR;Ambitious Union Boss;Very High;kaiserreich lewisjones;X
+9505862;Head of State;Congress of Trade Unions;1936;1964;1999;LWR;Die-hard Reformer;Very High;kaiserreich tuc;X
+9505863;Head of Government;Tom Mann;1924;1964;1999;LWR;Ambitious Union Boss;Very High;kaiserreich tommann;X
+9505864;Head of State;Tom Mann;1936;1964;1999;LWR;Pig-headed Isolationist;Very High;kaiserreich tommann;X
+9505865;Minister of Armament;Nye Bevan;1936;1964;1999;LWR;Administrative Genius;High;Kaiserreich Nye Bevan;X
+9505866;Minister of Security;Nye Bevan;1936;1964;1999;LWR;Health and Safety;High;Kaiserreich Nye Bevan;X
+9505867;Foreign Minister;Elizabeth Andrews;1936;1964;1999;LWR;Apologetic Clerk;High;Kaiserreich elizabeth andrews;X
+9505868;Head of Government;Oswald Mosley;1936;1964;1999;ST;Totalist Chairman;High;kaiserreich mosleydictator;X
+9505869;Head of State;Clement Attlee;1936;1964;1999;LWR;Die-hard Reformer;High;kaiserreich attlee;X
+9505870;Head of Government;Nye Bevan;1936;1964;1999;LWR;Flamboyant Tough Guy;High;Kaiserreich Nye Bevan;X
+9505871;Minister of Armament;Barbara Castle;1936;1964;1999;LWR;Keynesian Economy;High;unknownminister;X
+9505872;Head of Government;Clement Attlee;1936;1964;1999;LWR;Silent Workhorse;High;kaiserreich attlee;X
+9505873;Head of State;Barbara Castle;1936;1964;1999;LWR;Benevolent Gentleman;High;unknownminister;X
+9505874;Head of State;T.E. Lawrence;1936;1964;1999;SL;Resigned Generalissimo;High;kaiserreich lawrence;X
+9505875;Head of State;Tom Wintringham;1936;1964;1999;LE;Resigned Generalissimo;High;kaiserreich twitt;X
+9505876;Head of Government;Tom Wintringham;1936;1964;1999;LE;Old General;High;kaiserreich twitt;X
+9505877;Head of Government;Barbara Castle;1936;1964;1999;LWR;Political Protege;High;unknownminister;X
+9505878;Head of State;Eric Blair;1936;1964;1999;LE;Weary Stiffneck;High;kaiserreich ericblair;X
+9505879;Head of Government;Stafford Cripps;1936;1964;1999;LWR;Silent Workhorse;Medium;kaiserreich cripps;X
+9505880;Foreign Minister;Leslie Solley;1936;1964;1999;ST;Biased Intellectual;Medium;kaiserreich leslie;X
+9505881;Minister of Security;William Joyce;1936;1964;1999;ST;Prince of Terror;Low;kaiserreich joyce;X
+9505882;Head of Military Intelligence;Ian Fleming;1936;1964;1999;ST;Dismal Enigma;Very High;kaiserreich fleming;X
+9505883;Head of Government;G.D.H. Cole;1936;1964;1999;LWR;Naive Optimist;Very High;kaiserreich cole;X
+9505884;Head of Government;Harold Wilson;1954;1964;1999;LWR;Ambitious Union Boss;High;kaiserreich hwilson;X
+9505885;Head of Government;Denis Healey;1954;1964;1999;ST;Smiling Oilman;High;kaiserreich healey;X
+9505886;Head of Government;Jim Callaghan;1954;1964;1999;LE;Ambitious Union Boss;Very High;kaiserreich callaghan;X
+9505887;Head of State;Harold Wilson;1954;1964;1999;LWR;Die-hard Reformer;High;kaiserreich hwilson;X
+9505888;Head of State;Jack Jones;1954;1964;1999;LE;Ruthless Powermonger;High;kaiserreich jackjones;X
+9505889;Head of Government;Tony Benn;1936;1964;1999;LE;Silent Workhorse;High;kaiserreich tonybenn;X
+9505890;Minister of Security;Tony Benn;1954;1964;1999;LE;Man of the People;High;kaiserreich tonybenn;X
+9505891;Minister of Armament;Tony Benn;1954;1964;1999;LE;Resource Industrialist;Very High;kaiserreich tonybenn;X
+9505892;Minister of Armament;Jack Jones;1954;1964;1999;LE;Corrupt Kleptocrat;Very High;kaiserreich jackjones;X
+9505893;Minister of Armament;Denis Healey;1954;1964;1999;ST;Administrative Genius;Very High;kaiserreich healey;X
+9505894;Foreign Minister;Denis Healey;1954;1964;1999;ST;Iron Fisted Brute;Very High;kaiserreich healey;X
+9505895;Foreign Minister;Jim Callaghan;1954;1964;1999;LE;Biased Intellectual;Very High;kaiserreich callaghan;X
+9505896;Head of Government;John Strachey;1936;1962;1999;ST;Backroom Backstabber;High;kaiserreich strachey;X
+9505897;Foreign Minister;Bernard Montgomery;1936;1964;1999;SD;General Staffer;Very High;unknownminister;X
+9505898;Minister of Security;Eric Blair;1936;1964;1999;LE;Compassionate Gentleman;High;kaiserreich ericblair;X
+9505899;Head of State;William Gallacher;1936;1964;1999;LE;Benevolent Gentleman;High;kaiserreich gallacher;X
+9505900;Head of Government;J.B. Priestley;1936;1964;1999;LE;Naive Optimist;High;kaiserreich_UK_J_B_Priestley;X
+9505901;Foreign Minister;Eric Hobsbawm;1957;1964;1999;LE;Biased Intellectual;High;kaiserreich erichobsbawm;X
+9505902;Minister of Armament;John Strachey;1936;1962;1962;ST;Air to Ground Proponent;High;kaiserreich strachey;X
+9505903;Minister of Armament;Annie Kenney;1936;1953;1953;LWR;Administrative Genius;Very High;Kaiserreich Anne Kenney;X
+9505904;Head of State;Phil Piratin;1936;1964;1999;ST;Die-hard Reformer;Medium;kaiserreich piratin;X
+9505905;Head of Government;Phil Piratin;1936;1964;1999;ST;Silent Workhorse;Medium;kaiserreich piratin;X
+9505906;Minister of Armament;Alexander Raven Thomson;1936;1955;1955;ST;Industrialiser;High;kaiserreich raven;X
+9505907;Chief of Army;J.H. Holliman;1936;1964;1999;ST;Armoured Spearhead Doctrine;Very High;kaiserreich holliman;X
+9505908;Chief of Staff;Charles Bentinck Budd;1936;1964;1999;ST;School of Fire Support;Very High;kaiserreich budd;X
+9505909;Minister of Armament;J.R. Clynes;1936;1949;1949;LWR;Keynesian Economy;Medium;kaiserreich clynes;X
+9505910;Minister of Armament;Arthur MacManus;1936;1956;1956;LWR;Construction Magnate;High;kaiserreich macmanus;X
+9505911;Minister of Security;Mary Richardson;1936;1961;1961;ST;Efficient Sociopath;Low;kaiserreich richardson;X
+9505912;Head of Military Intelligence;Mary Sophia Allen;1936;1960;1960;ST;Political Specialist;High;kaiserreich allen;X
+9505913;Minister of Security;Rhys Davies;1936;1952;1952;LWR;Compassionate Gentleman;High;kaiserreich davies;X
+9505914;Minister of Security;Wilfred Risdon;1936;1964;1999;ST;Media Magnate;Very High;kaiserreich risdon;X
+9505915;Foreign Minister;Robert Forgan;1936;1964;1999;LE;Ideological Crusader;High;kaiserreich forgan;X
+9505916;Chief of Navy;A.V. Alexander;1936;1964;1999;LWR;Open Seas Doctrine;Medium;kaiserreich alexander;X
+9505917;Minister of Security;Cecil Dudgeon;1936;1964;1999;LE;Compassionate Gentleman;High;kaiserreich dudgeon;X
+9505918;Head of Military Intelligence;Carlyon Bellairs;1936;1955;1955;ST;Naval Intelligence Specialist;High;kaiserreich bellairs;X
+9505919;Minister of Security;Margaret Cole;1936;1964;1999;LWR;Crime Fighter;High;kaiserreich mcole;X
+9505920;Head of Military Intelligence;Raymond Postgate;1936;1964;1999;LE;Industrial Specialist;High;kaiserreich postgate;X
+9505921;Foreign Minister;George Bernard Shaw;1936;1950;1950;ST;The Cloak N Dagger Schemer;Medium;kaiserreich shaw;X
+9505922;Minister of Armament;Cecil L'Estrange Malone;1936;1964;1999;LE;Air to Sea Proponent;Medium;kaiserreich malone;X
+9505923;Foreign Minister;Ezra Pound;1936;1964;1999;ST;Biased Intellectual;Medium;kaiserreich pound;X
+9505924;Head of State;Wyndham Lewis;1936;1957;1957;ST;Barking Buffoon;Low;kaiserreich lewis;X
+9505925;Head of Government;William Joyce;1936;1964;1999;ST;Backroom Backstabber;Low;kaiserreich joyce;X
+9505926;Chief of Air Force;John Adrian Chamier;1936;1964;1999;ST;Army Aviation Doctrine;High;kaiserreich chaimer;X
+9505927;Minister of Security;Olive Hawks;1942;1964;1999;ST;Silent Lawyer;Medium;kaiserreich hawks;X
+9505928;Minister of Armament;Margaret Bondfield;1936;1951;1951;LE;Balanced Budget Economy;High;kaiserreich bondfield;X
+9505929;Foreign Minister;Saunders Lewis;1936;1964;1999;LE;Ideological Crusader;High;kaiserreich saunders;X
+9505930;Minister of Security;Lewis Valentine;1936;1964;1999;LWR;Man of the People;Very High;kaiserreich valentine;X
+9505931;Minister of Armament;S.O. Davies;1936;1964;1999;LE;Steel Magnate;Medium;kaiserreich sodavies;X
+9505932;Head of Military Intelligence;Ness Edwards;1936;1964;1999;LE;Political Specialist;High;kaiserreich edwards;X
+9505933;Minister of Security;Wilfrid Whiteley;1936;1964;1999;LE;Man of the People;High;kaiserreich whiteley;X
+9505934;Minister of Security;Henry Williamson;1936;1964;1999;ST;Compassionate Gentleman;High;kaiserreich williamson;X
+9505935;Head of Military Intelligence;Allan Young;1936;1964;1999;ST;Political Specialist;Very High;kaiserreich young;X
+9505936;Minister of Armament;Ellen Wilkinson;1936;1947;1947;LWR;Reformer;High;kaiserreich wilkinson;X
+9505937;Head of Military Intelligence;Emanuel Shinwell;1936;1964;1999;LE;Industrial Specialist;High;kaiserreich shinwell;X
+9505938;Minister of Security;Patrick Dollan;1936;1954;1954;LWR;Crime Fighter;High;kaiserreich dollan;X
+9505939;Chief of Air Force;Amy Johnson;1936;1964;1999;SL;Vertical Envelopment Doctrine;Medium;kaiserreich johnson;X
+9505940;Foreign Minister;Ethel MacDonald;1938;1960;1960;LE;Biased Intellectual;Low;kaiserreich emacdonald;X
+9505941;Head of Government;Jenny Hamilton Patrick;1936;1964;1999;LE;Happy Amateur;Low;kaiserreich jhamilton;X
+9505942;Head of State;Guy Aldred;1936;1963;1963;LE;Die-hard Reformer;Low;kaiserreich aldred;X
+9505943;Foreign Minister;Clifford Allen;1936;1939;1939;LWR;Apologetic Clerk;Very High;kaiserreich clifford;X
+9505944;Head of Military Intelligence;Fenner Brockway;1936;1964;1999;LE;Political Specialist;Very High;kaiserreich fenner;X
+9505945;Minister of Armament;Frank Horrabin;1936;1960;1960;LE;Construction Magnate;High;kaiserreich horrabin;X
+9505946;Minister of Security;Thomas Johnson;1936;1960;1960;LE;Compassionate Gentleman;High;kaiserreich tjohnson;X
+9505947;Foreign Minister;C.E.M. Joad;1936;1951;1951;ST;The Cloak N Dagger Schemer;Medium;kaiserreich joad;X
+9505948;Head of Military Intelligence;William John Brown;1936;1958;1958;LE;Political Specialist;High;kaiserreich william brown;X
+9505949;Foreign Minister;Cynthia Mosley;1936;1964;1999;ST;Great Compromiser;Very High;kaiserreich cynthia;X
+9505950;Minister of Security;John MacCormick;1936;1961;1961;LWR;Prince of Terror;Low;kaiserreich maccormick;X
+9505951;Minister of Armament;Robert McIntyre;1944;1964;1999;LWR;Planned Economy Proponent;High;kaiserreich mcintyre;X
+9505952;Foreign Minister;Oliver Brown;1936;1964;1999;LWR;Iron Fisted Brute;High;kaiserreich obrown;X
+9505953;Minister of Security;Harold Nicolson;1936;1964;1999;LE;Crime Fighter;High;kaiserreich hnicolson;X
+9505954;Foreign Minister;Mary Agnes Hamilton;1936;1964;1999;LE;Great Compromiser;High;kaiserreich mhamilton;X
+9505955;Head of State;Sidney Webb;1936;1947;1947;SD;Popular Figurehead;Medium;kaiserreich webb1;X
+9505956;Head of Government;Beatrice Webb;1936;1943;1943;SD;Naive Optimist;Medium;kaiserreich webb2;X
+9505957;Head of State;Roy Jenkins;1946;1964;1999;SD;Insignificant Layman;High;kaiserreich royjenkins;X
+9505958;Foreign Minister;Ishbel MacDonald;1936;1964;1999;SD;Great Compromiser;High;kaiserreich ishbelmacdonald;X
+9505959;Minister of Armament;Malcom MacDonald;1936;1964;1999;SD;Mixed Economy;High;kaiserreich malcommacdonald;X
+9505960;Head of Government;Arthur Greenwood;1936;1954;1954;LWR;Naive Optimist;Very High;kaiserreich greenwood;X
+9505961;Head of Government;Tony Greenwood;1942;1964;1999;SD;Silent Workhorse;Very High;kaiserreich tonygreenwood;X
+9505962;Minister of Armament;Alliott Verdon Roe;1936;1964;1999;ST;Air Superiority Proponent;Very High;kaiserreich roe;X
+9505963;Chief of Army;Nicholas Mosley;1948;1964;1999;LWR;Commando Doctrine Army;Medium;kaiserreich nmosley;X
+9505964;Minister of Security;Hugh MacDiarmid;1936;1964;1999;LE;Compassionate Gentleman;Medium;kaiserreich macdiarmid;X
+9505965;Minister of Security;J.H. Thomas;1936;1949;1949;ST;Back Stabber;Medium;kaiserreich jhthomas;X
+9505966;Minister of Armament;Sanny Sloan;1936;1945;1945;LE;Construction Magnate;Very High;kaiserreich sanny;X
+9505967;Chief of Air Force;Basil Edward Embry;1946;1970;1999;SD;Army Aviation Doctrine;High;unknownminister;X
+9505968;Chief of Air Force;Harry Broadhurst;1949;1970;1999;SL;Carpet Bombing Doctrine;High;unknownminister;X
+9505969;Minister of Armament;Harry Broadhurst;1949;1970;1999;SL;Air to Ground Proponent;High;unknownminister;X
+9505970;Chief of Air Force;John Cunningham;1948;1970;1999;LWR;Air Superiority Doctrine;High;unknownminister;X
+9505971;Minister of Armament;John Cunningham;1948;1970;1999;LWR;Air Superiority Proponent;High;unknownminister;X
+9505972;Chief of Air Force;Philip Joubert de la Ferté;1936;1964;1999;LWR;Naval Aviation Doctrine;High;unknownminister;X
+9505973;Minister of Armament;Philip Joubert de la Ferté;1936;1964;1999;LWR;Air to Sea Proponent;High;unknownminister;X
+9505974;Chief of Navy;Percy Noble;1936;1946;1999;SD;Open Seas Doctrine;High;unknownminister;X
+9505975;Chief of Navy;Max Kennedy Horton;1936;1952;1999;SD;Indirect Approach Doctrine;High;unknownminister;X
+9505976;Chief of Navy;John Cronyn Tovey;1940;1952;1999;SL;Open Seas Doctrine;High;unknownminister;X
+9505977;Chief of Navy;George Fawkes;1949;1970;1999;LWR;Indirect Approach Doctrine;High;LFawkes;X
+9505978;Chief of Navy;Rhoderick McGrigor;1938;1960;1999;SD;Power Projection Doctrine;High;LMcGrigor;X
+9505979;Chief of Navy;Caspar John;1950;1970;1999;SL;Power Projection Doctrine;High;LCaspar_John;X
+9505980;Chief of Air Force;Caspar John;1950;1970;1999;SL;Naval Aviation Doctrine;High;LCaspar_John;X
+9505981;Chief of Staff;Dudley Wrangel Clarke;1936;1970;1999;LWR;Commando Doctrine Staff;High;MDudley_Clarke;X
+9505982;Chief of Staff;Richard Loudon McCreery;1942;1968;1999;LE;School of Manoeuvre;High;unknownminister;X
+9505983;Chief of Army;Richard Loudon McCreery;1942;1968;1999;LE;Armoured Spearhead Doctrine;High;unknownminister;X
+9505984;Chief of Staff;Archibald James Cassels;1948;1970;1999;LWR;School of Fire Support;High;LJames_Cassels;X
+9505985;Chief of Army;Archibald James Cassels;1948;1970;1999;LWR;Elastic Defence Doctrine;High;LJames_Cassels;X
+9505986;Chief of Staff;Richard Amyatt Hull;1950;1970;1999;SD;School of Psychology;High;unknownminister;X
+9505987;Chief of Army;Richard Amyatt Hull;1950;1970;1999;SD;Doctrine of Autonomy;High;unknownminister;X
+9505988;Chief of Staff;Harold English Pyman;1949;1970;1999;LWR;School of Manoeuvre;High;unknownminister;X
+9505989;Chief of Army;Harold English Pyman;1949;1970;1999;LWR;Armoured Spearhead Doctrine;High;unknownminister;X
+9505990;Head of State;John Maclean;1921;1964;1999;LWR;Popular Figurehead;High;kaiserreich maclean;X
+9599000;Minister of Armament;Sir Harold Brown;1940;1948;1999;ML;rearmament industrialist;High;M1199;X

@@ -81,7 +81,7 @@ deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/SOV_Finland.ai" }
-		command = { type = ai which = "switch/SOV_Air_Ground.ai" }
+		command = { type = ai which = "switch/SOV_air_ground.ai" }
 		command = { type = local_setflag which = SOVInvadeFIN }
 		command = { type = local_clrflag which = SOVDefensePrepareGER }
 	}
@@ -129,8 +129,8 @@ event = {
 deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
-		command = { type = ai which = "switch/SOV_Germany.ai" }
-		command = { type = ai which = "switch/SOV_Air_Ground.ai" }
+		command = { type = ai which = "switch/sov_germany.ai" }
+		command = { type = ai which = "switch/SOV_air_ground.ai" }
 		command = { type = sleepevent which = 3007002 }
 		command = { type = sleepevent which = 3007004 }
 		command = { type = local_setflag which = SOVInvadeGER }
@@ -158,10 +158,10 @@ event = {
 deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
-		command = { type = ai which = "switch/SOV_Germany.ai" }
+		command = { type = ai which = "switch/sov_germany.ai" }
 		command = { type = ai which = "switch/SOV_Ger_FIN_Defend.ai" }
 		command = { type = local_clrflag which = SOVDefendFIN }
-		command = { type = ai which = "switch/SOV_Air_Ground.ai" }
+		command = { type = ai which = "switch/SOV_air_ground.ai" }
 		command = { type = sleepevent which = 3007002 }
 		command = { type = sleepevent which = 3007003 }
 	}
@@ -199,7 +199,7 @@ deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		command = { type = ai which = "switch/SOV_Japan.ai" }
-		command = { type = ai which = "switch/SOV_Air_Ground.ai" }
+		command = { type = ai which = "switch/SOV_air_ground.ai" }
 	}
 }
 ################
@@ -292,7 +292,7 @@ deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/SOV_Winter.ai" }
-		command = { type = ai which = "switch/SOV_Air_Ground.ai" }
+		command = { type = ai which = "switch/SOV_air_ground.ai" }
 	}
 }
 ################
@@ -320,7 +320,7 @@ deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/SOV_Germany_Second_Year.ai" }
-		command = { type = ai which = "switch/SOV_Air_Ground.ai" }
+		command = { type = ai which = "switch/SOV_air_ground.ai" }
 	}
 }
 ################
@@ -353,7 +353,7 @@ deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/SOV_Winter.ai" }
-		command = { type = ai which = "switch/SOV_Air_Ground.ai" }
+		command = { type = ai which = "switch/SOV_air_ground.ai" }
 	}
 }
 ################
@@ -379,7 +379,7 @@ deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/SOV_Bitter_Peace.ai" }
-		command = { type = ai which = "switch/SOV_Air_Ground.ai" }
+		command = { type = ai which = "switch/SOV_air_ground.ai" }
 		command = { type = sleepevent which = 3007003 }  # Soviet DOW of Germany AI event
 	}
 }
@@ -576,7 +576,7 @@ deathdate = { day = 29 month = december year = 1999 }
 		command = { type = local_setflag which = SOVBuildStandard }
 		command = { type = local_clrflag which = SOVBuildLand }
 		command = { type = local_clrflag which = SOVBuildLandPanic }
-		command = { type = ai which = "switch/SOV_Build_Standard.ai" }
+		command = { type = ai which = "switch/sov_build_standard.ai" }
 	}
 }
 ################
@@ -628,7 +628,7 @@ deathdate = { day = 29 month = december year = 1999 }
 		command = { type = local_clrflag which = SOVBuildStandard }
 		command = { type = local_setflag which = SOVBuildLand }
 		command = { type = local_clrflag which = SOVBuildLandPanic }
-		command = { type = ai which = "switch/SOV_Build_Land.ai" }
+		command = { type = ai which = "switch/sov_build_land.ai" }
 	}
 }
 ################
@@ -663,7 +663,7 @@ deathdate = { day = 29 month = december year = 1999 }
 		command = { type = local_clrflag which = SOVBuildStandard }
 		command = { type = local_clrflag which = SOVBuildLand }
 		command = { type = local_setflag which = SOVBuildLandPanic }
-		command = { type = ai which = "switch/SOV_Build_Panic.ai" } 
+		command = { type = ai which = "switch/sov_build_panic.ai" } 
 	}
 }
 ################
@@ -886,7 +886,7 @@ event = { #  (Lithuania)
 deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
-		command = { type = ai which = "switch/SOV_Air_Ground.ai" }
+		command = { type = ai which = "switch/SOV_air_ground.ai" }
 		command = { type = ai which = "switch/SOV_Baltic.ai" }
 		}
 }
@@ -912,7 +912,7 @@ event = { #  (Latvia)
 deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
-		command = { type = ai which = "switch/SOV_Air_Ground.ai" }
+		command = { type = ai which = "switch/SOV_air_ground.ai" }
 		command = { type = ai which = "switch/SOV_Baltic.ai" }
 	}
 }
@@ -938,7 +938,7 @@ event = { #  (Estonia)
 deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
-		command = { type = ai which = "switch/SOV_Air_Ground.ai" }
+		command = { type = ai which = "switch/SOV_air_ground.ai" }
 		command = { type = ai which = "switch/SOV_Baltic.ai" }
 	}
 }
@@ -1300,7 +1300,7 @@ deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_setflag which = SOV_DOW }
-		command = { type = ai which = "switch/SOV_DOW_OFF.ai" }
+		command = { type = ai which = "switch/sov_dow_off.ai" }
 	}
 }
 event = { 
@@ -1324,7 +1324,7 @@ deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_clrflag which = SOV_DOW }
-		command = { type = ai which = "switch/SOV_DOW_ON.ai" }
+		command = { type = ai which = "switch/sov_dow_on.ai" }
 	}
 }
 

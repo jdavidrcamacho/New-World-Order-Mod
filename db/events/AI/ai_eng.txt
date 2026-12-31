@@ -121,7 +121,7 @@ event = {
 deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
-		command = { type = ai which = "switch/ENG_Attack.ai" }
+		command = { type = ai which = "switch/eng_attack.ai" }
 	}
 }
 ################
@@ -174,7 +174,7 @@ event = {
 deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
-		command = { type = ai which = "switch/ENG_Atwar.ai" }
+		command = { type = ai which = "switch/eng_atwar.ai" }
 	}
 }
 
@@ -296,7 +296,7 @@ event = {
 deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
-		command = { type = ai which = "switch/ENG_Attack.ai" }
+		command = { type = ai which = "switch/eng_attack.ai" }
 		command = { type = local_clrflag which = ENGDDay }
 	}
 }
@@ -597,7 +597,7 @@ deathdate = { day = 29 month = december year = 1999 }
 	action_a = {
 		command = { type = local_setflag which = ENGBuildStandard }
 		command = { type = local_clrflag which = ENGBuildLand }
-		command = { type = ai which = "switch/ENG_Build_Standard.ai" }
+		command = { type = ai which = "switch/eng_build_standard.ai" }
 	}
 }
 ################
@@ -643,7 +643,7 @@ deathdate = { day = 29 month = december year = 1999 }
 	action_a = {
 		command = { type = local_clrflag which = ENGBuildStandard }
 		command = { type = local_setflag which = ENGBuildLand }
-		command = { type = ai which = "switch/ENG_Build_Land.ai" }
+		command = { type = ai which = "switch/eng_build_land.ai" }
 	}
 }
 ################
@@ -1146,7 +1146,7 @@ event = {
 deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
-		command = { type = ai which = "switch/ENG_Attack_Italy.ai" }
+		command = { type = ai which = "switch/eng_attack_italy.ai" }
 		command = { type = setflag which = InvadeItaly }
 		command = { type = local_setflag which = ENGInvadeItaly }
 		command = { type = local_clrflag which = ENGNavalChannelP }
@@ -1194,7 +1194,7 @@ event = {
 deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
-		command = { type = ai which = "switch/ENG_Attack.ai" }
+		command = { type = ai which = "switch/eng_attack.ai" }
 		command = { type = local_clrflag which = ENGInvadeItaly }
 		command = { type = local_clrflag which = ENGNavalChannelP }
 		command = { type = local_clrflag which = ENGNavalChannel }
