@@ -11,3 +11,17 @@ NZL;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 215010;de Havilland;T903;6;1900;2000;bomber_design;aeronautics;avionics;munitions;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 215011;University of Otago;T9010;3;1900;2000;mathematics;chemistry;mechanics;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 2150120;NZSIS;T2150120;6;1956;2000;rt_user_2;training;individual_courage;small_unit_tactics;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000813;de Havilland Wellington;T3001;5;1936;2000;aeronautics;fighter_design;bomber_design;munitions;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000814;Stevenson & Cook Port Chalmers;T_NZL_Stevenson&Cook;4;1903;2000;naval_engineering;naval_artillery;mechanics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000815;Frederick Hanson;T_NZL_Frederick_Horowhenua_Hanson;5;1942;1960;small_unit_tactics;chemistry;general_equipment;training;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000816;Colonial Ammunition Company;T_NZL_Colonial_Ammunition;4;1885;2000;artillery;mechanics;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000817;Kempthorne Prosser & Co.;T_NZL_Kempthorne_Prosser;5;1881;2000;chemistry;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000818;Leonard Thornton;T_NZL_Leonard_Whitmore_Thornton;7;1952;2000;small_unit_tactics;decentralized_execution;infantry_focus;combined_arms_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000819;Ernest Marsden;T_NZL_Ernest_Marsden;4;1939;2000;mechanics;electronics;nuclear_physics;management;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000820;Keith Caldwell;T_NZL_Keith_Logan_Caldwell;4;1936;1950;fighter_tactics;centralized_execution;decentralized_execution;piloting;individual_courage;training;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000821;Devonport Naval Dockyard;T6;4;1888;2000;naval_engineering;naval_artillery;electronics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000822;Ford New Zealand;Ford2;4;1936;2000;mechanics;general_equipment;training;vehicle_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900059;University of Auckland (Faculty of Science);NWO3_TT_UNIVERSITY;7;1883;2000;technical_efficiency;management;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900067;William Pickering;NWO3_TT_SCIENTIST;8;1910;1999;technical_efficiency;aeronautics;rocketry;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900071;William Hudson;NWO3_TT_ENGINEER;6;1896;1978;technical_efficiency;management;mechanics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900073;Pearce Bowden;NWO3_TT_ENGINEER;6;1921;1994;mechanics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

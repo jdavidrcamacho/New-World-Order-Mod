@@ -216,3 +216,10 @@ SWE;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 40315;Head of Government;Ulf Adelsohn;1982;2020;2020;ML;Political Protege;Very High;M40315;X
 40316;Head of Government;Ingvar Carlsson;1986;2020;2020;SD;Silent Workhorse;Very High;M40316;X
 40317;Head of Government;Carl Bildt;1988;2020;2020;ML;Flamboyant Tough Guy;Very High;M40317;X
+9516240;Head of State;H.M. Gustav V;1936;1964;1999;SC;Pig-headed Isolationist;High;M7001;x
+9516241;Foreign Minister;Richard Sandler;1936;1964;1999;SD;Biased Intellectual;Low;unknownminister;x
+9516242;Foreign Minister;Östen Undén;1945;1964;1999;LWR;Great Compromiser;High;unknownminister;x
+9516243;Minister of Security;K.G. Westman;1940;1964;1999;SL;Crime Fighter;Very High;unknownminister;x
+9516244;Chief of Staff;Carl Gustav Ehrensvärd;1944;1964;1999;SC;School of Manoeuvre;Medium;unknownminister;x
+9516245;Head of State;H.M. Gustav V;1936;1964;1999;PA;Powerhungry Demagogue;High;M7001;x
+9516246;Head of State;H.M. Gustav V;1936;1964;1999;LWR;Powerhungry Demagogue;High;M7001;x

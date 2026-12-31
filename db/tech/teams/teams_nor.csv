@@ -12,3 +12,13 @@ NOR;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 65011;Norsk Hydro;100250;6;1905;2000;industrial_engineering;mechanics;chemistry;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 65012;Kongsberg Vaabenfabrik;100251;4;1814;2000;general_equipment;artillery;training;chemistry;rt_user_3;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 650120;Etterretningstjenesten;T650120;6;1942;2000;rt_user_2;individual_courage;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000803;Marinens Flyvebaatfabrikk;T2501;4;1915;2000;aeronautics;fighter_design;mechanics;munitions;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000804;Akers mekaniske Verksted;T_NOR_Akers_mek_Verksted;4;1841;2000;naval_engineering;mechanics;electronics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000805;Marinens Spesialtjeneste;T_NOR_Marinejegerkommandoen;5;1943;2000;marine_training;small_unit_tactics;general_equipment;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000806;Raufoss Ammunisjonsfabrikker;100247;5;1896;2000;mechanics;chemistry;general_equipment;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000807;Statkraft;T_NOR_Statkraft;6;1895;2000;electronics;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000808;Otto Ruge;T_NOR_Otto_Ruge;5;1929;1941;small_unit_tactics;infantry_focus;combined_arms_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000809;Forsvarets forskningsinstitutt;T_NOR_Forsvarets_forskningsinstitutt;5;1946;2000;rocketry;nuclear_engineering;mechanics;electronics;training;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000810;Harald Normann;T_NOR_Harald_Normann;4;1936;1953;fighter_tactics;bomber_tactics;decentralized_execution;piloting;aeronautics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000811;Karljohansvern Verft;T2500;5;1820;2000;naval_engineering;naval_artillery;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000812;Kongsberg Våpenfabrikk;T2502;5;1814;2000;artillery;mechanics;general_equipment;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

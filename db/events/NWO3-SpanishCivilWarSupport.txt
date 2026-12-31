@@ -1,0 +1,222 @@
+# Worldwide ideological support for the Spanish Civil War.
+
+event = {
+	id = 2052100
+	random = no
+	persistent = yes
+	country = SPR
+
+	name = NWO3_STR_00865
+	desc = NWO3_STR_00866
+	style = 2
+	picture = "scw"
+
+	action = {
+		name = NWO3_STR_00867
+		command = { type = supplies value = 350 }
+		command = { type = money value = 20 }
+		command = { type = manpowerpool value = 2 }
+		command = { type = add_division which = "Democratic Volunteer Column" value = militia when = 5 }
+	}
+}
+
+event = {
+	id = 2052101
+	random = no
+	persistent = yes
+	country = SPA
+
+	name = NWO3_STR_00868
+	desc = NWO3_STR_00869
+	style = 2
+	picture = "scw"
+
+	action = {
+		name = NWO3_STR_00870
+		command = { type = supplies value = 350 }
+		command = { type = money value = 20 }
+		command = { type = manpowerpool value = 2 }
+		command = { type = add_division which = "Foreign Nationalist Volunteers" value = militia when = 5 }
+	}
+}
+
+event = {
+	id = 2052102
+	random = no
+	persistent = yes
+	TAG = { FRA POR }
+
+	trigger = {
+		exists = SPR
+		exists = SPA
+		event = 2052002
+		war = { country = SPA country = SPR }
+	}
+
+	name = NWO3_STR_00871
+	desc = NWO3_STR_00872
+	style = 2
+	picture = "scw"
+
+	date = { day = 19 month = july year = 1936 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_00007
+		command = { type = manpowerpool value = 10 }
+		command = { type = dissent value = 1 }
+	}
+}
+
+event = {
+	id = 2052103
+	random = no
+	persistent = yes
+	TAG = { SPR SPA }
+
+	trigger = {
+		exists = SPR
+		exists = SPA
+		event = 2052002
+		war = { country = SPA country = SPR }
+	}
+
+	name = NWO3_STR_00873
+	desc = NWO3_STR_00874
+	style = 2
+	picture = "scw"
+
+	date = { day = 19 month = july year = 1936 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_00875
+		command = { type = manpowerpool value = -10 }
+	}
+}
+
+event = {
+	id = 2052110
+	random = no
+	TAG = { AFG ALB ARG AST AUS BEL BHU BOL BRA BUL CAN CGX CHC CHI CHL COL COS CSX CUB CXB CYN CZE DDR DEN DFR DOM ECU EGY ENG EST ETH FIN FRA GER GRE GUA HAI HOL HON HUN IRE IRQ ITA JAP LAT LIB LIT LUX MAN MEX MON NEP NIC NOR NZL OMN PAN PAR PER POL POR PRU ROM SOV SWE SAF SAL SAU SCH SIA SIK TAN TIB TUR URU USA VEN YEM YUG U02 U06 U03 U04 U05 U60 UPE U67 }
+
+	trigger = {
+		exists = SPR
+		exists = SPA
+		event = 2052002
+		war = { country = SPA country = SPR }
+		government = democratic
+	}
+
+	name = NWO3_STR_00876
+	desc = NWO3_STR_00877
+	style = 2
+	picture = "scw"
+
+	date = { day = 19 month = july year = 1936 }
+	offset = 14
+deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		ai_chance = 25
+		name = NWO3_STR_00283
+		command = { type = manpowerpool value = -2 }
+		command = { trigger = { ai = no } type = supplies value = -350 }
+		command = { trigger = { ai = no } type = money value = -50 }
+		command = { type = relation which = SPR value = 20 }
+		command = { type = relation which = SPA value = -10 }
+		command = { type = domestic which = interventionism value = 1 }
+		command = { type = event which = 2052100 where = SPR when = 0 }
+	}
+	action = {
+		ai_chance = 75
+		name = NWO3_STR_00878
+		command = { type = relation which = SPR value = -2 }
+	}
+}
+
+event = {
+	id = 2052111
+	random = no
+	TAG = { AFG ALB ARG AST AUS BEL BHU BOL BRA BUL CAN CGX CHC CHI CHL COL COS CSX CUB CXB CYN CZE DDR DEN DFR DOM ECU EGY ENG EST ETH FIN FRA GER GRE GUA HAI HOL HON HUN IRE IRQ JAP LAT LIB LIT LUX MAN MEX MON NEP NIC NOR NZL OMN PAN PAR PER POL PRU ROM SOV SWE SAF SAL SAU SCH SIA SIK TAN TIB TUR URU USA VEN YEM YUG U02 U06 U03 U04 U05 U60 UPE U67 }
+
+	trigger = {
+		exists = SPR
+		exists = SPA
+		event = 2052002
+		war = { country = SPA country = SPR }
+		OR = {
+			ideology = nazi
+			ideology = fascist
+			ideology = paternal_autocrat
+		}
+	}
+
+	name = NWO3_STR_00879
+	desc = NWO3_STR_00880
+	style = 2
+	picture = "scw"
+
+	date = { day = 19 month = july year = 1936 }
+	offset = 14
+deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		ai_chance = 25
+		name = NWO3_STR_00283
+		command = { type = manpowerpool value = -2 }
+		command = { trigger = { ai = no } type = supplies value = -350 }
+		command = { trigger = { ai = no } type = money value = -50 }
+		command = { type = relation which = SPA value = 20 }
+		command = { type = relation which = SPR value = -10 }
+		command = { type = domestic which = interventionism value = 1 }
+		command = { type = event which = 2052101 where = SPA when = 0 }
+	}
+	action = {
+		ai_chance = 75
+		name = NWO3_STR_00878
+		command = { type = relation which = SPA value = -2 }
+	}
+}
+
+# Fascist or paternal-autocrat Italy and Portugal always support Nationalist Spain.
+# They are excluded from the generic event above so that the aid is not duplicated.
+event = {
+	id = 2052112
+	random = no
+	TAG = { ITA POR }
+
+	trigger = {
+		exists = SPR
+		exists = SPA
+		event = 2052002
+		war = { country = SPA country = SPR }
+		OR = {
+			ideology = nazi
+			ideology = fascist
+			ideology = paternal_autocrat
+		}
+	}
+
+	name = NWO3_STR_00879
+	desc = NWO3_STR_00880
+	style = 2
+	picture = "scw"
+
+	date = { day = 19 month = july year = 1936 }
+	offset = 1
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_00283
+		command = { type = manpowerpool value = -2 }
+		command = { trigger = { ai = no } type = supplies value = -350 }
+		command = { trigger = { ai = no } type = money value = -50 }
+		command = { type = relation which = SPA value = 20 }
+		command = { type = relation which = SPR value = -10 }
+		command = { type = domestic which = interventionism value = 1 }
+		command = { type = event which = 2052101 where = SPA when = 0 }
+	}
+}

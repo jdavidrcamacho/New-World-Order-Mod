@@ -132,3 +132,9 @@ PHI;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 325246;Head of State;Fabian C. Ver;1985;1998;1999;PA;Resigned Generalissimo;Very High;PHI5;X
 325247;Head of Government;Fabian C. Ver;1985;1998;1999;PA;Old General;Very High;PHI5;X
 325248;Foreign Minister;Arturo Tolentino;1986;2005;2005;PA;Biased Intellectual;Very High;M325222;X
+9513209;Head of Government;Philip Vera Cruz;1936;1964;1999;SD;Ambitious Union Boss;High;PHI Philip Vera Cruz;X
+9513210;Minister of Security;Guillermo Capadocia;1936;1964;1999;LE;Efficient Sociopath;Medium;PHI_guillermo_capadocia;X
+9513211;Head of Military Intelligence;Guillermo Capadocia;1936;1964;1999;LE;Political Specialist;Medium;PHI_guillermo_capadocia;X
+9513212;Minister of Armament;Herminegildo Cruz;1936;1964;1999;LE;Administrative Genius;Medium;PHI_herminegildo_cruz;X
+9513213;Head of State;Basilio J. Valdez;1936;1964;1999;PA;Resigned Generalissimo;Medium;M50017;X
+9513214;Head of Government;Basilio J. Valdez;1936;1964;1999;PA;Flamboyant Tough Guy;Medium;M50017;X

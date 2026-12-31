@@ -199,3 +199,202 @@ SCH;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 80236;Head of State;Flavio Cotti;1991;2020;2020;SC;Ruthless Powermonger;Medium;M80236;X
 80237;Head of Government;Peter Bodenmann;1991;2020;2020;SL;Corporate Suit;Medium;M80237;X
 80238;Head of Government;François Couchepin;1991;2020;2020;ML;Flamboyant Tough Guy;Medium;M80238;X
+9514876;Head of State;Fritz Platten;1936;1959;1999;LE;Syndicalist Demagogue;High;MFritz_Platten;X
+9514877;Head of State;Karl Barth;1938;1969;1999;LWR;Popular Figurehead;High;MKarl_Barth;X
+9514878;Head of State;Swiss Federal Council;1936;1970;1999;LWR;Die-hard Reformer;High;MSwiss_Federal_Council;X
+9514879;Head of State;Swiss Federal Council;1936;1970;1999;SD;Weary Stiffneck;High;MSwiss_Federal_Council;X
+9514880;Head of State;Swiss Federal Council;1936;1970;1999;SL;Weary Stiffneck;High;MSwiss_Federal_Council;X
+9514881;Head of State;Swiss Federal Council;1936;1970;1999;ML;Weary Stiffneck;High;MSwiss_Federal_Council;X
+9514882;Head of State;Swiss Federal Council;1936;1970;1999;SC;Weary Stiffneck;High;MSwiss_Federal_Council;X
+9514883;Head of State;Swiss Federal Council;1936;1970;1999;PA;Autocratic Charmer;High;MSwiss_Federal_Council;X
+9514884;Head of State;Eugen Bircher;1936;1957;1999;PA;Reformist Soldierhos;High;L129000;X
+9514885;Chief of Staff;Eugen Bircher;1936;1957;1999;PA;School of Psychology;High;L129000;X
+9514886;Chief of Army;Eugen Bircher;1936;1957;1999;PA;Guns and Butter Doctrine;High;L129000;X
+9514887;Head of State;Karl Schmid;1953;1970;1999;PA;Reformist Soldierhos;High;MKarl_Schmid1907;X
+9514888;Head of Government;Karl Schmid;1953;1970;1999;PA;Reformist Soldierhog;High;MKarl_Schmid1907;X
+9514889;Head of State;Gonzague de Reynold;1936;1970;1999;FA;Barking Buffoon;High;M17090;X
+9514890;Foreign Minister;Gonzague de Reynold;1936;1970;1999;FA;Ideological Crusader;High;M17090;X
+9514891;Head of Government;Jules Humbert-Droz;1936;1970;1999;LE;Pragmatic Statesman;High;MJules_Humbert-Droz;X
+9514892;Foreign Minister;Jules Humbert-Droz;1936;1970;1999;LE;Ideological Crusader;High;MJules_Humbert-Droz;X
+9514893;Head of Government;Robert Grimm;1936;1958;1999;LWR;Ambitious Union Boss;High;MRobert_Grimm;X
+9514894;Minister of Security;Robert Grimm;1936;1958;1999;LWR;Man of the People;High;MRobert_Grimm;X
+9514895;Head of Government;Walther Bringolf;1950;1970;1999;LWR;Silent Workhorse;High;MWalther_Bringolf;X
+9514896;Minister of Security;Walther Bringolf;1950;1970;1999;LWR;Man of the People;High;MWalther_Bringolf;X
+9514897;Head of Government;Hans Oprecht;1936;1957;1999;SD;Ambitious Union Boss;High;MHans_Oprecht;X
+9514898;Minister of Armament;Hans Oprecht;1936;1970;1999;SD;Keynesian Economy;High;MHans_Oprecht;X
+9514899;Head of Government;Willy Spühler;1955;1970;1999;SD;Silent Workhorse;High;MWilly_Spuhler;X
+9514900;Foreign Minister;Willy Spühler;1955;1970;1999;SD;Great Compromiser;High;MWilly_Spuhler;X
+9514901;Minister of Armament;Willy Spühler;1955;1970;1999;SD;Construction Magnate;High;MWilly_Spuhler;X
+9514902;Head of Military Intelligence;Willy Spühler;1942;1970;1999;SD;Industrial Specialist;High;MWilly_Spuhler;X
+9514903;Minister of Armament;Walter Stampfli;1940;1966;1999;ML;Mixed Economy;High;unknownminister;X
+9514904;Head of Government;Paul Chaudet;1954;1970;1999;ML;Pragmatic Statesman;High;MPaul_Chaudet;X
+9514905;Minister of Armament;Paul Chaudet;1954;1970;1999;ML;Reformer;High;MPaul_Chaudet;X
+9514906;Head of Government;Rudolf Minger;1936;1956;1999;SC;Flamboyant Tough Guy;High;unknownminister;X
+9514907;Minister of Armament;Rudolf Minger;1936;1956;1999;SC;Military Entrepreneur;High;unknownminister;X
+9514908;Head of Government;Marcel Pilet-Golaz;1936;1958;1999;SC;Political Protege;High;unknownminister;X
+9514909;Foreign Minister;Marcel Pilet-Golaz;1936;1958;1999;SC;The Cloak N Dagger Schemer;High;unknownminister;X
+9514910;Head of Government;Enrico Celio;1940;1970;1999;SC;Silent Workhorse;High;M17037;X
+9514911;Minister of Security;Enrico Celio;1940;1970;1999;SC;Silent Lawyer;High;M17037;X
+9514912;Head of Government;Giuseppe Motta;1936;1940;1999;PA;Backroom Backstabber;High;M17003;X
+9514913;Foreign Minister;Giuseppe Motta;1936;1940;1999;PA;Ideological Crusader;High;M17003;X
+9514914;Head of Military Intelligence;Giuseppe Motta;1936;1940;1999;PA;Political Specialist;High;M17003;X
+9514915;Head of Government;Eduard von Steiger;1940;1962;1999;PA;Corporate Suit;High;M17039;X
+9514916;Minister of Security;Eduard von Steiger;1940;1962;1999;PA;Back Stabber;High;M17039;X
+9514917;Head of Government;Philipp Etter;1939;1970;1999;PA;Silent Workhorse;High;M17033;X
+9514918;Minister of Security;Philipp Etter;1936;1970;1999;PA;Crime Fighter;High;M17033;X
+9514919;Head of Government;Georges Oltramare;1936;1961;1999;FA;Flamboyant Tough Guy;High;MGeorges_Oltramare;X
+9514920;Minister of Security;Georges Oltramare;1936;1961;1999;FA;Media Magnate;High;MGeorges_Oltramare;X
+9514921;Foreign Minister;Jakob Herzog;1936;1966;1999;LE;Biased Intellectual;High;MJakob_Herzog;X
+9514922;Foreign Minister;Léopold Boissier;1943;1969;1999;SL;Great Compromiser;High;MLeopold_Boissier;X
+9514923;Minister of Security;Léopold Boissier;1943;1969;1999;SL;Silent Lawyer;High;MLeopold_Boissier;X
+9514924;Foreign Minister;August Lindt;1953;1970;1999;SL;Ideological Crusader;High;MAugust_Rudolf_Lindt;X
+9514925;Minister of Security;August Lindt;1953;1970;1999;SL;Compassionate Gentleman;High;MAugust_Rudolf_Lindt;X
+9514926;Head of Military Intelligence;August Lindt;1943;1970;1999;SL;Political Specialist;High;MAugust_Rudolf_Lindt;X
+9514927;Foreign Minister;Felix Calonder;1936;1942;1999;ML;Apologetic Clerk;High;unknownminister;X
+9514928;Foreign Minister;William Rappard;1936;1958;1999;ML;Ideological Crusader;High;M17096;X
+9514929;Foreign Minister;Hans Max Huber;1936;1960;1999;ML;Biased Intellectual;High;M17100;X
+9514930;Minister of Security;Hans Max Huber;1936;1960;1999;ML;Silent Lawyer;High;M17100;X
+9514931;Foreign Minister;Hans Bracher;1940;1967;1999;ML;The Cloak N Dagger Schemer;High;LHans_Wilhelm_Bracher;X
+9514932;Head of Military Intelligence;Hans Bracher;1940;1967;1999;ML;Political Specialist;High;LHans_Wilhelm_Bracher;X
+9514933;Foreign Minister;Ruggero Dollfus;1936;1949;1999;SC;Great Compromiser;High;LRuggero_Dollfus;X
+9514934;Minister of Armament;Ruggero Dollfus;1936;1949;1999;SC;Military Entrepreneur;High;LRuggero_Dollfus;X
+9514935;Foreign Minister;Max Kauffmann;1936;1963;1999;SC;Biased Intellectual;High;unknownminister;X
+9514936;Foreign Minister;Edgar Schumacher;1943;1968;1999;SC;General Staffer;High;LEdgar_Schumacher;X
+9514937;Head of Military Intelligence;Edgar Schumacher;1943;1968;1999;SC;Political Specialist;High;LEdgar_Schumacher;X
+9514938;Foreign Minister;Jean-Daniel de Montenach;1936;1959;1999;PA;The Cloak N Dagger Schemer;High;unknownminister;X
+9514939;Foreign Minister;Carl Jacob Burckhardt;1936;1964;1999;PA;Iron Fisted Brute;High;M17109;X
+9514940;Minister of Security;Carl Jacob Burckhardt;1936;1964;1999;PA;Efficient Sociopath;High;M17109;X
+9514941;Minister of Armament;Heinrich Abegg;1946;1970;1999;LE;Construction Magnate;High;unknownminister;X
+9514942;Minister of Armament;Maurice Braillard;1936;1965;1999;LWR;Construction Magnate;High;MMaurice_Braillard;X
+9514943;Minister of Armament;Max Weber;1939;1970;1999;SD;Administrative Genius;High;MMax_Weber1897;X
+9514944;Minister of Security;Max Weber;1939;1970;1999;SD;Health and Safety;High;MMax_Weber1897;X
+9514945;Minister of Armament;Gottlieb Duttweiler;1936;1962;1999;SD;Administrative Genius;High;MGottlieb_Duttweiler;X
+9514946;Minister of Armament;Eduard Stiefel;1943;1970;1999;SL;Theoretical Scientist;High;MEduard_Stiefel;X
+9514947;Minister of Armament;Hermann Obrecht;1936;1941;1999;ML;Administrative Genius;High;MHermann_Obrecht;X
+9514948;Minister of Armament;Edmund Schulthess;1936;1944;1999;ML;Bank President;High;unknownminister;X
+9514949;Minister of Armament;Rodolphe Rubattel;1945;1962;1999;ML;Mixed Economy;High;MRodolphe_Rubattel;X
+9514950;Minister of Armament;Paul Scherrer;1936;1960;1999;ML;Theoretical Scientist;High;MPaul_Scherrer;X
+9514951;Minister of Armament;Alfred Stucky;1940;1969;1999;ML;Construction Magnate;High;MAlfred_Stucky;X
+9514952;Minister of Armament;Adolf Schaedler;1936;1970;1999;ML;Air Superiority Proponent;High;MAdolf_Schaedler;X
+9514953;Minister of Armament;Balthasar Zimmermann;1936;1970;1999;ML;Air to Ground Proponent;High;MBalthasar_Zimmermann;X
+9514954;Minister of Armament;Paul Schläpfer;1937;1970;1999;ML;Oil Baron;High;MPaul_Schlapfer;X
+9514955;Minister of Armament;Paul Rossy;1950;1970;1999;ML;Bank President;High;M17105;X
+9514956;Minister of Armament;Rudolf von Erlach;1936;1945;1999;SC;Reformer;High;LRudolf_vonErlach;X
+9514957;Minister of Armament;Jean-Marie Musy;1936;1952;1999;SC;Balanced Budget Economy;High;MJean-Marie_Musy;X
+9514958;Minister of Armament;Alfred Sarasin-Iselin;1936;1953;1999;SC;Bank President;High;M17016;X
+9514959;Head of Military Intelligence;Alfred Sarasin-Iselin;1936;1953;1999;SC;Industrial Specialist;High;M17016;X
+9514960;Minister of Armament;Adolf Jöhr;1936;1953;1999;SC;Laissez-Faire Capitalist;High;MAdolf_Johr;X
+9514961;Minister of Armament;Thomas Holenstein;1942;1963;1999;SC;Laissez-Faire Capitalist;High;MThomas_Holenstein;X
+9514962;Minister of Armament;Eduard Gruner;1936;1970;1999;SC;Construction Magnate;High;MEduard_Gruner;X
+9514963;Minister of Armament;Eduard Amstutz;1943;1970;1999;SC;Theoretical Scientist;High;MEduard_Amstutz;X
+9514964;Minister of Armament;Robert Durrer;1939;1970;1999;SC;Steel Magnate;High;MRobert_Durrer;X
+9514965;Minister of Armament;Hugo Gschwind;1945;1970;1999;SC;Bank President;High;unknownminister;X
+9514966;Minister of Armament;Friedrich Traugott Wahlen;1949;1970;1999;SC;Resource Industrialist;High;M17066;X
+9514967;Minister of Security;Friedrich Traugott Wahlen;1949;1970;1999;SC;Man of the People;High;M17066;X
+9514968;Minister of Armament;Gustav Däniker;1940;1948;1999;PA;Artillery Proponent;High;LGustav_Daniker;X
+9514969;Minister of Armament;Claudio Caroni;1948;1970;1999;PA;Laissez-Faire Capitalist;High;MClaudio_Caroni;X
+9514970;Minister of Armament;Emil Georg Bührle;1936;1957;1999;FA;Military Entrepreneur;High;MEmil_Georg_Buhrle;X
+9514971;Minister of Armament;Max Leo Keller;1939;1962;1999;FA;Industrialiser;High;MMax_Leo_Keller;X
+9514972;Minister of Armament;Walter Adolf Jöhr;1937;1970;1999;FA;Planned Economy Proponent;High;MWalter_Adolf_Johr;X
+9514973;Head of Military Intelligence;Walter Adolf Jöhr;1937;1970;1999;FA;Industrial Specialist;High;MWalter_Adolf_Johr;X
+9514974;Minister of Security;Ernest-Paul Graber;1936;1956;1999;LE;Compassionate Gentleman;High;MErnest-Paul_Graber;X
+9514975;Minister of Security;Jakob Mosimann;1936;1967;1999;SL;Man of the People;High;unknownminister;X
+9514976;Minister of Security;Oscar Adolf Germann;1936;1970;1999;SL;Crime Fighter;High;MOscar_Adolf_Germann;X
+9514977;Minister of Security;Paul Grüninger;1938;1970;1999;SL;Compassionate Gentleman;High;MPaul_Gruninger;X
+9514978;Minister of Security;Hans Leupin;1942;1970;1999;SL;Back Stabber;High;unknownminister;X
+9514979;Minister of Security;Guido Miescher;1936;1962;1999;ML;Health and Safety;High;unknownminister;X
+9514980;Minister of Security;Heinrich Rothmund;1936;1961;1999;SC;Secret Police Chief;High;M17082;X
+9514981;Minister of Security;Paul Vollenweider;1936;1962;1999;SC;Health and Safety;High;MPaul_Vollenweider;X
+9514982;Minister of Security;Paul Anton Gürtler;1950;1970;1999;SC;Crime Fighter;High;unknownminister;X
+9514983;Minister of Security;Robert Tobler;1936;1964;1999;FA;Silent Lawyer;High;MRobert_Tobler;X
+9514984;Minister of Security;Hans Oehler;1936;1967;1999;FA;Media Magnate;High;unknownminister;X
+9514985;Minister of Security;André Béguin;1936;1970;1999;FA;Crooked Kleptocrat;High;MAndre_Beguin;X
+9514986;Head of Military Intelligence;Hans Hausamann;1936;1970;1999;SD;Technical Specialist;High;MHans_Hausamann;X
+9514987;Head of Military Intelligence;Charles Daniel;1949;1963;1999;ML;Counterintelligence Specialist;High;LCharles_Daniel;X
+9514988;Head of Military Intelligence;Max Waibel;1943;1970;1999;ML;Dismal Enigma;High;unknownminister;X
+9514989;Head of Military Intelligence;Bernard Cuénoud;1943;1970;1999;ML;Technical Specialist;High;MBernard_Cuenoud;X
+9514990;Head of Military Intelligence;Robert Frick;1945;1970;1999;ML;Logistics Specialist;High;LRobert_Frick;X
+9514991;Head of Military Intelligence;Otto Hilfiker;1924;1948;1999;SC;Technical Specialist;High;LOtto_Hilfiker;X
+9514992;Head of Military Intelligence;Gustave Combe;1936;1958;1999;SC;Logistics Specialist;High;LGustave_Combe;X
+9514993;Head of Military Intelligence;Roger Masson;1937;1968;1999;SC;Counterintelligence Specialist;High;L129021;X
+9514994;Head of Military Intelligence;Immanuel Roesler;1944;1970;1999;SC;Logistics Specialist;High;LCurt_Immanuel_Roesler;X
+9514995;Chief of Staff;Jakob Annasohn;1945;1970;1999;SD;School of Manoeuvre;High;LJakob_Annasohn;X
+9514996;Chief of Army;Jakob Annasohn;1945;1970;1999;SD;Decisive Battle Doctrine;High;LJakob_Annasohn;X
+9514997;Minister of Armament;Jakob Annasohn;1945;1970;1999;SD;Reformer;High;LJakob_Annasohn;X
+9514998;Chief of Staff;Jules Borel;1936;1963;1999;SL;School of Psychology;High;L129001;X
+9514999;Chief of Army;Jules Borel;1936;1963;1999;SL;Elastic Defence Doctrine;High;L129001;X
+9515000;Minister of Armament;Jules Borel;1936;1963;1999;SL;Infantry Proponent;High;L129001;X
+9515001;Chief of Staff;Marius Corbat;1950;1966;1999;SL;School of Mass Combat;High;LMarius_Corbat;X
+9515002;Chief of Staff;Marcel Montfort;1936;1970;1999;SL;School of Manoeuvre;High;LMarcel_Montfort;X
+9515003;Minister of Armament;Marcel Montfort;1936;1970;1999;SL;Tank Proponent;High;LMarcel_Montfort;X
+9515004;Chief of Staff;Samuel Gonard;1943;1970;1999;SL;School of Psychology;High;LSamuel_Gonard;X
+9515005;Chief of Army;Samuel Gonard;1943;1970;1999;SL;Doctrine of Autonomy;High;LSamuel_Gonard;X
+9515006;Foreign Minister;Samuel Gonard;1940;1970;1999;SL;General Staffer;High;LSamuel_Gonard;X
+9515007;Chief of Staff;Eugène Dénéréaz;1950;1970;1999;SL;School of Manoeuvre;High;LEugene_Denereaz;X
+9515008;Chief of Army;Eugène Dénéréaz;1950;1970;1999;SL;Armoured Spearhead Doctrine;High;LEugene_Denereaz;X
+9515009;Chief of Staff;Jakob Huber;1936;1953;1999;ML;School of Defence;High;L129010;X
+9515010;Chief of Army;Jakob Huber;1936;1953;1999;ML;Static Defence Doctrine;High;L129010;X
+9515011;Chief of Staff;Georges Marcuard;1936;1958;1999;ML;School of Fire Support;High;L129020;X
+9515012;Chief of Staff;Max Petry;1950;1970;1999;ML;School of Fire Support;High;LMax_Petry;X
+9515013;Chief of Army;Max Petry;1950;1970;1999;ML;Decisive Battle Doctrine;High;LMax_Petry;X
+9515014;Chief of Staff;Alfred Ernst;1953;1970;1999;ML;School of Defence;High;LAlfred_Ernst;X
+9515015;Chief of Army;Alfred Ernst;1953;1970;1999;ML;Static Defence Doctrine;High;LAlfred_Ernst;X
+9515016;Head of Military Intelligence;Alfred Ernst;1940;1970;1999;ML;Dismal Enigma;High;LAlfred_Ernst;X
+9515017;Chief of Staff;Henri Guisan;1936;1960;1999;SC;School of Defence;High;L129008;X
+9515018;Chief of Army;Henri Guisan;1936;1960;1999;SC;Elastic Defence Doctrine;High;L129008;X
+9515019;Foreign Minister;Henri Guisan;1936;1960;1999;SC;General Staffer;High;L129008;X
+9515020;Chief of Staff;Walter Maurer;1945;1968;1999;SC;School of Fire Support;High;LWalter_Maurer;X
+9515021;Chief of Army;Walter Maurer;1945;1968;1999;SC;Innovative Artillery Officer;High;LWalter_Maurer;X
+9515022;Chief of Staff;Louis de Montmollin;1945;1970;1999;SC;School of Manoeuvre;High;LLouis_deMontmollin;X
+9515023;Chief of Army;Louis de Montmollin;1945;1970;1999;SC;Doctrine of Autonomy;High;LLouis_deMontmollin;X
+9515024;Minister of Armament;Louis de Montmollin;1945;1970;1999;SC;Reformer;High;LLouis_deMontmollin;X
+9515025;Chief of Staff;Jakob Labhart;1936;1950;1999;PA;School of Manoeuvre;High;L129016;X
+9515026;Chief of Army;Jakob Labhart;1936;1950;1999;PA;Decisive Battle Doctrine;High;L129016;X
+9515027;Minister of Armament;Jakob Labhart;1936;1950;1999;PA;Motorisation Proponent;High;L129016;X
+9515028;Head of Military Intelligence;Jakob Labhart;1936;1950;1999;PA;Logistics Specialist;High;L129016;X
+9515029;Chief of Staff;Hans Bandi;1936;1956;1999;PA;School of Fire Support;High;L129040;X
+9515030;Chief of Air Force;Hans Bandi;1936;1956;1999;PA;Air Defence Doctrine;High;L129040;X
+9515031;Chief of Staff;Hans Berli;1946;1965;1999;PA;School of Mass Combat;High;LHans_Berli;X
+9515032;Chief of Staff;Hans Frick;1940;1970;1999;PA;School of Psychology;High;LHans_Frick2;X
+9515033;Chief of Staff;Georg Züblin;1947;1970;1999;PA;School of Manoeuvre;High;LGeorg_Zublin;X
+9515034;Chief of Army;Georg Züblin;1957;1970;1999;PA;Decisive Battle Doctrine;High;LGeorg_Zublin;X
+9515035;Chief of Staff;Arthur Fonjallaz;1936;1944;1999;FA;School of Psychology;High;LArthur_Fonjallaz;X
+9515036;Minister of Security;Arthur Fonjallaz;1936;1944;1999;FA;Prince of Terror;High;LArthur_Fonjallaz;X
+9515037;Chief of Staff;Ulrich Wille Jr.;1936;1959;1999;FA;School of Mass Combat;High;L129036;X
+9515038;Chief of Army;Ulrich Wille Jr.;1936;1959;1999;FA;Guns and Butter Doctrine;High;L129036;X
+9515039;Minister of Armament;Ulrich Wille Jr.;1936;1959;1999;FA;Infantry Proponent;High;L129036;X
+9515040;Chief of Army;Friedrich Rünzi;1950;1970;1999;SL;Guns and Butter Doctrine;High;L129028;X
+9515041;Head of Military Intelligence;Friedrich Rünzi;1950;1970;1999;SL;Industrial Specialist;High;L129028;X
+9515042;Chief of Army;Fritz Gubler;1935;1946;1999;ML;Combat Engineering Doctrine;High;LFritz_Gubler;X
+9515043;Chief of Army;Eduard Jordi;1937;1948;1999;ML;Armoured Spearhead Doctrine;High;LEduard_Jordi;X
+9515044;Chief of Army;Othmar Büttikofer;1946;1970;1999;ML;Combat Engineering Doctrine;High;LOthmar_Buttikofer;X
+9515045;Chief of Army;Marcel Tardent;1952;1970;1999;ML;Static Defence Doctrine;High;LMarcel_Tardent;X
+9515046;Chief of Army;Ernst Uhlmann;1954;1970;1999;ML;Elastic Defence Doctrine;High;LErnst_Uhlmann;X
+9515047;Minister of Security;Ernst Uhlmann;1936;1970;1999;ML;Crime Fighter;High;LErnst_Uhlmann;X
+9515048;Chief of Army;Herbert Constam;1936;1970;1999;SC;Elastic Defence Doctrine;High;L129004;X
+9515049;Minister of Armament;Herbert Constam;1936;1970;1999;SC;Infantry Proponent;High;L129004;X
+9515050;Chief of Army;Pièrre de Muralt;1948;1970;1999;SC;Armoured Spearhead Doctrine;High;LPierre_deMuralt;X
+9515051;Chief of Army;Fred Küenzy;1950;1970;1999;SC;Guns and Butter Doctrine;High;LFred_Kuenzy;X
+9515052;Head of Military Intelligence;Fred Küenzy;1950;1970;1999;SC;Industrial Specialist;High;LFred_Kuenzy;X
+9515053;Chief of Navy;Schweizer Hochseeschifffahrt;1938;1970;1999;LWR;Merchant Navy Focus;High;MSwiss_Merchant_Marine;X
+9515054;Chief of Navy;Schweizer Hochseeschifffahrt;1936;1970;1999;ML;Merchant Navy Focus;High;MSwiss_Merchant_Marine;X
+9515055;Chief of Navy;Schweizer Hochseeschifffahrt;1936;1970;1999;PA;Merchant Navy Focus;High;MSwiss_Merchant_Marine;X
+9515056;Chief of Air Force;Edgar Primault;1936;1970;1999;SL;Aviation Organizer;High;LEdgar_Primault;X
+9515057;Chief of Air Force;Robert Ackermann;1936;1964;1999;ML;Air Superiority Doctrine;High;LRobert_Ackermann;X
+9515058;Minister of Armament;Robert Ackermann;1941;1964;1999;ML;Motorisation Proponent;High;LRobert_Ackermann;X
+9515059;Chief of Air Force;Alfred Comte;1936;1966;1999;ML;Vertical Envelopment Doctrine;High;MAlfred_Comte;X
+9515060;Minister of Armament;Alfred Comte;1936;1966;1999;ML;Strategic Air Proponent;High;MAlfred_Comte;X
+9515061;Chief of Air Force;Charles Dubois;1939;1969;1999;ML;Air Defence Doctrine;High;LCharles_Dubois;X
+9515062;Head of Military Intelligence;Charles Dubois;1936;1969;1999;ML;Logistics Specialist;High;LCharles_Dubois;X
+9515063;Chief of Air Force;Walter Burkhard;1936;1970;1999;ML;Army Aviation Doctrine;High;LWalter_Burkhard;X
+9515064;Chief of Air Force;Fritz Gerber;1949;1970;1999;ML;Tactical Aviation Doctrine;High;LFritz_Gerber1903;X
+9515065;Chief of Air Force;Theodor Real;1917;1956;1999;SC;Aviation Organizer;High;L129045;X
+9515066;Chief of Air Force;Friedrich 'Fritz' Rihner;1936;1970;1999;SC;Air Superiority Doctrine;High;unknownminister;X
+9515067;Minister of Armament;Friedrich 'Fritz' Rihner;1943;1970;1999;SC;Air Superiority Proponent;High;unknownminister;X
+9515068;Chief of Air Force;Erich Münch;1947;1970;1999;SC;Air Defence Doctrine;High;LErich_Munch;X
+9515069;Chief of Air Force;René Dubois;1948;1970;1999;SC;Vertical Envelopment Doctrine;High;LRene_Dubois;X
+9515070;Chief of Air Force;Gottfried von Meiss;1946;1970;1999;PA;Army Aviation Doctrine;High;LGottfried_von_Meiss;X
+9515071;Head of Military Intelligence;Gottfried von Meiss;1944;1970;1999;PA;Technical Specialist;High;LGottfried_von_Meiss;X
+9515072;Chief of Air Force;Ernst Schacht;1937;1970;1999;LE;Army Aviation Doctrine;High;LErnst_Schacht;X
+9515073;Minister of Armament;Felix Bloch;1950;1970;1999;ML;Theoretical Scientist;High;MFelix_Bloch;X
+9515074;Minister of Armament;Walter E. Boveri;1941;1970;1999;SC;Administrative Genius;High;MWalter_Boveri1894;X

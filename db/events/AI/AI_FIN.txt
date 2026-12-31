@@ -96,7 +96,7 @@ deathdate = { day = 29 month = december year = 1999 }
 	action_a = {
 		command = { type = alliance which = GER when = 1 }
 		command = { type = ai which = "switch/FIN_Russia.ai" }
-		command = { type = ai which = "Air_Ground.ai" }
+		command = { type = ai which = "air_ground.ai" }
 		command = { type = local_setflag which = FINHomeland }
 		command = { type = local_clrflag which = FINNormal }
 		command = { type = ai which = "switch/FIN_Homeland.ai" }

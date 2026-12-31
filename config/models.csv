@@ -752,7 +752,7 @@ BRIG_MODEL_GER_6_1;SdKfz. 139 Marder III;SdKfz. 139 Marder III;SdKfz. 139 Marder
 BRIG_MODEL_GER_6_2;Jagdpanther;Jagdpanther;Jagdpanther;Jagdpanther;Jagdpanther;Jagdpanther;;Jagdpanther;;;X
 BRIG_MODEL_GER_6_3;SdKfz. 186 Jagdtiger;SdKfz. 186 Jagdtiger;SdKfz. 186 Jagdtiger;SdKfz. 186 Jagdtiger;SdKfz. 186 Jagdtiger;SdKfz. 186 Jagdtiger;;SdKfz. 186 Jagdtiger;;;X
 BRIG_MODEL_GER_6_4;Panzerjäger Tiger Ausf. B;Jagdpanzer E-75;Jagdpanzer E-75;Jagdpanzer E-75;Jagdpanzer E-75;Jagdpanzer E-75;;Jagdpanzer E-75;;;X
-BRIG_MODEL_GER_6_5;Jagdtiger E-75;;;;;;;;;;X
+BRIG_MODEL_GER_6_5;Jagdtiger E-75;Jagdtiger E-75;Jagdtiger E-75;Jagdtiger E-75;Jagdtiger E-75;Jagdtiger E-75;Jagdtiger E-75;Jagdtiger E-75;Jagdtiger E-75;Jagdtiger E-75;X
 BRIG_MODEL_GER_6_6;Kanonenjagdpanzer;Kanonenjagdpanzer;Kanonenjagdpanzer;Kanonenjagdpanzer;Kanonenjagdpanzer;Kanonenjagdpanzer;;Kanonenjagdpanzer;;;X
 BRIG_MODEL_GER_7_0;LK I;LK I;LK I;LK I;LK I;LK I;;LK I;;;X
 BRIG_MODEL_GER_7_1;LK II;LK II;LK II;LK II;LK II;LK II;;LK II;;;X
@@ -776,7 +776,7 @@ BRIG_MODEL_GER_10_2;DZVB 21;DZVB 21;DZVB 21;DZVB 21;DZVB 21;DZVB 21;;DZVB 21;;;X
 BRIG_MODEL_GER_10_3;SdKfz. 13;SdKfz. 13;SdKfz. 13;SdKfz. 13;SdKfz. 13;SdKfz. 13;;SdKfz. 13;;;X
 BRIG_MODEL_GER_10_4;SdKfz. 222;SdKfz. 222;SdKfz. 222;SdKfz. 222;SdKfz. 222;SdKfz. 222;;SdKfz. 222;;;X
 BRIG_MODEL_GER_10_5;SdKfz. 231;SdKfz. 231;SdKfz. 231;SdKfz. 231;SdKfz. 231;SdKfz. 231;;SdKfz. 231;;;X
-BRIG_MODEL_GER_10_6;SdKfz 234/4;;;;;;;;;;X
+BRIG_MODEL_GER_10_6;SdKfz 234/4;SdKfz 234/4;SdKfz 234/4;SdKfz 234/4;SdKfz 234/4;SdKfz 234/4;SdKfz 234/4;SdKfz 234/4;SdKfz 234/4;SdKfz 234/4;X
 BRIG_MODEL_GER_11_0;7.7 cm 1914;7.7 cm 1914;7.7 cm 1914;7.7 cm 1914;7.7 cm 1914;7.7 cm 1914;;7.7 cm 1914;;;X
 BRIG_MODEL_GER_35_0;28 cm Haubitze L/12;28 cm Haubitze L/12;28 cm Haubitze L/12;28 cm Haubitze L/12;28 cm Haubitze L/12;28 cm Haubitze L/12;;28 cm Haubitze L/12;;;X
 #BRIG_MODEL_GER_35_0;;;;;;;;;;;X
@@ -909,7 +909,7 @@ MODEL_GER_20_2;A-12;A-12;A-12;A-12;A-12;A-12;;A-12;;;X
 MODEL_GER_32_0;Messerschmitt Me 163 Komet;Messerschmitt Me 163 Komet;Messerschmitt Me 163 Komet;Messerschmitt Me 163 Komet;Messerschmitt Me 163 Komet;Messerschmitt Me 163 Komet;;Messerschmitt Me 163 Komet;;;X
 MODEL_GER_32_1;Messerschmitt Me 263;Messerschmitt Me 263;Messerschmitt Me 263;Messerschmitt Me 263;Messerschmitt Me 263;Messerschmitt Me 263;;Messerschmitt Me 263;;;X
 # Germany naval units (inventions, mainly for post war units);;;;;;;;;;;X
-MODEL_GER_21_0;Siegfried-class;;Classe Siegfried;Classe Siegfried;Clase Siegfried;Siegfried-Klasse;Siegfried-klasa;;Siegfried-Klasse;;X
+MODEL_GER_21_0;Siegfried-class;Siegfried-class;Classe Siegfried;Classe Siegfried;Clase Siegfried;Siegfried-Klasse;Siegfried-klasa;Siegfried-class;Siegfried-Klasse;Siegfried-class;X
 MODEL_GER_21_1;Kaiser-class;Classe Kaiser;Classe Kaiser;Clase Kaiser;Kaiser-Klasse;Kaiser-klasa;;Kaiser-Klasse;;;X
 MODEL_GER_21_2;Nassau-class;Classe Nassau;Classe Nassau;Clase Nassau;Nassau-Klasse;Nassau-klasa;;Nassau-Klasse;;;X
 MODEL_GER_21_3;König-class;König-class;König-class;König-class;König-class;König-class;;König-class;;;X
@@ -2200,7 +2200,7 @@ MODEL_USA_26_8;Enterprise-class;Classe Enterprise;Classe Enterprise;Clase Enterp
 MODEL_USA_26_9;Nimitz-class;Nimitz-class;Nimitz-class;Clase Nimitz;Nimitz-class;Nimitz-class;;Nimitz-class;;;X
 MODEL_USA_27_0;Wright-class;Classe Wright;Classe Wright;Clase Wright;Wright-Klasse;Wright-klasa;;Wright-Klasse;;;X
 MODEL_USA_27_1;Langley-class;Classe Langley;Classe Langley;Clase Langley;Langley-Klasse;Langley-klasa;;Langley-Klasse;;;X
-MODEL_USA_27_2;Washington-class;Washington-class;Washington-class;Washington-class;Washington-class;Washington-class;;;X;;X
+MODEL_USA_27_2;Washington-class;Washington-class;Washington-class;Washington-class;Washington-class;Washington-class;Washington-class;Washington-class;X;Washington-class;X
 MODEL_USA_27_3;Long Island-class;Classe Long Island;Classe Long Island;Clase Long Island;Long Island-Klasse;Long Island-klasa;;Long Island-Klasse;;;X
 MODEL_USA_27_4;Casablanca-class;Classe Casablanca;Classe Casablanca;Clase Casablanca;Casablanca-Klasse;Casablanca-klasa;;Casablanca-Klasse;;;X
 MODEL_USA_28_0;Holland-class;Classe Holland;Classe Holland;Clase Holland;Holland-Klasse;Holland-klasa;;Holland-Klasse;;;X
@@ -3164,7 +3164,7 @@ MODEL_BRA_5_8;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopar
 MODEL_BRA_5_9;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;;Leopard 2;;;X
 MODEL_BRA_5_10;Leopard 2A1;Leopard 2A1;Leopard 2A1;Leopard 2A1;Leopard 2A1;Leopard 2A1;;Leopard 2A1;;;X
 MODEL_BRA_5_11;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;;Leopard 2A4;;;X
-MODEL_BRA_5_12;EE-T1 Osório;EE-T1 Osório;EE-T1 Osório;EE-T1 Osório;EE-T1 Osório;EE-T1 Osório;EE-T1 Osório;;;;X
+MODEL_BRA_5_12;EE-T1 Osório;EE-T1 Osório;EE-T1 Osório;EE-T1 Osório;EE-T1 Osório;EE-T1 Osório;EE-T1 Osório;EE-T1 Osório;EE-T1 Osório;EE-T1 Osório;X
 #Air Units;;;;;;;;;;;X
 MODEL_BRA_12_0;SPAD S.VII;SPAD S.VII;SPAD S.VII;SPAD S.VII;SPAD S.VII;SPAD S.VII;;SPAD S.VII;;;X
 MODEL_BRA_12_3;Boeing Model 256;Boeing Model 256;Boeing Model 256;Boeing Model 256;Boeing Model 256;Boeing Model 256;;Boeing Model 256;;;X
@@ -4624,7 +4624,7 @@ MODEL_DDR_20_2;A-12;A-12;A-12;A-12;A-12;A-12;;A-12;;;X
 MODEL_DDR_32_0;Messerschmitt Me 163 Komet;Messerschmitt Me 163 Komet;Messerschmitt Me 163 Komet;Messerschmitt Me 163 Komet;Messerschmitt Me 163 Komet;Messerschmitt Me 163 Komet;;Messerschmitt Me 163 Komet;;;X
 MODEL_DDR_32_1;Messerschmitt Me 263;Messerschmitt Me 263;Messerschmitt Me 263;Messerschmitt Me 263;Messerschmitt Me 263;Messerschmitt Me 263;;Messerschmitt Me 263;;;X
 # Germany naval units (inventions, mainly for post war units);;;;;;;;;;;X
-MODEL_DDR_21_0;Siegfried-class;;Classe Siegfried;Classe Siegfried;Clase Siegfried;Siegfried-Klasse;Siegfried-klasa;;Siegfried-Klasse;;X
+MODEL_DDR_21_0;Siegfried-class;Siegfried-class;Classe Siegfried;Classe Siegfried;Clase Siegfried;Siegfried-Klasse;Siegfried-klasa;Siegfried-class;Siegfried-Klasse;Siegfried-class;X
 MODEL_DDR_21_1;Kaiser-class;Classe Kaiser;Classe Kaiser;Clase Kaiser;Kaiser-Klasse;Kaiser-klasa;;Kaiser-Klasse;;;X
 MODEL_DDR_21_2;Nassau-class;Classe Nassau;Classe Nassau;Clase Nassau;Nassau-Klasse;Nassau-klasa;;Nassau-Klasse;;;X
 MODEL_DDR_21_3;König-class;König-class;König-class;König-class;König-class;König-class;;König-class;;;X
@@ -6621,11 +6621,11 @@ MODEL_NOR_5_0;PzKpfw. III Ausf. E;PzKpfw. III Ausf. E;PzKpfw. III Ausf. E;PzKpfw
 MODEL_NOR_5_5;M47 Patton I;M47 Patton I;M47 Patton I;M47 Patton I;M47 Patton I;M47 Patton I;;M47 Patton I;;;X
 MODEL_NOR_5_6;M48 Patton II;M48 Patton II;M48 Patton II;M48 Patton II;M48 Patton II;M48 Patton II;;M48 Patton II;;;X
 MODEL_NOR_5_7;Leopard 1;Leopard 1;Leopard 1;NM-116;Leopard 1;Leopard 1;;Leopard 1;;;X
-MODEL_NOR_5_8;Leopard 1;Leopard 1;Leopard 1;Leopard 1;Leopard 1;Leopard 1;Leopard 1;;;;X
-MODEL_NOR_5_9;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;;;;X
-MODEL_NOR_5_10;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;;;;X
-MODEL_NOR_5_11;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;;;;X
-MODEL_NOR_5_12;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;;;;X
+MODEL_NOR_5_8;Leopard 1;Leopard 1;Leopard 1;Leopard 1;Leopard 1;Leopard 1;Leopard 1;Leopard 1;Leopard 1;Leopard 1;X
+MODEL_NOR_5_9;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;X
+MODEL_NOR_5_10;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;X
+MODEL_NOR_5_11;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;X
+MODEL_NOR_5_12;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;X
 #Air Brigades;;;;;;;;;;;X
 BRIG_MODEL_NOR_15_2;De Havilland Mosquito F Mk.II;De Havilland Mosquito F Mk.II;De Havilland Mosquito F Mk.II;De Havilland Mosquito F Mk.II;De Havilland Mosquito F Mk.II;De Havilland Mosquito F Mk.II;;De Havilland Mosquito F Mk.II;;;X
 BRIG_MODEL_NOR_26_1;Hansa-Brandenburg W.33;Hansa-Brandenburg W.33;Hansa-Brandenburg W.33;Hansa-Brandenburg W.33;Hansa-Brandenburg W.33;Hansa-Brandenburg W.33;;Hansa-Brandenburg W.33;;;X
@@ -8269,9 +8269,9 @@ BRIG_MODEL_SPA_1_1;Arellano 40 mm;Arellano 40 mm;Arellano 40 mm;Arellano 40 mm;A
 BRIG_MODEL_SPA_1_2;Schneider 70/16, M1908;Schneider 70/16, M1908;Schneider 70/16, M1908;Schneider 70/16, M1908;Schneider 70/16, M1908;Schneider 70/16, M1908;;Schneider 70/16, M1908;;;X
 BRIG_MODEL_SPA_1_3;Canon de 155 C mle 1917;Canon de 155 C mle 1917;Canon de 155 C mle 1917;Cañon de 155 C mle 1917;Canon de 155 C mle 1917;Canon de 155 C mle 1917;;Canon de 155 C mle 1917;;;X
 BRIG_MODEL_SPA_1_4;M923 A1;M923 A1;M923 A1;M923 A1;M923 A1;M923 A1;;M923 A1;;;X
-BRIG_MODEL_SPA_1_5;Krupp 150/27, modelo 1913;Krupp 150/27, modelo 1913;Krupp 150/27, modelo 1913;Krupp 150/27, modelo 1913;Krupp 150/27, modelo 1913;Krupp 150/27, modelo 1913;Krupp 150/27, modelo 1913;;;X;X
-BRIG_MODEL_SPA_1_6;Vickers 105/22, modelo 1922;Vickers 105/22, modelo 1922;Vickers 105/22, modelo 1922;Vickers 105/22, modelo 1922;Vickers 105/22, modelo 1922;Vickers 105/22, modelo 1922;Vickers 105/22, modelo 1922;;;X;X
-BRIG_MODEL_SPA_1_7;Vickers 105/43, modelo 1923;Vickers 105/43, modelo 1923;Vickers 105/43, modelo 1923;Vickers 105/43, modelo 1923;Vickers 105/43, modelo 1923;Vickers 105/43, modelo 1923;Vickers 105/43, modelo 1923;;;X;X
+BRIG_MODEL_SPA_1_5;Krupp 150/27, modelo 1913;Krupp 150/27, modelo 1913;Krupp 150/27, modelo 1913;Krupp 150/27, modelo 1913;Krupp 150/27, modelo 1913;Krupp 150/27, modelo 1913;Krupp 150/27, modelo 1913;Krupp 150/27, modelo 1913;Krupp 150/27, modelo 1913;X;X
+BRIG_MODEL_SPA_1_6;Vickers 105/22, modelo 1922;Vickers 105/22, modelo 1922;Vickers 105/22, modelo 1922;Vickers 105/22, modelo 1922;Vickers 105/22, modelo 1922;Vickers 105/22, modelo 1922;Vickers 105/22, modelo 1922;Vickers 105/22, modelo 1922;Vickers 105/22, modelo 1922;X;X
+BRIG_MODEL_SPA_1_7;Vickers 105/43, modelo 1923;Vickers 105/43, modelo 1923;Vickers 105/43, modelo 1923;Vickers 105/43, modelo 1923;Vickers 105/43, modelo 1923;Vickers 105/43, modelo 1923;Vickers 105/43, modelo 1923;Vickers 105/43, modelo 1923;Vickers 105/43, modelo 1923;X;X
 BRIG_MODEL_SPA_1_8;10,5cm LeFh 18;10,5cm LeFh 18;10,5cm LeFh 18;10,5cm LeFh 18;10,5cm LeFh 18;10,5cm LeFh 18;;10,5cm LeFh 18;;;X
 BRIG_MODEL_SPA_1_10;155mm Howitzer M114;155mm Howitzer M114;155mm Howitzer M114;155mm Howitzer M114;155mm Howitzer M114;203mm Howitzer M115;;155mm Howitzer M114;;;X
 BRIG_MODEL_SPA_1_13;OTO Melara Mod 56;OTO Melara Mod 56;OTO Melara Mod 56;OTO Melara Mod 56;OTO Melara Mod 56;OTO Melara Mod 56;;OTO Melara Mod 56;;;X
@@ -8948,15 +8948,15 @@ MODEL_TUR_5_0;PzKpfw. III Ausf. E;PzKpfw. III Ausf. E;PzKpfw. III Ausf. E;PzKpfw
 MODEL_TUR_5_1;PzKpfw. IV Ausf. F;PzKpfw. IV Ausf. F;PzKpfw. IV Ausf. F;PzKpfw. IV Ausf. F;PzKpfw. IV Ausf. F;PzKpfw. IV Ausf. F;;PzKpfw. IV Ausf. F;;;X
 MODEL_TUR_5_2;M4 Sherman;M4 Sherman;M4 Sherman;M4 Sherman;M4 Sherman;M4 Sherman;;M4 Sherman;;;X
 MODEL_TUR_5_3;M4A3E8(76)W Sherman;M4A3E8(76)W Sherman;M4A3E8(76)W Sherman;M4A3E8(76)W Sherman;M4A3E8(76)W Sherman;M4A3E8(76)W Sherman;;M4A3E8(76)W Sherman;;;X
-MODEL_TUR_5_4;M26 Pershing;M26 Pershing;M26 Pershing;M26 Pershing;M26 Pershing;M26 Pershing;M26 Pershing;;;;X
+MODEL_TUR_5_4;M26 Pershing;M26 Pershing;M26 Pershing;M26 Pershing;M26 Pershing;M26 Pershing;M26 Pershing;M26 Pershing;M26 Pershing;M26 Pershing;X
 MODEL_TUR_5_5;M47 Patton I;M47 Patton I;M47 Patton I;M47 Patton I;M47 Patton I;M47 Patton I;;M47 Patton I;;;X
 MODEL_TUR_5_6;M48 Patton II;M48 Patton II;M48 Patton II;M48 Patton II;M48 Patton II;M48 Patton II;;M48 Patton II;;;X
 MODEL_TUR_5_7;M60A1 Main battle tank;M60A1 Main battle tank;M60A1 Main battle tank;M60A1 Main battle tank;M60A1 Main battle tank;M60A1 Main battle tank;;M60A1 Main battle tank;;;X
-MODEL_TUR_5_8;Leopard 1;Leopard 1;Leopard 1;Leopard 1;Leopard 1;Leopard 1;Leopard 1;;;;X
-MODEL_TUR_5_9;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;;;;X
-MODEL_TUR_5_10;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;;;;X
-MODEL_TUR_5_11;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;;;;X
-MODEL_TUR_5_12;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;;;;X
+MODEL_TUR_5_8;Leopard 1;Leopard 1;Leopard 1;Leopard 1;Leopard 1;Leopard 1;Leopard 1;Leopard 1;Leopard 1;Leopard 1;X
+MODEL_TUR_5_9;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;X
+MODEL_TUR_5_10;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;X
+MODEL_TUR_5_11;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;X
+MODEL_TUR_5_12;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;X
 #Air Brigades;;;;;;;;;;;X
 BRIG_MODEL_TUR_15_2;De Havilland Mosquito F Mk.II;De Havilland Mosquito F Mk.II;De Havilland Mosquito F Mk.II;De Havilland Mosquito F Mk.II;De Havilland Mosquito F Mk.II;De Havilland Mosquito F Mk.II;;De Havilland Mosquito F Mk.II;;;X
 BRIG_MODEL_TUR_15_7;Convair F-102 Delta Dagger;Convair F-102 Delta Dagger;Convair F-102 Delta Dagger;Convair F-102 Delta Dagger;Convair F-102 Delta Dagger;Convair F-102 Delta Dagger;;Convair F-102 Delta Dagger;;;X
@@ -9500,7 +9500,7 @@ MODEL_U08_20_2;A-12;A-12;A-12;A-12;A-12;A-12;;A-12;;;X
 MODEL_U08_32_0;Messerschmitt Me 163 Komet;Messerschmitt Me 163 Komet;Messerschmitt Me 163 Komet;Messerschmitt Me 163 Komet;Messerschmitt Me 163 Komet;Messerschmitt Me 163 Komet;;Messerschmitt Me 163 Komet;;;X
 MODEL_U08_32_1;Messerschmitt Me 263;Messerschmitt Me 263;Messerschmitt Me 263;Messerschmitt Me 263;Messerschmitt Me 263;Messerschmitt Me 263;;Messerschmitt Me 263;;;X
 # Germany naval units;;;;;;;;;;;X
-MODEL_U08_21_0;Siegfried-class;;Classe Siegfried;Classe Siegfried;Clase Siegfried;Siegfried-Klasse;Siegfried-klasa;;Siegfried-Klasse;;X
+MODEL_U08_21_0;Siegfried-class;Siegfried-class;Classe Siegfried;Classe Siegfried;Clase Siegfried;Siegfried-Klasse;Siegfried-klasa;Siegfried-class;Siegfried-Klasse;Siegfried-class;X
 MODEL_U08_21_1;Kaiser-class;Classe Kaiser;Classe Kaiser;Clase Kaiser;Kaiser-Klasse;Kaiser-klasa;;Kaiser-Klasse;;;X
 MODEL_U08_21_2;Nassau-class;Classe Nassau;Classe Nassau;Clase Nassau;Nassau-Klasse;Nassau-klasa;;Nassau-Klasse;;;X
 MODEL_U08_21_3;König-class;König-class;König-class;König-class;König-class;König-class;;König-class;;;X
@@ -10936,242 +10936,242 @@ MODEL_DFR_5_3;;;;PzKpfw. V Panther Ausf. D;;;;;;;X
 MODEL_DFR_5_2;;;;PzKpfw. V Panther Ausf. A;;;;;;;X
 MODEL_DFR_5_1;;;;PzKpfw. IV Ausf. F;;;;;;;X
 MODEL_DFR_5_0;;;;PzKpfw. III Ausf. E;;;;;;;X
-MODEL_DDR_5_8;T-64M;T-64M;T-64M;T-64M;T-64M;T-64M;T-64M;;;;X
-MODEL_DDR_5_9;T-72;T-72;T-72;T-72;T-72;T-72;T-72;;;;X
-MODEL_DDR_5_10;T-80;T-80;T-80;T-80;T-80;T-80;T-80;;;;X
-MODEL_DDR_5_11;T-80U;T-80U;T-80U;T-80U;T-80U;T-80U;T-80U;;;;X
-MODEL_DDR_5_12;T-80UM;T-80UM;T-80UM;T-80UM;T-80UM;T-80UM;T-80UM;;;;X
-MODEL_DFR_5_8;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;;;;X
-MODEL_DFR_5_9;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;;;;X
-MODEL_DFR_5_10;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;;;;X
-MODEL_DFR_5_11;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;;;;X
-MODEL_DFR_5_12;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;;;;X
-MODEL_IRQ_5_8;T-64;T-64;T-64;T-64;T-64;T-64;T-64;;;;X
-MODEL_IRQ_5_9;T-72;T-72;T-72;T-72;T-72;T-72;T-72;;;;X
-MODEL_IRQ_5_10;T-72 Asad Babil;T-72 Asad Babil;T-72 Asad Babil;T-72 Asad Babil;T-72 Asad Babil;T-72 Asad Babil;T-72 Asad Babil;;;;X
-MODEL_IRQ_5_11;T-80;T-80;T-80;T-80;T-80;T-80;T-80;;;;X
-MODEL_IRQ_5_12;T-80M;T-80M;T-80M;T-80M;T-80M;T-80M;T-80M;;;;X
-MODEL_ISR_5_12;Merkava Mk.4;Merkava Mk.4;Merkava Mk.4;Merkava Mk.4;Merkava Mk.4;Merkava Mk.4;Merkava Mk.4;;;;X
-MODEL_ISR_5_11;Merkava Mk.3;Merkava Mk.3;Merkava Mk.3;Merkava Mk.3;Merkava Mk.3;Merkava Mk.3;Merkava Mk.3;;;;X
-MODEL_ISR_5_10;Merkava Mk.2;Merkava Mk.2;Merkava Mk.2;Merkava Mk.2;Merkava Mk.2;Merkava Mk.2;Merkava Mk.2;;;;X
-MODEL_ISR_5_9;Merkava Mk.1;Merkava Mk.1;Merkava Mk.1;Merkava Mk.1;Merkava Mk.1;Merkava Mk.1;Merkava Mk.1;;;;X
-MODEL_ISR_5_8;Merkava;Merkava;Merkava;Merkava;Merkava;Merkava;Merkava;;;;X
-MODEL_SPR_5_3;T-34/85;T-34/85;T-34/85;T-34/85;T-34/85;T-34/85;T-34/85;;;;X
-MODEL_SPR_5_2;T-34/76;T-34/76;T-34/76;T-34/76;T-34/76;T-34/76;T-34/76;;;;X
-MODEL_SPR_5_6;M60A1;M60A1;M60A1;M60A1;M60A1;M60A1;M60A1;;;;X
-MODEL_SPR_5_8;AMX-30E;AMX-30E;AMX-30E;AMX-30E;AMX-30E;AMX-30E;AMX-30E;;;;X
-MODEL_SPR_5_9;AMX-30EM;AMX-30EM;AMX-30EM;AMX-30EM;AMX-30EM;AMX-30EM;AMX-30EM;;;;X
-MODEL_SPR_5_5;M48 Patton II;M48 Patton II;M48 Patton II;M48 Patton II;M48 Patton II;M48 Patton II;M48 Patton II;;;;X
-MODEL_SPR_5_4;M47 Patton I;M47 Patton I;M47 Patton I;M47 Patton I;M47 Patton I;M47 Patton I;M47 Patton I;;;;X
-MODEL_SPR_5_10;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;;;;X
-MODEL_SPR_5_11;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;;;;X
-MODEL_SPR_5_12;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;;;;X
-MODEL_AFG_5_8;T-62;T-62;T-62;T-62;T-62;T-62;T-62;;;;X
-MODEL_AFG_5_9;T-64;T-64;T-64;T-64;T-64;T-64;T-64;;;;X
-MODEL_AFG_5_10;T-72;T-72;T-72;T-72;T-72;T-72;T-72;;;;X
-MODEL_AFG_5_11;T-80;T-80;T-80;T-80;T-80;T-80;T-80;;;;X
-MODEL_AFG_5_12;T-80M;T-80M;T-80M;T-80M;T-80M;T-80M;T-80M;;;;X
-MODEL_AUS_5_8;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;;;;X
-MODEL_AUS_5_9;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;;;;X
-MODEL_AUS_5_10;M1 Abrams;M1 Abrams;M1 Abrams;M1 Abrams;M1 Abrams;M1 Abrams;M1 Abrams;;;;X
-MODEL_AUS_5_11;M1A1 Abrams;M1A1 Abrams;M1A1 Abrams;M1A1 Abrams;M1A1 Abrams;M1A1 Abrams;M1A1 Abrams;;;;X
-MODEL_AUS_5_12;M1A2 Abrams;M1A2 Abrams;M1A2 Abrams;M1A2 Abrams;M1A2 Abrams;M1A2 Abrams;M1A2 Abrams;;;;X
-MODEL_EGY_5_8;T-64;T-64;T-64;T-64;T-64;T-64;T-64;;;;X
-MODEL_EGY_5_9;T-72;T-72;T-72;T-72;T-72;T-72;T-72;;;;X
-MODEL_EGY_5_10;T-72M;T-72M;T-72M;T-72M;T-72M;T-72M;T-72M;;;;X
-MODEL_EGY_5_11;T-80;T-80;T-80;T-80;T-80;T-80;T-80;;;;X
-MODEL_EGY_5_12;T-80M;T-80M;T-80M;T-80M;T-80M;T-80M;T-80M;;;;X
-MODEL_IND_5_6;T-54;T-54;T-54;T-54;T-54;T-54;T-54;;;;X
-MODEL_IND_5_7;T-62;T-62;T-62;T-62;T-62;T-62;T-62;;;;X
-MODEL_IND_5_8;T-64;T-64;T-64;T-64;T-64;T-64;T-64;;;;X
-MODEL_IND_5_9;T-72;T-72;T-72;T-72;T-72;T-72;T-72;;;;X
-MODEL_IND_5_10;T-80;T-80;T-80;T-80;T-80;T-80;T-80;;;;X
-MODEL_IND_5_11;T-80M;T-80M;T-80M;T-80M;T-80M;T-80M;T-80M;;;;X
-MODEL_IND_5_12;Arjun MBT;Arjun MBT;Arjun MBT;Arjun MBT;Arjun MBT;Arjun MBT;Arjun MBT;;;;X
+MODEL_DDR_5_8;T-64M;T-64M;T-64M;T-64M;T-64M;T-64M;T-64M;T-64M;T-64M;T-64M;X
+MODEL_DDR_5_9;T-72;T-72;T-72;T-72;T-72;T-72;T-72;T-72;T-72;T-72;X
+MODEL_DDR_5_10;T-80;T-80;T-80;T-80;T-80;T-80;T-80;T-80;T-80;T-80;X
+MODEL_DDR_5_11;T-80U;T-80U;T-80U;T-80U;T-80U;T-80U;T-80U;T-80U;T-80U;T-80U;X
+MODEL_DDR_5_12;T-80UM;T-80UM;T-80UM;T-80UM;T-80UM;T-80UM;T-80UM;T-80UM;T-80UM;T-80UM;X
+MODEL_DFR_5_8;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;X
+MODEL_DFR_5_9;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;X
+MODEL_DFR_5_10;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;X
+MODEL_DFR_5_11;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;X
+MODEL_DFR_5_12;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;X
+MODEL_IRQ_5_8;T-64;T-64;T-64;T-64;T-64;T-64;T-64;T-64;T-64;T-64;X
+MODEL_IRQ_5_9;T-72;T-72;T-72;T-72;T-72;T-72;T-72;T-72;T-72;T-72;X
+MODEL_IRQ_5_10;T-72 Asad Babil;T-72 Asad Babil;T-72 Asad Babil;T-72 Asad Babil;T-72 Asad Babil;T-72 Asad Babil;T-72 Asad Babil;T-72 Asad Babil;T-72 Asad Babil;T-72 Asad Babil;X
+MODEL_IRQ_5_11;T-80;T-80;T-80;T-80;T-80;T-80;T-80;T-80;T-80;T-80;X
+MODEL_IRQ_5_12;T-80M;T-80M;T-80M;T-80M;T-80M;T-80M;T-80M;T-80M;T-80M;T-80M;X
+MODEL_ISR_5_12;Merkava Mk.4;Merkava Mk.4;Merkava Mk.4;Merkava Mk.4;Merkava Mk.4;Merkava Mk.4;Merkava Mk.4;Merkava Mk.4;Merkava Mk.4;Merkava Mk.4;X
+MODEL_ISR_5_11;Merkava Mk.3;Merkava Mk.3;Merkava Mk.3;Merkava Mk.3;Merkava Mk.3;Merkava Mk.3;Merkava Mk.3;Merkava Mk.3;Merkava Mk.3;Merkava Mk.3;X
+MODEL_ISR_5_10;Merkava Mk.2;Merkava Mk.2;Merkava Mk.2;Merkava Mk.2;Merkava Mk.2;Merkava Mk.2;Merkava Mk.2;Merkava Mk.2;Merkava Mk.2;Merkava Mk.2;X
+MODEL_ISR_5_9;Merkava Mk.1;Merkava Mk.1;Merkava Mk.1;Merkava Mk.1;Merkava Mk.1;Merkava Mk.1;Merkava Mk.1;Merkava Mk.1;Merkava Mk.1;Merkava Mk.1;X
+MODEL_ISR_5_8;Merkava;Merkava;Merkava;Merkava;Merkava;Merkava;Merkava;Merkava;Merkava;Merkava;X
+MODEL_SPR_5_3;T-34/85;T-34/85;T-34/85;T-34/85;T-34/85;T-34/85;T-34/85;T-34/85;T-34/85;T-34/85;X
+MODEL_SPR_5_2;T-34/76;T-34/76;T-34/76;T-34/76;T-34/76;T-34/76;T-34/76;T-34/76;T-34/76;T-34/76;X
+MODEL_SPR_5_6;M60A1;M60A1;M60A1;M60A1;M60A1;M60A1;M60A1;M60A1;M60A1;M60A1;X
+MODEL_SPR_5_8;AMX-30E;AMX-30E;AMX-30E;AMX-30E;AMX-30E;AMX-30E;AMX-30E;AMX-30E;AMX-30E;AMX-30E;X
+MODEL_SPR_5_9;AMX-30EM;AMX-30EM;AMX-30EM;AMX-30EM;AMX-30EM;AMX-30EM;AMX-30EM;AMX-30EM;AMX-30EM;AMX-30EM;X
+MODEL_SPR_5_5;M48 Patton II;M48 Patton II;M48 Patton II;M48 Patton II;M48 Patton II;M48 Patton II;M48 Patton II;M48 Patton II;M48 Patton II;M48 Patton II;X
+MODEL_SPR_5_4;M47 Patton I;M47 Patton I;M47 Patton I;M47 Patton I;M47 Patton I;M47 Patton I;M47 Patton I;M47 Patton I;M47 Patton I;M47 Patton I;X
+MODEL_SPR_5_10;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;X
+MODEL_SPR_5_11;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;X
+MODEL_SPR_5_12;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;X
+MODEL_AFG_5_8;T-62;T-62;T-62;T-62;T-62;T-62;T-62;T-62;T-62;T-62;X
+MODEL_AFG_5_9;T-64;T-64;T-64;T-64;T-64;T-64;T-64;T-64;T-64;T-64;X
+MODEL_AFG_5_10;T-72;T-72;T-72;T-72;T-72;T-72;T-72;T-72;T-72;T-72;X
+MODEL_AFG_5_11;T-80;T-80;T-80;T-80;T-80;T-80;T-80;T-80;T-80;T-80;X
+MODEL_AFG_5_12;T-80M;T-80M;T-80M;T-80M;T-80M;T-80M;T-80M;T-80M;T-80M;T-80M;X
+MODEL_AUS_5_8;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;X
+MODEL_AUS_5_9;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;X
+MODEL_AUS_5_10;M1 Abrams;M1 Abrams;M1 Abrams;M1 Abrams;M1 Abrams;M1 Abrams;M1 Abrams;M1 Abrams;M1 Abrams;M1 Abrams;X
+MODEL_AUS_5_11;M1A1 Abrams;M1A1 Abrams;M1A1 Abrams;M1A1 Abrams;M1A1 Abrams;M1A1 Abrams;M1A1 Abrams;M1A1 Abrams;M1A1 Abrams;M1A1 Abrams;X
+MODEL_AUS_5_12;M1A2 Abrams;M1A2 Abrams;M1A2 Abrams;M1A2 Abrams;M1A2 Abrams;M1A2 Abrams;M1A2 Abrams;M1A2 Abrams;M1A2 Abrams;M1A2 Abrams;X
+MODEL_EGY_5_8;T-64;T-64;T-64;T-64;T-64;T-64;T-64;T-64;T-64;T-64;X
+MODEL_EGY_5_9;T-72;T-72;T-72;T-72;T-72;T-72;T-72;T-72;T-72;T-72;X
+MODEL_EGY_5_10;T-72M;T-72M;T-72M;T-72M;T-72M;T-72M;T-72M;T-72M;T-72M;T-72M;X
+MODEL_EGY_5_11;T-80;T-80;T-80;T-80;T-80;T-80;T-80;T-80;T-80;T-80;X
+MODEL_EGY_5_12;T-80M;T-80M;T-80M;T-80M;T-80M;T-80M;T-80M;T-80M;T-80M;T-80M;X
+MODEL_IND_5_6;T-54;T-54;T-54;T-54;T-54;T-54;T-54;T-54;T-54;T-54;X
+MODEL_IND_5_7;T-62;T-62;T-62;T-62;T-62;T-62;T-62;T-62;T-62;T-62;X
+MODEL_IND_5_8;T-64;T-64;T-64;T-64;T-64;T-64;T-64;T-64;T-64;T-64;X
+MODEL_IND_5_9;T-72;T-72;T-72;T-72;T-72;T-72;T-72;T-72;T-72;T-72;X
+MODEL_IND_5_10;T-80;T-80;T-80;T-80;T-80;T-80;T-80;T-80;T-80;T-80;X
+MODEL_IND_5_11;T-80M;T-80M;T-80M;T-80M;T-80M;T-80M;T-80M;T-80M;T-80M;T-80M;X
+MODEL_IND_5_12;Arjun MBT;Arjun MBT;Arjun MBT;Arjun MBT;Arjun MBT;Arjun MBT;Arjun MBT;Arjun MBT;Arjun MBT;Arjun MBT;X
 MODEL_ITA_5_11;;;;Leopard 2A4;;;;;;;X
-MODEL_KUR_5_6;T-55;T-55;T-55;T-55;T-55;T-55;T-55;;;;X
-MODEL_KUR_5_5;T-54;T-54;T-54;T-54;T-54;T-54;T-54;;;;X
-MODEL_KUR_5_8;T-64;T-64;T-64;T-64;T-64;T-64;T-64;;;;X
-MODEL_KUR_5_9;T-72;T-72;T-72;T-72;T-72;T-72;T-72;;;;X
-MODEL_KUR_5_10;T-80;T-80;T-80;T-80;T-80;T-80;T-80;;;;X
-MODEL_KUR_5_11;T-80M;T-80M;T-80M;T-80M;T-80M;T-80M;T-80M;;;;X
-MODEL_KUR_5_12;T-80U;T-80U;T-80U;T-80U;T-80U;T-80U;T-80U;;;;X
-MODEL_LAO_5_7;T-62;T-62;T-62;T-62;T-62;T-62;T-62;;;;X
-MODEL_LAO_5_8;T-64;T-64;T-64;T-64;T-64;T-64;T-64;;;;X
-MODEL_LAO_5_9;T-72;T-72;T-72;T-72;T-72;T-72;T-72;;;;X
-MODEL_LAO_5_10;T-80;T-80;T-80;T-80;T-80;T-80;T-80;;;;X
-MODEL_LAO_5_11;T-80M;T-80M;T-80M;T-80M;T-80M;T-80M;T-80M;;;;X
-MODEL_LAO_5_12;T-80U;T-80U;T-80U;T-80U;T-80U;T-80U;T-80U;;;;X
-MODEL_LAT_5_7;T-62;T-62;T-62;T-62;T-62;T-62;T-62;;;;X
-MODEL_LAT_5_8;T-64;T-64;T-64;T-64;T-64;T-64;T-64;;;;X
-MODEL_LAT_5_9;T-72;T-72;T-72;T-72;T-72;T-72;T-72;;;;X
-MODEL_LAT_5_10;T-80;T-80;T-80;T-80;T-80;T-80;T-80;;;;X
-MODEL_LAT_5_11;T-80U;T-80U;T-80U;T-80U;T-80U;T-80U;T-80U;;;;X
-MODEL_LBY_5_8;T-64;T-64;T-64;T-64;T-64;T-64;T-64;;;;X
-MODEL_LBY_5_9;T-72;T-72;T-72;T-72;T-72;T-72;T-72;;;;X
-MODEL_LBY_5_10;T-80;T-80;T-80;T-80;T-80;T-80;T-80;;;;X
-MODEL_LBY_5_11;T-80U;T-80U;T-80U;T-80U;T-80U;T-80U;T-80U;;;;X
-MODEL_LBY_5_12;T-80BV;T-80BV;T-80BV;T-80BV;T-80BV;T-80BV;T-80BV;;;;X
-MODEL_PAL_5_4;T-43;T-43;T-43;T-43;T-43;T-43;T-43;;;;X
-MODEL_PAL_5_5;T-44;T-44;T-44;T-44;T-44;T-44;T-44;;;;X
-MODEL_PAL_5_7;T-62;T-62;T-62;T-62;T-62;T-62;T-62;;;;X
-MODEL_PAL_5_8;T-64;T-64;T-64;T-64;T-64;T-64;T-64;;;;X
-MODEL_PAL_5_9;T-72;T-72;T-72;T-72;T-72;T-72;T-72;;;;X
-MODEL_PAL_5_10;T-80;T-80;T-80;T-80;T-80;T-80;T-80;;;;X
-MODEL_PAL_5_11;T-80U;T-80U;T-80U;T-80U;T-80U;T-80U;T-80U;;;;X
-MODEL_PAL_5_12;T-80UM;T-80UM;T-80UM;T-80UM;T-80UM;T-80UM;T-80UM;;;;X
-MODEL_PER_5_12;Zulfiqar;Zulfiqar;Zulfiqar;Zulfiqar;Zulfiqar;Zulfiqar;Zulfiqar;;;;X
-MODEL_PER_5_11;T-72Z Safir;T-72Z Safir;T-72Z Safir;T-72Z Safir;T-72Z Safir;T-72Z Safir;T-72Z Safir;;;;X
-MODEL_PER_5_10;T-72 Safir;T-72 Safir;T-72 Safir;T-72 Safir;T-72 Safir;T-72 Safir;T-72 Safir;;;;X
-MODEL_PER_5_9;T-72;T-72;T-72;T-72;T-72;T-72;T-72;;;;X
-MODEL_PER_5_8;T-64;T-64;T-64;T-64;T-64;T-64;T-64;;;;X
-MODEL_ROM_5_5;T-54;T-54;T-54;T-54;T-54;T-54;T-54;;;;X
-MODEL_ROM_5_6;T-55;T-55;T-55;T-55;T-55;T-55;T-55;;;;X
-MODEL_ROM_5_7;T-62;T-62;T-62;T-62;T-62;T-62;T-62;;;;X
-MODEL_ROM_5_8;T-64;T-64;T-64;T-64;T-64;T-64;T-64;;;;X
-MODEL_ROM_5_9;T-72;T-72;T-72;T-72;T-72;T-72;T-72;;;;X
-MODEL_ROM_5_10;T-72M;T-72M;T-72M;T-72M;T-72M;T-72M;T-72M;;;;X
-MODEL_ROM_5_11;TR-125;TR-125;TR-125;TR-125;TR-125;TR-125;TR-125;;;;X
-MODEL_ROM_5_12;P-125;P-125;P-125;P-125;P-125;P-125;P-125;;;;X
-MODEL_ROM_5_4;T-44;T-44;T-44;T-44;T-44;T-44;T-44;;;;X
-MODEL_ROM_5_3;T-34/85;T-34/85;T-34/85;T-34/85;T-34/85;T-34/85;T-34/85;;;;X
-MODEL_ROM_5_2;T-34;T-34;T-34;T-34;T-34;T-34;T-34;;;;X
-MODEL_UKR_5_8;T-64;T-64;T-64;T-64;T-64;T-64;T-64;;;;X
-MODEL_UKR_5_9;T-72AG;T-72AG;T-72AG;T-72AG;T-72AG;T-72AG;T-72AG;;;;X
-MODEL_UKR_5_10;T-72 120;T-72 120;T-72 120;T-72 120;T-72 120;T-72 120;T-72 120;;;;X
-MODEL_UKR_5_11;T-84;T-84;T-84;T-84;T-84;T-84;T-84;;;;X
-MODEL_UKR_5_12;T-84-120 Oplot;T-84-120 Oplot;T-84-120 Oplot;T-84-120 Oplot;T-84-120 Oplot;T-84-120 Oplot;T-84-120 Oplot;;;;X
-MODEL_UES_5_7;M60A1 MBT;M60A1 MBT;M60A1 MBT;M60A1 MBT;M60A1 MBT;M60A1 MBT;M60A1 MBT;;;;X
-MODEL_UES_5_6;M48 Patton II;M48 Patton II;M48 Patton II;M48 Patton II;M48 Patton II;M48 Patton II;M48 Patton II;;;;X
-MODEL_UES_5_5;M47 Patton I;M47 Patton I;M47 Patton I;M47 Patton I;M47 Patton I;M47 Patton I;M47 Patton I;;;;X
-MODEL_UES_5_3;M4A3E8(76)W Sherman;M4A3E8(76)W Sherman;M4A3E8(76)W Sherman;M4A3E8(76)W Sherman;M4A3E8(76)W Sherman;M4A3E8(76)W Sherman;M4A3E8(76)W Sherman;;;;X
-MODEL_UES_5_2;M4 Sherman;M4 Sherman;M4 Sherman;M4 Sherman;M4 Sherman;M4 Sherman;M4 Sherman;;;;X
-MODEL_UES_5_1;PzKpfw. IV Ausf. F;PzKpfw. IV Ausf. F;PzKpfw. IV Ausf. F;PzKpfw. IV Ausf. F;PzKpfw. IV Ausf. F;PzKpfw. IV Ausf. F;PzKpfw. IV Ausf. F;;;;X
-MODEL_UES_5_0;PzKpfw. III Ausf. E;PzKpfw. III Ausf. E;PzKpfw. III Ausf. E;PzKpfw. III Ausf. E;PzKpfw. III Ausf. E;PzKpfw. III Ausf. E;PzKpfw. III Ausf. E;;;;X
-MODEL_UES_5_4;M26 Pershing;M26 Pershing;M26 Pershing;M26 Pershing;M26 Pershing;M26 Pershing;M26 Pershing;;;;X
-MODEL_UES_5_8;Leopard 1;Leopard 1;Leopard 1;Leopard 1;Leopard 1;Leopard 1;Leopard 1;;;;X
-MODEL_UES_5_9;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;;;;X
-MODEL_UES_5_10;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;;;;X
-MODEL_UES_5_11;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;;;;X
-MODEL_UES_5_12;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;;;;X
-MODEL_SYR_5_8;T-64;T-64;T-64;T-64;T-64;T-64;T-64;;;;X
-MODEL_SYR_5_9;T-72;T-72;T-72;T-72;T-72;T-72;T-72;;;;X
-MODEL_SYR_5_10;T-72BV;T-72BV;T-72BV;T-72BV;T-72BV;T-72BV;T-72BV;;;;X
-MODEL_SYR_5_11;T-80;T-80;T-80;T-80;T-80;T-80;T-80;;;;X
-MODEL_SYR_5_12;T-80BV;T-80BV;T-80BV;T-80BV;T-80BV;T-80BV;T-80BV;;;;X
-MODEL_SYR_5_4;T-44;T-44;T-44;T-44;T-44;T-44;T-44;;;;X
-MODEL_SYR_5_1;PzKpfw. IV Ausf. F;PzKpfw. IV Ausf. F;PzKpfw. IV Ausf. F;PzKpfw. IV Ausf. F;PzKpfw. IV Ausf. F;PzKpfw. IV Ausf. F;PzKpfw. IV Ausf. F;;;;X
-MODEL_SYR_5_0;PzKpfw. III Ausf. E;PzKpfw. III Ausf. E;PzKpfw. III Ausf. E;PzKpfw. III Ausf. E;PzKpfw. III Ausf. E;PzKpfw. III Ausf. E;PzKpfw. III Ausf. E;;;;X
-MODEL_SCH_5_11;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;;;;X
-MODEL_SCH_5_12;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;;;;X
-MODEL_SCH_5_10;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;;;;X
-MODEL_SCH_5_9;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;;;;X
-MODEL_SCH_5_8;Leopard 1;Leopard 1;Leopard 1;Leopard 1;Leopard 1;Leopard 1;Leopard 1;;;;X
-MODEL_POR_5_11;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;;;;X
-MODEL_POR_5_12;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;;;;X
-MODEL_POR_5_10;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;;;;X
-MODEL_POR_5_9;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;;;;X
-MODEL_POR_5_8;Leopard 1;Leopard 1;Leopard 1;Leopard 1;Leopard 1;Leopard 1;Leopard 1;;;;X
-MODEL_BLR_5_8;T-64;T-64;T-64;T-64;T-64;T-64;T-64;;;;X
-MODEL_BLR_5_9;T-72;T-72;T-72;T-72;T-72;T-72;T-72;;;;X
-MODEL_BLR_5_10;T-80;T-80;T-80;T-80;T-80;T-80;T-80;;;;X
-MODEL_BLR_5_11;T-80U;T-80U;T-80U;T-80U;T-80U;T-80U;T-80U;;;;X
-MODEL_BLR_5_12;T-80BV;T-80BV;T-80BV;T-80BV;T-80BV;T-80BV;T-80BV;;;;X
-MODEL_BRA_5_6;AMX 40;AMX 40;AMX 40;AMX 40;AMX 40;AMX 40;AMX 40;;;;X
-MODEL_YUG_5_11;M-84;M-84;M-84;M-84;M-84;M-84;M-84;;;;X
-MODEL_YUG_5_12;M-84A1;M-84A1;M-84A1;M-84A1;M-84A1;M-84A1;M-84A1;;;;X
-MODEL_PRK_5_12;P'ookpong Ho;P'ookpong Ho;P'ookpong Ho;P'ookpong Ho;P'ookpong Ho;P'ookpong Ho;P'ookpong Ho;;;;X
-MODEL_PRK_5_8;T-64A;T-64A;T-64A;T-64A;T-64A;T-64A;T-64A;;;;X
-MODEL_PRK_5_9;T-72;T-72;T-72;T-72;T-72;T-72;T-72;;;;X
-MODEL_PRK_5_10;T-80;T-80;T-80;T-80;T-80;T-80;T-80;;;;X
-MODEL_PRK_5_11;Ch'onma-ho;Ch'onma-ho;Ch'onma-ho;Ch'onma-ho;Ch'onma-ho;Ch'onma-ho;Ch'onma-ho;;;;X
-MODEL_PRK_5_4;T-44;T-44;T-44;T-44;T-44;T-44;T-44;;;;X
-MODEL_PRK_5_2;T-34/76;T-34/76;T-34/76;T-34/76;T-34/76;T-34/76;T-34/76;;;;X
-MODEL_PRK_5_1;T-28;T-28;T-28;T-28;T-28;T-28;T-28;;;;X
-MODEL_PRK_5_0;T-26;T-26;T-26;T-26;T-26;T-26;T-26;;;;X
-MODEL_CRO_5_12;M-95 Degman;M-95 Degman;M-95 Degman;M-95 Degman;M-95 Degman;M-95 Degman;M-95 Degman;;;;X
-MODEL_CRO_5_11;M-84D;M-84D;M-84D;M-84D;M-84D;M-84D;M-84D;;;;X
-MODEL_CRO_5_9;T-72;T-72;T-72;T-72;T-72;T-72;T-72;;;;X
-MODEL_CRO_5_10;T-80A;T-80A;T-80A;T-80A;T-80A;T-80A;T-80A;;;;X
-MODEL_CRO_5_8;T-64A;T-64A;T-64A;T-64A;T-64A;T-64A;T-64A;;;;X
-MODEL_CRO_5_7;T-62;T-62;T-62;T-62;T-62;T-62;T-62;;;;X
-MODEL_CUB_5_4;T-34/85;T-34/85;T-34/85;T-34/85;T-34/85;T-34/85;T-34/85;;;;X
-MODEL_CUB_5_5;T-44;T-44;T-44;T-44;T-44;T-44;T-44;;;;X
-MODEL_CUB_5_6;T-55;T-55;T-55;T-55;T-55;T-55;T-55;;;;X
-MODEL_CUB_5_7;T-62;T-62;T-62;T-62;T-62;T-62;T-62;;;;X
-MODEL_CUB_5_8;T-64A;T-64A;T-64A;T-64A;T-64A;T-64A;T-64A;;;;X
-MODEL_CUB_5_9;T-72;T-72;T-72;T-72;T-72;T-72;T-72;;;;X
-MODEL_CUB_5_10;T-80A;T-80A;T-80A;T-80A;T-80A;T-80A;T-80A;;;;X
-MODEL_CUB_5_11;T-84;T-84;T-84;T-84;T-84;T-84;T-84;;;;X
-MODEL_CUB_5_12;T-80BV;T-80BV;T-80BV;T-80BV;T-80BV;T-80BV;T-80BV;;;;X
-MODEL_SPA_12_14;Dassault Mirage F1;;;;;;;;;;X
-MODEL_SPA_12_15;F-16 Fighting Falcon;;;;;;;;;;X
-MODEL_SPA_12_18;Eurofighter Typhoon;;;;;;;;;;X
-MODEL_SPA_12_16;McDonnell Duglas F/A-18 Hornet;;;;;;;;;;X
-MODEL_SPA_12_17;F/A-18 SuperHornet;;;;;;;;;;X
-MODEL_SPA_13_3;De Havilland DH-4;;;;;;;;;;X
-MODEL_SPA_14_0;Lohner Pfeilflieger;;;;;;;;;;X
-MODEL_SPA_14_1;Maurice Farman MF-7;;;;;;;;;;X
-MODEL_SPA_14_2;Maurice Farman MF-11;;;;;;;;;;X
-MODEL_SPA_14_3;Breguet 19;;;;;;;;;;X
-MODEL_SPA_14_5;DH.89 Dragon Rapide;;;;;;;;;;X
-MODEL_SPA_14_6;Junkers Ju 52;;;;;;;;;;X
-MODEL_SPA_17_8;HA-220 Super Saeta;;;;;;;;;;X
-MODEL_SPA_17_7;North American F-86 Sabre;;;;;;;;;;X
-MODEL_SPA_17_6;North American T-6 Texan;;;;;;;;;;X
-MODEL_SPA_17_4;Junkers Ju 88;;;;;;;;;;X
-MODEL_SPA_17_3;Heinkel He 111;;;;;;;;;;X
-MODEL_SPA_17_2;Junkers Ju 87G;;;;;;;;;;X
-MODEL_SPA_18_2;Junkers W 34;;;;;;;;;;X
-MODEL_SPA_18_3;Junkers Ju 52;;;;;;;;;;X
-MODEL_SPA_18_6;CASA C-207 Azor;;;;;;;;;;X
-MODEL_SPA_18_7;CASA C-212 Aviocar;;;;;;;;;;X
-MODEL_SPA_18_8;C-130 Hercules;;;;;;;;;;X
-MODEL_SPA_18_9;CASA CN-235;;;;;;;;;;X
-MODEL_SPA_28_8;S50 class;;;;;;;;;;X
-MODEL_SPA_28_10;S70 class;;;;;;;;;;X
-MODEL_SPA_50_0;Hispano Aviación HA-1109 J-1L;;;;;;;;;;X
-BRIG_MODEL_SPA_7_10;M41 Bulldog;;;;;;;;;;X
-BRIG_MODEL_SPA_7_11;M 113;;;;;;;;;;X
-BRIG_MODEL_SPA_42_0;Sikorsky Westland S-55;;;;;;;;;;X
-BRIG_MODEL_SPA_42_1;Agusta Bell 205;;;;;;;;;;X
-BRIG_MODEL_SPA_42_2;SA 319 Alouette III;;;;;;;;;;X
-BRIG_MODEL_SPA_42_3;CASA Bö 105 ATH;;;;;;;;;;X
-BRIG_MODEL_SPA_46_5;GOE 75;;;;;;;;;;X
-BRIG_MODEL_SPA_46_6;GOE 85;;;;;;;;;;X
-BRIG_MODEL_SPA_48_0;Phalanx CIWS;;;;;;;;;;X
-BRIG_MODEL_SPA_49_4;UOE 75;;;;;;;;;;X
-BRIG_MODEL_SPA_49_5;UOE 85;;;;;;;;;;X
-BRIG_MODEL_SPA_53_0;Sea Harrier;;;;;;;;;;X
-BRIG_MODEL_SPA_53_1;AV-8S Matador;;;;;;;;;;X
-BRIG_MODEL_SPA_53_2;EAV-8B;;;;;;;;;;X
-BRIG_MODEL_GER_28_1;Flakpanzer I Ausf. A;;;;;;;;;;X
-BRIG_MODEL_GER_28_2;Pz.Kpfw.38 fur 2 cm Flak 38;;;;;;;;;;X
-BRIG_MODEL_GER_28_3;Flakpanzer IV Wibelwind;;;;;;;;;;X
-BRIG_MODEL_GER_28_4;Flakpanzer IV Ostwind;;;;;;;;;;X
-BRIG_MODEL_GER_28_5;Flakpanzer IV Kugelblitz;;;;;;;;;;X
-BRIG_MODEL_GER_28_6;Flakpanzer V Coelian;;;;;;;;;;X
-BRIG_MODEL_GER_28_7;Flakpanzer Gepard;;;;;;;;;;X
-BRIG_MODEL_GER_17_4;12,8 cm FlaK 40;;;;;;;;;;X
-BRIG_MODEL_GER_17_0;2 cm FlaK 30;;;;;;;;;;X
-BRIG_MODEL_GER_17_1;3,7 cm FlaK 36/37;;;;;;;;;;X
-BRIG_MODEL_GER_17_2;3,7 cm FlaK 43;;;;;;;;;;X
-BRIG_MODEL_GER_17_5;Rheinmetall Rh 202;;;;;;;;;;X
-BRIG_MODEL_GER_17_3;8,8 cm FlaK 41;;;;;;;;;;X
-BRIG_MODEL_GER_12_0;Feldgendarmerie 1870;;;;;;;;;;X
-BRIG_MODEL_GER_12_1;Feldgendarmerie 1921;;;;;;;;;;X
-BRIG_MODEL_GER_12_2;Feldgendarmerie 1944;;;;;;;;;;X
-BRIG_MODEL_GER_11_6;Rheinmetall Rh 202;;;;;;;;;;X
-BRIG_MODEL_GER_11_5;12,8 cm FlaK 43;;;;;;;;;;X
-BRIG_MODEL_GER_11_4;8,8 cm FlaK 41;;;;;;;;;;X
-BRIG_MODEL_GER_11_3;8,8 cm FlaK 18;;;;;;;;;;X
-BRIG_MODEL_GER_11_2;3,7 cm FlaK 36;;;;;;;;;;X
-BRIG_MODEL_GER_11_1;3,7 cm FlaK 18;;;;;;;;;;X
-BRIG_MODEL_GER_10_9;TPz Fuchs;;;;;;;;;;X
-BRIG_MODEL_GER_6_7;Raketenjagdpanzer 1;;;;;;;;;;X
-BRIG_MODEL_GER_6_8;Raketenjagdpanzer 2;;;;;;;;;;X
-BRIG_MODEL_GER_6_9;Jaguar 1;;;;;;;;;;X
-BRIG_MODEL_GER_1_15;FH70;;;;;;;;;;X
-MODEL_GER_2_4;Infantry '48 (Ford B3000 S);;;;;;;;;;X
+MODEL_KUR_5_6;T-55;T-55;T-55;T-55;T-55;T-55;T-55;T-55;T-55;T-55;X
+MODEL_KUR_5_5;T-54;T-54;T-54;T-54;T-54;T-54;T-54;T-54;T-54;T-54;X
+MODEL_KUR_5_8;T-64;T-64;T-64;T-64;T-64;T-64;T-64;T-64;T-64;T-64;X
+MODEL_KUR_5_9;T-72;T-72;T-72;T-72;T-72;T-72;T-72;T-72;T-72;T-72;X
+MODEL_KUR_5_10;T-80;T-80;T-80;T-80;T-80;T-80;T-80;T-80;T-80;T-80;X
+MODEL_KUR_5_11;T-80M;T-80M;T-80M;T-80M;T-80M;T-80M;T-80M;T-80M;T-80M;T-80M;X
+MODEL_KUR_5_12;T-80U;T-80U;T-80U;T-80U;T-80U;T-80U;T-80U;T-80U;T-80U;T-80U;X
+MODEL_LAO_5_7;T-62;T-62;T-62;T-62;T-62;T-62;T-62;T-62;T-62;T-62;X
+MODEL_LAO_5_8;T-64;T-64;T-64;T-64;T-64;T-64;T-64;T-64;T-64;T-64;X
+MODEL_LAO_5_9;T-72;T-72;T-72;T-72;T-72;T-72;T-72;T-72;T-72;T-72;X
+MODEL_LAO_5_10;T-80;T-80;T-80;T-80;T-80;T-80;T-80;T-80;T-80;T-80;X
+MODEL_LAO_5_11;T-80M;T-80M;T-80M;T-80M;T-80M;T-80M;T-80M;T-80M;T-80M;T-80M;X
+MODEL_LAO_5_12;T-80U;T-80U;T-80U;T-80U;T-80U;T-80U;T-80U;T-80U;T-80U;T-80U;X
+MODEL_LAT_5_7;T-62;T-62;T-62;T-62;T-62;T-62;T-62;T-62;T-62;T-62;X
+MODEL_LAT_5_8;T-64;T-64;T-64;T-64;T-64;T-64;T-64;T-64;T-64;T-64;X
+MODEL_LAT_5_9;T-72;T-72;T-72;T-72;T-72;T-72;T-72;T-72;T-72;T-72;X
+MODEL_LAT_5_10;T-80;T-80;T-80;T-80;T-80;T-80;T-80;T-80;T-80;T-80;X
+MODEL_LAT_5_11;T-80U;T-80U;T-80U;T-80U;T-80U;T-80U;T-80U;T-80U;T-80U;T-80U;X
+MODEL_LBY_5_8;T-64;T-64;T-64;T-64;T-64;T-64;T-64;T-64;T-64;T-64;X
+MODEL_LBY_5_9;T-72;T-72;T-72;T-72;T-72;T-72;T-72;T-72;T-72;T-72;X
+MODEL_LBY_5_10;T-80;T-80;T-80;T-80;T-80;T-80;T-80;T-80;T-80;T-80;X
+MODEL_LBY_5_11;T-80U;T-80U;T-80U;T-80U;T-80U;T-80U;T-80U;T-80U;T-80U;T-80U;X
+MODEL_LBY_5_12;T-80BV;T-80BV;T-80BV;T-80BV;T-80BV;T-80BV;T-80BV;T-80BV;T-80BV;T-80BV;X
+MODEL_PAL_5_4;T-43;T-43;T-43;T-43;T-43;T-43;T-43;T-43;T-43;T-43;X
+MODEL_PAL_5_5;T-44;T-44;T-44;T-44;T-44;T-44;T-44;T-44;T-44;T-44;X
+MODEL_PAL_5_7;T-62;T-62;T-62;T-62;T-62;T-62;T-62;T-62;T-62;T-62;X
+MODEL_PAL_5_8;T-64;T-64;T-64;T-64;T-64;T-64;T-64;T-64;T-64;T-64;X
+MODEL_PAL_5_9;T-72;T-72;T-72;T-72;T-72;T-72;T-72;T-72;T-72;T-72;X
+MODEL_PAL_5_10;T-80;T-80;T-80;T-80;T-80;T-80;T-80;T-80;T-80;T-80;X
+MODEL_PAL_5_11;T-80U;T-80U;T-80U;T-80U;T-80U;T-80U;T-80U;T-80U;T-80U;T-80U;X
+MODEL_PAL_5_12;T-80UM;T-80UM;T-80UM;T-80UM;T-80UM;T-80UM;T-80UM;T-80UM;T-80UM;T-80UM;X
+MODEL_PER_5_12;Zulfiqar;Zulfiqar;Zulfiqar;Zulfiqar;Zulfiqar;Zulfiqar;Zulfiqar;Zulfiqar;Zulfiqar;Zulfiqar;X
+MODEL_PER_5_11;T-72Z Safir;T-72Z Safir;T-72Z Safir;T-72Z Safir;T-72Z Safir;T-72Z Safir;T-72Z Safir;T-72Z Safir;T-72Z Safir;T-72Z Safir;X
+MODEL_PER_5_10;T-72 Safir;T-72 Safir;T-72 Safir;T-72 Safir;T-72 Safir;T-72 Safir;T-72 Safir;T-72 Safir;T-72 Safir;T-72 Safir;X
+MODEL_PER_5_9;T-72;T-72;T-72;T-72;T-72;T-72;T-72;T-72;T-72;T-72;X
+MODEL_PER_5_8;T-64;T-64;T-64;T-64;T-64;T-64;T-64;T-64;T-64;T-64;X
+MODEL_ROM_5_5;T-54;T-54;T-54;T-54;T-54;T-54;T-54;T-54;T-54;T-54;X
+MODEL_ROM_5_6;T-55;T-55;T-55;T-55;T-55;T-55;T-55;T-55;T-55;T-55;X
+MODEL_ROM_5_7;T-62;T-62;T-62;T-62;T-62;T-62;T-62;T-62;T-62;T-62;X
+MODEL_ROM_5_8;T-64;T-64;T-64;T-64;T-64;T-64;T-64;T-64;T-64;T-64;X
+MODEL_ROM_5_9;T-72;T-72;T-72;T-72;T-72;T-72;T-72;T-72;T-72;T-72;X
+MODEL_ROM_5_10;T-72M;T-72M;T-72M;T-72M;T-72M;T-72M;T-72M;T-72M;T-72M;T-72M;X
+MODEL_ROM_5_11;TR-125;TR-125;TR-125;TR-125;TR-125;TR-125;TR-125;TR-125;TR-125;TR-125;X
+MODEL_ROM_5_12;P-125;P-125;P-125;P-125;P-125;P-125;P-125;P-125;P-125;P-125;X
+MODEL_ROM_5_4;T-44;T-44;T-44;T-44;T-44;T-44;T-44;T-44;T-44;T-44;X
+MODEL_ROM_5_3;T-34/85;T-34/85;T-34/85;T-34/85;T-34/85;T-34/85;T-34/85;T-34/85;T-34/85;T-34/85;X
+MODEL_ROM_5_2;T-34;T-34;T-34;T-34;T-34;T-34;T-34;T-34;T-34;T-34;X
+MODEL_UKR_5_8;T-64;T-64;T-64;T-64;T-64;T-64;T-64;T-64;T-64;T-64;X
+MODEL_UKR_5_9;T-72AG;T-72AG;T-72AG;T-72AG;T-72AG;T-72AG;T-72AG;T-72AG;T-72AG;T-72AG;X
+MODEL_UKR_5_10;T-72 120;T-72 120;T-72 120;T-72 120;T-72 120;T-72 120;T-72 120;T-72 120;T-72 120;T-72 120;X
+MODEL_UKR_5_11;T-84;T-84;T-84;T-84;T-84;T-84;T-84;T-84;T-84;T-84;X
+MODEL_UKR_5_12;T-84-120 Oplot;T-84-120 Oplot;T-84-120 Oplot;T-84-120 Oplot;T-84-120 Oplot;T-84-120 Oplot;T-84-120 Oplot;T-84-120 Oplot;T-84-120 Oplot;T-84-120 Oplot;X
+MODEL_UES_5_7;M60A1 MBT;M60A1 MBT;M60A1 MBT;M60A1 MBT;M60A1 MBT;M60A1 MBT;M60A1 MBT;M60A1 MBT;M60A1 MBT;M60A1 MBT;X
+MODEL_UES_5_6;M48 Patton II;M48 Patton II;M48 Patton II;M48 Patton II;M48 Patton II;M48 Patton II;M48 Patton II;M48 Patton II;M48 Patton II;M48 Patton II;X
+MODEL_UES_5_5;M47 Patton I;M47 Patton I;M47 Patton I;M47 Patton I;M47 Patton I;M47 Patton I;M47 Patton I;M47 Patton I;M47 Patton I;M47 Patton I;X
+MODEL_UES_5_3;M4A3E8(76)W Sherman;M4A3E8(76)W Sherman;M4A3E8(76)W Sherman;M4A3E8(76)W Sherman;M4A3E8(76)W Sherman;M4A3E8(76)W Sherman;M4A3E8(76)W Sherman;M4A3E8(76)W Sherman;M4A3E8(76)W Sherman;M4A3E8(76)W Sherman;X
+MODEL_UES_5_2;M4 Sherman;M4 Sherman;M4 Sherman;M4 Sherman;M4 Sherman;M4 Sherman;M4 Sherman;M4 Sherman;M4 Sherman;M4 Sherman;X
+MODEL_UES_5_1;PzKpfw. IV Ausf. F;PzKpfw. IV Ausf. F;PzKpfw. IV Ausf. F;PzKpfw. IV Ausf. F;PzKpfw. IV Ausf. F;PzKpfw. IV Ausf. F;PzKpfw. IV Ausf. F;PzKpfw. IV Ausf. F;PzKpfw. IV Ausf. F;PzKpfw. IV Ausf. F;X
+MODEL_UES_5_0;PzKpfw. III Ausf. E;PzKpfw. III Ausf. E;PzKpfw. III Ausf. E;PzKpfw. III Ausf. E;PzKpfw. III Ausf. E;PzKpfw. III Ausf. E;PzKpfw. III Ausf. E;PzKpfw. III Ausf. E;PzKpfw. III Ausf. E;PzKpfw. III Ausf. E;X
+MODEL_UES_5_4;M26 Pershing;M26 Pershing;M26 Pershing;M26 Pershing;M26 Pershing;M26 Pershing;M26 Pershing;M26 Pershing;M26 Pershing;M26 Pershing;X
+MODEL_UES_5_8;Leopard 1;Leopard 1;Leopard 1;Leopard 1;Leopard 1;Leopard 1;Leopard 1;Leopard 1;Leopard 1;Leopard 1;X
+MODEL_UES_5_9;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;X
+MODEL_UES_5_10;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;Leopard 1A5;X
+MODEL_UES_5_11;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;X
+MODEL_UES_5_12;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;X
+MODEL_SYR_5_8;T-64;T-64;T-64;T-64;T-64;T-64;T-64;T-64;T-64;T-64;X
+MODEL_SYR_5_9;T-72;T-72;T-72;T-72;T-72;T-72;T-72;T-72;T-72;T-72;X
+MODEL_SYR_5_10;T-72BV;T-72BV;T-72BV;T-72BV;T-72BV;T-72BV;T-72BV;T-72BV;T-72BV;T-72BV;X
+MODEL_SYR_5_11;T-80;T-80;T-80;T-80;T-80;T-80;T-80;T-80;T-80;T-80;X
+MODEL_SYR_5_12;T-80BV;T-80BV;T-80BV;T-80BV;T-80BV;T-80BV;T-80BV;T-80BV;T-80BV;T-80BV;X
+MODEL_SYR_5_4;T-44;T-44;T-44;T-44;T-44;T-44;T-44;T-44;T-44;T-44;X
+MODEL_SYR_5_1;PzKpfw. IV Ausf. F;PzKpfw. IV Ausf. F;PzKpfw. IV Ausf. F;PzKpfw. IV Ausf. F;PzKpfw. IV Ausf. F;PzKpfw. IV Ausf. F;PzKpfw. IV Ausf. F;PzKpfw. IV Ausf. F;PzKpfw. IV Ausf. F;PzKpfw. IV Ausf. F;X
+MODEL_SYR_5_0;PzKpfw. III Ausf. E;PzKpfw. III Ausf. E;PzKpfw. III Ausf. E;PzKpfw. III Ausf. E;PzKpfw. III Ausf. E;PzKpfw. III Ausf. E;PzKpfw. III Ausf. E;PzKpfw. III Ausf. E;PzKpfw. III Ausf. E;PzKpfw. III Ausf. E;X
+MODEL_SCH_5_11;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;X
+MODEL_SCH_5_12;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;X
+MODEL_SCH_5_10;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;X
+MODEL_SCH_5_9;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;X
+MODEL_SCH_5_8;Leopard 1;Leopard 1;Leopard 1;Leopard 1;Leopard 1;Leopard 1;Leopard 1;Leopard 1;Leopard 1;Leopard 1;X
+MODEL_POR_5_11;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;Leopard 2A4;X
+MODEL_POR_5_12;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;Leopard 2A5;X
+MODEL_POR_5_10;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;Leopard 2;X
+MODEL_POR_5_9;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;Leopard 1A3;X
+MODEL_POR_5_8;Leopard 1;Leopard 1;Leopard 1;Leopard 1;Leopard 1;Leopard 1;Leopard 1;Leopard 1;Leopard 1;Leopard 1;X
+MODEL_BLR_5_8;T-64;T-64;T-64;T-64;T-64;T-64;T-64;T-64;T-64;T-64;X
+MODEL_BLR_5_9;T-72;T-72;T-72;T-72;T-72;T-72;T-72;T-72;T-72;T-72;X
+MODEL_BLR_5_10;T-80;T-80;T-80;T-80;T-80;T-80;T-80;T-80;T-80;T-80;X
+MODEL_BLR_5_11;T-80U;T-80U;T-80U;T-80U;T-80U;T-80U;T-80U;T-80U;T-80U;T-80U;X
+MODEL_BLR_5_12;T-80BV;T-80BV;T-80BV;T-80BV;T-80BV;T-80BV;T-80BV;T-80BV;T-80BV;T-80BV;X
+MODEL_BRA_5_6;AMX 40;AMX 40;AMX 40;AMX 40;AMX 40;AMX 40;AMX 40;AMX 40;AMX 40;AMX 40;X
+MODEL_YUG_5_11;M-84;M-84;M-84;M-84;M-84;M-84;M-84;M-84;M-84;M-84;X
+MODEL_YUG_5_12;M-84A1;M-84A1;M-84A1;M-84A1;M-84A1;M-84A1;M-84A1;M-84A1;M-84A1;M-84A1;X
+MODEL_PRK_5_12;P'ookpong Ho;P'ookpong Ho;P'ookpong Ho;P'ookpong Ho;P'ookpong Ho;P'ookpong Ho;P'ookpong Ho;P'ookpong Ho;P'ookpong Ho;P'ookpong Ho;X
+MODEL_PRK_5_8;T-64A;T-64A;T-64A;T-64A;T-64A;T-64A;T-64A;T-64A;T-64A;T-64A;X
+MODEL_PRK_5_9;T-72;T-72;T-72;T-72;T-72;T-72;T-72;T-72;T-72;T-72;X
+MODEL_PRK_5_10;T-80;T-80;T-80;T-80;T-80;T-80;T-80;T-80;T-80;T-80;X
+MODEL_PRK_5_11;Ch'onma-ho;Ch'onma-ho;Ch'onma-ho;Ch'onma-ho;Ch'onma-ho;Ch'onma-ho;Ch'onma-ho;Ch'onma-ho;Ch'onma-ho;Ch'onma-ho;X
+MODEL_PRK_5_4;T-44;T-44;T-44;T-44;T-44;T-44;T-44;T-44;T-44;T-44;X
+MODEL_PRK_5_2;T-34/76;T-34/76;T-34/76;T-34/76;T-34/76;T-34/76;T-34/76;T-34/76;T-34/76;T-34/76;X
+MODEL_PRK_5_1;T-28;T-28;T-28;T-28;T-28;T-28;T-28;T-28;T-28;T-28;X
+MODEL_PRK_5_0;T-26;T-26;T-26;T-26;T-26;T-26;T-26;T-26;T-26;T-26;X
+MODEL_CRO_5_12;M-95 Degman;M-95 Degman;M-95 Degman;M-95 Degman;M-95 Degman;M-95 Degman;M-95 Degman;M-95 Degman;M-95 Degman;M-95 Degman;X
+MODEL_CRO_5_11;M-84D;M-84D;M-84D;M-84D;M-84D;M-84D;M-84D;M-84D;M-84D;M-84D;X
+MODEL_CRO_5_9;T-72;T-72;T-72;T-72;T-72;T-72;T-72;T-72;T-72;T-72;X
+MODEL_CRO_5_10;T-80A;T-80A;T-80A;T-80A;T-80A;T-80A;T-80A;T-80A;T-80A;T-80A;X
+MODEL_CRO_5_8;T-64A;T-64A;T-64A;T-64A;T-64A;T-64A;T-64A;T-64A;T-64A;T-64A;X
+MODEL_CRO_5_7;T-62;T-62;T-62;T-62;T-62;T-62;T-62;T-62;T-62;T-62;X
+MODEL_CUB_5_4;T-34/85;T-34/85;T-34/85;T-34/85;T-34/85;T-34/85;T-34/85;T-34/85;T-34/85;T-34/85;X
+MODEL_CUB_5_5;T-44;T-44;T-44;T-44;T-44;T-44;T-44;T-44;T-44;T-44;X
+MODEL_CUB_5_6;T-55;T-55;T-55;T-55;T-55;T-55;T-55;T-55;T-55;T-55;X
+MODEL_CUB_5_7;T-62;T-62;T-62;T-62;T-62;T-62;T-62;T-62;T-62;T-62;X
+MODEL_CUB_5_8;T-64A;T-64A;T-64A;T-64A;T-64A;T-64A;T-64A;T-64A;T-64A;T-64A;X
+MODEL_CUB_5_9;T-72;T-72;T-72;T-72;T-72;T-72;T-72;T-72;T-72;T-72;X
+MODEL_CUB_5_10;T-80A;T-80A;T-80A;T-80A;T-80A;T-80A;T-80A;T-80A;T-80A;T-80A;X
+MODEL_CUB_5_11;T-84;T-84;T-84;T-84;T-84;T-84;T-84;T-84;T-84;T-84;X
+MODEL_CUB_5_12;T-80BV;T-80BV;T-80BV;T-80BV;T-80BV;T-80BV;T-80BV;T-80BV;T-80BV;T-80BV;X
+MODEL_SPA_12_14;Dassault Mirage F1;Dassault Mirage F1;Dassault Mirage F1;Dassault Mirage F1;Dassault Mirage F1;Dassault Mirage F1;Dassault Mirage F1;Dassault Mirage F1;Dassault Mirage F1;Dassault Mirage F1;X
+MODEL_SPA_12_15;F-16 Fighting Falcon;F-16 Fighting Falcon;F-16 Fighting Falcon;F-16 Fighting Falcon;F-16 Fighting Falcon;F-16 Fighting Falcon;F-16 Fighting Falcon;F-16 Fighting Falcon;F-16 Fighting Falcon;F-16 Fighting Falcon;X
+MODEL_SPA_12_18;Eurofighter Typhoon;Eurofighter Typhoon;Eurofighter Typhoon;Eurofighter Typhoon;Eurofighter Typhoon;Eurofighter Typhoon;Eurofighter Typhoon;Eurofighter Typhoon;Eurofighter Typhoon;Eurofighter Typhoon;X
+MODEL_SPA_12_16;McDonnell Duglas F/A-18 Hornet;McDonnell Duglas F/A-18 Hornet;McDonnell Duglas F/A-18 Hornet;McDonnell Duglas F/A-18 Hornet;McDonnell Duglas F/A-18 Hornet;McDonnell Duglas F/A-18 Hornet;McDonnell Duglas F/A-18 Hornet;McDonnell Duglas F/A-18 Hornet;McDonnell Duglas F/A-18 Hornet;McDonnell Duglas F/A-18 Hornet;X
+MODEL_SPA_12_17;F/A-18 SuperHornet;F/A-18 SuperHornet;F/A-18 SuperHornet;F/A-18 SuperHornet;F/A-18 SuperHornet;F/A-18 SuperHornet;F/A-18 SuperHornet;F/A-18 SuperHornet;F/A-18 SuperHornet;F/A-18 SuperHornet;X
+MODEL_SPA_13_3;De Havilland DH-4;De Havilland DH-4;De Havilland DH-4;De Havilland DH-4;De Havilland DH-4;De Havilland DH-4;De Havilland DH-4;De Havilland DH-4;De Havilland DH-4;De Havilland DH-4;X
+MODEL_SPA_14_0;Lohner Pfeilflieger;Lohner Pfeilflieger;Lohner Pfeilflieger;Lohner Pfeilflieger;Lohner Pfeilflieger;Lohner Pfeilflieger;Lohner Pfeilflieger;Lohner Pfeilflieger;Lohner Pfeilflieger;Lohner Pfeilflieger;X
+MODEL_SPA_14_1;Maurice Farman MF-7;Maurice Farman MF-7;Maurice Farman MF-7;Maurice Farman MF-7;Maurice Farman MF-7;Maurice Farman MF-7;Maurice Farman MF-7;Maurice Farman MF-7;Maurice Farman MF-7;Maurice Farman MF-7;X
+MODEL_SPA_14_2;Maurice Farman MF-11;Maurice Farman MF-11;Maurice Farman MF-11;Maurice Farman MF-11;Maurice Farman MF-11;Maurice Farman MF-11;Maurice Farman MF-11;Maurice Farman MF-11;Maurice Farman MF-11;Maurice Farman MF-11;X
+MODEL_SPA_14_3;Breguet 19;Breguet 19;Breguet 19;Breguet 19;Breguet 19;Breguet 19;Breguet 19;Breguet 19;Breguet 19;Breguet 19;X
+MODEL_SPA_14_5;DH.89 Dragon Rapide;DH.89 Dragon Rapide;DH.89 Dragon Rapide;DH.89 Dragon Rapide;DH.89 Dragon Rapide;DH.89 Dragon Rapide;DH.89 Dragon Rapide;DH.89 Dragon Rapide;DH.89 Dragon Rapide;DH.89 Dragon Rapide;X
+MODEL_SPA_14_6;Junkers Ju 52;Junkers Ju 52;Junkers Ju 52;Junkers Ju 52;Junkers Ju 52;Junkers Ju 52;Junkers Ju 52;Junkers Ju 52;Junkers Ju 52;Junkers Ju 52;X
+MODEL_SPA_17_8;HA-220 Super Saeta;HA-220 Super Saeta;HA-220 Super Saeta;HA-220 Super Saeta;HA-220 Super Saeta;HA-220 Super Saeta;HA-220 Super Saeta;HA-220 Super Saeta;HA-220 Super Saeta;HA-220 Super Saeta;X
+MODEL_SPA_17_7;North American F-86 Sabre;North American F-86 Sabre;North American F-86 Sabre;North American F-86 Sabre;North American F-86 Sabre;North American F-86 Sabre;North American F-86 Sabre;North American F-86 Sabre;North American F-86 Sabre;North American F-86 Sabre;X
+MODEL_SPA_17_6;North American T-6 Texan;North American T-6 Texan;North American T-6 Texan;North American T-6 Texan;North American T-6 Texan;North American T-6 Texan;North American T-6 Texan;North American T-6 Texan;North American T-6 Texan;North American T-6 Texan;X
+MODEL_SPA_17_4;Junkers Ju 88;Junkers Ju 88;Junkers Ju 88;Junkers Ju 88;Junkers Ju 88;Junkers Ju 88;Junkers Ju 88;Junkers Ju 88;Junkers Ju 88;Junkers Ju 88;X
+MODEL_SPA_17_3;Heinkel He 111;Heinkel He 111;Heinkel He 111;Heinkel He 111;Heinkel He 111;Heinkel He 111;Heinkel He 111;Heinkel He 111;Heinkel He 111;Heinkel He 111;X
+MODEL_SPA_17_2;Junkers Ju 87G;Junkers Ju 87G;Junkers Ju 87G;Junkers Ju 87G;Junkers Ju 87G;Junkers Ju 87G;Junkers Ju 87G;Junkers Ju 87G;Junkers Ju 87G;Junkers Ju 87G;X
+MODEL_SPA_18_2;Junkers W 34;Junkers W 34;Junkers W 34;Junkers W 34;Junkers W 34;Junkers W 34;Junkers W 34;Junkers W 34;Junkers W 34;Junkers W 34;X
+MODEL_SPA_18_3;Junkers Ju 52;Junkers Ju 52;Junkers Ju 52;Junkers Ju 52;Junkers Ju 52;Junkers Ju 52;Junkers Ju 52;Junkers Ju 52;Junkers Ju 52;Junkers Ju 52;X
+MODEL_SPA_18_6;CASA C-207 Azor;CASA C-207 Azor;CASA C-207 Azor;CASA C-207 Azor;CASA C-207 Azor;CASA C-207 Azor;CASA C-207 Azor;CASA C-207 Azor;CASA C-207 Azor;CASA C-207 Azor;X
+MODEL_SPA_18_7;CASA C-212 Aviocar;CASA C-212 Aviocar;CASA C-212 Aviocar;CASA C-212 Aviocar;CASA C-212 Aviocar;CASA C-212 Aviocar;CASA C-212 Aviocar;CASA C-212 Aviocar;CASA C-212 Aviocar;CASA C-212 Aviocar;X
+MODEL_SPA_18_8;C-130 Hercules;C-130 Hercules;C-130 Hercules;C-130 Hercules;C-130 Hercules;C-130 Hercules;C-130 Hercules;C-130 Hercules;C-130 Hercules;C-130 Hercules;X
+MODEL_SPA_18_9;CASA CN-235;CASA CN-235;CASA CN-235;CASA CN-235;CASA CN-235;CASA CN-235;CASA CN-235;CASA CN-235;CASA CN-235;CASA CN-235;X
+MODEL_SPA_28_8;S50 class;S50 class;S50 class;S50 class;S50 class;S50 class;S50 class;S50 class;S50 class;S50 class;X
+MODEL_SPA_28_10;S70 class;S70 class;S70 class;S70 class;S70 class;S70 class;S70 class;S70 class;S70 class;S70 class;X
+MODEL_SPA_50_0;Hispano Aviación HA-1109 J-1L;Hispano Aviación HA-1109 J-1L;Hispano Aviación HA-1109 J-1L;Hispano Aviación HA-1109 J-1L;Hispano Aviación HA-1109 J-1L;Hispano Aviación HA-1109 J-1L;Hispano Aviación HA-1109 J-1L;Hispano Aviación HA-1109 J-1L;Hispano Aviación HA-1109 J-1L;Hispano Aviación HA-1109 J-1L;X
+BRIG_MODEL_SPA_7_10;M41 Bulldog;M41 Bulldog;M41 Bulldog;M41 Bulldog;M41 Bulldog;M41 Bulldog;M41 Bulldog;M41 Bulldog;M41 Bulldog;M41 Bulldog;X
+BRIG_MODEL_SPA_7_11;M 113;M 113;M 113;M 113;M 113;M 113;M 113;M 113;M 113;M 113;X
+BRIG_MODEL_SPA_42_0;Sikorsky Westland S-55;Sikorsky Westland S-55;Sikorsky Westland S-55;Sikorsky Westland S-55;Sikorsky Westland S-55;Sikorsky Westland S-55;Sikorsky Westland S-55;Sikorsky Westland S-55;Sikorsky Westland S-55;Sikorsky Westland S-55;X
+BRIG_MODEL_SPA_42_1;Agusta Bell 205;Agusta Bell 205;Agusta Bell 205;Agusta Bell 205;Agusta Bell 205;Agusta Bell 205;Agusta Bell 205;Agusta Bell 205;Agusta Bell 205;Agusta Bell 205;X
+BRIG_MODEL_SPA_42_2;SA 319 Alouette III;SA 319 Alouette III;SA 319 Alouette III;SA 319 Alouette III;SA 319 Alouette III;SA 319 Alouette III;SA 319 Alouette III;SA 319 Alouette III;SA 319 Alouette III;SA 319 Alouette III;X
+BRIG_MODEL_SPA_42_3;CASA Bö 105 ATH;CASA Bö 105 ATH;CASA Bö 105 ATH;CASA Bö 105 ATH;CASA Bö 105 ATH;CASA Bö 105 ATH;CASA Bö 105 ATH;CASA Bö 105 ATH;CASA Bö 105 ATH;CASA Bö 105 ATH;X
+BRIG_MODEL_SPA_46_5;GOE 75;GOE 75;GOE 75;GOE 75;GOE 75;GOE 75;GOE 75;GOE 75;GOE 75;GOE 75;X
+BRIG_MODEL_SPA_46_6;GOE 85;GOE 85;GOE 85;GOE 85;GOE 85;GOE 85;GOE 85;GOE 85;GOE 85;GOE 85;X
+BRIG_MODEL_SPA_48_0;Phalanx CIWS;Phalanx CIWS;Phalanx CIWS;Phalanx CIWS;Phalanx CIWS;Phalanx CIWS;Phalanx CIWS;Phalanx CIWS;Phalanx CIWS;Phalanx CIWS;X
+BRIG_MODEL_SPA_49_4;UOE 75;UOE 75;UOE 75;UOE 75;UOE 75;UOE 75;UOE 75;UOE 75;UOE 75;UOE 75;X
+BRIG_MODEL_SPA_49_5;UOE 85;UOE 85;UOE 85;UOE 85;UOE 85;UOE 85;UOE 85;UOE 85;UOE 85;UOE 85;X
+BRIG_MODEL_SPA_53_0;Sea Harrier;Sea Harrier;Sea Harrier;Sea Harrier;Sea Harrier;Sea Harrier;Sea Harrier;Sea Harrier;Sea Harrier;Sea Harrier;X
+BRIG_MODEL_SPA_53_1;AV-8S Matador;AV-8S Matador;AV-8S Matador;AV-8S Matador;AV-8S Matador;AV-8S Matador;AV-8S Matador;AV-8S Matador;AV-8S Matador;AV-8S Matador;X
+BRIG_MODEL_SPA_53_2;EAV-8B;EAV-8B;EAV-8B;EAV-8B;EAV-8B;EAV-8B;EAV-8B;EAV-8B;EAV-8B;EAV-8B;X
+BRIG_MODEL_GER_28_1;Flakpanzer I Ausf. A;Flakpanzer I Ausf. A;Flakpanzer I Ausf. A;Flakpanzer I Ausf. A;Flakpanzer I Ausf. A;Flakpanzer I Ausf. A;Flakpanzer I Ausf. A;Flakpanzer I Ausf. A;Flakpanzer I Ausf. A;Flakpanzer I Ausf. A;X
+BRIG_MODEL_GER_28_2;Pz.Kpfw.38 fur 2 cm Flak 38;Pz.Kpfw.38 fur 2 cm Flak 38;Pz.Kpfw.38 fur 2 cm Flak 38;Pz.Kpfw.38 fur 2 cm Flak 38;Pz.Kpfw.38 fur 2 cm Flak 38;Pz.Kpfw.38 fur 2 cm Flak 38;Pz.Kpfw.38 fur 2 cm Flak 38;Pz.Kpfw.38 fur 2 cm Flak 38;Pz.Kpfw.38 fur 2 cm Flak 38;Pz.Kpfw.38 fur 2 cm Flak 38;X
+BRIG_MODEL_GER_28_3;Flakpanzer IV Wibelwind;Flakpanzer IV Wibelwind;Flakpanzer IV Wibelwind;Flakpanzer IV Wibelwind;Flakpanzer IV Wibelwind;Flakpanzer IV Wibelwind;Flakpanzer IV Wibelwind;Flakpanzer IV Wibelwind;Flakpanzer IV Wibelwind;Flakpanzer IV Wibelwind;X
+BRIG_MODEL_GER_28_4;Flakpanzer IV Ostwind;Flakpanzer IV Ostwind;Flakpanzer IV Ostwind;Flakpanzer IV Ostwind;Flakpanzer IV Ostwind;Flakpanzer IV Ostwind;Flakpanzer IV Ostwind;Flakpanzer IV Ostwind;Flakpanzer IV Ostwind;Flakpanzer IV Ostwind;X
+BRIG_MODEL_GER_28_5;Flakpanzer IV Kugelblitz;Flakpanzer IV Kugelblitz;Flakpanzer IV Kugelblitz;Flakpanzer IV Kugelblitz;Flakpanzer IV Kugelblitz;Flakpanzer IV Kugelblitz;Flakpanzer IV Kugelblitz;Flakpanzer IV Kugelblitz;Flakpanzer IV Kugelblitz;Flakpanzer IV Kugelblitz;X
+BRIG_MODEL_GER_28_6;Flakpanzer V Coelian;Flakpanzer V Coelian;Flakpanzer V Coelian;Flakpanzer V Coelian;Flakpanzer V Coelian;Flakpanzer V Coelian;Flakpanzer V Coelian;Flakpanzer V Coelian;Flakpanzer V Coelian;Flakpanzer V Coelian;X
+BRIG_MODEL_GER_28_7;Flakpanzer Gepard;Flakpanzer Gepard;Flakpanzer Gepard;Flakpanzer Gepard;Flakpanzer Gepard;Flakpanzer Gepard;Flakpanzer Gepard;Flakpanzer Gepard;Flakpanzer Gepard;Flakpanzer Gepard;X
+BRIG_MODEL_GER_17_4;12,8 cm FlaK 40;12,8 cm FlaK 40;12,8 cm FlaK 40;12,8 cm FlaK 40;12,8 cm FlaK 40;12,8 cm FlaK 40;12,8 cm FlaK 40;12,8 cm FlaK 40;12,8 cm FlaK 40;12,8 cm FlaK 40;X
+BRIG_MODEL_GER_17_0;2 cm FlaK 30;2 cm FlaK 30;2 cm FlaK 30;2 cm FlaK 30;2 cm FlaK 30;2 cm FlaK 30;2 cm FlaK 30;2 cm FlaK 30;2 cm FlaK 30;2 cm FlaK 30;X
+BRIG_MODEL_GER_17_1;3,7 cm FlaK 36/37;3,7 cm FlaK 36/37;3,7 cm FlaK 36/37;3,7 cm FlaK 36/37;3,7 cm FlaK 36/37;3,7 cm FlaK 36/37;3,7 cm FlaK 36/37;3,7 cm FlaK 36/37;3,7 cm FlaK 36/37;3,7 cm FlaK 36/37;X
+BRIG_MODEL_GER_17_2;3,7 cm FlaK 43;3,7 cm FlaK 43;3,7 cm FlaK 43;3,7 cm FlaK 43;3,7 cm FlaK 43;3,7 cm FlaK 43;3,7 cm FlaK 43;3,7 cm FlaK 43;3,7 cm FlaK 43;3,7 cm FlaK 43;X
+BRIG_MODEL_GER_17_5;Rheinmetall Rh 202;Rheinmetall Rh 202;Rheinmetall Rh 202;Rheinmetall Rh 202;Rheinmetall Rh 202;Rheinmetall Rh 202;Rheinmetall Rh 202;Rheinmetall Rh 202;Rheinmetall Rh 202;Rheinmetall Rh 202;X
+BRIG_MODEL_GER_17_3;8,8 cm FlaK 41;8,8 cm FlaK 41;8,8 cm FlaK 41;8,8 cm FlaK 41;8,8 cm FlaK 41;8,8 cm FlaK 41;8,8 cm FlaK 41;8,8 cm FlaK 41;8,8 cm FlaK 41;8,8 cm FlaK 41;X
+BRIG_MODEL_GER_12_0;Feldgendarmerie 1870;Feldgendarmerie 1870;Feldgendarmerie 1870;Feldgendarmerie 1870;Feldgendarmerie 1870;Feldgendarmerie 1870;Feldgendarmerie 1870;Feldgendarmerie 1870;Feldgendarmerie 1870;Feldgendarmerie 1870;X
+BRIG_MODEL_GER_12_1;Feldgendarmerie 1921;Feldgendarmerie 1921;Feldgendarmerie 1921;Feldgendarmerie 1921;Feldgendarmerie 1921;Feldgendarmerie 1921;Feldgendarmerie 1921;Feldgendarmerie 1921;Feldgendarmerie 1921;Feldgendarmerie 1921;X
+BRIG_MODEL_GER_12_2;Feldgendarmerie 1944;Feldgendarmerie 1944;Feldgendarmerie 1944;Feldgendarmerie 1944;Feldgendarmerie 1944;Feldgendarmerie 1944;Feldgendarmerie 1944;Feldgendarmerie 1944;Feldgendarmerie 1944;Feldgendarmerie 1944;X
+BRIG_MODEL_GER_11_6;Rheinmetall Rh 202;Rheinmetall Rh 202;Rheinmetall Rh 202;Rheinmetall Rh 202;Rheinmetall Rh 202;Rheinmetall Rh 202;Rheinmetall Rh 202;Rheinmetall Rh 202;Rheinmetall Rh 202;Rheinmetall Rh 202;X
+BRIG_MODEL_GER_11_5;12,8 cm FlaK 43;12,8 cm FlaK 43;12,8 cm FlaK 43;12,8 cm FlaK 43;12,8 cm FlaK 43;12,8 cm FlaK 43;12,8 cm FlaK 43;12,8 cm FlaK 43;12,8 cm FlaK 43;12,8 cm FlaK 43;X
+BRIG_MODEL_GER_11_4;8,8 cm FlaK 41;8,8 cm FlaK 41;8,8 cm FlaK 41;8,8 cm FlaK 41;8,8 cm FlaK 41;8,8 cm FlaK 41;8,8 cm FlaK 41;8,8 cm FlaK 41;8,8 cm FlaK 41;8,8 cm FlaK 41;X
+BRIG_MODEL_GER_11_3;8,8 cm FlaK 18;8,8 cm FlaK 18;8,8 cm FlaK 18;8,8 cm FlaK 18;8,8 cm FlaK 18;8,8 cm FlaK 18;8,8 cm FlaK 18;8,8 cm FlaK 18;8,8 cm FlaK 18;8,8 cm FlaK 18;X
+BRIG_MODEL_GER_11_2;3,7 cm FlaK 36;3,7 cm FlaK 36;3,7 cm FlaK 36;3,7 cm FlaK 36;3,7 cm FlaK 36;3,7 cm FlaK 36;3,7 cm FlaK 36;3,7 cm FlaK 36;3,7 cm FlaK 36;3,7 cm FlaK 36;X
+BRIG_MODEL_GER_11_1;3,7 cm FlaK 18;3,7 cm FlaK 18;3,7 cm FlaK 18;3,7 cm FlaK 18;3,7 cm FlaK 18;3,7 cm FlaK 18;3,7 cm FlaK 18;3,7 cm FlaK 18;3,7 cm FlaK 18;3,7 cm FlaK 18;X
+BRIG_MODEL_GER_10_9;TPz Fuchs;TPz Fuchs;TPz Fuchs;TPz Fuchs;TPz Fuchs;TPz Fuchs;TPz Fuchs;TPz Fuchs;TPz Fuchs;TPz Fuchs;X
+BRIG_MODEL_GER_6_7;Raketenjagdpanzer 1;Raketenjagdpanzer 1;Raketenjagdpanzer 1;Raketenjagdpanzer 1;Raketenjagdpanzer 1;Raketenjagdpanzer 1;Raketenjagdpanzer 1;Raketenjagdpanzer 1;Raketenjagdpanzer 1;Raketenjagdpanzer 1;X
+BRIG_MODEL_GER_6_8;Raketenjagdpanzer 2;Raketenjagdpanzer 2;Raketenjagdpanzer 2;Raketenjagdpanzer 2;Raketenjagdpanzer 2;Raketenjagdpanzer 2;Raketenjagdpanzer 2;Raketenjagdpanzer 2;Raketenjagdpanzer 2;Raketenjagdpanzer 2;X
+BRIG_MODEL_GER_6_9;Jaguar 1;Jaguar 1;Jaguar 1;Jaguar 1;Jaguar 1;Jaguar 1;Jaguar 1;Jaguar 1;Jaguar 1;Jaguar 1;X
+BRIG_MODEL_GER_1_15;FH70;FH70;FH70;FH70;FH70;FH70;FH70;FH70;FH70;FH70;X
+MODEL_GER_2_4;Infantry '48 (Ford B3000 S);Infantry '48 (Ford B3000 S);Infantry '48 (Ford B3000 S);Infantry '48 (Ford B3000 S);Infantry '48 (Ford B3000 S);Infantry '48 (Ford B3000 S);Infantry '48 (Ford B3000 S);Infantry '48 (Ford B3000 S);Infantry '48 (Ford B3000 S);Infantry '48 (Ford B3000 S);X
 #EOF;;;;;;;;;;;X
 #EOF;;;;;;;;;;;X

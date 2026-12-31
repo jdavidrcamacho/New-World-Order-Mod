@@ -145,3 +145,117 @@ LAT;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 135214;Minister of Armament;Talavs Jundzis;1985;2020;2020;ML;Infantry Proponent;Very High;LAT4;X
 135215;Minister of Security;Talavs Jundzis;1985;2020;2020;ML;Crime Fighter;Very High;LAT4;X
 135216;Head of Military Intelligence;Talavs Jundzis;1985;2020;2020;ML;Political Specialist;Very High;LAT4;X
+9510417;Head of State;S.M. Adolf Friedrich I;1936;1969;1999;FA;German Aristocrat;High;kaiserreich adolffriedrich;X
+9510418;Head of Government;Andrievs Niedra;1936;1942;1999;FA;Political Protege;High;Kaiserreich Andrievs Niedra;X
+9510419;Foreign Minister;Alfred Rosenberg;1936;1964;1999;NS;Biased Intellectual;High;Kaiserreich Alfred Rosenberg;X
+9510420;Minister of Armament;Heinrich Freiherr von Stackelberg;1941;1964;1999;SC;Keynesian Economy;High;Kaiserreich von Stackelberg;X
+9510421;Minister of Security;Kurt Georg Andersen;1936;1970;1999;PA;Crime Fighter;High;Kaiserreich Kurt Andersen;X
+9510422;Head of Military Intelligence;Walter Zapp;1936;1970;1999;PA;Technical Specialist;High;Kaiserreich Walter Zapp;X
+9510423;Chief of Staff;Rüdiger von der Goltz;1936;1948;1999;FA;School of Psychology;High;Kaiserreich von der Goltz;X
+9510424;Chief of Army;Johan Laidoner;1936;1953;1999;PA;Elastic Defence Doctrine;Medium;M26008;X
+9510425;Chief of Navy;Alexander von Salza;1936;1952;1999;FA;Open Seas Doctrine;High;Kaiserreich von Salza;X
+9510426;Chief of Air Force;Bruno Loerzer;1936;1961;1999;FA;Air Superiority Doctrine;High;Kaiserreich Bruno Loerzer;X
+9510427;Chief of Air Force;Piotr Skut;1936;1970;1999;FA;Air Superiority Doctrine;High;Kaiserreich Skut;X
+9510428;Head of Government;Paul Schiemann;1936;1964;1999;SC;Silent Workhorse;High;Kaiserreich Paul Schiemann;X
+9510429;Head of Government;Otto Tief;1937;1964;1999;ML;Happy Amateur;High;unknownminister;X
+9510430;Head of State;Reinhard Heydrich;1936;1964;1999;NS;Ruthless Powermonger;Very High;unknownminister;X
+9510431;Head of Government;Reinhard Heydrich;1936;1964;1999;NS;Political Protege;Very High;unknownminister;X
+9510432;Head of Government;Rüdiger von der Goltz;1936;1948;1999;FA;Old General;High;Kaiserreich von der Goltz;X
+9510433;Head of Government;Jüri Uluots;1936;1964;1999;ML;Smiling Oilman;High;unknownminister;X
+9510434;Foreign Minister;Viktor von Marnitz;1936;1961;1999;PA;Apologetic Clerk;Medium;Kaiserreich von Marnitz;X
+9510435;Head of Government;August Winnig;1936;1956;1999;SC;Ambitious Union Boss;High;MAugust_Winnig;X
+9510436;Foreign Minister;Paul Schiemann;1936;1964;1999;SC;Great Compromiser;High;Kaiserreich Paul Schiemann;X
+9510437;Minister of Armament;Konstantin Päts;1939;1964;1999;PA;Administrative Genius;Medium;M26001;X
+9510438;Minister of Armament;Alfred Vendt;1936;1964;1999;FA;Military Entrepreneur;Medium;unknownminister;X
+9510439;Minister of Armament;Peter von Weymarn;1936;1964;1999;SC;Theoretical Scientist;High;Kaiserreich von Weymarn;X
+9510440;Minister of Armament;Leo Sepp;1936;1964;1999;ML;Administrative Genius;Medium;M26056;X
+9510441;Minister of Armament;Gerhard Krull;1936;1964;1999;PA;Laissez-Faire Capitalist;High;Kaiserreich Gerhard Krull;X
+9510442;Minister of Armament;Alexander von Salza;1936;1964;1999;FA;Battle Fleet Proponent;High;Kaiserreich von Salza;X
+9510443;Minister of Armament;Hugo Pärtelpoeg;1940;1964;1999;ML;Laissez-Faire Capitalist;Medium;unknownminister;X
+9510444;Minister of Security;Reinhard Heydrich;1936;1964;1999;NS;Prince of Terror;Very High;unknownminister;X
+9510445;Minister of Security;Johannes Klesment;1936;1964;1999;ML;Compassionate Gentleman;Medium;unknownminister;X
+9510446;Minister of Security;Julius Seljamaa;1938;1964;1999;PA;Prince of Terror;Medium;unknownminister;X
+9510447;Minister of Security;Karl Sigismund Litzmann;1938;1964;1999;FA;Back Stabber;Low;unknownminister;X
+9510448;Minister of Security;Carl Immanuel Hesse;1936;1964;1999;SC;Man of the People;High;Kaiserreich Carl Immanuel Hesse;X
+9510449;Minister of Security;August Jürima;1939;1964;1999;ML;Crooked Kleptocrat;Medium;unknownminister;X
+9510450;Head of Military Intelligence;Wessel von Loringhoven;1936;1970;1999;PA;Counterintelligence Specialist;High;Kaiserreich von Loringhoven;X
+9510451;Head of Military Intelligence;Oskar Angelus;1936;1970;1999;NS;Logistics Specialist;Medium;M26015;X
+9510452;Head of Military Intelligence;Jüri Uluots;1936;1964;1999;ML;Industrial Specialist;Medium;unknownminister;X
+9510453;Chief of Staff;Kurt Jahn;1936;1967;1999;FA;School of Fire Support;High;Kaiserreich Kurt Jahn;X
+9510454;Chief of Staff;Johan Holberg;1941;1964;1999;ML;School of Defence;Medium;unknownminister;X
+9510455;Chief of Staff;Johannes Soodla;1936;1964;1999;NS;School of Psychology;High;M26017;X
+9510456;Chief of Staff;Heinrich Baron von Behr;1945;1970;1999;FA;School of Manoeuvre;High;Kaiserreich Baron von Behr;X
+9510457;Chief of Staff;Alexander Jaakson;1936;1964;1999;ML;School of Fire Support;Medium;unknownminister;X
+9510458;Chief of Staff;Robert Ritter von Doser;1936;1964;1999;NS;School of Mass Combat;High;Kaiserreich von Doser;X
+9510459;Chief of Staff;Kurt Georg Andersen;1940;1970;1999;PA;School of Defence;High;Kaiserreich Kurt Andersen;X
+9510460;Chief of Staff;Viktor von Marnitz;1941;1961;1999;PA;School of Defence;Medium;Kaiserreich von Marnitz;X
+9510461;Chief of Army;Otto Freiherr von Brandenstein;1936;1948;1999;FA;Old Cavalry General;Medium;MOtto_vonBrandenstein;X
+9510462;Minister of Armament;Robert Ritter von Doser;1936;1964;1999;NS;Infantry Proponent;High;Kaiserreich von Doser;X
+9510463;Chief of Army;Richard Veermaa;1936;1964;1999;ML;Decisive Battle Doctrine;Medium;unknownminister;X
+9510464;Chief of Army;Rüdiger von der Goltz;1936;1948;1999;FA;Decisive Battle Doctrine;High;Kaiserreich von der Goltz;X
+9510465;Chief of Army;Hans Henrici;1936;1960;1999;FA;Guns and Butter Doctrine;High;Kaiserreich Hans Henrici;X
+9510466;Chief of Army;Wessel von Loringhoven;1943;1970;1999;PA;Doctrine of Autonomy;High;Kaiserreich von Loringhoven;X
+9510467;Chief of Army;Karl Dormagen;1936;1969;1999;PA;Static Defence Doctrine;High;Kaiserreich Karl Dormagen;X
+9510468;Chief of Navy;Otto Fricke;1938;1967;1999;SC;Coastal Defence Doctrine;Low;LOtto_Fricke;X
+9510469;Chief of Navy;Alex Nirk;1945;1970;1999;ML;Power Projection Doctrine;Medium;unknownminister;X
+9510470;Chief of Navy;Paul Wülfing von Ditten;1936;1954;1999;FA;Merchant Navy Focus;Medium;LPaul_Wulfing_vonDitten;X
+9510471;Chief of Navy;Rudolf Schiller;1936;1947;1999;FA;Coastal Defence Doctrine;High;Kaiserreich Rudolf Schiller;X
+9510472;Chief of Navy;Hugo Meurer;1936;1960;1999;PA;Base Control Doctrine;Medium;MHugo_Meurer;X
+9510473;Chief of Navy;Wolfgang Lüth;1945;1970;1999;FA;Indirect Approach Doctrine;High;wolfgang luth;X
+9510474;Minister of Security;Leo Sepp;1936;1964;1999;ML;Health and Safety;Medium;M26056;X
+9510475;Chief of Air Force;Rudolf Schiller;1936;1947;1999;PA;Naval Aviation Doctrine;Low;Kaiserreich Rudolf Schiller;X
+9510476;Chief of Air Force;Erich Alt;1936;1967;1999;FA;Army Aviation Doctrine;High;Kaiserreich Erich Alt;X
+9510477;Foreign Minister;Johannes Kabin;1936;1964;1999;SD;Great Compromiser;Very High;kaiserreich_johanneskab;X
+9510478;Head of State;Viktor Kingisepp;1936;1964;1999;LE;Ruthless Powermonger;Very High;kaiserreich_viktorkingi;X
+9510479;Head of Government;August Rei;1936;1964;1999;SD;Ambitious Union Boss;Very High;unknownminister;X
+9510480;Chief of Army;Andres Larka;1936;1964;1999;SC;Guns and Butter Doctrine;High;kaiserreich_andresla;X
+9510481;Chief of Staff;Ernst Podder;1936;1964;1999;SC;School of Defence;High;kaiserreich_ernstpod;X
+9510482;Minister of Security;Viktor Puskar;1936;1964;1999;SC;Man of the People;High;kaiserreich_viktorpus;X
+9510483;Head of Military Intelligence;Artur Sirk;1936;1964;1999;PA;Dismal Enigma;Medium;kaiserreich_artursik;X
+9510484;Minister of Security;Villis Lacis;1936;1964;1999;LWR;Compassionate Gentleman;High;kaiserreich_villisla;X
+9510485;Minister of Armament;Genrich Eiche;1936;1964;1999;LWR;Resource Industrialist;High;;X
+9510486;Head of State;Under Russian protectorate;1936;1964;1999;PA;Weary Stiffneck;High;rusprotectorate;X
+9510487;Head of State;Under Russian protectorate;1936;1964;1999;SC;Weary Stiffneck;High;rusprotectorate;X
+9510488;Head of State;The Tsar Of All Russians;1936;1964;1999;SC;Popular Figurehead;High;unknownminister;X
+9510489;Head of State;The Tsar Of All Russians;1936;1964;1999;PA;Popular Figurehead;High;unknownminister;X
+9510490;Head of State;Nikolai Yudenich;1936;1964;1999;PA;Weary Stiffneck;High;LatYudenich;X
+9510491;Head of Government;Nikolai Yudenich;1936;1964;1999;PA;Old General;Very High;LatYudenich;X
+9510492;Chief of Staff;Nikolai Yudenich;1936;1964;1999;PA;School of Fire Support;Very High;LatYudenich;X
+9510493;Head of Government;Nikolai Yudenich;1936;1964;1999;SC;Old General;Very High;LatYudenich;X
+9510494;Head of State;S.M. Adolf Friedrich I;1936;1969;1999;ML;German Aristocrat;High;kaiserreich adolffriedrich;X
+9510495;Minister of Armament;Hans Henrici;1940;1960;1999;FA;Military Entrepreneur;High;Kaiserreich Hans Henrici;X
+9510496;Minister of Armament;Erich Alt;1936;1967;1999;FA;Air to Ground Proponent;High;Kaiserreich Erich Alt;X
+9510497;Minister of Armament;Max Erwin von Scheubner-Richter;1936;1959;1999;FA;Oil Baron;High;MMax_Erwin_vonScheubner-Richter;X
+9510498;Minister of Armament;Bernhard Bielenstein;1936;1959;1999;SC;Construction Magnate;High;MBernhard_Bielenstein;X
+9510499;Minister of Armament;Arno Schickedanz;1936;1964;1999;FA;Industrialiser;High;MArno_Schickedanz;X
+9510500;Minister of Armament;Johan Laidoner;1936;1953;1999;PA;Reformer;Medium;M26008;X
+9510501;Minister of Armament;Hans-Joachim von Kruedener;1936;1970;1999;NS;Resource Industrialist;Medium;Mkruerader;X
+9510502;Minister of Armament;Erich Koch;1936;1970;1999;NS;Industrialiser;Medium;unknownminister;X
+9510503;Foreign Minister;Arno Schickedanz;1936;1964;1999;FA;Iron Fisted Brute;High;MArno_Schickedanz;X
+9510504;Foreign Minister;Rolf E.C. von Ungern-Sternberg;1936;1944;1999;SC;Biased Intellectual;High;MRolf_Edvard_Clemens_vonUngern-Sternberg;X
+9510505;Minister of Security;Otto von Kursell;1936;1968;1999;NS;Media Magnate;High;otto kursell;X
+9510506;Minister of Security;Axel de Vries;1936;1963;1999;SD;Compassionate Gentleman;High;MAxel_deVries;X
+9510507;Minister of Security;Oskar Angelus;1936;1970;1999;NS;Secret Police Chief;Medium;M26015;X
+9510508;Minister of Security;Edwin Magnus;1936;1970;1999;SC;Silent Lawyer;High;MEdwin_Magnus;X
+9510509;Foreign Minister;Edwin Magnus;1936;1970;1999;SC;Great Compromiser;High;MEdwin_Magnus;X
+9510510;Minister of Armament;Edwin Magnus;1936;1970;1999;SC;Bank President;High;MEdwin_Magnus;X
+9510511;Foreign Minister;Albert Hopman;1936;1942;1999;PA;General Staffer;High;albert hopman;X
+9510512;Head of Military Intelligence;Albert Hopman;1936;1942;1999;PA;Naval Intelligence Specialist;High;albert hopman;X
+9510513;Chief of Navy;Albert Hopman;1936;1942;1999;PA;Merchant Navy Focus;High;albert hopman;X
+9510514;Chief of Navy;Otto Schniewind;1936;1964;1999;FA;Open Seas Doctrine;High;LOtto_Schniewind;X
+9510515;Chief of Navy;Hans Adam;1936;1948;1999;SC;Indirect Approach Doctrine;High;LHans_Adam;X
+9510516;Chief of Navy;Friedrich Brutzer;1936;1958;1999;PA;Decisive Naval Battle Doctrine;High;LFriedrich_Brutzer;X
+9510517;Chief of Navy;Adam R.E. von Gernet;1936;1945;1999;PA;Hydrographic Service Proponent;High;MAdam_Richard_Ernst_vonGernet;X
+9510518;Chief of Air Force;Bernhard J.F. Gebauer;1936;1945;1999;PA;Aviation Organizer;High;MBernhard-Justus_Gebauer;X
+9510519;Chief of Air Force;Kurt Georg Andersen;1940;1970;1999;PA;Air Defence Doctrine;High;Kaiserreich Kurt Andersen;X
+9510520;Chief of Air Force;Heinrich Rauch;1940;1964;1999;SC;Aviation Organizer;High;L506401;X
+9510521;Chief of Air Force;Oskar Dinort;1944;1966;1999;SC;Army Aviation Doctrine;High;L435;X
+9510522;Chief of Air Force;Gerhard Buschmann;1948;1970;1999;SC;Air Superiority Doctrine;High;LGerhard_Buschmann;X
+9510523;Chief of Air Force;Hans-Armin Czech;1940;1970;1999;PA;Naval Aviation Doctrine;High;L506351;X
+9510524;Chief of Army;Kurt Jahn;1936;1967;1999;FA;Decisive Battle Doctrine;High;Kaiserreich Kurt Jahn;X
+9510525;Chief of Army;Heinrich Baron von Behr;1945;1970;1999;FA;Armoured Spearhead Doctrine;High;Kaiserreich Baron von Behr;X
+9510526;Chief of Staff;Johan Laidoner;1936;1953;1999;PA;School of Manoeuvre;Medium;M26008;X
+9510527;Chief of Staff;Walter von Unruh;1936;1957;1999;NS;School of Mass Combat;High;LWalter_vonUnruh;X
+9510528;Chief of Army;Walter von Unruh;1936;1957;1999;NS;Guns and Butter Doctrine;High;LWalter_vonUnruh;X
+9510529;Chief of Army;Alfred von Randow;1936;1959;1999;PA;Combat Engineering Doctrine;High;LAlfred_vonRandow;X
+9510530;Head of Military Intelligence;Alfred von Randow;1936;1959;1999;PA;Logistics Specialist;High;LAlfred_vonRandow;X

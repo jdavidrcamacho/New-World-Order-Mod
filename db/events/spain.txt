@@ -521,6 +521,7 @@ deathdate = { day = 29 month = december year = 1999 }
 		command = { type = province_keypoints which = 472 value = -1 } # Huelva
 		command = { type = province_keypoints which = 473 value = -1 } # Cadiz 
 		command = { type = strength which = militia when = 0 where = 1 value = 0.0 }
+		command = { type = event which = 9310099 where = SPR when = 1 }
 
 	}	
 }
@@ -811,6 +812,7 @@ deathdate = { day = 29 month = december year = 1999 }
 		command = { type = province_keypoints which = 472 value = -1 } # Huelva
 		command = { type = province_keypoints which = 473 value = -1 } # Cadiz 	
 		command = { type = strength which = militia when = 0 where = 1 value = 0.0 }
+		command = { type = event which = 9310099 where = SPA when = 1 }
 
 	}
 

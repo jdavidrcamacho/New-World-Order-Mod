@@ -139,3 +139,69 @@ HAI;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 350210;Head of Government;Ertha Pascal-Trouillot;1990;2020;2020;SC;Backroom Backstabber;Medium;M350209;X
 350211;Head of State;Jean-Bertrand Aristide;1991;2020;2020;SD;Weary Stiffneck;Medium;M350211;X
 350212;Head of Government;Jean-Bertrand Aristide;1991;2020;2020;SD;Smiling Oilman;Medium;M350211;X
+9508001;Head of State;Sténio Vincent;1936;1964;1999;PA;Pig-headed Isolationist;High;M78001;x
+9508002;Head of Government;Sténio Vincent;1936;1964;1999;PA;Corporate Suit;High;M78001;x
+9508003;Minister of Armament;Élie Lescot;1936;1964;1999;PA;Infantry Proponent;Medium;HAI_lescot;x
+9508004;Minister of Security;Joseph Louis Borno;1936;1964;1999;SC;Crooked Kleptocrat;High;unknownminister;x
+9508005;Chief of Staff;Élie Lescot;1936;1964;1999;PA;School of Fire Support;Medium;HAI_lescot;x
+9508006;Chief of Army;Élie Lescot;1936;1964;1999;PA;Static Defence Doctrine;Medium;HAI_lescot;x
+9508007;Chief of Navy;Alfred Auguste Nemours;1936;1964;1999;FA;Open Seas Doctrine;Medium;unknownminister;x
+9508008;Chief of Air Force;Edouard Roy;1936;1964;1999;SC;Army Aviation Doctrine;Medium;unknownminister;x
+9508009;Head of State;Élie Lescot;1937;1964;1999;PA;Resigned Generalissimo;High;HAI_lescot;x
+9508010;Head of State;Dumarsais Estimé;1937;1964;1999;SD;Popular Figurehead;High;unknownminister;x
+9508011;Head of State;Félix Juste Constant;1937;1964;1999;LE;Insignificant Layman;High;unknownminister;x
+9508012;Head of State;Démosthenes Pétrus Calixte;1936;1964;1999;SD;Popular Figurehead;High;unknownminister;x
+9508013;Head of Government;Élie Lescot;1937;1964;1999;PA;Old General;High;HAI_lescot;x
+9508014;Head of Government;Dumarsais Estimé;1941;1964;1999;SD;Flamboyant Tough Guy;High;unknownminister;x
+9508015;Head of Government;Félix Juste Constant;1937;1964;1999;LE;Happy Amateur;High;unknownminister;x
+9508016;Foreign Minister;Élie Lescot;1941;1964;1999;PA;General Staffer;Medium;HAI_lescot;x
+9508017;Foreign Minister;George Rigaud;1956;1964;1999;LWR;Biased Intellectual;Medium;unknownminister;x
+9508018;Foreign Minister;Félix Juste Constant;1937;1964;1999;LE;Biased Intellectual;High;unknownminister;x
+9508019;Foreign Minister;Clement Jumelle;1946;1964;1999;SL;Apologetic Clerk;High;unknownminister;x
+9508020;Minister of Armament;Louis-Dantes Bellegarde;1936;1964;1999;SD;Corrupt Kleptocrat;Medium;unknownminister;x
+9508021;Minister of Armament;Félix Juste Constant;1937;1964;1999;LE;laissez-faire capitalist;High;unknownminister;x
+9508022;Minister of Armament;Clement Jumelle;1946;1964;1999;SL;Air Superiority Proponent;High;unknownminister;x
+9508023;Minister of Security;Élie Lescot;1941;1964;1999;PA;Man of the People;Medium;HAI_lescot;x
+9508024;Minister of Security;Dumarsais Estimé;1937;1964;1999;SD;Back Stabber;High;unknownminister;x
+9508025;Minister of Security;Louis-Dantes Bellegarde;1936;1964;1999;SD;Crooked Kleptocrat;Medium;unknownminister;x
+9508026;Head of Military Intelligence;Louis-Dantes Bellegarde;1936;1964;1999;SD;Industrial Specialist;Medium;unknownminister;x
+9508027;Head of Military Intelligence;George Rigaud;1956;1964;1999;LWR;Logistics Specialist;Medium;unknownminister;x
+9508028;Head of Military Intelligence;Démosthenes Pétrus Calixte;1936;1964;1999;SD;Political Specialist;Medium;unknownminister;x
+9508029;Chief of Staff;Franck Lavaud;1940;1964;1999;PA;School of Psychology;Medium;unknownminister;x
+9508030;Foreign Minister;Leon Laleau;1936;1964;1999;SL;Ideological Crusader;High;unknownminister;x
+9508031;Foreign Minister;Louis-Dantes Bellegarde;1936;1964;1999;SD;Great Compromiser;Medium;unknownminister;x
+9508032;Chief of Army;Alfred Auguste Nemours;1936;1964;1999;FA;Decisive Battle Doctrine;Medium;unknownminister;x
+9508033;Chief of Staff;Alfred Auguste Nemours;1936;1964;1999;FA;School of Psychology;Medium;unknownminister;x
+9508034;Foreign Minister;Alfred Auguste Nemours;1936;1964;1999;FA;General Staffer;Medium;unknownminister;x
+9508035;Head of State;Alfred Auguste Nemours;1936;1964;1999;FA;Stern Imperialist;Medium;unknownminister;x
+9508036;Head of Government;Alfred Auguste Nemours;1936;1964;1999;FA;Old General;Medium;unknownminister;x
+9508037;Minister of Security;Démosthenes Pétrus Calixte;1936;1964;1999;SD;Man of the People;Medium;unknownminister;x
+9508038;Chief of Staff;Démosthenes Pétrus Calixte;1936;1964;1999;SD;School of Mass Combat;Medium;unknownminister;x
+9508039;Chief of Army;Démosthenes Pétrus Calixte;1936;1964;1999;SD;Guns and Butter Doctrine;Medium;unknownminister;x
+9508040;Head of State;Joseph Louis Borno;1937;1964;1999;SC;Insignificant Layman;High;unknownminister;x
+9508041;Head of Government;Joseph Louis Borno;1937;1964;1999;SC;Naive Optimist;High;unknownminister;x
+9508042;Minister of Armament;Joseph Louis Borno;1937;1964;1999;SC;Laissez-Faire Capitalist;High;unknownminister;x
+9508043;Head of State;Leon Laleau;1936;1964;1999;SL;Die-hard Reformer;High;unknownminister;x
+9508044;Head of Government;Leon Laleau;1936;1964;1999;SL;Happy Amateur;High;unknownminister;x
+9508045;Chief of Navy;Philippe Kieffer;1945;1964;1999;SL;Base Control Doctrine;Medium;HAI_Kieffer;x
+9508046;Minister of Security;Philippe Kieffer;1945;1964;1999;SL;Crime Fighter;Medium;HAI_Kieffer;x
+9508047;Head of Military Intelligence;Philippe Kieffer;1945;1964;1999;SL;Naval Intelligence Specialist;Medium;HAI_Kieffer;x
+9508048;Head of State;Charlemagne Péralte;1936;1964;1999;LWR;Stern Imperialist;High;HAI_peralte;x
+9508049;Head of Government;Charlemagne Péralte;1936;1964;1999;LWR;Flamboyant Tough Guy;High;HAI_peralte;x
+9508050;Chief of Army;Charlemagne Péralte;1936;1964;1999;LWR;Guns and Butter Doctrine;High;HAI_peralte;x
+9508051;Chief of Staff;Charlemagne Péralte;1936;1964;1999;LWR;School of Manoeuvre;High;HAI_peralte;x
+9508052;Chief of Air Force;Charles Terres Weymann;1936;1964;1999;SD;Army Aviation Doctrine;Medium;HAI_weymann;x
+9508053;Minister of Armament;Charles Terres Weymann;1936;1964;1999;SD;Resource Industrialist;Medium;HAI_weymann;x
+9508054;Minister of Security;Jacques Roumain;1936;1964;1999;LWR;Prince of Terror;Medium;HAI_roumain;x
+9508055;Foreign Minister;Jacques Roumain;1936;1964;1999;LWR;the cloak n dagger schemer;Medium;HAI_roumain;x
+9508056;Minister of Security;Max Hudicourt;1940;1964;1999;LE;Crime Fighter;Medium;HAI_hudicourt;x
+9508057;Head of Military Intelligence;Max Hudicourt;1940;1964;1999;LE;Political Specialist;Medium;HAI_hudicourt;x
+9508058;Head of State;Max Hudicourt;1940;1964;1999;LE;Popular Figurehead;Medium;HAI_hudicourt;x
+9508059;Head of Government;Max Hudicourt;1940;1964;1999;LE;Ambitious Union Boss;Medium;HAI_hudicourt;x
+9508060;Chief of Air Force;Alix Pasquet;1945;1964;1999;LWR;Air Superiority Doctrine;Medium;HAI_pasquet;x
+9508061;Head of Government;Démosthenes Pétrus Calixte;1936;1964;1999;SD;Happy Amateur;High;unknownminister;x
+9508062;Head of Government;Franck Lavaud;1940;1964;1999;PA;Old General;High;unknownminister;x
+9508063;Head of State;François Duvalier;1950;1964;1999;PA;Barking Buffoon;High;HAI_duvalier;x
+9508064;Head of Government;François Duvalier;1950;1964;1999;PA;Corporate Suit;High;HAI_duvalier;x
+9508065;Head of State;Clement Jumelle;1946;1964;1999;SL;Pig-headed Isolationist;High;unknownminister;x
+9508066;Head of Government;Clement Jumelle;1946;1964;1999;SL;Corporate Suit;High;unknownminister;x

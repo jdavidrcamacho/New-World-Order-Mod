@@ -7,3 +7,13 @@ LIT;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 140006;University of Vilnius;T2105;3;1900;2000;mechanics;chemistry;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 140007;Lithuania Military Academy;T2106;2;1900;2000;large_unit_tactics;decentralized_execution;large_unit_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 140008;Silvestras Žukauskas;100265;3;1914;1928;small_unit_tactics;decentralized_execution;individual_courage;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000739;Army Aviation Workshops;100265;4;1930;1940;aeronautics;fighter_design;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000740;Lindenau Shipyard;T_LIT_Lindenau_Shipyard;3;1936;2000;naval_engineering;naval_artillery;general_equipment;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000741;Vytautas Magnus Higher Military School;100265;3;1936;2000;individual_courage;infantry_focus;combined_arms_focus;artillery;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000742;Linkaiciai Artillery Workshop;T_LIT_Linkaiciai_Workshop;3;1937;2000;artillery;mechanics;electronics;general_equipment;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000743;Antanas Banenas;T_LIT_Antanas_Banenas;3;1936;2000;electronics;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000744;Antanas Sidabras;T_LIT_Antanas_Sidabras;3;1937;1950;small_unit_tactics;decentralized_execution;combined_arms_focus;maneuver_tactics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000745;Adolfas Jucys;T_LIT_Adolfas_Jucys;4;1945;2000;mathematics;training;nuclear_physics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000746;Jonas Liorentas;T_LIT_Jonas_Liorentas;4;1940;2000;bomber_tactics;centralized_execution;piloting;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000747;Teodoras Daukantas;T_LIT_Teodoras_Daukantas;3;1936;1950;naval_engineering;small_taskforce_tactics;naval_training;seamanship;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000748;Klemensas Popeliucka;T_LIT_Klemensas_Popeliucka;4;1936;1958;centralized_execution;general_equipment;training;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

@@ -68,3 +68,13 @@ SPA;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 350422;Brigada Político-Social;T350421;5;1941;1978;rt_user_2;training;small_unit_tactics;centralized_execution;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 350431;Servicio de Información y Policía Militar;SIPM;4;1938;1940;mathematics;mechanics;electronics;rt_user_2;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 350423;Aeronáutica Industrial S.A.;T350423;4;1923;1995;rt_user_1;aeronautics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001025;Aeronáutica Industrial SA;T_SPA_Aeronautica_Industrial;3;1934;2000;aeronautics;fighter_design;mechanics;munitions;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001026;Naval de Sestao;CASA;4;1930;2000;naval_engineering;naval_artillery;electronics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001027;Esperanza & Unceta;CASA;5;1930;1946;artillery;general_equipment;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001028;Fábrica de Artillería de Sevilla;T_SPA_Artilleria_Sevilla;4;1930;2000;artillery;mechanics;electronics;munitions;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001029;Zeltia;T_SPA_Zeltia;3;1939;2000;medicine;chemistry;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001030;García Valiño;CASA;5;1930;2000;small_unit_tactics;decentralized_execution;individual_courage;infantry_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001031;Instituto Nacional de Técnica Aeronáutica;T_SPA_INTA;4;1942;2000;rocketry;aeronautics;electronics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001032;Kinderlán Duany;T3116;4;1930;1945;bomber_tactics;decentralized_execution;piloting;aircraft_testing;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+13000019;García Morato;T3111;5;1930;1939;training;fighter_tactics;piloting;centralized_execution;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900013;Airbus Industrie;NWO3_TT_COMPANY;8;1970;2000;technical_efficiency;industrial_engineering;mechanics;aeronautics;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;x

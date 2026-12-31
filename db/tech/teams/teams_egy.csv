@@ -13,3 +13,17 @@ EGY;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 340012;Nasr;100393;4;1960;2000;vehicle_engineering;mechanics;technical_efficiency;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 3400000;Mukhabarat;T3400000;4;1954;2013;rt_user_2;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 3400001;ABHCO;T3400001;2;1978;2000;rt_user_1;aeronautics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000467;Almaza Aerodrome;100391;3;1910;1944;aeronautics;mechanics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000468;Egyptian Ship Repair & Building Co.;T_EGY_Egyptian_Ship_Repair;3;1924;2000;naval_engineering;naval_artillery;mechanics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000469;Cairo Rifle & Munitions Factory;T_EGY_CairoArsenal;3;1920;1949;artillery;general_equipment;munitions;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000470;Heliopolis Military Factory;T_EGY_Heliopolis_Factory81;4;1948;2000;artillery;mechanics;chemistry;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000471;Egyptian Contracting Company;T_EGY_ECC;4;1936;2000;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000472;Egyptian Military Academy;T_EGY_Military_Academy;4;1950;2000;individual_courage;infantry_focus;combined_arms_focus;static_defense_tactics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000473;Helwan Aircraft Factory;T_EGY_Helwan_Aircraft_Factory;4;1948;2000;rocketry;aeronautics;electronics;technical_efficiency;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000474;Heliopolis Air Works;T_EGY_Heliopolis_Air_Works;4;1944;2000;aeronautics;fighter_design;mechanics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000475;Alexandria Shipyard;T_EGY_Alexandria_Shipyard;4;1950;2000;naval_engineering;naval_artillery;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000476;Maadi Engineering Company;T_EGY_Maadi_Factory54;4;1949;2000;artillery;general_equipment;munitions;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900047;Arab Organization for Industrialization (AOI);NWO3_TT_COMPANY;8;1975;2000;electronics;technical_efficiency;management;industrial_engineering;mechanics;aeronautics;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900050;Ali Mostafa Moustafa;NWO3_TT_SCIENTIST;7;1898;1950;nuclear_physics;mathematics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900052;Sameera Moussa;NWO3_TT_SCIENTIST;7;1917;1952;nuclear_physics;nuclear_engineering;technical_efficiency;medicine;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900056;Mahmoud Roushdy;NWO3_TT_ENGINEER;6;1905;1982;technical_efficiency;mechanics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

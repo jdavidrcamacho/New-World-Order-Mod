@@ -49,7 +49,7 @@ deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/CHI_Japan.ai" }
-		command = { type = ai which = "Air_Ground.ai" }
+		command = { type = ai which = "air_ground.ai" }
 		command = { type = dissent value = -50 }
 	}
 }
@@ -78,8 +78,8 @@ event = {
 deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
-		command = { type = ai which = "switch/CHI_Backoff.ai" }
-		command = { type = ai which = "Air_Ground.ai" }
+		command = { type = ai which = "switch/chi_backoff.ai" }
+		command = { type = ai which = "air_ground.ai" }
 	}
 }
 ################
@@ -109,7 +109,7 @@ deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/CHI_WAR_Warlords.ai" }
-		command = { type = ai which = "Air_Ground.ai" }
+		command = { type = ai which = "air_ground.ai" }
 	}
 }
 ################
@@ -146,7 +146,7 @@ deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/CHI_WAR_Japan.ai" }
-		command = { type = ai which = "Air_Naval.ai" }
+		command = { type = ai which = "air_naval.ai" }
 	}
 }
 ################
@@ -183,7 +183,7 @@ deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/CHI_Isolationist.ai" }
-		command = { type = ai which = "Air_Ground.ai" }
+		command = { type = ai which = "air_ground.ai" }
 	}
 }
 ################
@@ -238,7 +238,7 @@ deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_clrflag which = ChinaBackoff }
-		command = { type = ai which = "switch/CHI_Backoff.ai" }
+		command = { type = ai which = "switch/chi_backoff.ai" }
 	}
 }
 ################
@@ -321,7 +321,7 @@ deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_setflag which = ChinaBackoff }
-		command = { type = ai which = "switch/CHI_Backoff_Remove.ai" }
+		command = { type = ai which = "switch/chi_backoff_remove.ai" }
 	}
 }
 ################
@@ -404,7 +404,7 @@ deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_clrflag which = ChinaBackoff }
-		command = { type = ai which = "switch/CHI_Backoff.ai" }
+		command = { type = ai which = "switch/chi_backoff.ai" }
 	}
 }
 ################
@@ -1103,7 +1103,7 @@ deathdate = { day = 29 month = december year = 1999 }
 	action_a = {
 		command = { type = setflag which = CHI_Aggresion_Asia }
 		command = { type = ai which = "switch/CHI_Aggression_Warlords.ai" }
-		command = { type = ai which = "Air_Ground.ai" }
+		command = { type = ai which = "air_ground.ai" }
 	}
 }
 ################
@@ -1137,7 +1137,7 @@ deathdate = { day = 29 month = december year = 1999 }
 	action_a = {
 		command = { type = setflag which = CHI_Aggresion_Asia }
 		command = { type = ai which = "switch/CHI_Aggression_Warlords.ai" }
-		command = { type = ai which = "Air_Ground.ai" }
+		command = { type = ai which = "air_ground.ai" }
 		command = { type = end_puppet }
 		command = { type = leave_alliance when = 0 }
 	}
@@ -1173,7 +1173,7 @@ deathdate = { day = 29 month = december year = 1999 }
 	action_a = {
 		command = { type = setflag which = CHI_Aggresion_Asia }
 		command = { type = ai which = "switch/CHI_Aggression_Warlords.ai" }
-		command = { type = ai which = "Air_Ground.ai" }
+		command = { type = ai which = "air_ground.ai" }
 	}
 }
 ################
@@ -1207,7 +1207,7 @@ deathdate = { day = 29 month = december year = 1999 }
 	action_a = {
 		command = { type = setflag which = CHI_Aggresion_Asia }
 		command = { type = ai which = "switch/CHI_Aggression_Warlords.ai" }
-		command = { type = ai which = "Air_Ground.ai" }
+		command = { type = ai which = "air_ground.ai" }
 	}
 }
 ################
@@ -1237,7 +1237,7 @@ deathdate = { day = 29 month = december year = 1999 }
 	# action_a = {
 		# command = { type = setflag which = CHI_Aggresion_Asia }
 		# command = { type = ai which = "switch/CHI_Aggression_Warlords.ai" }
-		# command = { type = ai which = "Air_Ground.ai" }
+		# command = { type = ai which = "air_ground.ai" }
 	# }
 # }
 ################
@@ -1271,7 +1271,7 @@ deathdate = { day = 29 month = december year = 1999 }
 	action_a = {
 		command = { type = setflag which = CHI_Aggresion_Asia }
 		command = { type = ai which = "switch/CHI_Aggression_Warlords.ai" }
-		command = { type = ai which = "Air_Ground.ai" }
+		command = { type = ai which = "air_ground.ai" }
 	}
 }
 ################
@@ -1298,7 +1298,7 @@ deathdate = { day = 29 month = december year = 1999 }
 	# action_a = {
 		# command = { type = setflag which = CHI_Aggresion_Asia }
 		# command = { type = ai which = "switch/CHI_Aggression_Warlords.ai" }
-		# command = { type = ai which = "Air_Ground.ai" }
+		# command = { type = ai which = "air_ground.ai" }
 		# command = { type = sleepevent which = 2011022 }
 	# }
 # }

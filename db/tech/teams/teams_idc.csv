@@ -8,3 +8,10 @@ IDC;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 480007;Phnom Penh Military Depot;T10401;3;1900;2000;artillery;mechanics;general_equipment;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 480008;National University of Laos;T11800;2;1900;2000;management;mechanics;chemistry;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 480009;Hanoi University of Technology;T14302;3;1900;2000;management;chemistry;mechanics;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000628;Luang Kajsongkram;T9800;4;1942;1960;bomber_tactics;piloting;aircraft_testing;centralized_execution;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000629;Pridi Phanomyong;T9800;3;1930;1960;large_taskforce_tactics;naval_training;centralized_execution;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000630;Bangkok Arsenal;T13;4;1930;1960;mechanics;artillery;training;general_equipment;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000631;Luang Phibunsongkhram;T9100;3;1930;1960;individual_courage;infantry_focus;centralized_execution;small_unit_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000632;Luang Sinthusongkhramchai;T9800;2;1930;1944;fighter_tactics;piloting;aircraft_testing;centralized_execution;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000633;Bangkok Dockyard;T6;3;1930;1960;naval_engineering;technical_efficiency;naval_artillery;electronics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000634;Royal Aeronautical Services;T9800;4;1930;1960;aeronautics;artillery;mechanics;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

@@ -1,0 +1,327 @@
+##### Blood-and-Iron-inspired portable decisions
+# These decisions adapt broad Blood-and-Iron/WiF-style wartime systems for NWO3
+# without importing scenario-specific chains, AI switches, or fixed country tags.
+
+event = {
+	id = 9320000
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_bai_war_industry }
+		atwar = yes
+		money = 500
+		supplies = 1000
+		manpower = 20
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_bai_war_industry }
+		atwar = yes
+		money = 500
+		supplies = 1000
+		manpower = 20
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_bai_war_industry }
+		atwar = yes
+		money = 500
+		supplies = 1000
+		manpower = 20
+	}
+
+	name = NWO3_STR_01423
+	desc = NWO3_STR_01424
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01425
+		command = { type = money value = -500 }
+		command = { type = supplies value = 2000 }
+		command = { type = manpowerpool value = -20 }
+		command = { type = dissent value = 2 }
+		command = { type = industrial_modifier which = total value = 4 }
+		command = { type = tc_mod value = 3 }
+		command = { type = local_setflag which = nwo3_bai_war_industry }
+		command = { type = event which = 9320100 where = -1 when = 365 }
+	}
+}
+
+event = {
+	id = 9320100
+	random = no
+	persistent = yes
+	name = NWO3_STR_01426
+	desc = NWO3_STR_01427
+	style = 2
+	picture = "public_jobs"
+	action = {
+		name = NWO3_STR_01428
+		command = { type = industrial_modifier which = total value = -4 }
+		command = { type = tc_mod value = -3 }
+		command = { type = local_clrflag which = nwo3_bai_war_industry }
+	}
+}
+
+event = {
+	id = 9320002
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_bai_logistics_staff }
+		atwar = yes
+		money = 350
+		supplies = 1000
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_bai_logistics_staff }
+		atwar = yes
+		money = 350
+		supplies = 1000
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_bai_logistics_staff }
+		atwar = yes
+		money = 350
+		supplies = 1000
+	}
+
+	name = NWO3_STR_01429
+	desc = NWO3_STR_01430
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01431
+		command = { type = money value = -350 }
+		command = { type = supplies value = -1000 }
+		command = { type = hq_supply_eff value = 2 }
+		command = { type = sce_frequency value = 0.3 }
+		command = { type = supply_dist_mod value = 1 }
+		command = { type = local_setflag which = nwo3_bai_logistics_staff }
+		command = { type = event which = 9320102 where = -1 when = 365 }
+	}
+}
+
+event = {
+	id = 9320102
+	random = no
+	persistent = yes
+	name = NWO3_STR_01432
+	desc = NWO3_STR_01433
+	style = 2
+	picture = "public_jobs"
+	action = {
+		name = NWO3_STR_01434
+		command = { type = hq_supply_eff value = -2 }
+		command = { type = sce_frequency value = -0.3 }
+		command = { type = supply_dist_mod value = -1 }
+		command = { type = local_clrflag which = nwo3_bai_logistics_staff }
+	}
+}
+
+event = {
+	id = 9320004
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_bai_cipher_bureau }
+		money = 800
+		rare_materials = 500
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_bai_cipher_bureau }
+		money = 800
+		rare_materials = 500
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_bai_cipher_bureau }
+		money = 800
+		rare_materials = 500
+	}
+
+	name = NWO3_STR_01435
+	desc = NWO3_STR_01436
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01437
+		command = { type = money value = -800 }
+		command = { type = rarematerialspool value = -500 }
+		command = { type = research_mod value = 2 }
+		command = { type = intelligence which = us value = 5 }
+		command = { type = intelligence which = them value = -5 }
+		command = { type = local_setflag which = nwo3_bai_cipher_bureau }
+		command = { type = event which = 9320104 where = -1 when = 1095 }
+	}
+}
+
+event = {
+	id = 9320104
+	random = no
+	persistent = yes
+	name = NWO3_STR_01438
+	desc = NWO3_STR_01439
+	style = 2
+	picture = "public_jobs"
+	action = {
+		name = NWO3_STR_01440
+		command = { type = research_mod value = -2 }
+		command = { type = intelligence which = us value = -5 }
+		command = { type = intelligence which = them value = 5 }
+		command = { type = local_clrflag which = nwo3_bai_cipher_bureau }
+	}
+}
+
+event = {
+	id = 9320006
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_bai_air_volunteers }
+		atwar = yes
+		money = 600
+		oil = 500
+		manpower = 5
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_bai_air_volunteers }
+		atwar = yes
+		money = 600
+		oil = 500
+		manpower = 5
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_bai_air_volunteers }
+		atwar = yes
+		money = 600
+		oil = 500
+		manpower = 5
+	}
+
+	name = NWO3_STR_01441
+	desc = NWO3_STR_01442
+	style = 2
+	picture = "foreign_volunteers"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01443
+		command = { type = money value = -600 }
+		command = { type = oilpool value = -500 }
+		command = { type = manpowerpool value = -5 }
+		command = { type = dissent value = 1 }
+		command = { type = add_division which = "Volunteer Fighter Group" value = interceptor when = 3 }
+		command = { type = add_division which = "Volunteer Bomber Group" value = tactical_bomber when = 3 }
+		command = { type = local_setflag which = nwo3_bai_air_volunteers }
+		command = { type = event which = 9320106 where = -1 when = 730 }
+	}
+}
+
+event = {
+	id = 9320106
+	random = no
+	persistent = yes
+	name = NWO3_STR_01444
+	desc = NWO3_STR_01445
+	style = 2
+	picture = "foreign_volunteers"
+	action = {
+		name = NWO3_STR_01446
+		command = { type = local_clrflag which = nwo3_bai_air_volunteers }
+	}
+}
+
+event = {
+	id = 9320008
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_bai_escort_programme }
+		atwar = yes
+		money = 400
+		metal = 500
+		supplies = 500
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_bai_escort_programme }
+		atwar = yes
+		money = 400
+		metal = 500
+		supplies = 500
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_bai_escort_programme }
+		atwar = yes
+		money = 400
+		metal = 500
+		supplies = 500
+	}
+
+	name = NWO3_STR_01447
+	desc = NWO3_STR_01448
+	style = 2
+	picture = "lend_lease"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01449
+		command = { type = money value = -400 }
+		command = { type = metalpool value = -500 }
+		command = { type = supplies value = -500 }
+		command = { type = escort_pool which = -1 value = 20 }
+		command = { type = convoy_def_eff value = 0.05 }
+		command = { type = convoy_prod_mod which = escorts value = 5 }
+		command = { type = local_setflag which = nwo3_bai_escort_programme }
+		command = { type = event which = 9320108 where = -1 when = 365 }
+	}
+}
+
+event = {
+	id = 9320108
+	random = no
+	persistent = yes
+	name = NWO3_STR_01450
+	desc = NWO3_STR_01451
+	style = 2
+	picture = "lend_lease"
+	action = {
+		name = NWO3_STR_01452
+		command = { type = convoy_def_eff value = -0.05 }
+		command = { type = convoy_prod_mod which = escorts value = -5 }
+		command = { type = local_clrflag which = nwo3_bai_escort_programme }
+	}
+}

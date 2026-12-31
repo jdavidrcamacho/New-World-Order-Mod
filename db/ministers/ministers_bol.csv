@@ -249,3 +249,63 @@ BOL;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 205328;Head of Government;Julio Garrett Ayllón;1985;2020;2020;SD;Smiling Oilman;Medium;M205328;X
 205329;Head of Government;Luis Ossio;1985;2020;2020;SC;Political Protege;Medium;M205329;X
 205330;Head of Government;Carlos Palenque;1989;1998;1998;SC;Ambitious Union Boss;Medium;M205330;X
+9501185;Chief of Staff;Gualberto Villarroel Lopez;1936;1964;1999;FA;School of Fire Support;Very Low;unknownminister;X
+9501186;Chief of Air Force;Bernardino Bilbao Rioja;1936;1964;1999;FA;Army Aviation Doctrine;Medium;unknownminister;X
+9501187;Head of State;Néstor Guillén Olmos;1944;1964;1999;SC;Autocratic Charmer;High;unknownminister;X
+9501188;Head of State;Tomas Monje Gutierrez;1945;1964;1999;SL;Ruthless Powermonger;High;unknownminister;X
+9501189;Head of State;Gualberto Villarroel Lopez;1936;1964;1999;FA;Resigned Generalissimo;High;unknownminister;X
+9501190;Head of State;Enrique Peñaranda del Castillo;1939;1964;1999;PA;Stern Imperialist;High;BOL_enrique_penaranda;X
+9501191;Head of Government;David Toro Ruilova;1936;1964;1999;SC;Old General;High;unknownminister;X
+9501192;Head of Government;Rafael Franco Rafél;1936;1964;1999;LWR;Naive Optimist;High;unknownminister;X
+9501193;Head of Government;Gualberto Villarroel Lopez;1936;1964;1999;FA;Old General;High;unknownminister;X
+9501194;Head of Government;Guillermo Lora;1936;1964;1999;LE;Happy Amateur;High;unknownminister;X
+9501195;Head of Government;Enrique Peñaranda del Castillo;1939;1964;1999;PA;Flamboyant Tough Guy;High;BOL_enrique_penaranda;X
+9501196;Foreign Minister;Franz Tamayo Solares;1936;1964;1999;SD;Ideological Crusader;Medium;unknownminister;X
+9501197;Minister of Armament;Federico Ahlfeld;1936;1970;1999;SL;Resource Industrialist;High;MFederico_ Ahlfeld;X
+9501198;Minister of Armament;Bernardino Bilbao Rioja;1939;1964;1999;FA;Air to Ground Proponent;Medium;unknownminister;X
+9501199;Minister of Armament;Néstor Guillén Olmos;1943;1966;1999;SC;Mixed Economy;High;unknownminister;X
+9501200;Minister of Armament;Simón Patiño;1936;1947;1999;SC;Resource Industrialist;Medium;M43038;X
+9501201;Minister of Armament;David Toro Ruilova;1940;1964;1999;SC;Corrupt Kleptocrat;Medium;unknownminister;X
+9501202;Minister of Armament;Antenor Patiño;1947;1970;1999;PA;Resource Industrialist;High;M43063;X
+9501203;Minister of Security;Franz Tamayo Solares;1936;1964;1999;SD;Crime Fighter;Medium;unknownminister;X
+9501204;Minister of Security;Mamerto Urriolagoitia Harriague;1946;1964;1999;SL;Prince of Terror;Medium;unknownminister;X
+9501205;Minister of Security;Luis Guachalla Solares;1936;1964;1999;SD;Back Stabber;High;unknownminister;X
+9501206;Head of Military Intelligence;Luis Guachalla Solares;1936;1964;1999;SD;Political Specialist;High;unknownminister;X
+9501207;Chief of Staff;Enrique Peñaranda del Castillo;1940;1964;1999;PA;School of Mass Combat;Medium;BOL_enrique_penaranda;X
+9501208;Chief of Army;David Toro Ruilova;1936;1964;1999;SC;Decisive Battle Doctrine;High;unknownminister;X
+9501209;Chief of Army;Mamerto Urriolagoitia Harriague;1937;1964;1999;SD;Guns and Butter Doctrine;Medium;unknownminister;X
+9501210;Chief of Army;Enrique Peñaranda del Castillo;1939;1964;1999;PA;Static Defence Doctrine;Medium;BOL_enrique_penaranda;X
+9501211;Chief of Army;Gualberto Villarroel Lopez;1943;1964;1999;FA;Elastic Defence Doctrine;Low;unknownminister;X
+9501212;Chief of Air Force;David Toro Ruilova;1936;1964;1999;SC;Air Superiority Doctrine;Medium;unknownminister;X
+9501213;Head of State;Mamerto Urriolagoitia Harriague;1949;1964;1999;ML;Autocratic Charmer;High;unknownminister;X
+9501214;Head of State;Hugo Ballivián Rojas;1951;1964;1999;SC;Resigned Generalissimo;High;unknownminister;X
+9501215;Head of Government;Hugo Ballivián Rojas;1951;1964;1999;SC;Old General;Very High;unknownminister;X
+9501216;Head of State;Alfonso Gumucio Reyes;1936;1964;1999;LWR;Popular Figurehead;High;Kaiserreich Alfonso Gumucio Reyes;X
+9501217;Head of State;Hernán Siles Zuazo;1936;1964;1999;SL;Benevolent Gentleman;High;Kaiserreich Hernán Siles Zuazo;X
+9501218;Head of Government;Victor Paz Estenssoro;1936;1964;1999;LWR;Ambitious Union Boss;High;Kaiserreich Victor Paz;X
+9501219;Head of State;Daniel Salamanca Urey;1937;1964;1999;SL;Benevolent Gentleman;High;BOL_daniel_salamanca_urey;X
+9501220;Head of State;Bernardino Bilbao Rioja;1936;1964;1999;FA;Barking Buffoon;Medium;unknownminister;X
+9501221;Head of Government;Bernardino Bilbao Rioja;1936;1964;1999;FA;Old Airmarshal;Medium;unknownminister;X
+9501222;Head of Government;Mamerto Urriolagoitia Harriague;1940;1964;1999;ML;Backroom Backstabber;High;unknownminister;X
+9501223;Head of State;José Antonio Arze y Arze;1936;1964;1999;LWR;Die-hard Reformer;High;BOL_jose_antonio_arze_y_arze;X
+9501224;Head of Government;José Antonio Arze y Arze;1936;1964;1999;LWR;Silent Workhorse;High;BOL_jose_antonio_arze_y_arze;X
+9501225;Head of State;Gustavo Navarro-Marof;1936;1964;1999;LE;Popular Figurehead;High;BOL_gustavo_navarro_marof;X
+9501226;Head of Government;Gustavo Navarro-Marof;1936;1964;1999;LE;Ambitious Union Boss;High;BOL_gustavo_navarro_marof;X
+9501227;Head of State;Óscar Únzaga de la Vega;1936;1964;1999;FA;Ruthless Powermonger;High;BOL_oscar_unzaga;X
+9501228;Head of Government;Óscar Únzaga de la Vega;1936;1964;1999;FA;Silent Workhorse;High;BOL_oscar_unzaga;X
+9501229;Head of State;Luis Guachalla Solares;1936;1964;1999;SD;Benevolent Gentleman;High;unknownminister;X
+9501230;Head of Government;Luis Guachalla Solares;1936;1964;1999;SD;Naive Optimist;High;unknownminister;X
+9501231;Head of State;José Aguirre Gainsborg;1936;1964;1999;LE;Pig-headed Isolationist;High;BOL_jose_aguirre_gainsborg;X
+9501232;Head of Government;José Aguirre Gainsborg;1936;1964;1999;LE;Political Protege;High;BOL_jose_aguirre_gainsborg;X
+9501233;Head of State;David Toro Ruilova;1936;1964;1999;SC;Stern Imperialist;High;unknownminister;X
+9501234;Head of State;Franz Tamayo Solares;1936;1964;1999;SD;Weary Stiffneck;Medium;unknownminister;X
+9501235;Head of Government;Franz Tamayo Solares;1936;1964;1999;SD;Happy Amateur;Medium;unknownminister;X
+9501236;Head of State;Victor Paz Estenssoro;1936;1964;1999;LWR;Powerhungry Demagogue;High;Kaiserreich Victor Paz;X
+9501237;Head of State;Mário Gutiérrez-Gutiérrez;1936;1964;1999;FA;Autocratic Charmer;Medium;BOL_mario_gutierrez_gutierrez;X
+9501238;Head of Government;Mário Gutiérrez-Gutiérrez;1936;1964;1999;FA;Political Protege;Medium;BOL_mario_gutierrez_gutierrez;X
+9501239;Head of Government;Néstor Guillén Olmos;1944;1964;1999;SC;Smiling Oilman;High;unknownminister;X
+9501240;Head of Government;Tomas Monje Gutierrez;1945;1964;1999;SL;Naive Optimist;High;unknownminister;X
+9501241;Head of State;Juan Lechin Oquendo;1936;1964;1999;ST;Stern Imperialist;Medium;unknownminister;X
+9501242;Head of Government;Juan Lechin Oquendo;1936;1964;1999;ST;Backroom Backstabber;Medium;unknownminister;X
+9501243;Head of State;René Barrientos Ortuño;1936;1964;1999;SC;Resigned Generalissimo;Medium;BOL_rene_barrientos_ortuno;X
+9501244;Head of Government;Alfonso Gumucio Reyes;1936;1964;1999;LWR;Silent Workhorse;High;Kaiserreich Alfonso Gumucio Reyes;X

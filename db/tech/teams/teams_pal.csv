@@ -1,3 +1,6 @@
 PAL;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;Speciality4;Speciality5;Speciality6;Speciality7;Speciality8;Speciality9;Speciality10;Speciality11;Speciality12;Speciality13;Speciality14;Speciality15;Speciality16;Speciality17;Speciality18;Speciality19;Speciality20;Speciality21;Speciality22;Speciality23;Speciality24;Speciality25;Speciality26;Speciality27;Speciality28;Speciality29;Speciality30;Speciality31;Speciality32;x
 510001;Al-Quds University;T14800;2;1900;2000;management;chemistry;mechanics;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 510002;Palestinian Military School;T10401;2;1900;2000;centralized_execution;decentralized_execution;large_unit_tactics;infantry_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000845;Abd al-Rahim al-Hajj Muhammad;Z_T_PAL_AL_HAJJ;4;1930;2000;individual_courage;infantry_focus;mountain_training;small_unit_tactics;decentralized_execution;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9002018;Palestinian Workshops;T10401;2;1930;2000;mechanics;general_equipment;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9002019;Palestinian Technical Institute;T10401;2;1930;2000;mathematics;management;electronics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

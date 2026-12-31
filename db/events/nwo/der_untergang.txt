@@ -120,6 +120,14 @@ deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8310002_A
+		command = { trigger = { exists = USA } type = event which = 9310099 where = USA when = 7 }
+		command = { trigger = { exists = ENG } type = event which = 9310099 where = ENG when = 7 }
+		command = { trigger = { exists = FRA } type = event which = 9310099 where = FRA when = 7 }
+		command = { trigger = { exists = SOV } type = event which = 9310099 where = SOV when = 7 }
+		command = { trigger = { exists = CAN } type = event which = 9310099 where = CAN when = 7 }
+		command = { trigger = { exists = AST } type = event which = 9310099 where = AST when = 7 }
+		command = { trigger = { exists = NZL } type = event which = 9310099 where = NZL when = 7 }
+		command = { trigger = { exists = POL } type = event which = 9310099 where = POL when = 7 }
 		command = { trigger = { exists = GER } type = inherit which = GER }
 		# Trigger events for end of war for the whole Axis alliance
 		command = { trigger = { exists = RSI exists = ITA ai = RSI} type = trigger which = 8310010 } # Italian Social Republic to Italy
@@ -175,6 +183,14 @@ deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8310002_A
+		command = { trigger = { exists = SOV } type = event which = 9310099 where = SOV when = 7 }
+		command = { trigger = { exists = USA } type = event which = 9310099 where = USA when = 7 }
+		command = { trigger = { exists = ENG } type = event which = 9310099 where = ENG when = 7 }
+		command = { trigger = { exists = FRA } type = event which = 9310099 where = FRA when = 7 }
+		command = { trigger = { exists = CAN } type = event which = 9310099 where = CAN when = 7 }
+		command = { trigger = { exists = AST } type = event which = 9310099 where = AST when = 7 }
+		command = { trigger = { exists = NZL } type = event which = 9310099 where = NZL when = 7 }
+		command = { trigger = { exists = POL } type = event which = 9310099 where = POL when = 7 }
 		command = { trigger = { exists = GER } type = inherit which = GER }
 		# Trigger events for end of war for the whole Axis alliance
 		command = { trigger = { exists = RSI exists = ITA ai = RSI} type = trigger which = 8310010 } # Italian Social Republic to Italy

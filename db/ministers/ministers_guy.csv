@@ -55,3 +55,88 @@ GUY;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 670121;Head of Government;Desmond Hoyte;1984;2003;2003;SC;Old Airmarshal;Medium;M670121;X
 670122;Head of State;Desmond Hoyte;1985;2003;2003;SC;Insignificant Layman;Medium;M670121;X
 670123;Head of Government;Hamilton Green;1985;2020;2020;SC;Political Protege;Medium;M670123;X
+9507916;Minister of Security;C. L. R. James;1936;1964;1999;LE;Media Magnate;High;unknownminister;X
+9507917;Head of Government;Arthur Andrew Cipriani;1936;1945;1999;SD;Ambitious Union Boss;High;GUY_arthur_andrew_cipriani;X
+9507918;Minister of Armament;Abraham Issa;1936;1964;1999;ML;Administrative Genius;Very High;Abraham_Issa;X
+9507919;Minister of Security;Gladdys Maud Longbridge;1936;1964;1999;SL;Man of the People;Very High;Gladdys_Maud_Longbridge;X
+9507920;Chief of Staff;Sir George William Grogan;1936;1962;1999;ML;School of Psychology;High;Kaiserreich Grogan;X
+9507921;Chief of Navy;Sir Ralph Leatham;1936;1955;1999;ML;Decisive Naval Battle Doctrine;Medium;Kaiserreich Leatham;X
+9507922;Chief of Air Force;Billy Strachan;1946;1964;1999;ML;Carpet Bombing Doctrine;High;Kaiserreich Stratchan;X
+9507923;Head of Government;Ferdinand Smith;1936;1961;1999;ST;Ambitious Union Boss;High;unknownminister;X
+9507924;Minister of Armament;Ferdinand Smith;1936;1961;1999;ST;Planned Economy Proponent;High;unknownminister;X
+9507925;Head of Government;Reginald Stubbs;1936;1964;1999;SC;Backroom Backstabber;Very High;Reginald_Stubbs;X
+9507926;Minister of Security;Arthur Andrew Cipriani;1936;1945;1999;SD;Man of the People;High;GUY_arthur_andrew_cipriani;X
+9507927;Minister of Security;Cuthbert Brook-Smith;1936;1964;1999;SD;Efficient Sociopath;Medium;Cuthbert_Brook-Smith;X
+9507928;Head of Military Intelligence;J. A. M. Rice-Evans;1936;1964;1999;SD;Naval Intelligence Specialist;Medium;J_A_M_Rice-Evans;X
+9507929;Chief of Staff;Arthur Andrew Cipriani;1936;1945;1999;SD;School of Mass Combat;High;GUY_arthur_andrew_cipriani;X
+9507930;Chief of Army;Sir George William Grogan;1936;1962;1999;SC;Elastic Defence Doctrine;High;Kaiserreich Grogan;X
+9507931;Chief of Air Force;Lawrence E. Brooks;1936;1964;1999;SD;Air Superiority Doctrine;Medium;Brooks;X
+9507932;Foreign Minister;Hugh Mackintosh Foot;1936;1964;1999;ML;Great Compromiser;Very High;Hugh_Mackintosh_Foot;X
+9507933;Foreign Minister;Amy Bailey;1936;1964;1999;SL;Biased Intellectual;Very High;Amy_Bailey;X
+9507934;Foreign Minister;K.E. Ingram;1936;1964;1999;SD;Biased Intellectual;Very High;KE_Ingram;X
+9507935;Head of Military Intelligence;Marcus Garvey;1936;1964;1999;PA;Political Specialist;Very High;GUY_marcus_garvey;X
+9507936;Minister of Armament;Carlos Prio;1950;1964;1999;ML;Administrative Genius;Low;unknownminister;X
+9507937;Minister of Security;Sergio Carbo;1950;1964;1999;ML;Compassionate Gentleman;Medium;unknownminister;X
+9507938;Head of Military Intelligence;Manuel Ferrara;1950;1964;1999;ML;Dismal Enigma;Medium;unknownminister;X
+9507939;Head of State;Edward VIII;1936;1964;1999;FA;Revanchist Monarch;High;M1011;X
+9507940;Head of State;Edward VIII;1936;1964;1999;PA;Revanchist Monarch;High;M1011;X
+9507941;Head of State;Edward VIII;1936;1964;1999;SC;Revanchist Monarch;High;M1011;X
+9507942;Head of State;Edward VIII;1936;1964;1999;SL;Revanchist Monarch;High;M1011;X
+9507943;Head of State;Edward VIII;1936;1964;1999;ML;Revanchist Monarch;High;M1011;X
+9507944;Head of State;Edward VIII;1936;1964;1999;SD;Revanchist Monarch;High;M1011;X
+9507945;Head of State;Tubal Uriah Butler;1936;1964;1999;LE;Die-hard Reformer;High;GUY_tubal_uriah_butler;X
+9507946;Head of State;Cyril Lionel Robert James;1936;1964;1999;LE;Barking Buffoon;Medium;GUY_clr_james;X
+9507947;Head of State;Malcolm Meredith Nurse;1936;1964;1999;LWR;Pig-headed Isolationist;Low;GUY_nurse;X
+9507948;Head of State;Alexander Clarke Bustamante;1936;1964;1999;LWR;Popular Figurehead;High;GUY_alexander_bustamente;X
+9507949;Head of State;Marcus Garvey;1936;1964;1999;PA;Powerhungry Demagogue;Very High;GUY_marcus_garvey;X
+9507950;Head of Government;Cyril Lionel Robert James;1936;1964;1999;LE;Flamboyant Tough Guy;Medium;GUY_clr_james;X
+9507951;Head of Government;Tubal Uriah Butler;1936;1964;1999;LE;Smiling Oilman;High;GUY_tubal_uriah_butler;X
+9507952;Head of Government;Grantley Herbert Adams;1945;1964;1999;LWR;Happy Amateur;High;GUY_grantley_herbert_adams;X
+9507953;Head of Government;Alexander Clarke Bustamante;1936;1964;1999;LWR;Ambitious Union Boss;High;GUY_alexander_bustamente;X
+9507954;Foreign Minister;Cyril Lionel Robert James;1936;1964;1999;LE;Ideological Crusader;Medium;GUY_clr_james;X
+9507955;Foreign Minister;George F. Fitzpatrick;1936;1964;1999;LWR;Great Compromiser;High;GUY_fitzpatrick;X
+9507956;Foreign Minister;Alexander Clarke Bustamante;1936;1964;1999;LWR;Ideological Crusader;High;GUY_alexander_bustamente;X
+9507957;Foreign Minister;Malcolm Meredith Nurse;1936;1964;1999;LWR;Biased Intellectual;Low;GUY_nurse;X
+9507958;Minister of Armament;Tubal Uriah Butler;1936;1964;1999;LE;Resource Industrialist;High;GUY_tubal_uriah_butler;X
+9507959;Minister of Armament;Krishna Deonarine;1936;1964;1999;LWR;Resource Industrialist;High;GUY_krishna_denarine;X
+9507960;Minister of Armament;Alexander Clarke Bustamante;1936;1964;1999;LWR;Laissez-Faire Capitalist;High;GUY_alexander_bustamente;X
+9507961;Minister of Armament;Norman Washington Manley;1936;1964;1999;LWR;Reformer;Medium;GUY_norman_manley;X
+9507962;Minister of Armament;Malcolm Meredith Nurse;1936;1964;1999;LWR;Military Entrepreneur;Low;GUY_nurse;X
+9507963;Minister of Security;Grantley Herbert Adams;1936;1964;1999;LWR;Compassionate Gentleman;High;GUY_grantley_herbert_adams;X
+9507964;Minister of Security;Krishna Deonarine;1936;1964;1999;LWR;Man of the People;High;GUY_krishna_denarine;X
+9507965;Head of Military Intelligence;Cyril Lionel Robert James;1936;1964;1999;LE;Political Specialist;Medium;GUY_clr_james;X
+9507966;Head of Military Intelligence;Ralph de Boissière;1936;1964;1999;LWR;Dismal Enigma;Medium;GUY_boissiere;X
+9507967;Head of Military Intelligence;Malcolm Meredith Nurse;1936;1964;1999;LWR;Logistics Specialist;Low;GUY_nurse;X
+9507968;Chief of Staff;Norman Washington Manley;1936;1964;1999;LWR;School of Fire Support;Medium;GUY_norman_manley;X
+9507969;Chief of Army;Norman Washington Manley;1936;1964;1999;LWR;Static Defence Doctrine;Medium;GUY_norman_manley;X
+9507970;Chief of Navy;Walter Henry Cowan;1936;1956;1999;SC;Base Control Doctrine;Medium;7182;X
+9507971;Chief of Navy;William George Tennant;1940;1964;1999;ML;Open Seas Doctrine;Medium;LWilliam_George_Tennant;X
+9507972;Chief of Navy;William Gerrard Andrewes;1945;1970;1999;ML;Power Projection Doctrine;Medium;LWilliam_Gerrard_Andrewes;X
+9507973;Chief of Air Force;Lowell Yerex;1936;1968;1999;ML;Vertical Envelopment Doctrine;Medium;MLowell_Yerex;X
+9507974;Minister of Armament;Lowell Yerex;1936;1968;1999;ML;Strategic Air Proponent;Medium;MLowell_Yerex;X
+9507975;Chief of Air Force;Cecil Montgomery-Moore;1936;1964;1999;SC;Air Superiority Doctrine;Medium;LCecil_Montgomery-Moore;X
+9507976;Chief of Air Force;Arthur Rowe Spurling;1936;1964;1999;SC;Army Aviation Doctrine;Medium;LArthur_Rowe_Spurling;X
+9507977;Chief of Air Force;Dudley Joseph Thompson;1950;1970;1999;SD;Air Superiority Doctrine;Medium;LDudley_Joseph_Thompson;X
+9507978;Minister of Security;Dudley Joseph Thompson;1950;1970;1999;SD;Man of the People;Medium;LDudley_Joseph_Thompson;X
+9507979;Foreign Minister;Dudley Joseph Thompson;1950;1970;1999;SD;Ideological Crusader;Medium;LDudley_Joseph_Thompson;X
+9507980;Minister of Armament;Dudley Joseph Thompson;1950;1970;1999;SD;Keynesian Economy;Medium;LDudley_Joseph_Thompson;X
+9507981;Chief of Air Force;Philip Louis Ulric Cross;1949;1970;1999;LWR;Army Aviation Doctrine;Medium;LPhilip_Ulric_Cross;X
+9507982;Minister of Security;Philip Louis Ulric Cross;1949;1970;1999;LWR;Compassionate Gentleman;Medium;LPhilip_Ulric_Cross;X
+9507983;Minister of Armament;Philip Louis Ulric Cross;1949;1970;1999;LWR;Planned Economy Proponent;Medium;LPhilip_Ulric_Cross;X
+9507984;Chief of Staff;Richard Masters Gorham;1950;1970;1999;SC;School of Fire Support;Medium;LRichard_Masters_Gorham;X
+9507985;Chief of Army;Richard Masters Gorham;1950;1970;1999;SC;Elastic Defence Doctrine;Medium;LRichard_Masters_Gorham;X
+9507986;Chief of Staff;Glyn Charles Anglim Gilbert;1946;1970;1999;SC;School of Manoeuvre;Medium;LGlyn_CA_Gilbert;X
+9507987;Chief of Army;Glyn Charles Anglim Gilbert;1946;1970;1999;SC;Doctrine of Autonomy;Medium;LGlyn_CA_Gilbert;X
+9507988;Chief of Navy;Pedro del Valle;1936;1964;1999;NS;Base Control Doctrine;High;Pedro_del_Valle;X
+9507989;Chief of Staff;Pedro del Valle;1936;1964;1999;NS;School of Fire Support;High;Pedro_del_Valle;X
+9507990;Chief of Staff;Gilberto José Marxuach;1947;1970;1999;SL;School of Manoeuvre;High;LGilberto_Jose_Marxuach;X
+9507991;Chief of Army;Gilberto José Marxuach;1947;1970;1999;SL;Elastic Defence Doctrine;High;LGilberto_Jose_Marxuach;X
+9507992;Chief of Army;Juan César Cordero Dávila;1948;1970;1999;ML;Doctrine of Autonomy;High;LJuan_Cordero_Davila;X
+9507993;Chief of Staff;Juan César Cordero Dávila;1948;1970;1999;ML;School of Psychology;High;LJuan_Cordero_Davila;X
+9507994;Head of State;Luis Alberto Ferré;1948;1970;1999;SD;Benevolent Gentleman;High;MLuis_Alberto_Ferre;X
+9507995;Head of Government;Luis Alberto Ferré;1948;1970;1999;SD;Silent Workhorse;High;MLuis_Alberto_Ferre;X
+9507996;Minister of Armament;Luis Alberto Ferré;1948;1970;1999;SD;Administrative Genius;High;MLuis_Alberto_Ferre;X
+9507997;Chief of Navy;Edmund Ernest García;1946;1970;1999;SL;Power Projection Doctrine;High;LEdmund_Ernest_Garcia;X
+9507998;Chief of Navy;José M. Cabanillas;1942;1970;1999;SL;Indirect Approach Doctrine;High;LJose_M_Cabanillas;X
+9507999;Chief of Navy;Horacio Rivero Jr.;1946;1970;1999;SC;Open Seas Doctrine;High;Rivero;X
+9508000;Minister of Armament;Horacio Rivero Jr.;1946;1970;1999;SC;Battle Fleet Proponent;High;Rivero;X

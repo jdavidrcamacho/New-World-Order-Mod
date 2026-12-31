@@ -3,3 +3,11 @@ CXB;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 610002;Xibei University;T11001;2;1900;2000;mechanics;chemistry;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 610003;Ma Buqing;T11002;1;1900;2000;infantry_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 610004;Ma Bufang;T11003;1;1900;2000;bomber_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000408;Xining Air Force Command;T10402;2;1940;2000;fighter_tactics;bomber_tactics;piloting;mechanics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000409;Lanzhou Military & Engineering School;T10401;2;1910;2000;small_unit_tactics;infantry_focus;general_equipment;training;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000410;Lanzhou Manufacturing Bureau;T_CXB_Lanzhou_Arsenal;2;1907;2000;artillery;mechanics;general_equipment;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000411;Hu Songshan;kai_husongT;2;1927;1955;mathematics;industrial_engineering;medicine;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000412;Ma Hongkui;Kai_maHongkuiT;4;1930;1957;large_unit_tactics;centralized_execution;individual_courage;cavalry_tactics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000413;Yumen Oil Refinery;T_CXB_Yumen_Oil;2;1939;2000;chemistry;industrial_engineering;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000414;Lanzhou University;T_CSB_Lanzhou_University;3;1909;2000;mathematics;chemistry;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000415;Jiuquan Iron Works;T_CXB_Jiuquan_Iron&Steel;3;1942;2000;mechanics;industrial_engineering;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

@@ -1,0 +1,306 @@
+#############################################################
+# NWO3 - Polish-Lithuanian Commonwealth
+#############################################################
+
+event = {
+	id = 1613001
+	random = no
+	country = POL
+
+	decision = {
+		NOT = { exists = U00 }
+		NOT = { exists = LIT }
+		owned = { province = 259 data = POL }
+		owned = { province = 260 data = POL }
+		owned = { province = 261 data = POL }
+		owned = { province = 262 data = POL }
+		owned = { province = 263 data = POL }
+	}
+
+	decision_trigger = {
+		NOT = { exists = U00 }
+		NOT = { exists = LIT }
+		owned = { province = 259 data = POL }
+		owned = { province = 260 data = POL }
+		owned = { province = 261 data = POL }
+		owned = { province = 262 data = POL }
+		owned = { province = 263 data = POL }
+		control = { province = 259 data = POL }
+		control = { province = 260 data = POL }
+		control = { province = 261 data = POL }
+		control = { province = 262 data = POL }
+		control = { province = 263 data = POL }
+	}
+
+	trigger = {
+		NOT = { exists = U00 }
+		NOT = { exists = LIT }
+		owned = { province = 259 data = POL }
+		owned = { province = 260 data = POL }
+		owned = { province = 261 data = POL }
+		owned = { province = 262 data = POL }
+		owned = { province = 263 data = POL }
+		control = { province = 259 data = POL }
+		control = { province = 260 data = POL }
+		control = { province = 261 data = POL }
+		control = { province = 262 data = POL }
+		control = { province = 263 data = POL }
+	}
+
+	name = "NWO3_PLC_PROCLAIM_N"
+	desc = "NWO3_PLC_POL_DESC"
+	style = 2
+	picture = "nwo\treaty_of_zgorzelec"
+
+	date = { day = 1 month = january year = 1933 }
+	offset = 7
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = "NWO3_PLC_RESTORE"
+		ai_chance = 50
+		command = { type = country which = U00 }
+		command = { type = capital which = 232 }
+		command = { type = addcore which = 221 }
+		command = { type = addcore which = 222 }
+		command = { type = addcore which = 223 }
+		command = { type = addcore which = 224 }
+		command = { type = addcore which = 225 }
+		command = { type = addcore which = 226 }
+		command = { type = addcore which = 227 }
+		command = { type = addcore which = 228 }
+		command = { type = addcore which = 229 }
+		command = { type = addcore which = 230 }
+		command = { type = addcore which = 231 }
+		command = { type = addcore which = 232 }
+		command = { type = addcore which = 233 }
+		command = { type = addcore which = 234 }
+		command = { type = addcore which = 235 }
+		command = { type = addcore which = 236 }
+		command = { type = addcore which = 237 }
+		command = { type = addcore which = 238 }
+		command = { type = addcore which = 239 }
+		command = { type = addcore which = 240 }
+		command = { type = addcore which = 241 }
+		command = { type = addcore which = 242 }
+		command = { type = addcore which = 243 }
+		command = { type = addcore which = 244 }
+		command = { type = addcore which = 245 }
+		command = { type = addcore which = 246 }
+		command = { type = addcore which = 247 }
+		command = { type = addcore which = 248 }
+		command = { type = addcore which = 249 }
+		command = { type = addcore which = 250 }
+		command = { type = addcore which = 251 }
+		command = { type = addcore which = 252 }
+		command = { type = addcore which = 253 }
+		command = { type = addcore which = 254 }
+		command = { type = addcore which = 255 }
+		command = { type = addcore which = 256 }
+		command = { type = addcore which = 257 }
+		command = { type = addcore which = 258 }
+		command = { type = addcore which = 259 }
+		command = { type = addcore which = 260 }
+		command = { type = addcore which = 261 }
+		command = { type = addcore which = 262 }
+		command = { type = addcore which = 263 }
+		command = { type = dissent value = -5 }
+	}
+}
+
+event = {
+	id = 1613002
+	random = no
+	country = LIT
+
+	decision = {
+		NOT = { exists = U00 }
+		NOT = { exists = POL }
+		owned = { province = 221 data = LIT }
+		owned = { province = 222 data = LIT }
+		owned = { province = 223 data = LIT }
+		owned = { province = 224 data = LIT }
+		owned = { province = 225 data = LIT }
+		owned = { province = 226 data = LIT }
+		owned = { province = 227 data = LIT }
+		owned = { province = 228 data = LIT }
+		owned = { province = 229 data = LIT }
+		owned = { province = 230 data = LIT }
+		owned = { province = 231 data = LIT }
+		owned = { province = 232 data = LIT }
+		owned = { province = 233 data = LIT }
+		owned = { province = 234 data = LIT }
+		owned = { province = 235 data = LIT }
+		owned = { province = 236 data = LIT }
+		owned = { province = 237 data = LIT }
+		owned = { province = 238 data = LIT }
+		owned = { province = 239 data = LIT }
+		owned = { province = 240 data = LIT }
+		owned = { province = 241 data = LIT }
+		owned = { province = 242 data = LIT }
+		owned = { province = 243 data = LIT }
+		owned = { province = 244 data = LIT }
+		owned = { province = 245 data = LIT }
+		owned = { province = 246 data = LIT }
+		owned = { province = 247 data = LIT }
+		owned = { province = 248 data = LIT }
+		owned = { province = 249 data = LIT }
+		owned = { province = 250 data = LIT }
+		owned = { province = 251 data = LIT }
+		owned = { province = 252 data = LIT }
+		owned = { province = 253 data = LIT }
+		owned = { province = 254 data = LIT }
+		owned = { province = 255 data = LIT }
+		owned = { province = 256 data = LIT }
+		owned = { province = 257 data = LIT }
+		owned = { province = 258 data = LIT }
+	}
+
+	decision_trigger = {
+		NOT = { exists = U00 }
+		NOT = { exists = POL }
+		owned = { province = 221 data = LIT }
+		owned = { province = 222 data = LIT }
+		owned = { province = 223 data = LIT }
+		owned = { province = 224 data = LIT }
+		owned = { province = 225 data = LIT }
+		owned = { province = 226 data = LIT }
+		owned = { province = 227 data = LIT }
+		owned = { province = 228 data = LIT }
+		owned = { province = 229 data = LIT }
+		owned = { province = 230 data = LIT }
+		owned = { province = 231 data = LIT }
+		owned = { province = 232 data = LIT }
+		owned = { province = 233 data = LIT }
+		owned = { province = 234 data = LIT }
+		owned = { province = 235 data = LIT }
+		owned = { province = 236 data = LIT }
+		owned = { province = 237 data = LIT }
+		owned = { province = 238 data = LIT }
+		owned = { province = 239 data = LIT }
+		owned = { province = 240 data = LIT }
+		owned = { province = 241 data = LIT }
+		owned = { province = 242 data = LIT }
+		owned = { province = 243 data = LIT }
+		owned = { province = 244 data = LIT }
+		owned = { province = 245 data = LIT }
+		owned = { province = 246 data = LIT }
+		owned = { province = 247 data = LIT }
+		owned = { province = 248 data = LIT }
+		owned = { province = 249 data = LIT }
+		owned = { province = 250 data = LIT }
+		owned = { province = 251 data = LIT }
+		owned = { province = 252 data = LIT }
+		owned = { province = 253 data = LIT }
+		owned = { province = 254 data = LIT }
+		owned = { province = 255 data = LIT }
+		owned = { province = 256 data = LIT }
+		owned = { province = 257 data = LIT }
+		owned = { province = 258 data = LIT }
+		control = { province = 232 data = LIT }
+	}
+
+	trigger = {
+		NOT = { exists = U00 }
+		NOT = { exists = POL }
+		owned = { province = 221 data = LIT }
+		owned = { province = 222 data = LIT }
+		owned = { province = 223 data = LIT }
+		owned = { province = 224 data = LIT }
+		owned = { province = 225 data = LIT }
+		owned = { province = 226 data = LIT }
+		owned = { province = 227 data = LIT }
+		owned = { province = 228 data = LIT }
+		owned = { province = 229 data = LIT }
+		owned = { province = 230 data = LIT }
+		owned = { province = 231 data = LIT }
+		owned = { province = 232 data = LIT }
+		owned = { province = 233 data = LIT }
+		owned = { province = 234 data = LIT }
+		owned = { province = 235 data = LIT }
+		owned = { province = 236 data = LIT }
+		owned = { province = 237 data = LIT }
+		owned = { province = 238 data = LIT }
+		owned = { province = 239 data = LIT }
+		owned = { province = 240 data = LIT }
+		owned = { province = 241 data = LIT }
+		owned = { province = 242 data = LIT }
+		owned = { province = 243 data = LIT }
+		owned = { province = 244 data = LIT }
+		owned = { province = 245 data = LIT }
+		owned = { province = 246 data = LIT }
+		owned = { province = 247 data = LIT }
+		owned = { province = 248 data = LIT }
+		owned = { province = 249 data = LIT }
+		owned = { province = 250 data = LIT }
+		owned = { province = 251 data = LIT }
+		owned = { province = 252 data = LIT }
+		owned = { province = 253 data = LIT }
+		owned = { province = 254 data = LIT }
+		owned = { province = 255 data = LIT }
+		owned = { province = 256 data = LIT }
+		owned = { province = 257 data = LIT }
+		owned = { province = 258 data = LIT }
+		control = { province = 232 data = LIT }
+	}
+
+	name = "NWO3_PLC_PROCLAIM_N"
+	desc = "NWO3_PLC_LIT_DESC"
+	style = 2
+	picture = "nwo\treaty_of_zgorzelec"
+
+	date = { day = 1 month = january year = 1933 }
+	offset = 7
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = "NWO3_PLC_RESTORE"
+		ai_chance = 50
+		command = { type = country which = U00 }
+		command = { type = capital which = 232 }
+		command = { type = addcore which = 221 }
+		command = { type = addcore which = 222 }
+		command = { type = addcore which = 223 }
+		command = { type = addcore which = 224 }
+		command = { type = addcore which = 225 }
+		command = { type = addcore which = 226 }
+		command = { type = addcore which = 227 }
+		command = { type = addcore which = 228 }
+		command = { type = addcore which = 229 }
+		command = { type = addcore which = 230 }
+		command = { type = addcore which = 231 }
+		command = { type = addcore which = 232 }
+		command = { type = addcore which = 233 }
+		command = { type = addcore which = 234 }
+		command = { type = addcore which = 235 }
+		command = { type = addcore which = 236 }
+		command = { type = addcore which = 237 }
+		command = { type = addcore which = 238 }
+		command = { type = addcore which = 239 }
+		command = { type = addcore which = 240 }
+		command = { type = addcore which = 241 }
+		command = { type = addcore which = 242 }
+		command = { type = addcore which = 243 }
+		command = { type = addcore which = 244 }
+		command = { type = addcore which = 245 }
+		command = { type = addcore which = 246 }
+		command = { type = addcore which = 247 }
+		command = { type = addcore which = 248 }
+		command = { type = addcore which = 249 }
+		command = { type = addcore which = 250 }
+		command = { type = addcore which = 251 }
+		command = { type = addcore which = 252 }
+		command = { type = addcore which = 253 }
+		command = { type = addcore which = 254 }
+		command = { type = addcore which = 255 }
+		command = { type = addcore which = 256 }
+		command = { type = addcore which = 257 }
+		command = { type = addcore which = 258 }
+		command = { type = addcore which = 259 }
+		command = { type = addcore which = 260 }
+		command = { type = addcore which = 261 }
+		command = { type = addcore which = 262 }
+		command = { type = addcore which = 263 }
+		command = { type = dissent value = -5 }
+	}
+}

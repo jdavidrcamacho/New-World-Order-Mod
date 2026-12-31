@@ -72,3 +72,399 @@ MAN;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 235070;Chief of Air Force;Kadono Chokuro;1944;1964;1999;NS;Air Superiority Doctrine;Medium;M58065;X
 235071;Chief of Air Force;Loh Tcheng;1945;1964;1999;PA;Naval Aviation Doctrine;Very Low;M58019;X
 235072;Chief of Air Force;Tsao Ping-sen;1946;1964;1999;PA;Army Aviation Doctrine;Very High;M58074;X
+9510971;Head of State;Lin Feng;1945;1970;1999;LE;Weary Stiffneck;High;MLin_Feng;X
+9510972;Minister of Armament;Lin Feng;1942;1970;1999;LE;Planned Economy Proponent;High;MLin_Feng;X
+9510973;Head of State;Zhao Shangzhi;1936;1970;1999;LWR;Reformist Soldierhos;High;kai_zhaoshanxi;X
+9510974;Head of State;Gao Chongmin;1936;1970;1999;LWR;Die-hard Reformer;High;MGao_Chongmin;X
+9510975;Head of Government;Gao Chongmin;1936;1970;1999;LWR;Ambitious Union Boss;High;MGao_Chongmin;X
+9510976;Head of Military Intelligence;Gao Chongmin;1936;1970;1999;LWR;Political Specialist;High;MGao_Chongmin;X
+9510977;Head of Military Intelligence;Gao Chongmin;1936;1970;1999;SC;Political Specialist;High;MGao_Chongmin;X
+9510978;Head of State;Li Youwen;1947;1970;1999;SD;Die-hard Reformer;High;MLi_Youwen;X
+9510979;Head of Government;Li Youwen;1947;1970;1999;SD;Silent Workhorse;High;MLi_Youwen;X
+9510980;Head of State;Liang Surong;1950;1970;1999;SL;Die-hard Reformer;High;MLiang_Surong;X
+9510981;Foreign Minister;Liang Surong;1948;1970;1999;SL;Ideological Crusader;High;MLiang_Surong;X
+9510982;Minister of Security;Liang Surong;1948;1970;1999;SL;Silent Lawyer;High;MLiang_Surong;X
+9510983;Head of State;Ruan Zhenduo;1936;1970;1999;ML;Die-hard Reformer;High;MRuan_Zhenduo;X
+9510984;Head of Government;Ruan Zhenduo;1936;1970;1999;ML;Naive Optimist;High;MRuan_Zhenduo;X
+9510985;Foreign Minister;Ruan Zhenduo;1942;1970;1999;ML;Biased Intellectual;High;MRuan_Zhenduo;X
+9510986;Minister of Armament;Ruan Zhenduo;1940;1970;1999;ML;Laissez-Faire Capitalist;High;MRuan_Zhenduo;X
+9510987;Minister of Security;Ruan Zhenduo;1936;1970;1999;ML;Health and Safety;High;MRuan_Zhenduo;X
+9510988;Head of State;Sun Yunxuan;1954;1970;1999;ML;Die-hard Reformer;High;MSun_Yunxuan;X
+9510989;Head of Government;Sun Yunxuan;1954;1970;1999;ML;Silent Workhorse;High;MSun_Yunxuan;X
+9510990;Minister of Armament;Sun Yunxuan;1946;1970;1999;ML;Administrative Genius;High;MSun_Yunxuan;X
+9510991;Head of Military Intelligence;Sun Yunxuan;1946;1970;1999;ML;Industrial Specialist;High;MSun_Yunxuan;X
+9510992;Head of State;Yang Yuting;1936;1961;1999;SC;Ruthless Powermonger;High;Kaiserreich Yang Yuting;X
+9510993;Head of Government;Yang Yuting;1936;1961;1999;SC;Backroom Backstabber;High;Kaiserreich Yang Yuting;X
+9510994;Minister of Armament;Yang Yuting;1936;1961;1999;SC;Military Entrepreneur;High;Kaiserreich Yang Yuting;X
+9510995;Head of Military Intelligence;Yang Yuting;1936;1961;1999;SC;Industrial Specialist;High;Kaiserreich Yang Yuting;X
+9510996;Chief of Staff;Yang Yuting;1936;1961;1999;SC;School of Fire Support;High;Kaiserreich Yang Yuting;X
+9510997;Chief of Army;Yang Yuting;1936;1961;1999;SC;Guns and Butter Doctrine;High;Kaiserreich Yang Yuting;X
+9510998;Head of State;Zhang Zuoxiang;1936;1956;1999;SC;Benevolent Gentleman;High;Zhang Zuoxiang;X
+9510999;Head of Government;Zhang Zuoxiang;1924;1956;1999;SC;Old General;High;Zhang Zuoxiang;X
+9511000;Chief of Army;Zhang Zuoxiang;1924;1956;1999;SC;Decisive Battle Doctrine;High;Zhang Zuoxiang;X
+9511001;Head of State;The Tsar Of All Russians;1936;1970;1999;SC;Popular Figurehead;High;unknownminister;X
+9511002;Head of State;The Tsar Of All Russians;1936;1970;1999;PA;Popular Figurehead;High;unknownminister;X
+9511003;Head of State;Under Russian Protectorate;1936;1970;1999;ML;Weary Stiffneck;High;rusprotectorate;X
+9511004;Head of State;Under Russian Protectorate;1936;1970;1999;PA;Weary Stiffneck;High;rusprotectorate;X
+9511005;Head of State;Zhang Zuolin;1924;1950;1999;PA;Stern Imperialist;High;Zhang Zuolin;X
+9511006;Head of Government;Zhang Zuolin;1936;1950;1999;PA;Pragmatic Statesman;High;Zhang Zuolin;X
+9511007;Chief of Staff;Zhang Zuolin;1936;1950;1999;PA;School of Mass Combat;High;Zhang Zuolin;X
+9511008;Head of State;Mo Dehui;1936;1968;1999;PA;Die-hard Reformer;High;MMo_Dehui;X
+9511009;Minister of Armament;Mo Dehui;1936;1968;1999;PA;Administrative Genius;High;MMo_Dehui;X
+9511010;Minister of Security;Mo Dehui;1936;1968;1999;PA;Man of the People;High;MMo_Dehui;X
+9511011;Head of Military Intelligence;Mo Dehui;1936;1968;1999;PA;Industrial Specialist;High;MMo_Dehui;X
+9511012;Head of State;Zhang Jinghui;1936;1960;1999;FA;Barking Buffoon;High;L250001;X
+9511013;Head of Government;Zhang Jinghui;1936;1960;1999;FA;Backroom Backstabber;High;L250001;X
+9511014;Minister of Armament;Zhang Jinghui;1936;1960;1999;FA;Military Entrepreneur;High;L250001;X
+9511015;Head of State;Zhang Xueliang;1936;1970;1999;FA;Reformist Soldierhos;High;Kaiserreich Zhang Xueliang;X
+9511016;Head of Government;Zhang Xueliang;1936;1970;1999;FA;Reformist Soldierhog;High;Kaiserreich Zhang Xueliang;X
+9511017;Minister of Armament;Zhang Xueliang;1936;1970;1999;FA;Reformer;High;Kaiserreich Zhang Xueliang;X
+9511018;Chief of Staff;Zhang Xueliang;1936;1970;1999;FA;School of Psychology;High;Kaiserreich Zhang Xueliang;X
+9511019;Chief of Army;Zhang Xueliang;1940;1970;1999;FA;Guns and Butter Doctrine;High;Kaiserreich Zhang Xueliang;X
+9511020;Chief of Air Force;Zhang Xueliang;1936;1970;1999;FA;Army Aviation Doctrine;High;Kaiserreich Zhang Xueliang;X
+9511021;Head of Government;Tang Yunchao;1945;1970;1999;LE;Ambitious Union Boss;High;MTang_Yunchao;X
+9511022;Head of Government;Yu Yifu;1945;1970;1999;LWR;Naive Optimist;High;MYu_Yifu;X
+9511023;Head of Military Intelligence;Yu Yifu;1936;1970;1999;LWR;Logistics Specialist;High;MYu_Yifu;X
+9511024;Head of Government;Yan Baohang;1937;1970;1999;SL;Pragmatic Statesman;High;MYan_Baohang;X
+9511025;Foreign Minister;Yan Baohang;1946;1970;1999;SL;Ideological Crusader;High;MYan_Baohang;X
+9511026;Head of Military Intelligence;Yan Baohang;1936;1970;1999;SL;Dismal Enigma;High;MYan_Baohang;X
+9511027;Head of Government;Fei Xiping;1950;1970;1999;SL;Naive Optimist;High;MFei_Xiping;X
+9511028;Minister of Security;Fei Xiping;1948;1970;1999;SL;Compassionate Gentleman;High;MFei_Xiping;X
+9511029;Head of Government;Ning Encheng;1946;1970;1999;ML;Silent Workhorse;High;MNing_Encheng;X
+9511030;Minister of Armament;Ning Encheng;1936;1970;1999;ML;Bank President;High;MNing_Encheng;X
+9511031;Head of Government;Wu Jinglian;1936;1944;1999;SC;Ambitious Union Boss;High;MWu_Jinglian;X
+9511032;Foreign Minister;Wu Jinglian;1936;1944;1999;SC;Biased Intellectual;High;MWu_Jinglian;X
+9511033;Minister of Armament;Wu Jinglian;1936;1944;1999;SC;Theoretical Scientist;High;MWu_Jinglian;X
+9511034;Head of Government;Zhai Wenxuan;1936;1950;1999;SC;Silent Workhorse;High;MZhai_Wenxuan;X
+9511035;Head of Government;Cao Rulin;1936;1966;1999;SC;Corporate Suit;High;MCao_Rulin;X
+9511036;Foreign Minister;Cao Rulin;1936;1966;1999;SC;Great Compromiser;High;MCao_Rulin;X
+9511037;Minister of Armament;Cao Rulin;1936;1966;1999;SC;Industrialiser;High;MCao_Rulin;X
+9511038;Minister of Security;Cao Rulin;1936;1966;1999;SC;Silent Lawyer;High;MCao_Rulin;X
+9511039;Head of Government;Zang Shiyi;1936;1960;1999;PA;Silent Workhorse;High;Zang Shiyi;X
+9511040;Minister of Security;Zang Shiyi;1936;1960;1999;PA;Compassionate Gentleman;High;Zang Shiyi;X
+9511041;Chief of Staff;Zang Shiyi;1936;1960;1999;PA;School of Defence;High;Zang Shiyi;X
+9511042;Head of Government;Sun Mingjiu;1949;1970;1999;PA;Political Protege;High;LSun_Mingjiu;X
+9511043;Minister of Security;Sun Mingjiu;1946;1970;1999;PA;Back Stabber;High;LSun_Mingjiu;X
+9511044;Head of Government;Yuan Jinkai;1936;1947;1999;FA;Smiling Oilman;High;MYuan_Jinkai;X
+9511045;Minister of Armament;Yuan Jinkai;1936;1947;1999;FA;Construction Magnate;High;MYuan_Jinkai;X
+9511046;Minister of Security;Yuan Jinkai;1936;1947;1999;FA;Prince of Terror;High;MYuan_Jinkai;X
+9511047;Head of Government;Yu Zhishan;1936;1957;1999;FA;Old General;High;LYu_Zhishan;X
+9511048;Foreign Minister;Yu Zhishan;1936;1957;1999;FA;General Staffer;High;LYu_Zhishan;X
+9511049;Minister of Security;Yu Zhishan;1938;1957;1999;FA;Crooked Kleptocrat;High;LYu_Zhishan;X
+9511050;Chief of Army;Yu Zhishan;1936;1957;1999;FA;Guns and Butter Doctrine;High;LYu_Zhishan;X
+9511051;Head of Government;Han Yunjie;1945;1970;1999;NS;Corporate Suit;High;MHan_Yunjie;X
+9511052;Minister of Armament;Han Yunjie;1939;1970;1999;NS;Corrupt Kleptocrat;High;MHan_Yunjie;X
+9511053;Foreign Minister;Zou Dapeng;1938;1970;1999;LWR;The Cloak N Dagger Schemer;High;MZou_Dapeng;X
+9511054;Head of Military Intelligence;Zou Dapeng;1936;1970;1999;LWR;Industrial Specialist;High;MZou_Dapeng;X
+9511055;Foreign Minister;Zhou Huan;1942;1970;1999;LWR;Great Compromiser;High;LZhou_Huan;X
+9511056;Minister of Security;Zhou Huan;1936;1970;1999;LWR;Man of the People;High;LZhou_Huan;X
+9511057;Head of Military Intelligence;Zhou Huan;1940;1970;1999;LWR;Political Specialist;High;LZhou_Huan;X
+9511058;Foreign Minister;Wang Jiazhen;1936;1970;1999;SD;Great Compromiser;High;MWang_Jiazhen;X
+9511059;Foreign Minister;Cai Yunsheng;1936;1960;1999;ML;Apologetic Clerk;High;MCai_Yunsheng;X
+9511060;Minister of Armament;Cai Yunsheng;1936;1960;1999;ML;Bank President;High;MCai_Yunsheng;X
+9511061;Foreign Minister;Yang Daguang;1936;1966;1999;SC;Biased Intellectual;High;MYang_Daguang;X
+9511062;Foreign Minister;Lü Yiwen;1936;1970;1999;SC;Great Compromiser;High;Lv I Wen;X
+9511063;Foreign Minister;Wang Zhuoran;1936;1970;1999;SC;Ideological Crusader;High;MWang_Zhuoran;X
+9511064;Foreign Minister;Wang Zhixiang;1936;1970;1999;SC;Apologetic Clerk;High;MWang_Zhixiang;X
+9511065;Minister of Security;Wang Zhixiang;1936;1970;1999;SC;Silent Lawyer;High;MWang_Zhixiang;X
+9511066;Foreign Minister;Guo Dequan;1941;1970;1999;SC;The Cloak N Dagger Schemer;High;LGuo_Dequan;X
+9511067;Head of Military Intelligence;Guo Dequan;1941;1970;1999;SC;Technical Specialist;High;LGuo_Dequan;X
+9511068;Foreign Minister;Liu Enge;1918;1952;1999;PA;Apologetic Clerk;High;MLiu_Enge;X
+9511069;Foreign Minister;Wang Yitang;1936;1952;1999;PA;Iron Fisted Brute;High;MWang_Yitang;X
+9511070;Minister of Armament;Wang Yitang;1936;1952;1999;PA;Corrupt Kleptocrat;High;MWang_Yitang;X
+9511071;Foreign Minister;Lü Ronghuan;1936;1965;1999;PA;Iron Fisted Brute;High;Lu Ronghuan;X
+9511072;Minister of Armament;Lü Ronghuan;1936;1965;1999;PA;Construction Magnate;High;Lu Ronghuan;X
+9511073;Minister of Security;Lü Ronghuan;1936;1965;1999;PA;Silent Lawyer;High;Lu Ronghuan;X
+9511074;Foreign Minister;Li Shaogeng;1936;1970;1999;FA;Apologetic Clerk;High;Li Shaogeng;X
+9511075;Minister of Security;Li Shaogeng;1936;1970;1999;FA;Crooked Kleptocrat;High;Li Shaogeng;X
+9511076;Foreign Minister;Wang Yintai;1936;1962;1999;FA;Ideological Crusader;High;MWang_Yintai;X
+9511077;Minister of Security;Wang Yintai;1936;1962;1999;FA;Silent Lawyer;High;MWang_Yintai;X
+9511078;Foreign Minister;Sun Qichang;1936;1960;1999;FA;The Cloak N Dagger Schemer;High;MSun_Qichang;X
+9511079;Minister of Armament;Sun Qichang;1936;1960;1999;FA;Resource Industrialist;High;MSun_Qichang;X
+9511080;Minister of Armament;Chen Xianzhou;1938;1969;1999;LE;Construction Magnate;High;MChen_Xianzhou;X
+9511081;Minister of Armament;Tang Yunchao;1936;1970;1999;LE;Industrialiser;High;MTang_Yunchao;X
+9511082;Minister of Armament;Gong Tianmin;1936;1970;1999;LWR;Bank President;High;MGong_Tianmin;X
+9511083;Minister of Armament;Zhao Shangzhi;1936;1970;1999;LWR;Military Entrepreneur;High;kai_zhaoshanxi;X
+9511084;Head of Military Intelligence;Zhao Shangzhi;1936;1970;1999;LWR;Political Specialist;High;kai_zhaoshanxi;X
+9511085;Minister of Armament;Lu Guangji;1936;1970;1999;LWR;Resource Industrialist;High;MLu_Guangji;X
+9511086;Minister of Armament;Lu Guangji;1936;1970;1999;PA;Resource Industrialist;High;MLu_Guangji;X
+9511087;Minister of Armament;Liu Lanbo;1945;1970;1999;LWR;Industrialiser;High;MLiu_Lanbo;X
+9511088;Head of Military Intelligence;Liu Lanbo;1945;1970;1999;LWR;Industrial Specialist;High;MLiu_Lanbo;X
+9511089;Minister of Armament;Liu Butong;1942;1970;1999;SD;Keynesian Economy;High;MLiu_Butong;X
+9511090;Minister of Security;Liu Butong;1942;1970;1999;SD;Crime Fighter;High;MLiu_Butong;X
+9511091;Minister of Armament;Ning Wu;1936;1970;1999;SL;Construction Magnate;High;MNing_Wu;X
+9511092;Minister of Security;Ning Wu;1936;1970;1999;SL;Crime Fighter;High;MNing_Wu;X
+9511093;Minister of Armament;Zang Qifang;1936;1964;1999;SL;Planned Economy Proponent;High;MZang_Qifang;X
+9511094;Minister of Armament;Gao Xibing;1936;1970;1999;ML;Mixed Economy;High;MGao_Xibing;X
+9511095;Minister of Armament;Lu Hefu;1941;1970;1999;ML;Theoretical Scientist;High;MHoff_Lu;X
+9511096;Minister of Armament;Fan Xudong;1936;1949;1999;SC;Industrial Chemist;High;MFan_Xudong;X
+9511097;Minister of Armament;Wang Shuhan;1936;1955;1999;SC;Construction Magnate;High;MWang_Shuhan;X
+9511098;Minister of Armament;Du Zhongyuan;1936;1967;1999;SC;Laissez-Faire Capitalist;High;MDu_Zhongyuan;X
+9511099;Minister of Armament;Liu Yifei;1936;1968;1999;SC;Resource Industrialist;High;LLiu_Yifei;X
+9511100;Minister of Armament;Zhang Shenfu (Xinfu);1941;1970;1999;SC;Industrial Chemist;High;MZhang_Shenfu;X
+9511101;Minister of Armament;Liu Zhe;1936;1954;1999;PA;Theoretical Scientist;High;MLiu_Zhe;X
+9511102;Minister of Armament;Peng Xian;1936;1959;1999;PA;Administrative Genius;High;MPeng_Xian;X
+9511103;Minister of Armament;Li Yichun;1936;1964;1999;PA;Motorisation Proponent;High;MLi_Yichun;X
+9511104;Minister of Armament;Yu Jingyuan;1937;1969;1999;PA;Military Entrepreneur;High;LYu_Jingyuan;X
+9511105;Minister of Security;Yu Jingyuan;1937;1969;1999;PA;Efficient Sociopath;High;LYu_Jingyuan;X
+9511106;Minister of Armament;Chen Jingwen;1946;1970;1999;PA;Battle Fleet Proponent;High;LChen_Jingwen;X
+9511107;Minister of Armament;Zhang Zongchang;1926;1946;1999;FA;Corrupt Kleptocrat;High;Kaiserreich Zhang Zongchang;X
+9511108;Minister of Security;Zhang Zongchang;1926;1946;1999;FA;Crooked Kleptocrat;High;Kaiserreich Zhang Zongchang;X
+9511109;Minister of Armament;Tang Yulin;1938;1949;1999;FA;Corrupt Kleptocrat;High;Kaiserreich Tang Yulin;X
+9511110;Minister of Security;Tang Yulin;1938;1949;1999;FA;Crooked Kleptocrat;High;Kaiserreich Tang Yulin;X
+9511111;Minister of Armament;Zhou Lian;1938;1954;1999;FA;Infantry Proponent;High;LZhou_Lian;X
+9511112;Minister of Armament;Wang Qingzhang;1936;1960;1999;FA;Construction Magnate;High;MWang_Qingzhang;X
+9511113;Chief of Navy;Wang Qingzhang;1936;1960;1999;FA;Merchant Navy Focus;High;MWang_Qingzhang;X
+9511114;Minister of Armament;Zhang Yanqing;1936;1964;1999;FA;Industrialiser;High;MZhang_Yanqing;X
+9511115;Minister of Security;Zhang Yanqing;1936;1964;1999;FA;Crime Fighter;High;MZhang_Yanqing;X
+9511116;Minister of Armament;Chi Zixiang;1936;1954;1999;NS;Laissez-Faire Capitalist;High;MChi_Zixiang;X
+9511117;Minister of Security;Li Zhaolin;1937;1970;1999;LE;Man of the People;High;Kaiserreich Li Zhaolin;X
+9511118;Minister of Security;Han Leran;1936;1968;1999;LWR;Media Magnate;High;MHan_Leran;X
+9511119;Minister of Security;Zhou Jingwen;1944;1970;1999;SD;Silent Lawyer;High;MZhou_Jingwen;X
+9511120;Minister of Security;Bai Xiqing;1945;1970;1999;SD;Health and Safety;High;MBai_Xiqing;X
+9511121;Minister of Security;Che Xiangchen;1937;1970;1999;SL;Man of the People;High;MChe_Xiangchen;X
+9511122;Minister of Security;Ding Jianxiu;1936;1954;1999;ML;Crime Fighter;High;MDing_Jianxiu;X
+9511123;Minister of Security;Wang Huayi;1936;1965;1999;ML;Compassionate Gentleman;High;MWang_Huayi;X
+9511124;Minister of Security;Zhang Xueming;1942;1970;1999;ML;Man of the People;High;LZhang_Xueming;X
+9511125;Minister of Security;Zhao Xinbo;1931;1951;1999;SC;Silent Lawyer;High;MZhao_Xinbo;X
+9511126;Minister of Security;Wu Liande;1922;1960;1999;SC;Health and Safety;High;MWu_Liande;X
+9511127;Minister of Security;Feng Hanqing;1936;1967;1999;SC;Crime Fighter;High;MFeng_Hanqing;X
+9511128;Minister of Security;Zhou Dawen;1937;1970;1999;SC;Media Magnate;High;MZhou_Dawen;X
+9511129;Head of Military Intelligence;Zhou Dawen;1937;1970;1999;SC;Technical Specialist;High;MZhou_Dawen;X
+9511130;Minister of Security;Yu Zhen;1936;1960;1999;PA;Crime Fighter;High;LYu_Zhen;X
+9511131;Minister of Security;Huang Xiansheng;1936;1964;1999;PA;Crime Fighter;High;LHuang_Xiansheng;X
+9511132;Minister of Security;Mei Gongren;1936;1968;1999;PA;Media Magnate;High;MMei_Gongren;X
+9511133;Minister of Security;Chang Yinhuai;1929;1951;1999;FA;Back Stabber;High;MChang_Yinhuai;X
+9511134;Minister of Security;Xing Shilian;1936;1955;1999;FA;Efficient Sociopath;High;L250009;X
+9511135;Minister of Security;Chen Xingya;1936;1959;1999;FA;Secret Police Chief;High;LChen_Xingya;X
+9511136;Minister of Security;Wang Zhiyou;1936;1970;1999;FA;Media Magnate;High;unknownminister;X
+9511137;Head of Military Intelligence;Wang Zhiyou;1940;1970;1999;FA;Technical Specialist;High;unknownminister;X
+9511138;Minister of Security;Gu Ciheng;1941;1970;1999;FA;Prince of Terror;High;MGu_Ciheng;X
+9511139;Minister of Security;Zhao Qiuhang;1936;1964;1999;NS;Secret Police Chief;High;L250005;X
+9511140;Head of Military Intelligence;Zhao Qiuhang;1936;1964;1999;NS;Counterintelligence Specialist;High;L250005;X
+9511141;Head of Military Intelligence;Su Ziyuan;1936;1970;1999;LE;Dismal Enigma;High;MSu_Ziyuan;X
+9511142;Head of Military Intelligence;Zou Baoxiang;1941;1970;1999;LWR;Political Specialist;High;MZou_Lufeng;X
+9511143;Head of Military Intelligence;Guo Weicheng;1942;1970;1999;LWR;Logistics Specialist;High;MGuo_Weicheng;X
+9511144;Head of Military Intelligence;Guan Yuheng;1936;1965;1999;SC;Counterintelligence Specialist;High;LGuan_Yuheng;X
+9511145;Head of Military Intelligence;Ying Detian;1936;1970;1999;PA;Political Specialist;High;MYing_Detian;X
+9511146;Head of Military Intelligence;Liang Hongzhi;1928;1947;1999;PA;Political Specialist;High;MLiang_Hongzhi;X
+9511147;Head of Military Intelligence;Wu Hanqing;1936;1965;1999;FA;Dismal Enigma;High;LWu_Hanqing;X
+9511148;Chief of Staff;Li Yanlu;1936;1970;1999;LWR;School of Psychology;High;MLi_Yanlu;X
+9511149;Chief of Army;Li Yanlu;1936;1970;1999;LWR;Doctrine of Autonomy;High;MLi_Yanlu;X
+9511150;Minister of Security;Li Yanlu;1936;1970;1999;LWR;Crime Fighter;High;MLi_Yanlu;X
+9511151;Chief of Staff;Zhang Zhiyi;1944;1970;1999;LWR;School of Fire Support;High;LZhang_Zhiyi;X
+9511152;Chief of Army;Zhang Zhiyi;1944;1970;1999;LWR;Innovative Artillery Officer;High;LZhang_Zhiyi;X
+9511153;Chief of Staff;Lü Zhengcao;1943;1970;1999;SD;Commando Doctrine Staff;High;kai_luzhegcao;X
+9511154;Chief of Army;Lü Zhengcao;1943;1970;1999;SD;Commando Doctrine Army;High;kai_luzhegcao;X
+9511155;Minister of Armament;Lü Zhengcao;1946;1970;1999;SD;Administrative Genius;High;kai_luzhegcao;X
+9511156;Head of Military Intelligence;Lü Zhengcao;1938;1970;1999;SD;Logistics Specialist;High;kai_luzhegcao;X
+9511157;Chief of Staff;Wu Keren;1936;1969;1999;SL;School of Fire Support;High;LWu_Keren;X
+9511158;Chief of Army;Wu Keren;1938;1969;1999;SL;Doctrine of Autonomy;High;LWu_Keren;X
+9511159;Minister of Armament;Wu Keren;1936;1970;1999;SL;Artillery Proponent;High;LWu_Keren;X
+9511160;Chief of Staff;He Zhuguo;1936;1969;1999;SL;School of Manoeuvre;High;L50091;X
+9511161;Chief of Army;He Zhuguo;1936;1969;1999;SL;Old Cavalry General;High;L50091;X
+9511162;Head of Military Intelligence;He Zhuguo;1936;1970;1999;SL;Logistics Specialist;High;L50091;X
+9511163;Chief of Staff;Li Duanhao;1932;1960;1999;ML;School of Fire Support;High;LLi_Duanhao;X
+9511164;Chief of Army;Li Duanhao;1936;1960;1999;ML;Decisive Battle Doctrine;High;LLi_Duanhao;X
+9511165;Chief of Staff;Wang Yizhe;1936;1970;1999;ML;School of Psychology;High;L50319;X
+9511166;Chief of Army;Wang Yizhe;1936;1970;1999;ML;Elastic Defence Doctrine;High;L50319;X
+9511167;Foreign Minister;Wang Yizhe;1936;1970;1999;ML;General Staffer;High;L50319;X
+9511168;Minister of Armament;Wang Yizhe;1936;1970;1999;ML;Infantry Proponent;High;L50319;X
+9511169;Chief of Staff;Wang Shuchang;1936;1960;1999;SC;School of Defence;High;Wang Shuchang;X
+9511170;Chief of Staff;Liu Handong;1938;1959;1999;PA;School of Fire Support;High;LLiu_Handong;X
+9511171;Chief of Staff;Yang Zhengzhi;1935;1970;1999;PA;School of Mass Combat;High;LYang_Zhengzhi;X
+9511172;Minister of Armament;Yang Zhengzhi;1927;1970;1999;PA;Infantry Proponent;High;LYang_Zhengzhi;X
+9511173;Chief of Staff;Zou Zuohua;1936;1970;1999;PA;School of Fire Support;High;L50295;X
+9511174;Chief of Army;Zou Zuohua;1936;1970;1999;PA;Innovative Artillery Officer;High;L50295;X
+9511175;Minister of Armament;Zou Zuohua;1936;1970;1999;PA;Artillery Proponent;High;L50295;X
+9511176;Chief of Staff;Feng Yong;1936;1970;1999;PA;School of Manoeuvre;High;Feng Yong;X
+9511177;Chief of Army;Feng Yong;1936;1970;1999;PA;Armoured Spearhead Doctrine;High;Feng Yong;X
+9511178;Chief of Air Force;Feng Yong;1936;1970;1999;PA;Air Superiority Doctrine;High;Feng Yong;X
+9511179;Minister of Armament;Feng Yong;1936;1970;1999;PA;Tank Proponent;High;Feng Yong;X
+9511180;Chief of Staff;Bao Wenyue;1936;1970;1999;PA;School of Mass Combat;High;Bao Wenyue;X
+9511181;Chief of Army;Bao Wenyue;1936;1970;1999;PA;Guns and Butter Doctrine;High;Bao Wenyue;X
+9511182;Chief of Staff;Xu Zuyi;1938;1970;1999;PA;School of Psychology;High;L50111;X
+9511183;Head of Military Intelligence;Xu Zuyi;1936;1970;1999;PA;Counterintelligence Specialist;High;L50111;X
+9511184;Chief of Staff;He Shili;1943;1970;1999;PA;School of Manoeuvre;High;LRobert_Ho_Shai_Lai;X
+9511185;Chief of Army;He Shili;1943;1970;1999;PA;Armoured Spearhead Doctrine;High;LRobert_Ho_Shai_Lai;X
+9511186;Foreign Minister;He Shili;1943;1970;1999;PA;General Staffer;High;LRobert_Ho_Shai_Lai;X
+9511187;Minister of Armament;He Shili;1943;1970;1999;PA;Tank Proponent;High;LRobert_Ho_Shai_Lai;X
+9511188;Head of Military Intelligence;He Shili;1943;1970;1999;PA;Logistics Specialist;High;LRobert_Ho_Shai_Lai;X
+9511189;Chief of Staff;Han Linchun;1936;1950;1999;FA;School of Fire Support;High;Han Linchun1926;X
+9511190;Minister of Armament;Han Linchun;1936;1950;1999;FA;Military Entrepreneur;High;Han Linchun1926;X
+9511191;Chief of Staff;Ji Xing;1936;1964;1999;FA;School of Mass Combat;High;L250007;X
+9511192;Chief of Army;Ji Xing;1936;1964;1999;FA;Static Defence Doctrine;High;L250007;X
+9511193;Chief of Staff;Hu Yukun;1943;1964;1999;FA;School of Defence;High;LHu_Yukun;X
+9511194;Chief of Staff;Zhang Wenzhu;1936;1970;1999;NS;School of Manoeuvre;High;LZhang_Wenzhu;X
+9511195;Chief of Army;Zhang Wenzhu;1936;1970;1999;NS;Old Cavalry General;High;LZhang_Wenzhu;X
+9511196;Chief of Army;Ji Yiqiao;1936;1970;1999;SL;Guns and Butter Doctrine;High;LJi_Yiqiao;X
+9511197;Chief of Army;Wan Yi;1947;1970;1999;SL;Combat Engineering Doctrine;High;L50327;X
+9511198;Minister of Armament;Wan Yi;1949;1970;1999;SL;Reformer;High;L50327;X
+9511199;Chief of Army;Liu Zhendong;1936;1968;1999;SC;Doctrine of Autonomy;High;L50201;X
+9511200;Chief of Army;Su Bingwen;1936;1970;1999;SC;Elastic Defence Doctrine;High;L50261;X
+9511201;Chief of Army;Wu Guangxin;1936;1946;1999;PA;Guns and Butter Doctrine;High;L153001;X
+9511202;Chief of Army;Tang Juwu;1939;1964;1999;PA;Elastic Defence Doctrine;High;Kaiserreich Tang Juwu;X
+9511203;Minister of Security;Tang Juwu;1936;1964;1999;PA;Man of the People;High;Kaiserreich Tang Juwu;X
+9511204;Chief of Army;Guo Jijiao;1937;1970;1999;PA;Decisive Battle Doctrine;High;Guo Jijiao;X
+9511205;Chief of Army;Wan Fulin;1936;1951;1999;FA;Elastic Defence Doctrine;High;L50305;X
+9511206;Chief of Army;Ma Zhanshan;1936;1951;1999;SC;Old Cavalry General;High;Kaiserreich Ma Zhanshan;X
+9511207;Chief of Navy;Zhao Chengjin;1944;1970;1999;SD;Riverine Warfare Doctrine;High;LZhao_Chengjin;X
+9511208;Chief of Navy;Zheng Daoji;1944;1970;1999;SL;Base Control Doctrine;High;L76354;X
+9511209;Chief of Navy;Fan Tengxiao;1936;1953;1999;ML;Merchant Navy Focus;High;MFan_Tengxiao;X
+9511210;Head of Military Intelligence;Fan Tengxiao;1936;1953;1999;ML;Naval Intelligence Specialist;High;MFan_Tengxiao;X
+9511211;Chief of Navy;Huang Xuyu;1936;1960;1999;ML;Open Seas Doctrine;High;LHuang_Xuyu;X
+9511212;Chief of Navy;Song E;1945;1970;1999;ML;Open Seas Doctrine;High;LSong_E;X
+9511213;Head of Military Intelligence;Song E;1945;1970;1999;ML;Naval Intelligence Specialist;High;LSong_E;X
+9511214;Chief of Navy;Wang Shize;1936;1962;1999;SC;Hydrographic Service Proponent;High;LWang_Shize;X
+9511215;Chief of Navy;Liu Guangkai;1945;1970;1999;SC;Decisive Naval Battle Doctrine;High;LLiu_Guangkai;X
+9511216;Minister of Armament;Liu Guangkai;1945;1970;1999;SC;Battle Fleet Proponent;High;LLiu_Guangkai;X
+9511217;Head of Military Intelligence;Liu Guangkai;1945;1970;1999;SC;Naval Intelligence Specialist;High;LLiu_Guangkai;X
+9511218;Chief of Navy;Song Changzhi;1947;1970;1999;SC;Power Projection Doctrine;High;LSong_Changzhi;X
+9511219;Chief of Navy;Zhang Xuesi;1947;1970;1999;SC;Indirect Approach Doctrine;High;L76353;X
+9511220;Chief of Navy;Xie Gangzhe;1936;1950;1999;PA;Coastal Defence Doctrine;High;LXie_Gangzhe;X
+9511221;Chief of Navy;Li Jinglin;1938;1950;1999;PA;Base Control Doctrine;High;Li Jinglin;X
+9511222;Chief of Navy;Liu Tianpu;1936;1955;1999;PA;Hydrographic Service Proponent;High;LLiu_Tianpu;X
+9511223;Chief of Navy;Ling Xiao;1936;1959;1999;PA;Decisive Naval Battle Doctrine;High;LLing_Xiao;X
+9511224;Chief of Navy;Cao Bingsen;1942;1970;1999;PA;Riverine Warfare Doctrine;High;L250039;X
+9511225;Chief of Air Force;Cao Bingsen;1944;1970;1999;PA;Naval Aviation Doctrine;High;L250039;X
+9511226;Chief of Navy;Lin Jianzhang;1936;1941;1999;FA;Decisive Naval Battle Doctrine;High;Lin Chienchang;X
+9511227;Chief of Navy;Dong Shien;1936;1949;1999;FA;Merchant Navy Focus;High;MDong_Shien;X
+9511228;Chief of Navy;Yin Zuoqian;1936;1964;1999;FA;Riverine Warfare Doctrine;High;L250032;X
+9511229;Chief of Navy;Shen Honglie;1936;1969;1999;FA;Open Seas Doctrine;High;MANShen Honglie;X
+9511230;Chief of Air Force;Shen Honglie;1936;1969;1999;FA;Naval Aviation Doctrine;High;MANShen Honglie;X
+9511231;Minister of Armament;Shen Honglie;1936;1969;1999;FA;Battle Fleet Proponent;High;MANShen Honglie;X
+9511232;Head of Military Intelligence;Shen Honglie;1936;1969;1999;FA;Naval Intelligence Specialist;High;MANShen Honglie;X
+9511233;Chief of Navy;Jiang Xiyuan;1941;1970;1999;FA;Coastal Defence Doctrine;High;LJiang_Xiyuan;X
+9511234;Chief of Air Force;Wu Kai;1949;1970;1999;SD;Army Aviation Doctrine;High;LWu_Kai;X
+9511235;Chief of Air Force;Gao Jiyi;1936;1964;1999;SC;Aviation Organizer;High;LGao_Jiyi;X
+9511236;Chief of Air Force;Gao Zhihang;1943;1970;1999;SC;Air Superiority Doctrine;High;L50376;X
+9511237;Chief of Air Force;Chen Yifan;1945;1970;1999;SC;Carpet Bombing Doctrine;High;LChen_Yifan;X
+9511238;Minister of Armament;Chen Yifan;1945;1970;1999;SC;Strategic Air Proponent;High;LChen_Yifan;X
+9511239;Chief of Air Force;Xu Huajiang;1948;1970;1999;SC;Tactical Aviation Doctrine;High;LXu_Huajiang;X
+9511240;Chief of Air Force;Zhang Linde;1949;1970;1999;SC;Vertical Envelopment Doctrine;High;LZhang_Linde;X
+9511241;Chief of Air Force;Zang Houwan;1936;1951;1999;PA;Army Aviation Doctrine;High;LZhang_Houwan;X
+9511242;Chief of Air Force;Bai Jingfeng;1936;1964;1999;PA;Army Aviation Doctrine;High;LBai_Jingfeng;X
+9511243;Chief of Air Force;Ge Shichang;1940;1970;1999;PA;Aviation Organizer;High;LGe_Shichang;X
+9511244;Minister of Armament;Ge Shichang;1940;1970;1999;PA;Air to Ground Proponent;High;LGe_Shichang;X
+9511245;Chief of Air Force;Liu Muchan;1945;1970;1999;FA;Air Defence Doctrine;High;unknown;X
+9511246;Chief of Air Force;Zhang Huanxiang;1936;1962;1999;FA;Air Defence Doctrine;High;LZhang_Huanxiang;X
+9511247;Foreign Minister;Wu Jin;1926;1948;1999;PA;Iron Fisted Brute;High;MWu_Jin;X
+9511248;Foreign Minister;Wen Shizhen;1936;1952;1999;FA;The Cloak N Dagger Schemer;High;MWen_Shizhen;X
+9511249;Minister of Armament;Wang Zhengfu;1921;1951;1999;SC;Resource Industrialist;High;MWang_Zhengfu;X
+9511250;Minister of Armament;Guan Jiyu;1948;1970;1999;SC;Bank President;High;MGuan_Jiyu;X
+9511251;Minister of Armament;Meng Guanghou;1948;1970;1999;SC;Mixed Economy;High;MMeng_Guanghou;X
+9511252;Minister of Armament;Wang Gongbin;1951;1970;1999;SC;Resource Industrialist;High;MWang_Gongbin;X
+9511253;Minister of Security;Yu Ruzhou;1948;1970;1999;PA;Health and Safety;High;MYu_Ruzhou;X
+9511254;Chief of Staff;Guan Xiangying;1936;1964;1999;LE;School of Psychology;High;LGuan_Xiangying;X
+9511255;Chief of Army;Guan Xiangying;1936;1964;1999;LE;Doctrine of Autonomy;High;LGuan_Xiangying;X
+9511256;Chief of Navy;Wang Xiaoming;1948;1970;1999;LWR;Coastal Defence Doctrine;High;LWang_Xiaoming;X
+9511257;Chief of Navy;Guan Shijie;1955;1970;1999;ML;Hydrographic Service Proponent;High;LGuan_Shijie;X
+9511258;Chief of Navy;Hou Chengda;1950;1970;1999;PA;Base Control Doctrine;High;LHou_Chengda;X
+9511259;Chief of Air Force;Liao Anbang;1948;1968;1999;SL;Air Defence Doctrine;High;LLiao_Anbang;X
+9511260;Head of State;Itagaki Seishiro;1936;1960;1999;FA;Stern Imperialist;Very High;LJAPItagakiSeishiro;X
+9511261;Minister of Security;Itagaki Seishiro;1936;1960;1999;FA;Prince of Terror;High;LJAPItagakiSeishiro;X
+9511262;Chief of Staff;Itagaki Seishiro;1936;1960;1999;FA;School of Psychology;High;LJAPItagakiSeishiro;X
+9511263;Head of State;Kishi Nobusuke;1936;1970;1999;NS;Stern Imperialist;High;MJAPKishi2;X
+9511264;Head of Government;Kishi Nobusuke;1936;1970;1999;NS;Local Tyrant;High;MJAPKishi2;X
+9511265;Minister of Armament;Kishi Nobusuke;1936;1970;1999;NS;Industrialiser;High;MJAPKishi2;X
+9511266;Head of Government;Hayashi Hirotaro;1936;1968;1999;FA;Naive Optimist;High;MHayashi_Hirotaro;X
+9511267;Minister of Armament;Hayashi Hirotaro;1936;1968;1999;FA;Theoretical Scientist;High;MHayashi_Hirotaro;X
+9511268;Head of Government;Matsuoka Yosuke;1936;1947;1999;NS;Corporate Suit;High;MJAPMatsuoka;X
+9511269;Minister of Armament;Matsuoka Yosuke;1936;1947;1999;NS;Resource Industrialist;High;MJAPMatsuoka;X
+9511270;Foreign Minister;Sugihara Chiune;1936;1970;1999;ML;Great Compromiser;High;MSugihara_Chiune;X
+9511271;Head of Military Intelligence;Sugihara Chiune;1936;1970;1999;ML;Political Specialist;High;MSugihara_Chiune;X
+9511272;Foreign Minister;Shiina Etsusaburo;1936;1970;1999;SC;Great Compromiser;High;MJAPShiina;X
+9511273;Minister of Armament;Shiina Etsusaburo;1936;1970;1999;SC;Planned Economy Proponent;High;MJAPShiina;X
+9511274;Head of Military Intelligence;Shiina Etsusaburo;1936;1970;1999;SC;Industrial Specialist;High;MJAPShiina;X
+9511275;Foreign Minister;Isogai Rensuke;1936;1967;1999;PA;General Staffer;High;LJAPIsogaiRensuke;X
+9511276;Minister of Armament;Isogai Rensuke;1936;1967;1999;PA;Infantry Proponent;High;LJAPIsogaiRensuke;X
+9511277;Minister of Armament;Aikawa Yoshisuke;1936;1967;1999;SC;Steel Magnate;High;MYoshisuke_Aikawa;X
+9511278;Minister of Armament;Furumi Tadayuki;1940;1970;1999;SC;Bank President;High;MFurumi_Tadayuki;X
+9511279;Minister of Armament;Yoneyama Kyuma;1936;1954;1999;PA;Motorisation Proponent;High;LJAPYoneyamaKyuma;X
+9511280;Minister of Armament;Sakatani Kiichi;1936;1957;1999;PA;Bank President;High;MSakatani_Kiichi;X
+9511281;Minister of Armament;Sogo Shinji;1936;1970;1999;PA;Construction Magnate;High;MSogo_Shinji;X
+9511282;Minister of Armament;Komoto Daisaku;1936;1956;1999;NS;Military Entrepreneur;High;Kaiserreich Daisaku Koumoto;X
+9511283;Head of Military Intelligence;Komoto Daisaku;1936;1956;1999;NS;Dismal Enigma;High;Kaiserreich Daisaku Koumoto;X
+9511284;Minister of Armament;Hoshino Naoki;1936;1970;1999;NS;Bank President;High;MJAPHoshino;X
+9511285;Minister of Security;Odachi Shigeo;1936;1956;1999;SC;Man of the People;High;MJAPOdachi2;X
+9511286;Minister of Security;Tomiya Kaneo;1936;1964;1999;FA;Efficient Sociopath;High;LTomiya_Kaneo;X
+9511287;Head of Military Intelligence;Miyake Mitsuharu;1936;1951;1999;FA;Logistics Specialist;High;LMiyake_Mitsuharu;X
+9511288;Head of Military Intelligence;Kita Seiichi;1932;1957;1999;FA;Dismal Enigma;High;LJAPKitaSeiichi;X
+9511289;Minister of Security;Doihara Kenji;1936;1958;1999;NS;Prince of Terror;High;LJAPDoiharaKenji;X
+9511290;Head of Military Intelligence;Doihara Kenji;1936;1958;1999;NS;Political Specialist;High;LJAPDoiharaKenji;X
+9511291;Chief of Staff;Nemoto Hiroshi;1938;1966;1999;SC;School of Defence;High;LJAPNemotoHiroshi;X
+9511292;Chief of Army;Nemoto Hiroshi;1941;1966;1999;SC;Elastic Defence Doctrine;High;LJAPNemotoHiroshi;X
+9511293;Chief of Staff;Iwakoshi Tsuneichi;1936;1946;1999;PA;School of Defence;High;LJAPIwakoshiTsuneichi;X
+9511294;Chief of Army;Iwakoshi Tsuneichi;1936;1946;1999;PA;Combat Engineering Doctrine;High;LJAPIwakoshiTsuneichi;X
+9511295;Head of Military Intelligence;Iwakoshi Tsuneichi;1936;1946;1999;PA;Technical Specialist;High;LJAPIwakoshiTsuneichi;X
+9511296;Chief of Staff;Ueda Kenkichi;1936;1955;1999;PA;School of Manoeuvre;High;LJAPUedaKenkichi;X
+9511297;Chief of Army;Ueda Kenkichi;1936;1955;1999;PA;Old Cavalry General;High;LJAPUedaKenkichi;X
+9511298;Chief of Staff;Ishiwara Kanji;1937;1954;1999;FA;School of Manoeuvre;High;LJAPIshiwaraKanji;X
+9511299;Head of Military Intelligence;Ishiwara Kanji;1936;1954;1999;FA;Logistics Specialist;High;LJAPIshiwaraKanji;X
+9511300;Chief of Staff;Murakami Keisaku;1937;1964;1999;FA;School of Mass Combat;High;LJAPMurakamiKeisaku;X
+9511301;Minister of Armament;Murakami Keisaku;1937;1964;1999;FA;Infantry Proponent;High;LJAPMurakamiKeisaku;X
+9511302;Chief of Staff;Kagesa Sadaaki;1940;1964;1999;FA;School of Fire Support;High;LJAPKagesaSadaaki;X
+9511303;Foreign Minister;Kagesa Sadaaki;1936;1964;1999;FA;General Staffer;High;LJAPKagesaSadaaki;X
+9511304;Head of Military Intelligence;Kagesa Sadaaki;1936;1964;1999;FA;Political Specialist;High;LJAPKagesaSadaaki;X
+9511305;Chief of Staff;Okamura Yasuji;1936;1967;1999;FA;School of Mass Combat;High;LJAPOkamuraYasuji;X
+9511306;Chief of Army;Okamura Yasuji;1936;1967;1999;FA;Decisive Battle Doctrine;High;LJAPOkamuraYasuji;X
+9511307;Chief of Staff;Wachi Takaji;1938;1970;1999;FA;School of Psychology;High;LJAPWachiTakaji;X
+9511308;Chief of Army;Matsui Takuro;1937;1969;1999;PA;Elastic Defence Doctrine;High;LJAPMatsuiTakuro;X
+9511309;Chief of Army;Kawata Suesaburo;1940;1970;1999;PA;Static Defence Doctrine;High;LKawata_Suesaburo;X
+9511310;Chief of Navy;Kawata Suesaburo;1940;1970;1999;PA;Riverine Warfare Doctrine;High;LKawata_Suesaburo;X
+9511311;Chief of Army;Takeshita Yoshiharu;1938;1970;1999;FA;Guns and Butter Doctrine;High;LTakeshita_Yoshiharu;X
+9511312;Head of Military Intelligence;Takeshita Yoshiharu;1936;1970;1999;FA;Counterintelligence Specialist;High;LTakeshita_Yoshiharu;X
+9511313;Chief of Navy;Sato Ichiro;1934;1958;1999;SC;Open Seas Doctrine;High;LJAPSatoIchiro;X
+9511314;Head of Military Intelligence;Sato Ichiro;1934;1958;1999;SC;Naval Intelligence Specialist;High;LJAPSatoIchiro;X
+9511315;Chief of Navy;Hibino Masaharu;1936;1950;1999;PA;Decisive Naval Battle Doctrine;High;LJAPHibinoMasaharu;X
+9511316;Chief of Navy;Tsuda Shizue;1934;1964;1999;PA;Coastal Defence Doctrine;High;LTsuda_Shizue;X
+9511317;Chief of Navy;Kobayashi Seizaburo;1935;1956;1999;FA;Power Projection Doctrine;High;LKobayashi_Seizaburo;X
+9511318;Chief of Air Force;Kobayashi Seizaburo;1935;1956;1999;FA;Naval Aviation Doctrine;High;LKobayashi_Seizaburo;X
+9511319;Chief of Air Force;Sakai Iori;1938;1970;1999;SC;Air Superiority Doctrine;High;LSakai_Iori;X
+9511320;Chief of Air Force;Abe Sadamu;1936;1962;1999;PA;Aviation Organizer;High;LAbe_Sadamu;X
+9511321;Minister of Armament;Abe Sadamu;1936;1962;1999;PA;Air to Ground Proponent;High;LAbe_Sadamu;X
+9511322;Head of Military Intelligence;Itahana Giichi;1936;1962;1999;PA;Technical Specialist;High;LJAPItahanaGiichi;X
+9511323;Chief of Army;Sato Saburo;1936;1964;1999;PA;Doctrine of Autonomy;High;LSato_Saburo1881;X
+9511324;Chief of Air Force;Hozoji Hisao;1936;1959;1999;FA;Army Aviation Doctrine;High;LHozoji_Hisao;X
+9511325;Head of State;Yan Xishan;1936;1961;1999;FA;Stern Imperialist;High;L50348;X
+9511326;Head of Government;Yan Xishan;1936;1961;1999;FA;Old General;High;L50348;X
+9511327;Foreign Minister;Yan Xishan;1936;1961;1999;FA;The Cloak N Dagger Schemer;High;L50348;X
+9511328;Minister of Armament;Yan Xishan;1936;1961;1999;FA;Planned Economy Proponent;High;L50348;X
+9511329;Head of Government;Fu Zuoyi;1936;1970;1999;SC;Pragmatic Statesman;High;L50085;X
+9511330;Foreign Minister;Fu Zuoyi;1936;1970;1999;SC;General Staffer;High;L50085;X
+9511331;Minister of Armament;Fu Zuoyi;1936;1970;1999;SC;Resource Industrialist;High;L50085;X
+9511332;Minister of Security;Fu Zuoyi;1936;1970;1999;SC;Compassionate Gentleman;High;L50085;X
+9511333;Chief of Army;Fu Zuoyi;1936;1970;1999;SC;Decisive Battle Doctrine;High;L50085;X
+9511334;Head of Government;Su Tiren;1938;1970;1999;PA;Political Protege;High;MSu_Tiren;X
+9511335;Foreign Minister;Su Tiren;1936;1970;1999;PA;Apologetic Clerk;High;MSu_Tiren;X
+9511336;Foreign Minister;Liang Huazhi;1936;1970;1999;FA;The Cloak N Dagger Schemer;High;MLiang_Huazhi;X
+9511337;Head of Military Intelligence;Liang Huazhi;1936;1970;1999;FA;Counterintelligence Specialist;High;MLiang_Huazhi;X
+9511338;Minister of Armament;Wang Xiang;1932;1955;1999;FA;Resource Industrialist;High;unknown;X
+9511339;Minister of Security;Yuan Qingzeng;1932;1970;1999;SC;Crime Fighter;High;MYuan_Qingzeng;X
+9511340;Minister of Security;Feng Sizhi;1929;1949;1999;FA;Secret Police Chief;High;MFeng_Sizhi;X
+9511341;Minister of Security;Zhang Peimei;1924;1950;1999;FA;Prince of Terror;High;MZhang_Peimei;X
+9511342;Chief of Staff;Lü Ruji;1945;1970;1999;SD;School of Manoeuvre;High;LLu_Ruji;X
+9511343;Chief of Staff;Guo Zongfen;1936;1969;1999;ML;School of Psychology;High;LGuo_Zongfen;X
+9511344;Chief of Army;Guo Zongfen;1936;1969;1999;ML;Doctrine of Autonomy;High;LGuo_Zongfen;X
+9511345;Chief of Staff;Zhu Shouguang;1929;1948;1999;SC;School of Fire Support;High;LZhu_Shouguang;X
+9511346;Chief of Staff;Xu Yongchang;1930;1959;1999;SC;School of Psychology;High;CHIXu Yongchang;X
+9511347;Chief of Army;Xu Yongchang;1930;1959;1999;SC;Guns and Butter Doctrine;High;CHIXu Yongchang;X
+9511348;Chief of Staff;Zhou Dai;1930;1970;1999;SC;School of Fire Support;High;LZhou_Dai;X
+9511349;Minister of Armament;Zhou Dai;1930;1970;1999;SC;Artillery Proponent;High;LZhou_Dai;X
+9511350;Chief of Staff;Rong Honglu;1936;1970;1999;SC;School of Defence;High;LRong_Honglu;X
+9511351;Chief of Staff;Dong Yingbin;1939;1960;1999;PA;School of Defence;High;Dong Yingbin;X
+9511352;Chief of Staff;Sun Chu;1936;1962;1999;PA;School of Psychology;High;L50264;X
+9511353;Chief of Staff;Wang Jingguo;1936;1958;1999;FA;School of Mass Combat;High;L50140;X
+9511354;Minister of Armament;Wang Jingguo;1936;1958;1999;FA;Infantry Proponent;High;L50140;X
+9511355;Chief of Army;Shang Zhen;1936;1970;1999;ML;Elastic Defence Doctrine;High;M503006;X
+9511356;Foreign Minister;Shang Zhen;1940;1970;1999;ML;Great Compromiser;High;M503006;X
+9511357;Chief of Army;Zhao Chengshou;1936;1966;1999;SC;Old Cavalry General;High;L50021;X
+9511358;Chief of Army;Yang Chengyuan;1936;1970;1999;SC;Combat Engineering Doctrine;High;LYang_Chengyuan;X
+9511359;Minister of Security;Yang Chengyuan;1942;1970;1999;SC;Man of the People;High;LYang_Chengyuan;X
+9511360;Chief of Army;Chu Xichun;1940;1970;1999;SC;Static Defence Doctrine;High;LChu_Xichun;X
+9511361;Minister of Security;Chu Xichun;1928;1970;1999;SC;Crime Fighter;High;LChu_Xichun;X
+9511362;Chief of Army;Yang Aiyuan;1930;1959;1999;PA;Static Defence Doctrine;High;L50337;X
+9511363;Chief of Navy;Wang Xifu;1938;1962;1999;SC;Merchant Navy Focus;High;MWang_Xifu;X
+9511364;Head of Military Intelligence;Wang Xifu;1937;1962;1999;SC;Logistics Specialist;High;MWang_Xifu;X
+9511365;Head of State;D.H.D.B.X. Aisin-Gioro Puyi;1936;1967;1999;SC;Popular Figurehead;High;M58001;X
+9511366;Head of State;D.H.D.B.X. Aisin-Gioro Puyi;1936;1967;1999;FA;Popular Figurehead;High;M58001;X

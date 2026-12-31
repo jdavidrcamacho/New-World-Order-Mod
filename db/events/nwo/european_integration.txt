@@ -367,11 +367,11 @@ deathdate = { day = 29 month = december year = 1999 }
 		command = { type = relation which = DFR value = 100 }
 		command = { type = relation which = ITA value = 100 }
 		command = { type = relation which = BEL value = 100 }
-		command = { type = relation which = DFR value = 100 }
+		command = { type = relation which = HOL value = 100 }
 		command = { type = make_puppet which = DFR }
 		command = { type = make_puppet which = ITA }
 		command = { type = make_puppet which = BEL }
-		command = { type = make_puppet which = DFR }
+		command = { type = make_puppet which = HOL }
 		command = { type = sleepevent which = 8232040 } # Formation of ECSC, the economic results will follow anyway
 		# Economic result of European integration
 		command = { type = trigger which = 8232051 }
@@ -793,7 +793,7 @@ event = {
 	country = FRA
 
 	name = EVT_8232031_NAME
-	desc = EVT_8232031_NAME
+	desc = EVT_8232031_DESC
 	picture = nwo\united_states_of_europe
 	style = 1
 
@@ -1283,6 +1283,7 @@ deathdate = { day = 29 month = december year = 1999 }
 		name = EVT_8232061_A
 		command = { type = dissent value = -2 }
 		command = { type = addcore which = 108 }
+		command = { type = addcore which = 109 }
 		command = { type = addcore which = 110 }
 		command = { type = addcore which = 111 }
 		command = { type = addcore which = 112 }
@@ -1291,7 +1292,6 @@ deathdate = { day = 29 month = december year = 1999 }
 		command = { type = addcore which = 115 }
 		command = { type = addcore which = 116 }
 		command = { type = addcore which = 117 }
-		command = { type = addcore which = 109 }
 		command = { type = addcore which = 118 }
 		command = { type = addcore which = 119 }
 		command = { type = addcore which = 120 }
@@ -1300,9 +1300,6 @@ deathdate = { day = 29 month = december year = 1999 }
 		command = { type = addcore which = 123 }
 		command = { type = addcore which = 124 }
 		command = { type = addcore which = 125 }
-		command = { type = addcore which = 1761 } #Saba Island?
-		command = { type = addcore which = 1762 } #Netherlands Antilles?
-		command = { type = addcore which = 1999 } #Paramaribo
 	}
 }
 
@@ -1416,17 +1413,52 @@ deathdate = { day = 29 month = december year = 1999 }
 		command = { type = guarantee which = UES where = SCH }
 		command = { type = guarantee which = SOV where = AUS }
 		command = { type = guarantee which = SOV where = SCH }
-		command = { type = addcore which = 169 }
-		command = { type = addcore which = 157 }
-		command = { type = addcore which = 163 }
-		command = { type = addcore which = 162 }
+		command = { type = addcore which = 126 }
+		command = { type = addcore which = 127 }
+		command = { type = addcore which = 128 }
+		command = { type = addcore which = 129 }
+		command = { type = addcore which = 130 }
+		command = { type = addcore which = 131 }
+		command = { type = addcore which = 132 }
+		command = { type = addcore which = 133 }
+		command = { type = addcore which = 134 }
+		command = { type = addcore which = 135 }
+		command = { type = addcore which = 136 }
+		command = { type = addcore which = 137 }
+		command = { type = addcore which = 138 }
+		command = { type = addcore which = 139 }
+		command = { type = addcore which = 140 }
+		command = { type = addcore which = 141 }
+		command = { type = addcore which = 142 }
+		command = { type = addcore which = 143 }
+		command = { type = addcore which = 144 }
+		command = { type = addcore which = 145 }
+		command = { type = addcore which = 146 }
+		command = { type = addcore which = 147 }
+		command = { type = addcore which = 148 }
+		command = { type = addcore which = 149 }
+		command = { type = addcore which = 150 }
+		command = { type = addcore which = 151 }
+		command = { type = addcore which = 152 }
 		command = { type = addcore which = 153 }
+		command = { type = addcore which = 154 }
 		command = { type = addcore which = 156 }
+		command = { type = addcore which = 157 }
+		command = { type = addcore which = 160 }
+		command = { type = addcore which = 162 }
+		command = { type = addcore which = 163 }
+		command = { type = addcore which = 169 }
 		command = { type = addcore which = 170 }
+		command = { type = addcore which = 171 }
 		command = { type = addcore which = 172 }
 		command = { type = addcore which = 173 }
-		command = { type = addcore which = 160 }
-		command = { type = addcore which = 171 }
+		command = { type = addcore which = 174 }
+		command = { type = addcore which = 175 }
+		command = { type = addcore which = 176 }
+		command = { type = addcore which = 177 }
+		command = { type = addcore which = 178 }
+		command = { type = addcore which = 179 }
+		command = { type = addcore which = 180 }
 	}
 }
 

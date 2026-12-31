@@ -98,3 +98,55 @@ U11;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 870096;Chief of Army;Claudine Chomat;1933;1995;1999;ST;Static Defence Doctrine;Very High;M2118;X
 870097;Chief of Navy;Charles Tillon;1933;1993;1999;ST;Decisive Naval Battle Doctrine;Very High;M2180;X
 870098;Chief of Air Force;Charles Tillon;1933;1993;1999;ST;Naval Aviation Doctrine;Very High;M2180;X
+9517603;Head of Government;Albert Kesselring;1936;1964;1999;NS;Old General;Medium;Albert_Kesselring;X
+9517604;Head of State;Alfons Goppel;1936;1964;1999;FA;Barking Buffoon;Medium;Alfons_Goppel;X
+9517605;Head of State;Wilhelm Hoegner;1936;1964;1999;NS;Pig-headed Isolationist;Medium;Wilhelm_Hoegner;X
+9517606;Head of Government;Wilhelm Hoegner;1936;1964;1999;PA;Backroom Backstabber;Medium;Wilhelm_Hoegner;X
+9517607;Minister of Security;Franz Ritter von Epp;1936;1964;1999;NS;Prince of Terror;Medium;Franz_Ritter_von_Epp;X
+9517608;Chief of Staff;Alfred Jodl;1936;1964;1999;NS;School of Mass Combat;Medium;Alfred_Jodl;X
+9517609;Chief of Army;Albert Kesselring;1936;1964;1999;NS;Decisive Battle Doctrine;High;Albert_Kesselring;X
+9517610;Minister of Security;Richard Baer;1936;1964;1999;NS;Prince of Terror;Medium;Richard_Baer;X
+9517611;Chief of Air Force;Rudolf Freherr Von Moreau;1936;1964;1999;NS;Army Aviation Doctrine;Medium;Rudolf_Freherr_Von_Moreau;X
+9517612;Minister of Armament;Anton Drexler;1936;1964;1999;FA;Corrupt Kleptocrat;Medium;Anton_Drexler;X
+9517613;Head of Government;Dietrich Eckart;1936;1964;1999;FA;Ambitious Union Boss;Medium;Dietrich_Eckart;X
+9517614;Head of State;Franz Gürtner;1936;1964;1999;ML;Ruthless Powermonger;Medium;Franz_Gurtner;X
+9517615;Foreign Minister;Heinrich Himmler;1936;1964;1999;NS;Ideological Crusader;Medium;Heinrich_Himmler;X
+9517616;Minister of Security;Gottfried Feder;1936;1964;1999;NS;Prince of Terror;Medium;Gottfried_Feder;X
+9517617;Minister of Security;Josef Kramer;1936;1964;1999;NS;Prince of Terror;Medium;Josef_Kramer;X
+9517618;Chief of Staff;Albert Forster;1936;1964;1999;FA;School of Psychology;Medium;Albert_Forster;X
+9517619;Foreign Minister;Albert Krebs;1936;1964;1999;NS;Iron Fisted Brute;Medium;Albert_Krebs;X
+9517620;Minister of Security;Heinrich Müller;1936;1964;1999;NS;Prince of Terror;Medium;Heinrich_Muller;X
+9517621;Head of State;Ludwig Erhard;1936;1964;1999;SL;Die-hard Reformer;Medium;Ludwig_Erhard;X
+9517622;Minister of Security;Hermann Höcherl;1936;1964;1999;SL;Man of the People;Medium;Hermann_Hocherl;X
+9517623;Head of Government;Richard Stücklen;1936;1964;1999;SL;Political Protege;Medium;Richard_Stucklen;X
+9517624;Foreign Minister;Gregor Strasser;1936;1964;1999;NS;Iron Fisted Brute;Medium;Gregor_Strasser;X
+9517625;Minister of Armament;Werner Dollinger;1936;1964;1999;SL;Resource Industrialist;Medium;Werner_Dollinger;X
+9517626;Head of Military Intelligence;Otto Strasser;1936;1964;1999;PA;Logistics Specialist;Medium;Otto_Strasser;X
+9517627;Head of Military Intelligence;Franz Halder;1936;1964;1999;ML;Political Specialist;Medium;Franz_Halder;X
+9517628;Chief of Staff;Alois Niederalt;1936;1964;1999;SL;School of Manoeuvre;Medium;Alois_Niederalt;X
+9517629;Chief of Navy;Franz Ziereis;1936;1964;1999;NS;Base Control Doctrine;Medium;Franz_Ziereis;X
+9517630;Chief of Air Force;Hermann Göring;1963;1964;1999;NS;Army Aviation Doctrine;Medium;Kaiserreich Göring;X
+9517631;Head of Government;Karl Fiehler;1936;1964;1999;NS;Old General;Medium;Karl_Fiehler;X
+9517632;Minister of Armament;Karl Fiehler;1936;1964;1999;NS;Military Entrepreneur;Medium;Karl_Fiehler;X
+9517633;Chief of Staff;Karl Fiehler;1936;1964;1999;NS;School of Mass Combat;Medium;Karl_Fiehler;X
+9517634;Chief of Navy;Wilhelm Marschall;1936;1964;1999;NS;Open Seas Doctrine;Medium;Wilhelm_Marschall;X
+9517635;Head of State;Eugen Levine;1936;1964;1999;LE;Die-hard Reformer;Medium;Eugen Levine;X
+9517636;Head of Government;Kurt Eisner;1936;1964;1999;LE;Ambitious Union Boss;Medium;Kurt Eisner;X
+9517637;Foreign Minister;Hans Vogel;1936;1964;1999;LE;Great Compromiser;High;kaiserreich hansvogel;X
+9517638;Minister of Security;Gustav Noske;1936;1964;1999;LE;Crime Fighter;High;kaiserreich gustavnoske;X
+9517639;Head of Military Intelligence;Gustav Noske;1936;1964;1999;LE;Logistics Specialist;High;kaiserreich gustavnoske;X
+9517640;Minister of Armament;Bertolt Brecht;1936;1964;1999;LE;Infantry Proponent;High;kaiserreich bertoltbrecht;X
+9517641;Chief of Staff;Erwin Jollasse;1936;1964;1999;LE;School of Manoeuvre;High;Erwin Jollasse;X
+9517642;Chief of Army;Hans Kahle;1936;1964;1999;LE;Decisive Battle Doctrine;Very High;Hans Kahle;X
+9517643;Chief of Navy;Otto Groos;1936;1964;1999;LE;Open Seas Doctrine;Very High;unknownminister;X
+9517644;Chief of Air Force;Willi Bredel;1936;1964;1999;LE;Carpet Bombing Doctrine;Very High;Willi Bredel;X
+9517645;Head of State;Fritz Schäffer;1936;1964;1999;SC;Benevolent Gentleman;Medium;U11Fri;X
+9517646;Head of Government;Gustav Ritter von Kahr;1936;1964;1999;SC;Flamboyant Tough Guy;Medium;U11Rit;X
+9517647;Minister of Security;Heinrich Oswald;1936;1964;1999;SC;Crime Fighter;High;U11Hei;X
+9517648;Chief of Staff;Konrad Krafft von Dellmensingen;1936;1964;1999;PA;School of Mass Combat;Medium;U11Kon;X
+9517649;Chief of Army;Konrad Krafft von Dellmensingen;1936;1964;1999;PA;Decisive Battle Doctrine;High;U11Kon;X
+9517650;Head of Military Intelligence;Rudolf Graf von Marogna-Redwitz;1936;1964;1999;SC;Logistics Specialist;Medium;U11Rud;X
+9517651;Foreign Minister;Max von Lebsche;1936;1964;1999;SC;Apologetic Clerk;High;U11Max;X
+9517652;Minister of Armament;Rudolf Kanzler;1936;1964;1999;PA;Military Entrepreneur;Medium;U11Kan;X
+9517653;Chief of Navy;Georg Enoch Freiherr von und zu Guttenberg;1936;1964;1999;SC;Base Control Doctrine;Medium;U11Geo;X
+9517654;Minister of Security;Michael von Faulhaber;1936;1970;1999;PA;Compassionate Gentleman;Very High;unknownminister;X

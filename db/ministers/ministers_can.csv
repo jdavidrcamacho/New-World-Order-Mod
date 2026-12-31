@@ -299,3 +299,76 @@ CAN;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 220395;Chief of Air Force;Donald McNaughton;1986;1999;1999;ML;Army Aviation Doctrine;High;Unknown;X
 220396;Chief of Air Force;Larry A. Ashley;1985;1995;1995;ML;Naval Aviation Doctrine;Very High;Unknown;X
 220397;Chief of Air Force;Fred Sutherland;1988;2020;2020;ML;Air Superiority Doctrine;Very High;M220397;X
+9501918;Chief of Army;J.F.C Fuller;1936;1970;1999;PA;Armoured Spearhead Doctrine;Very High;CAN_Fuller;X
+9501919;Chief of Staff;J.F.C Fuller;1936;1970;1999;PA;School of Manoeuvre;Very High;CAN_Fuller;X
+9501920;Minister of Security;Agnes Macphail;1936;1970;1999;SD;Compassionate Gentleman;Very High;CAN_Macphail;X
+9501921;Minister of Security;Stuart Garson;1936;1970;1999;SL;Crime Fighter;Very High;CAN_Garson;X
+9501922;Head of Military Intelligence;Mitchell Hepburn;1936;1970;1999;SL;Political Specialist;Very High;CAN_Hepburn;X
+9501923;Minister of Armament;Alphonse Fournier;1936;1970;1999;SL;Industrialiser;Very High;CAN_Fournier;X
+9501924;Head of Government;Thomas A. Crerar;1936;1970;1999;SL;Happy Amateur;Very High;M45070;X
+9501925;Foreign Minister;Anthony Eden;1936;1970;1977;PA;Ideological Crusader;Very High;unknownminister;X
+9501926;Minister of Security;H. Harmsworth, Viscount Rothermere;1936;1941;1941;FA;Back Stabber;Very High;CAN_Rothermere;X
+9501927;Minister of Armament;H. Harmsworth, Viscount Rothermere;1936;1941;1941;FA;Strategic Air Proponent;Very High;CAN_Rothermere;X
+9501928;Minister of Armament;Robert Manion;1936;1964;1999;SC;Industrialiser;Very High;M45037;X
+9501929;Minister of Armament;John Bracken;1936;1964;1999;SC;Military Entrepreneur;High;M45038;X
+9501930;Foreign Minister;Newton Wesley Rowell;1936;1941;1999;ML;Ideological Crusader;High;M45044;X
+9501931;Head of Military Intelligence;Ormonde Winter;1936;1962;1962;FA;O;Very High;CAN_Winter;X
+9501932;Minister of Armament;C.D. Howe;1936;1964;1999;ML;The Minister For Everything;Very High;M45057;X
+9501933;Minister of Armament;John Ross Taylor;1936;1964;1999;FA;Corrupt Kleptocrat;Very Low;unknownminister;X
+9501934;Minister of Security;George Eulas Foster;1940;1964;1999;ML;Crime Fighter;Medium;unknownminister;X
+9501935;Minister of Security;Thomas A. Crerar;1936;1964;1999;SL;Man of the People;Very High;M45070;X
+9501936;Minister of Security;Robert Manion;1938;1964;1999;SC;Silent Lawyer;Medium;M45037;X
+9501937;Chief of Staff;Thomas Victor Anderson;1936;1964;1999;ML;School of Defence;High;M45099;X
+9501938;Chief of Staff;Kenneth Stuart;1936;1964;1999;ML;School of Mass Combat;Very High;M45086;X
+9501939;Foreign Minister;Sidney Earle Smith;1936;1959;1999;SC;Biased Intellectual;Very High;CAN_EarleSmith;X
+9501940;Chief of Army;Thomas Victor Anderson;1936;1964;1999;ML;Static Defence Doctrine;High;M45099;X
+9501941;Chief of Army;Kenneth Stuart;1936;1964;1999;ML;Decisive Battle Doctrine;Very High;M45086;X
+9501942;Head of State;John Baron Tweedsmuir;1936;1964;1999;SC;Benevolent Gentleman;High;unknownminister;X
+9501943;Chief of Army;Harold Alexander;1936;1964;1999;SC;Static Defence Doctrine;High;L1006;X
+9501944;Foreign Minister;Charles Vincent Massey;1936;1970;1999;ML;Great Compromiser;Very High;CAN_Massey;X
+9501945;Minister of Armament;William Charles Good;1936;1970;1999;SD;Resource Industrialist;Very High;CAN_Good;X
+9501946;Foreign Minister;H. H. Stevens;1936;1970;1999;PA;Iron Fisted Brute;Very High;CAN_Stevens;X
+9501947;Head of Military Intelligence;Humphrey Mitchell;1936;1970;1999;SD;Political Specialist;Very High;CAN_Mitchell;X
+9501948;Minister of Armament;Kingsley Wood;1936;1954;1954;PA;Bank President;Very High;CAN_Wood;X
+9501949;Minister of Security;Maxwell Knight;1936;1968;1968;PA;Crime Fighter;Very High;M1094;X
+9501950;Head of Military Intelligence;Maxwell Knight;1936;1968;1968;PA;Logistics Specialist;Very High;M1094;X
+9501951;Chief of Staff;Harold Alexander;1936;1964;1999;SC;School of Defence;High;L1006;X
+9501952;Head of State;H.R.M. George V;1936;1964;1999;PA;Weary Stiffneck;High;unknownminister;X
+9501953;Head of State;H.R.M. Edward VIII;1936;1964;1999;FA;Revanchist Monarch;High;M1011;X
+9501954;Head of State;H.R.M. Edward VIII;1936;1964;1999;PA;Revanchist Monarch;High;M1011;X
+9501955;Head of State;H.R.M. Edward VIII;1936;1964;1999;SC;Revanchist Monarch;High;M1011;X
+9501956;Head of State;H.R.M. Edward VIII;1936;1964;1999;SL;Revanchist Monarch;High;M1011;X
+9501957;Head of State;H.R.M. Edward VIII;1936;1964;1999;ML;Revanchist Monarch;High;M1011;X
+9501958;Head of State;H.R.M. Edward VIII;1936;1964;1999;SD;Revanchist Monarch;High;M1011;X
+9501959;Chief of Staff;Sir Edmund Ironside;1936;1964;1999;SC;School of Manoeuvre;High;M1118;X
+9501960;Chief of Staff;Claude Auchinleck;1936;1964;1999;SC;School of Fire Support;High;Auchinleck;X
+9501961;Chief of Staff;Georges Vanier;1936;1964;1999;PA;School of Psychology;High;L52072;X
+9501962;Chief of Air Force;William Avery Bishop;1937;1964;1999;PA;Air Superiority Doctrine;High;L52099;X
+9501963;Chief of Navy;Sir Ernle Chatfield;1936;1964;1999;SC;Decisive Naval Battle Doctrine;High;unknownminister;X
+9501964;Chief of Navy;Sir Roger Backhouse;1936;1940;1999;SC;Decisive Naval Battle Doctrine;High;M1137;X
+9501965;Chief of Navy;Dudley Pound;1937;1964;1999;SC;Open Seas Doctrine;Very High;unknownminister;X
+9501966;Head of State;Prince Albert;1936;1964;1999;ML;Benevolent Gentleman;High;M1033;X
+9501967;Head of State;Robert Brooke-Popham;1936;1964;1999;SC;Weary Stiffneck;High;L1051;X
+9501968;Head of State;Georges Vanier;1936;1964;1999;SC;Resigned Generalissimo;High;L52072;X
+9501969;Head of State;Frederick Banting;1936;1964;1999;ML;Popular Figurehead;High;kaissereich_CAN_Frederick_Banting;X
+9501970;Minister of Armament;C.B. MacPherson;1940;1964;1999;ML;Laissez-Faire Capitalist;High;KaiMacpherson;X
+9501971;Head of Government;Sir Ernest Manning;1942;1964;1999;FA;Political Protege;Medium;Kaiserreich_Manning;X
+9501972;Foreign Minister;Sir Ernest Manning;1942;1964;1999;FA;Ideological Crusader;Medium;Kaiserreich_Manning;X
+9501973;Head of Government;Sir Donald Fleming;1950;1964;1999;SC;Corporate Suit;High;Kaiserreich_Fleming;X
+9501974;Foreign Minister;Sir Donald Fleming;1950;1964;1999;SC;Biased Intellectual;High;Kaiserreich_Fleming;X
+9501975;Minister of Armament;C.H. Douglas;1936;1964;1999;PA;Administrative Genius;Very High;Kaiserreich_Douglas;X
+9501976;Minister of Security;John Hargrave;1936;1964;1999;FA;Efficient Sociopath;Medium;Kaiserreich_Hargrave;X
+9501977;Head of Government;Sir Murdoch Alexander MacPherson;1944;1964;1999;SC;Silent Workhorse;High;Kaiserreich_Macpherson;X
+9501978;Foreign Minister;Sir Murdoch Alexander MacPherson;1944;1964;1999;SC;Iron Fisted Brute;High;Kaiserreich_Macpherson;X
+9501979;Minister of Armament;Sir Stephen Leacock;1936;1964;1999;SC;Resource Industrialist;Very High;Kaiserreich_Leacock;X
+9501980;Foreign Minister;Sir George A. Drew;1950;1964;1999;SC;Ideological Crusader;High;Kaiserreich_Drew;X
+9501981;Head of Government;Sir George A. Drew;1950;1964;1999;SC;Backroom Backstabber;High;Kaiserreich_Drew;X
+9501982;Minister of Armament;Sir Donald Fleming;1950;1964;1999;SC;Laissez-Faire Capitalist;Medium;Kaiserreich_Fleming;X
+9501983;Foreign Minister;Sir William Aberhart;1936;1964;1999;FA;Ideological Crusader;Low;Kaiserreich_Aberhart;X
+9501984;Head of Government;Sir William Aberhart;1936;1964;1999;FA;Flamboyant Tough Guy;High;Kaiserreich_Aberhart;X
+9501985;Chief of Staff;Arthur Currie;1936;1964;1999;SC;School of Fire Support;High;kaiserreich_Currie;X
+9501986;Chief of Army;Arthur Currie;1936;1964;1999;SC;Decisive Battle Doctrine;High;kaiserreich_Currie;X
+9501987;Chief of Staff;Archibald Montgomery-Massingberd;1936;1964;1999;SC;School of Defence;High;kaiserreich_Montgomery-Massingberdy;X
+9501988;Chief of Army;Georges Vanier;1936;1964;1999;SC;Elastic Defence Doctrine;Very High;L52072;X
+9501989;Minister of Armament;Samuel McLaughlin;1930;1945;1999;FA;Industrial Paternalist;High;MRobert_Samuel_McLaughlin;X
+9599010;Minister of Armament;Andrew McNaughton;1940;1967;1999;ML;rearmament industrialist;High;L52044;X

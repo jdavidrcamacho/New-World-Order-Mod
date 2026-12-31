@@ -48,3 +48,11 @@ ARG;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 1650002;Chincul SACAIFI;T1650002;2;1972;2000;rt_user_1;aeronautics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 1650003;Cicaré Helicópteros S.A.;T1650003;3;1972;2000;rt_user_1;aeronautics;avionics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 1650004;Escuela Militar;T422;3;1900;1970;training;small_unit_tactics;artillery;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000080;Fabrica Argentina de Aviones;T1650002;6;1943;2000;aeronautics;fighter_design;bomber_design;mechanics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000081;Aldo Zeoli;T1650002;5;1953;2000;aeronautics;rocketry;electronics;technical_efficiency;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000082;Astilleros Alianza;100014;3;1930;2000;naval_engineering;naval_artillery;electronics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000083;Astilleros y Fabricas Navales del Estado;100014;5;1953;2000;naval_engineering;naval_artillery;submarine_design;chemistry;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000084;Escuela Superior Tecnica;100014;4;1930;2000;chemistry;general_equipment;training;management;small_unit_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000085;Fabrica Militar Villa Maria;100014;4;1937;2000;artillery;chemistry;general_equipment;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000086;Industrias Kaiser Argentina;100010;4;1953;2000;mechanics;general_equipment;training;technical_efficiency;vehicle_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000087;Altos Hornos Zapla;100009;5;1944;2000;mechanics;general_equipment;industrial_engineering;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

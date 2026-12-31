@@ -57,3 +57,47 @@ U17;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 900055;Chief of Army;Albert De Coninck;1945;2006;2007;ST;Decisive Battle Doctrine;Very High;U17-5;X
 900056;Chief of Navy;Albert De Coninck;1945;2006;2007;ST;Indirect Approach Doctrine;Very High;U17-5;X
 900057;Chief of Air Force;Albert De Coninck;1945;2006;2007;ST;Air Superiority Doctrine;Very High;U17-5;X
+9517956;Head of State;Lewis Valentine;1936;1964;1999;SD;Die-hard Reformer;Medium;Lewis_Valentine;x
+9517957;Head of Government;David Lloyd George;1936;1964;1999;SC;Ambitious Union Boss;Medium;David_Lloyd_George;x
+9517958;Minister of Armament;Edward Prosser Rhys;1936;1964;1999;SD;Resource Industrialist;Medium;Edward_Prosser_Rhys;x
+9517959;Minister of Security;Mai Roberts;1936;1964;1999;SD;Man of the People;Medium;Mai_Roberts;x
+9517960;Head of Military Intelligence;Saunders Lewis;1936;1964;1999;SD;Political Specialist;Medium;Saunders_Lewis;x
+9517961;Chief of Staff;Jim Griffiths;1936;1964;1999;SC;school of defence;Medium;Jim_Griffiths;x
+9517962;Chief of Army;Ambrose Bebb;1936;1964;1999;FA;static defence doctrine;Medium;Ambrose_Bebb;x
+9517963;Chief of Navy;H. R. Jones;1936;1964;1999;SD;Base Control Doctrine;Medium;H_R_Jones;x
+9517964;Chief of Air Force;David John Williams;1936;1964;1999;SD;Air Superiority Doctrine;Medium;David_John_Williams;x
+9517965;Head of State;David Lloyd George;1936;1964;1999;SC;Stern Imperialist;Medium;David_Lloyd_George;x
+9517966;Head of Government;Lady Megan Lloyd George;1936;1964;1999;SD;Ambitious Union Boss;Medium;Lady_Megan_Lloyd_George;x
+9517967;Foreign Minister;Bertrand Russell;1936;1964;1999;SL;Biased Intellectual;Medium;Bertrand_Russell;x
+9517968;Minister of Armament;Kate Roberts;1936;1964;1999;SD;Air to Ground Proponent;Medium;Kate_Roberts;x
+9517969;Minister of Security;Ernest Jones;1936;1964;1999;LWR;Man of the People;Medium;Ernest_Jones;x
+9517970;Head of Military Intelligence;Elizabeth Andrews;1936;1964;1999;LWR;Political Specialist;Medium;Kaiserreich elizabeth andrews;x
+9517971;Chief of Staff;Aneurin Bevan;1936;1964;1999;SL;school of defence;Medium;Aneurin_Bevan;x
+9517972;Chief of Navy;Edward Prosser Rhys;1936;1964;1999;SD;Decisive Naval Battle Doctrine;Medium;Edward_Prosser_Rhys;x
+9517973;Foreign Minister;Viscountess Rhondda;1936;1964;1999;SL;General Staffer;Medium;Viscountess_Rhondda;x
+9517974;Foreign Minister;Idris Cox;1936;1964;1999;PA;Great Compromiser;Medium;unknown;x
+9517975;Minister of Armament;Dai Dan Evans;1936;1964;1999;LWR;Military Entrepreneur;Medium;Dai_Dan_Evans;x
+9517976;Minister of Security;Harry Pollitt;1936;1964;1999;PA;Prince of Terror;Medium;Harry_Pollitt;x
+9517977;Chief of Staff;Ernest Jones;1936;1964;1999;LWR;School of Manoeuvre;Medium;Ernest_Jones;x
+9517978;Chief of Army;Harry Pollitt;1936;1964;1999;PA;Decisive Battle Doctrine;Medium;Harry_Pollitt;x
+9517979;Head of State;S.K.M. Rupprecht I;1936;1964;1999;PA;german aristocrat;High;kaiserreich rupprechtIvW;x #German Govt.
+9517980;Head of Government;Saunders Lewis;1936;1964;1999;PA;Flamboyant Tough Guy;High;Saunders Lewis;x #German Govt.
+9517981;Head of Military Intelligence;T. E. Nicholas;1936;1964;1999;PA;Undistinguished Suit;Medium;T_E_Nicholas;x #German Govt.
+9517982;Minister of Armament;Hugh Dalton;1936;1964;1999;PA;Resource Industrialist;Medium;Hugh_Dalton;x #German Govt.
+9517983;Chief of Staff;Henry Weale;1936;1964;1999;PA;school of defence;Medium;Henry_Weale;x #German Govt.
+9517984;Chief of Army;Tasker Watkins;1936;1964;1999;PA;Decisive Battle Doctrine;Medium;Tasker_Watkins;x #German Govt.
+9517985;Chief of Navy;Bernard Warburton-Lee;1936;1964;1999;PA;Decisive Naval Battle Doctrine;Medium;Bernard_Warburton-Lee;x #German Govt.
+9517986;Chief of Air Force;Will Paynter;1936;1964;1999;PA;Air Superiority Doctrine;Medium;Will_Paynter;x #German Govt.
+9517987;Head of Government;Huw T. Edwards;1936;1964;1999;LWR;Naive Optimist;High;Kaiserreich huwtedwards;x
+9517988;Head of State;Niclas y Glais;1936;1964;1999;LE;Barking Buffoon;High;kaiserreich NiclasyGlais;x
+9517989;Minister of Armament;Nye Bevan;1936;1964;1999;LWR;Administrative Genius;High;Kaiserreich Nye Bevan;x
+9517990;Minister of Security;Nye Bevan;1936;1964;1999;LWR;Compassionate Gentleman;High;Kaiserreich Nye Bevan;x
+9517991;Foreign Minister;Elizabeth Andrews;1936;1964;1999;LWR;Apologetic Clerk;High;Kaiserreich elizabeth andrews;x
+9517992;Minister of Security;Albert Clifford Williams;1936;1964;1999;LWR;Man of the People;High;;x
+9517993;Chief of Army;Peter Freeman;1936;1964;1999;LWR;Static Defence Doctrine;High;Kaiserreich Peter Freeman;x
+9517994;Chief of Staff;Hubert William Lewis;1936;1964;1999;LWR;School of Defence;High;Kaiserreich Hubert William Lewis;x
+9517995;Head of Military Intelligence;Jim Griffiths;1936;1964;1999;LWR;Logistics Specialist;High;Jim_Griffiths;x
+9517996;Chief of Navy;H. R. Jones;1936;1964;1999;LE;Base Control Doctrine;High;H_R_Jones;x
+9517997;Chief of Air Force;David John Williams;1936;1964;1999;LE;Air Superiority Doctrine;High;David_John_Williams;x
+9517998;Head of State;H.R.M. Joan I;1936;1964;1999;PA;russian aristocrat;High;kai_joanirus;x
+9517999;Head of State;H.R.M. Joan I;1936;1964;1999;SC;russian aristocrat;High;kai_joanirus;x

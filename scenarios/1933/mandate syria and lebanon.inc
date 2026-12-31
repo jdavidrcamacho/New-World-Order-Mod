@@ -32,7 +32,7 @@
    SpyInfo                = {  country = "U04" NumberOfSpies = 3  } 
   
     
-   nationalprovinces      = {   } 
+   nationalprovinces      = {  1014 1015 1016 1017 1018 1019 1020 1021 1054 } 
    ownedprovinces         = {  1014 1015 1016 1017 1018 1019 1020 1021 1054 } 
    controlledprovinces    = {  1014 1015 1016 1017 1018 1019 1020 1021 1054 } 
    

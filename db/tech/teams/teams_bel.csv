@@ -20,3 +20,11 @@ BEL;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 70101;Instituut voor Ruimte-aeronomie;T70101;4;1945;2000;rocketry;aeronautics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 70102;Para-Commando;T70102;3;1942;2000;small_unit_tactics;airborne_training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 700000;Sûreté de l'État;T700000;4;1933;2013;rt_user_2;training;individual_courage;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000266;SABCA;T_BEL_SABCA;5;1920;2000;aeronautics;fighter_design;bomber_design;munitions;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000267;J. Boel & Zonen;T_BEL_Boel&Zonen;4;1829;2000;naval_engineering;naval_artillery;electronics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000268;FN Herstal;100033;6;1889;2000;artillery;general_equipment;munitions;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000269;Minerva Motors;T_BEL_Minerva;4;1897;2000;mechanics;electronics;munitions;vehicle_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000270;Bayer AG;Bayerlog_KR;7;1900;2000;medicine;chemistry;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000271;Lambert Chardome;T_BEL_Lambert_Chardome;4;1930;1950;small_unit_tactics;decentralized_execution;infantry_focus;maneuver_tactics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000272;Karel Jan Bossart;T_BEL_Karel_Jan_Bossart;6;1945;2000;rocketry;aeronautics;mechanics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000273;Fritz Löb;T_BEL_Fritz_Loeb;3;1936;1960;fighter_tactics;bomber_tactics;centralized_execution;general_equipment;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

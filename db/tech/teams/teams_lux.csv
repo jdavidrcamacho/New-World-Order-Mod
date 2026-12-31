@@ -4,3 +4,12 @@ LUX;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 385003;ARBED;100235;6;1911;2000;mechanics;industrial_engineering;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 385004;Force Armée Luxembourgeoise;100236;3;1890;2000;general_equipment;training;small_unit_tactics;rt_user_3;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 385005;Gabriel Lippmann;100237;4;1890;1921;chemistry;electronics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000749;Lëtzebuerger Arméi Arsénal;T9800;3;1920;2000;artillery;general_equipment;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000750;Société Luxembourgeoise d'Armes;T_LUX_SOLA;4;1945;2000;artillery;mechanics;general_equipment;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000751;Ciments Luxembourgeois;T_LUX_Ciments_Luxembourgeois;3;1919;2000;chemistry;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000752;Émile Speller;T_LUX_Emile_Speller;4;1936;1945;small_unit_tactics;infantry_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000753;Institut Royal Grand-Ducal;T_LUX_Grand-Ducal_Institute;3;1868;2000;mathematics;chemistry;nuclear_physics;management;medicine;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000754;Atelier électro-mécanique Kieffer;T_LUX_Kieffer;4;1923;2000;mechanics;electronics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000755;Max Brahms;T_LUX_Max_Brahms;4;1945;2000;small_unit_tactics;infantry_focus;combined_arms_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000756;Paul Wurth;T_LUX_Paul_Wurth_SA;5;1870;2000;mechanics;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000757;Cours Techniques Supérieurs;T_LUX_LIST;3;1916;2000;mechanics;electronics;training;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

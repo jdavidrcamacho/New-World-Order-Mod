@@ -3,3 +3,9 @@ BEN;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 565002;Sourou Migan Apithy;T9807;3;1945;1989;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 565003;Ministry of National Defence;T9808;2;1900;2000;small_taskforce_tactics;infantry_focus;centralized_execution;piloting;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 565004;Ministry of Industry;T9809;2;1900;2000;industrial_engineering;chemistry;mechanics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000274;Fred Scamaroni;T9800;2;1942;2000;bomber_tactics;combined_arms_focus;aircraft_testing;decentralized_execution;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000275;Edmond Louveau;T9800;3;1930;2000;large_taskforce_tactics;naval_training;centralized_execution;seamanship;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000276;Ali Saibou;T9800;3;1941;2000;small_unit_tactics;decentralized_execution;individual_courage;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000277;Roger Podeur;T9800;3;1930;2000;centralized_execution;large_unit_tactics;individual_courage;infantry_focus;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000278;Louis Flury-Hérard;T9800;3;1930;2000;fighter_tactics;piloting;aircraft_testing;centralized_execution;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000279;François Tombalbaye;T9800;2;1930;2000;large_taskforce_tactics;naval_training;seamanship;decentralized_execution;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

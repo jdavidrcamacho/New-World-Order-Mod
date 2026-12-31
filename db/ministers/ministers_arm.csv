@@ -84,3 +84,87 @@ ARM;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 455124;Chief of Army;Arkady Ter-Tadevosyan;1980;2013;2013;ML;Guns and Butter Doctrine;Very High;ARM6;X
 455125;Chief of Navy;Arkady Ter-Tadevosyan;1980;2013;2013;ML;Indirect Approach Doctrine;Very High;ARM6;X
 455126;Chief of Air Force;Arkady Ter-Tadevosyan;1980;2013;2013;ML;Army Aviation Doctrine;Very High;ARM6;X
+9500268;Head of State;Andranik Ozanian;1936;1940;1999;SC;Stern Imperialist;High;kaiserreich aozanian;X
+9500269;Head of Government;Andranik Ozanian;1936;1940;1999;SC;Old General;High;kaiserreich aozanian;X
+9500270;Foreign Minister;Sirakan Tigranyan;1918;1950;1999;ML;Biased Intellectual;High;MSirakan_Tigranyan;X
+9500271;Head of Military Intelligence;Jack Agazarian;1942;1970;1999;SC;Dismal Enigma;High;unknownminister;X
+9500272;Chief of Army;Andranik Ozanian;1936;1940;1999;FA;Guerilla Warfare Doctrine;High;kaiserreich aozanian;X
+9500273;Foreign Minister;Berch Kerestejyan;1936;1949;1999;PA;Great Compromiser;High;unknownminister;X
+9500274;Foreign Minister;Hamo Ohanjanyan;1920;1947;1999;SC;Apologetic Clerk;High;MHamo_Ohanjanyan;X
+9500275;Foreign Minister;Father Romanos;1936;1964;1999;FA;Iron Fisted Brute;High;unknownminister;X
+9500276;Minister of Armament;Berch Kerestejyan;1936;1949;1999;PA;Administrative Genius;High;unknownminister;X
+9500277;Head of State;Artashes Abeghyan;1936;1955;1999;FA;Barking Buffoon;High;MArtashes_Abeghyan;X
+9500278;Minister of Armament;Dikran Sarafian;1936;1964;1999;PA;Laissez-Faire Capitalist;High;unknownminister;X
+9500279;Minister of Security;Garegin Nzdek;1936;1960;1999;FA;Efficient Sociopath;High;M515017;X
+9500280;Minister of Security;Aram Andonian;1920;1951;1999;PA;Media Magnate;High;unknownminister;X
+9500281;Minister of Security;Yeghishe Charents;1936;1942;1999;LWR;Man of the People;High;unknownminister;X
+9500282;Chief of Army;Hamazasp Babadzhanian;1950;1970;1999;SC;Armoured Spearhead Doctrine;High;unknownminister;X
+9500283;Chief of Army;Drastamat Kanayan;1936;1960;1999;PA;Elastic Defence Doctrine;High;Kaiserreich_Kanayan;X
+9500284;Chief of Navy;Yervand Gasparyan;1920;1947;1999;ML;Merchant Navy Focus;High;MYervand_Gasparyan;X
+9500285;Chief of Staff;Hamazasp Babadzhanian;1950;1970;1999;SC;School of Manoeuvre;High;unknownminister;X
+9500286;Head of State;Aleksandr Myasnikyan;1921;1961;1999;LE;Die-hard Reformer;High;MAlexander_Myasnikyan;X
+9500287;Head of State;Aghasi Khanjyan;1930;1970;1999;LWR;Benevolent Gentleman;High;MAghasi_Khanjyan;X
+9500288;Head of State;Drastamat Kanayan;1936;1960;1999;PA;Powerhungry Demagogue;High;Kaiserreich_Kanayan;X
+9500289;Head of Government;Garegin Nzdek;1936;1960;1999;FA;Respected War Hero;High;M515017;X
+9500290;Head of State;Anastas Mikoyan;1936;1970;1999;LE;Die-hard Reformer;High;kai_anstmki;X
+9500291;Head of Government;Semeno Ter-Petrossian;1936;1952;1999;ST;Flamboyant Tough Guy;High;kai_smntrkm;X
+9500292;Head of Government;Sahak Ter-Gabrielyan;1920;1961;1999;LE;Silent Workhorse;High;MSahak_Ter-Gabrielyan;X
+9500293;Head of Government;Abraham Guloyan;1935;1968;1999;LWR;Silent Workhorse;High;MAbraham_Guloyan;X
+9500294;Minister of Armament;Abraham Guloyan;1925;1968;1999;LWR;Theoretical Scientist;High;MAbraham_Guloyan;X
+9500295;Head of State;Mehmed Esat Pasha;1936;1952;1999;FA;Resigned Generalissimo;High;kai_Mehmed EsadPasha;X
+9500296;Head of Government;Kâzim Özalp;1936;1968;1999;FA;Old General;High;OTT_Kazim Fikri;X
+9500297;Head of Government;Avetis Aharonyan;1936;1948;1999;ML;Happy Amateur;High;ARMAha;X
+9500298;Head of State;Simon Vratsyan;1936;1969;1999;SD;Die-hard Reformer;High;ARMVra;X
+9500299;Head of Government;Simon Vratsyan;1920;1969;1999;SD;Pragmatic Statesman;High;ARMVra;X
+9500300;Foreign Minister;Simon Vratsyan;1920;1969;1999;SD;Biased Intellectual;High;ARMVra;X
+9500301;Foreign Minister;Aleksandr Bekzadyan;1920;1954;1999;LWR;The Cloak N Dagger Schemer;High;MAlexander_Bekzadyan;X
+9500302;Minister of Armament;Aleksandr Bekzadyan;1922;1954;1999;LWR;Planned Economy Proponent;High;MAlexander_Bekzadyan;X
+9500303;Head of Military Intelligence;Aleksandr Bekzadyan;1920;1954;1999;LWR;Political Specialist;High;MAlexander_Bekzadyan;X
+9500304;Foreign Minister;Abraham Gyulkhandanyan;1919;1946;1999;SD;Ideological Crusader;High;MAbraham_Gyulkhandanyan;X
+9500305;Minister of Security;Abraham Gyulkhandanyan;1919;1946;1999;SD;Silent Lawyer;High;MAbraham_Gyulkhandanyan;X
+9500306;Foreign Minister;Aleksander Khatisyan;1936;1945;1999;ML;Great Compromiser;High;ARMAle;X
+9500307;Minister of Armament;Ivan Knunyants;1942;1970;1999;LWR;Industrial Chemist;High;MIvan_Knunyants;X
+9500308;Minister of Armament;Hambardzum Terteryan;1919;1955;1999;SL;Construction Magnate;High;MHambardzum_Terteryan;X
+9500309;Minister of Security;Hambardzum Terteryan;1919;1955;1999;SL;Man of the People;High;MHambardzum_Terteryan;X
+9500310;Minister of Armament;Arshak Karagyozyan;1919;1963;1999;SL;Laissez-Faire Capitalist;High;ARMKar;X
+9500311;Minister of Armament;Sargis Araratyan;1919;1948;1999;ML;Oil Baron;High;MSargis_Araratyan;X
+9500312;Minister of Armament;Grigor Jaghetyan;1919;1960;1999;ML;Bank President;High;MGrigor_Jaghetyan;X
+9500313;Minister of Security;Sargis Araratyan;1920;1948;1999;ML;Compassionate Gentleman;High;MSargis_Araratyan;X
+9500314;Minister of Armament;Calouste Gulbenkian;1936;1955;1999;ML;Administrative Genius;High;ARMCal;X
+9500315;Minister of Security;Artashes Babalyan;1920;1959;1999;SL;Health and Safety;High;MArtashes_Babalyan;X
+9500316;Minister of Security;Arshak Chobanyan;1936;1954;1999;ML;Media Magnate;High;ARMArs;X
+9500317;Minister of Security;Karo Sasuni;1920;1970;1999;ML;Silent Lawyer;High;MKaro_Sasuni;X
+9500318;Head of Military Intelligence;Suren Gasparyan;1944;1966;1999;SD;Industrial Specialist;High;LSuren_Artemovich_Gasparyan;X
+9500319;Head of Military Intelligence;Arshak Vardanyan;1940;1970;1999;SL;Technical Specialist;High;MArtak_Armenakovich_Vartanyan;X
+9500320;Head of Military Intelligence;Nikol Aghbalian;1936;1947;1999;SC;Political Specialist;High;ARMNik;X
+9500321;Chief of Staff;Gaspar Voskanyan;1930;1962;1999;LWR;School of Mass Combat;High;LGaspar_Karapetovich_Voskanov;X
+9500322;Chief of Army;Gaspar Voskanyan;1930;1962;1999;LWR;Guns and Butter Doctrine;High;LGaspar_Karapetovich_Voskanov;X
+9500323;Foreign Minister;Gaspar Voskanyan;1930;1962;1999;LWR;General Staffer;High;LGaspar_Karapetovich_Voskanov;X
+9500324;Minister of Armament;Gaspar Voskanyan;1930;1962;1999;LWR;Reformer;High;LGaspar_Karapetovich_Voskanov;X
+9500325;Head of Military Intelligence;Gaspar Voskanyan;1930;1962;1999;LWR;Logistics Specialist;High;LGaspar_Karapetovich_Voskanov;X
+9500326;Chief of Staff;Andrey Melik-Shakhnazarov;1936;1957;1999;LWR;School of Manoeuvre;High;LAndrey_Melik-Shakhnazarov;X
+9500327;Chief of Army;Andrey Melik-Shakhnazarov;1936;1957;1999;LWR;Elastic Defence Doctrine;High;LAndrey_Melik-Shakhnazarov;X
+9500328;Chief of Staff;Hmayak Babayan;1945;1970;1999;SD;School of Psychology;High;LHmayak_Babayan;X
+9500329;Chief of Army;Hmayak Babayan;1945;1970;1999;SD;Doctrine of Autonomy;High;LHmayak_Babayan;X
+9500330;Chief of Staff;Kristapor Araratyan;1936;1946;1999;SL;School of Mass Combat;High;ARMAra;X
+9500331;Chief of Army;Kristapor Araratyan;1936;1946;1999;SL;Decisive Battle Doctrine;High;ARMAra;X
+9500332;Head of Military Intelligence;Kristapor Araratyan;1936;1946;1999;SL;Logistics Specialist;High;ARMAra;X
+9500333;Chief of Staff;Hovhannes Baghramyan;1943;1970;1999;SL;School of Fire Support;High;L515002;X
+9500334;Chief of Army;Hovhannes Baghramyan;1943;1970;1999;SL;Decisive Battle Doctrine;High;L515002;X
+9500335;Chief of Staff;Gevorg Ter-Gasparyan;1943;1970;1999;SL;Commando Doctrine Staff;High;LGevork_Andreevich_Ter-Gasparyan;X
+9500336;Chief of Army;Gevorg Ter-Gasparyan;1945;1970;1999;SL;Commando Doctrine Army;High;LGevork_Andreevich_Ter-Gasparyan;X
+9500337;Chief of Staff;Movses Silikyan;1936;1940;1999;SC;School of Defence;High;ARMMov;X
+9500338;Chief of Staff;Hakob Atoyan;1936;1965;1999;SC;School of Psychology;High;LHakob_Tatevosovich_Atoyan;X
+9500339;Head of Military Intelligence;Hakob Atoyan;1936;1965;1999;SC;Political Specialist;High;LHakob_Tatevosovich_Atoyan;X
+9500340;Chief of Army;Hovhannes Hakhverdyan;1918;1943;1999;SC;Static Defence Doctrine;High;MHovhannes_Hakhverdyan;X
+9500341;Chief of Army;Hakob Bagratuni;1918;1949;1999;PA;Guns and Butter Doctrine;High;LYakov_Gerasimovich_Bagratuni;X
+9500342;Foreign Minister;Hakob Bagratuni;1918;1949;1999;PA;General Staffer;High;LYakov_Gerasimovich_Bagratuni;X
+9500343;Head of Military Intelligence;Hakob Bagratuni;1918;1949;1999;PA;Logistics Specialist;High;LYakov_Gerasimovich_Bagratuni;X
+9500344;Chief of Navy;Mihran Petrosyan;1942;1965;1999;SL;Coastal Defence Doctrine;High;LMihran_Karapetovich_Petrosyan;X
+9500345;Chief of Navy;Valerian Surabekyan;1942;1970;1999;ML;Indirect Approach Doctrine;High;LValerian_Ovsepovich_Surabekov;X
+9500346;Chief of Navy;Artavazd Saghoyan;1941;1970;1999;SC;Decisive Naval Battle Doctrine;High;LArtavazd_Aramovich_Saghoyan;X
+9500347;Chief of Air Force;Armenak Khanperiants;1936;1967;1999;LWR;Air Superiority Doctrine;High;unknownminister;X
+9500348;Chief of Air Force;Nelson Stepanyan;1946;1970;1999;SD;Army Aviation Doctrine;High;LNelson_Stepanyan;X
+9500349;Chief of Air Force;Gevorg Chaylakhyan;1940;1963;1999;ML;Air Defence Doctrine;High;LGeorgy_Khristoforovich_Chailakhyan;X
+9500350;Chief of Air Force;Sergey Sardarov;1948;1970;1999;ML;Air Superiority Doctrine;High;LSergey_Arkadevich_Sardarov;X
+9500351;Chief of Army;Vardan Sargsyan;1945;1968;1999;SC;Old Cavalry General;High;LVartan_Sargsyan;X

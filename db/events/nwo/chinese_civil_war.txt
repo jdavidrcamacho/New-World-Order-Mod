@@ -2969,8 +2969,7 @@ deathdate = { day = 29 month = december year = 1999 }
 	action = {
 		name = "EVT_8200102_A" #"Surrender (Game Over)"
 		ai_chance = 80
-		# Rebels secede their provinces
-		command = { type = trigger which = 8200106 }
+		# Rebel-held provinces remain contested until Communist forces occupy them.
 		# Trigger peace acceptance among Communists
 		command = { type = trigger which = 8200104 }
 	}	

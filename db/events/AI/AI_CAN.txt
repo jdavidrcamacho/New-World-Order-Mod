@@ -31,7 +31,7 @@ deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/CAN_Dday.ai" }
-		command = { type = ai which = "Air_Ground.ai" }
+		command = { type = ai which = "air_ground.ai" }
 	}
 }
 ################
@@ -59,7 +59,7 @@ deathdate = { day = 29 month = december year = 1999 }
 	action_a = {
 		command = { type = local_setflag which = CANGroundAir }
 		command = { type = local_clrflag which = CANStrategicAir }
-		command = { type = ai which = "Air_Ground.ai" }
+		command = { type = ai which = "air_ground.ai" }
 	}
 }
 event = {
@@ -84,7 +84,7 @@ deathdate = { day = 29 month = december year = 1999 }
 	action_a = {
 		command = { type = local_clrflag which = CANGroundAir }
 		command = { type = local_setflag which = CANStrategicAir }
-		command = { type = ai which = "Air_Strategic.ai" }
+		command = { type = ai which = "air_strategic.ai" }
 	}
 }
 ################
@@ -139,6 +139,6 @@ event = {
 deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
-		command = { type = ai which = "switch/Can_atwar.ai" }
+		command = { type = ai which = "switch/CAN_atwar.ai" }
 	}
 }

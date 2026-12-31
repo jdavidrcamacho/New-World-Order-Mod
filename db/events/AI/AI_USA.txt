@@ -180,7 +180,7 @@ deathdate = { day = 29 month = december year = 1999 }
 	action_a = {
 		command = { type = local_setflag which = USADDay }
 		command = { type = setflag  which = DDay }
-		command = { type = ai which = "switch/USA_Dday.ai" }
+		command = { type = ai which = "switch/usa_dday.ai" }
 	}
 }
 ################
@@ -972,7 +972,7 @@ deathdate = { day = 29 month = december year = 1999 }
 	action_a = {
 		command = { type = local_clrflag which = USABuildStandard }
 		command = { type = local_setflag which = USABuildLand }
-		command = { type = ai which = "switch/USA_Build_Land.ai" }
+		command = { type = ai which = "switch/usa_build_land.ai" }
 	}
 }
 ################
@@ -1002,7 +1002,7 @@ deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_setflag which = USAItaly }
-		command = { type = ai which = "switch/USA_Italy.ai" }
+		command = { type = ai which = "switch/usa_italy.ai" }
 	}
 }
 ################
@@ -1072,7 +1072,7 @@ deathdate = { day = 29 month = december year = 1999 }
 		command = { type = local_setflag which = USAInvadeUK }
 		command = { type = local_clrflag which = USAItaly }
 		command = { type = local_clrflag which = USADDay }
-		command = { type = ai which = "switch/USA_Invade_UK.ai" }
+		command = { type = ai which = "switch/usa_invade_uk.ai" }
 	}
 }
 event = {
@@ -1382,7 +1382,7 @@ deathdate = { day = 29 month = december year = 1999 }
 	action_a = {
 		command = { type = local_setflag which = USAGroundAir }
 		command = { type = local_clrflag which = USAStrategicAir }
-		command = { type = ai which = "Air_Ground.ai" }
+		command = { type = ai which = "air_ground.ai" }
 	}
 }
 event = {
@@ -1411,7 +1411,7 @@ deathdate = { day = 29 month = december year = 1999 }
 	action_a = {
 		command = { type = local_clrflag which = USAGroundAir }
 		command = { type = local_setflag which = USAStrategicAir }
-		command = { type = ai which = "Air_Strategic.ai" }
+		command = { type = ai which = "air_strategic.ai" }
 	}
 }
 ################

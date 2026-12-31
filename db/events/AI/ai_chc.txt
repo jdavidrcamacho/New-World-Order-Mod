@@ -30,7 +30,7 @@ deathdate = { day = 29 month = december year = 1999 }
 	style = 0
 
 	action_a = {
-		command = { type = ai which = "switch/Ferocity_Yes.ai" }
+		command = { type = ai which = "switch/ferocity_yes.ai" }
 		command = { type = ai which = "switch/CHC_atwar_JAP.ai" }
 	}
 }

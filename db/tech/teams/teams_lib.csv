@@ -3,3 +3,8 @@ LIB;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 380002;Firestone Tire & Rubber Company;T26001;3;1900;1960;industrial_engineering;general_equipment;technical_efficiency;mechanics;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 380003;University of Liberia;T26002;2;1951;2000;mathematics;chemistry;mechanics;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 380004;Defence Office;100421;2;1900;2000;small_unit_tactics;infantry_focus;centralized_execution;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000734;National Port Authority;LIB_T_port;2;1930;2000;naval_engineering;mechanics;seamanship;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000735;Liberian Frontier Force;LIB_T_force;2;1930;2000;artillery;combined_arms_focus;general_equipment;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000736;Firestone Tire and Rubber Company;T3802;3;1930;2000;industrial_engineering;general_equipment;technical_efficiency;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000737;West African Gold Concessions;LIB_T_gold;2;1930;2000;industrial_engineering;general_equipment;technical_efficiency;mechanics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000738;Liberia College;LIB_T_uni;3;1930;2000;chemistry;management;mathematics;technical_efficiency;medicine;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

@@ -106,3 +106,85 @@ EUS;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 645104;Head of State;Ramón de la Sota y Llano;1914;1936;1999;SC;weary stiffneck;High;8530;X
 645105;Head of Government;Ramón de la Sota y Llano;1914;1936;1999;SC;happy amateur;High;8530;X
 645106;Chief of Air Force;Joaquín de Egia;1936;1956;1999;SC;army aviation doctrine;High;8494;X
+9506201;Head of State;S.C.M. Francis Xavier de Borbón-Parma;1936;1964;1999;FA;Autocratic Charmer;High;M10034;x
+9506202;Head of Government;Manuel Fal Conde;1936;1964;1999;FA;Flamboyant Tough Guy;Very High;unknownminister;x
+9506203;Foreign Minister;Manuel Fal Conde;1936;1964;1999;FA;Ideological Crusader;Very High;unknownminister;x
+9506204;Minister of Armament;Onésimo Redondo Ortega;1936;1964;1999;FA;Tank Proponent;Very High;M10107;x
+9506205;Minister of Security;José Luis Arrese Magra;1936;1964;1999;FA;Crime Fighter;Very High;M10072;x
+9506206;Head of Military Intelligence;Juan Vigón Suerodíaz;1936;1964;1999;FA;Technical Specialist;Very High;unknownminister;x
+9506207;Chief of Staff;Gonzalo Queipo de Llano;1936;1964;1999;FA;School of Mass Combat;Very High;M10055;x
+9506208;Chief of Army;Emilio Mola Vidal;1936;1964;1999;FA;Decisive Battle Doctrine;Very High;M10008;x
+9506209;Chief of Navy;Tomás Domínguez Arévalo;1936;1964;1999;FA;Base Control Doctrine;Very High;unknownminister;x
+9506210;Minister of Armament;Fermín Zarza;1936;1964;1999;SC;Resource Industrialist;High;unknown;x
+9506211;Head of Military Intelligence;Francisco Ciutat de Miguel;1936;1964;1999;SD;Logistics Specialist;Medium;kaiserreich ciutat;x
+9506212;Minister of Armament;José Luís Arrese Magra;1936;1964;1999;FA;Resource Industrialist;Medium;M10072;x
+9506213;Head of Military Intelligence;Manuel Aznar;1936;1964;1999;PA;Political Specialist;Medium;kaiserreich aznar2;x
+9506214;Minister of Security;Gonzalo Queipo de Llano;1936;1964;1999;FA;Man of the People;Very High;M10055;x
+9506215;Chief of Army;Gonzalo Queipo de Llano;1936;1964;1999;FA;Guns and Butter Doctrine;Very High;M10055;x
+9506216;Minister of Armament;Juan Vigón Suerodíaz;1936;1964;1999;FA;Theoretical Scientist;Very High;unknownminister;x
+9506217;Chief of Air Force;Juan Vigón Suerodíaz;1936;1964;1999;FA;Army Aviation Doctrine;Very High;unknownminister;x
+9506218;Chief of Air Force;Tomás Domínguez Arévalo;1936;1964;1999;FA;Air Superiority Doctrine;Very High;unknownminister;x
+9506219;Head of Military Intelligence;Onésimo Redondo Ortega;1936;1964;1999;FA;Logistics Specialist;Very High;M10107;x
+9506220;Chief of Staff;Onésimo Redondo Ortega;1936;1964;1999;FA;School of Mass Combat;Very High;M10107;x
+9506221;Chief of Army;Onésimo Redondo Ortega;1936;1964;1999;FA;Static Defence Doctrine;Very High;M10107;x
+9506222;Minister of Security;Manuel Fal Conde;1936;1964;1999;FA;Man of the People;Very High;unknownminister;x
+9506223;Foreign Minister;José Luis Arrese Magra;1936;1964;1999;FA;Iron Fisted Brute;Very High;M10072;x
+9506224;Head of Military Intelligence;José Luis Arrese Magra;1936;1964;1999;FA;Dismal Enigma;Very High;M10072;x
+9506225;Chief of Air Force;José Luis Arrese Magra;1936;1964;1999;FA;Army Aviation Doctrine;Very High;M10072;x
+9506226;Chief of Staff;Emilio Mola Vidal;1936;1964;1999;FA;School of Manoeuvre;Very High;M10008;x
+9506227;Minister of Security;Emilio Mola Vidal;1936;1964;1999;FA;Prince of Terror;Very High;M10008;x
+9506228;Head of Military Intelligence;Angel Herrera Oria;1936;1964;1999;FA;Industrial Specialist;High;Kaiserreich_EUS_Oria;x
+9506229;Chief of Staff;José Enrique Varela;1936;1964;1999;FA;School of Mass Combat;Medium;M580080;x
+9506230;Minister of Security;Esteban Bilbao;1936;1964;1999;FA;Crime Fighter;High;M580081;x
+9506231;Chief of Army;Ricardo de Rada del Peral;1936;1964;1999;FA;Decisive Battle Doctrine;Very high;M580082;x
+9506232;Minister of Armament;Rafael García Valiño y Marcén;1936;1964;1999;FA;laissez-faire capitalist;Medium;M580083;x
+9506233;Chief of Army;Rafael García Valiño y Marcén;1936;1964;1999;FA;Armoured Spearhead Doctrine;Medium;M580083;x
+9506234;Head of Military Intelligence;Javier Cid Toubes;1936;1964;1999;FA;Political Specialist;High;M580085;x
+9506235;Chief of Air Force;Joaquín García Morato y Castaño;1936;1964;1999;FA;Air Superiority Doctrine;High;M580086;x
+9506236;Chief of Air Force;Ramón Franco;1936;1964;1999;PA;Naval Aviation Doctrine;Low;EUS_ramon_franco;x
+9506237;Minister of Armament;Ánxel Casal;1936;1964;1999;SD;Laissez-Faire Capitalist;Medium;EUS_anxel_casal;x
+9506238;Foreign Minister;Ánxel Casal;1936;1964;1999;SD;Apologetic Clerk;Low;EUS_anxel_casal;x
+9506239;Foreign Minister;Antón Alonso Ríos;1936;1964;1999;SD;Great Compromiser;Very high;EUS_anton_alonso_rios;x
+9506240;Head of State;Ramón Otero Pedrayo;1936;1964;1999;ML;Benevolent Gentleman;Low;EUS_ramon_otero_pedrayo;x
+9506241;Head of Government;Ramón Otero Pedrayo;1936;1964;1999;ML;Naive Optimist;Medium;EUS_ramon_otero_pedrayo;x
+9506242;Foreign Minister;Ramón Otero Pedrayo;1936;1964;1999;ML;Apologetic Clerk;Medium;EUS_ramon_otero_pedrayo;x
+9506243;Minister of Security;Ramón Suárez Picallo;1936;1964;1999;SD;Crime Fighter;Low;EUS_ramon_suarez_picallo;x
+9506244;Head of State;Antón Vilar Ponte;1936;1964;1999;SL;Barking Buffoon;Very high;EUS_anton_villar_ponte;x
+9506245;Head of Government;Antón Vilar Ponte;1936;1964;1999;SL;Flamboyant Tough Guy;Low;EUS_anton_villar_ponte;x
+9506246;Foreign Minister;Antón Vilar Ponte;1936;1964;1999;SL;Ideological Crusader;Medium;EUS_anton_villar_ponte;x
+9506247;Head of State;Valentín Paz-Andrade;1936;1964;1999;SC;Die-hard Reformer;Low;EUS_valentin_paz-andrade;x
+9506248;Head of Government;Valentín Paz-Andrade;1936;1964;1999;SC;Silent Workhorse;Medium;EUS_valentin_paz-andrade;x
+9506249;Minister of Armament;Valentín Paz-Andrade;1936;1964;1999;SC;Resource Industrialist;Low;EUS_valentin_paz-andrade;x
+9506250;Head of State;Alfonso Castelao;1936;1964;1999;SL;Popular Figurehead;Medium;EUS_alfonso_castelao;x
+9506251;Head of Government;Alfonso Castelao;1936;1964;1999;SL;Flamboyant Tough Guy;Low;EUS_alfonso_castelao;x
+9506252;Foreign Minister;Alfonso Castelao;1936;1964;1999;SL;General Staffer;Medium;EUS_alfonso_castelao;x
+9506253;Head of State;Santiago Casares Quiroga;1936;1964;1999;SC;Autocratic Charmer;Low;EUS_santiago_casares_quiroga;x
+9506254;Head of Government;Santiago Casares Quiroga;1936;1964;1999;SC;Political Protege;Very high;EUS_santiago_casares_quiroga;x
+9506255;Foreign Minister;Santiago Casares Quiroga;1936;1964;1999;SC;Ideological Crusader;Low;EUS_santiago_casares_quiroga;x
+9506256;Head of State;Alexandre Bóveda Iglesias;1936;1964;1999;SC;Pig-headed Isolationist;Medium;EUS_alexandre_boveda;x
+9506257;Head of Government;Alexandre Bóveda Iglesias;1936;1964;1999;SC;Corporate Suit;Medium;EUS_alexandre_boveda;x
+9506258;Foreign Minister;Alexandre Bóveda Iglesias;1936;1964;1999;SC;Great Compromiser;Low;EUS_alexandre_boveda;x
+9506259;Minister of Armament;Alexandre Bóveda Iglesias;1936;1964;1999;SC;Laissez-Faire Capitalist;Medium;EUS_alexandre_boveda;x
+9506260;Foreign Minister;Álvaro Cunqueiro Mora;1936;1964;1999;ML;iron fisted brute;Low;EUS_alvaro_cunqueiro;x
+9506261;Head of State;Vicente Risco;1936;1964;1999;PA;Barking Buffoon;Very high;EUS_vicente_risco;x
+9506262;Head of Government;Vicente Risco;1936;1964;1999;PA;Naive Optimist;Low;EUS_vicente_risco;x
+9506263;Foreign Minister;Vicente Risco;1936;1964;1999;PA;Biased Intellectual;Medium;EUS_vicente_risco;x
+9506264;Foreign Minister;Salvador De Madariaga;1936;1964;1999;LWR;Biased Intellectual;Medium;M3502;x
+9506265;Minister of Armament;Alejandro Otero Fernandez;1936;1964;1999;LWR;Resource Industrialist;Medium;M3503;x
+9506266;Head of State;Camilo Alonso Vega;1936;1964;1999;NS;Resigned Generalissimo;Medium;M3512;x
+9506267;Chief of Army;Camilo Alonso Vega;1936;1964;1999;FA;Decisive Battle Doctrine;Medium;M3512;x
+9506268;Chief of Staff;Camilo Alonso Vega;1936;1964;1999;FA;School of Mass Combat;Medium;M3512;x
+9506269;Head of Government;Arzobispo Muñiz de Pablos;1936;1964;1999;PA;Smiling Oilman;Medium;M3516;x
+9506270;Chief of Navy;Salvador Moreno;1936;1964;1999;FA;Open Seas Doctrine;Medium;M3517;x
+9506271;Head of State;Xosé Filgueira;1936;1964;1999;SC;Pig-headed Isolationist;Medium;M3518;x
+9506272;Foreign Minister;Roberto Blanco Torres;1936;1964;1999;SL;the cloak n dagger schemer;Medium;M3520;x
+9506273;Minister of Armament;Pedro Barrié de la Maza;1936;1964;1999;PA;Resource Industrialist;Medium;M3521;x
+9506274;Minister of Security;Víctor Casas;1936;1964;1999;SD;Crime Fighter;Medium;M3522;x
+9506275;Foreign Minister;Bieito Cupeiro;1936;1964;1999;SD;Ideological Crusader;Medium;M3528;x
+9506276;Minister of Armament;Juan Tizón Herrero;1936;1964;1999;SL;Administrative Genius;Medium;M3529;x
+9506277;Minister of Security;Francisco Perez Carvallo;1936;1964;1999;SL;Efficient Sociopath;Medium;M3530;x
+9506278;Foreign Minister;Manuel Fraga Iribarne;1945;1964;1999;ML;Apologetic Clerk;Medium;M3526;x
+9506279;Minister of Security;Antonio Roson;1936;1964;1999;SC;Silent Lawyer;Medium;M3536;x
+9506280;Head of Government;Manuel Portela;1936;1964;1999;SL;Corporate Suit;Medium;M3537;x
+9506281;Chief of Air Force;Elixio Rodriguez;1936;1964;1999;SL;Air Superiority Doctrine;Medium;M3539;x
+9506282;Minister of Security;Severiano Martinez Anido;1936;1964;1999;PA;Prince of Terror;Medium;M3544;x

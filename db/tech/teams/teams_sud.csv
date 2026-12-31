@@ -4,3 +4,8 @@ SUD;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 775003;Ministry of National Defence;T13602;4;1900;2000;large_unit_tactics;centralized_execution;small_taskforce_tactics;fighter_tactics;piloting;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 775004;Ibrahim Abboud;T13603;4;1950;1965;small_unit_tactics;centralized_execution;infantry_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 775005;Ministry of Industry;T13604;2;1900;2000;mechanics;munitions;general_equipment;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001041;Clement Robertson;1;2;1930;2000;bomber_tactics;aircraft_testing;centralized_execution;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001042;Ian Trelawny;1;4;1930;2000;small_taskforce_tactics;naval_training;centralized_execution;seamanship;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001043;George Stewart Symes;1;2;1930;2000;combined_arms_focus;large_unit_tactics;centralized_execution;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001044;Horace R. Campbell;1;3;1930;2000;fighter_tactics;aircraft_testing;piloting;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001045;Richard Craddock;1;5;1943;2000;decentralized_execution;small_unit_tactics;training;individual_courage;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

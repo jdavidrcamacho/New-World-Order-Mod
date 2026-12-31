@@ -60,3 +60,32 @@ MOZ;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 705124;Head of Government;Samora Machel;1975;1987;2004;LE;Flamboyant Tough Guy;High;MOZ1;X
 705125;Foreign Minister;Joaquim Chissano;1985;2020;2020;LWR;Great Compromiser;High;MOZ2;X
 705126;Minister of Armament;Armando Guebuza;1985;1992;1992;LWR;Administrative Genius;Medium;MOZ3;X
+9512074;Head of State;Kamba Simango;1936;1964;1999;LE;Stern Imperialist;High;MOZ_kamba_simango;x
+9512075;Head of State;Mateus Sansão Muthemba;1936;1964;1999;LE;Die-hard Reformer;High;MOZ_mateus_sansao_muthemba;x
+9512076;Head of State;José Albazine;1936;1964;1999;LE;Ruthless Powermonger;High;MOZ_jose_albazine;x
+9512077;Head of Government;José Albazine;1936;1964;1999;LE;Ambitious Union Boss;High;MOZ_jose_albazine;x
+9512078;Head of Government;José Zaluar Nunes;1936;1964;1999;SD;Political Protege;High;unknownminister;x
+9512079;Head of Government;Mateus Sansão Muthemba;1936;1964;1999;LE;Ambitious Union Boss;High;MOZ_mateus_sansao_muthemba;x
+9512080;Foreign Minister;António Rui de Noronha;1936;1964;1999;LWR;Apologetic Clerk;High;MOZ_antonio_rui_de_noronha;x
+9512081;Foreign Minister;Karel Monjardim Pott;1936;1964;1999;LWR;Great Compromiser;High;MOZ_karel_monjardim_pott;x
+9512082;Foreign Minister;Sebastião Soares de Resende;1936;1964;1999;SD;Ideological Crusader;High;MOZ_sebastiao_soares_de_resende;x
+9512083;Foreign Minister;António de Navarro;1936;1964;1999;LWR;Apologetic Clerk;High;MOZ_antonio_de_navarro;x
+9512084;Minister of Armament;Karel Monjardim Pott;1936;1964;1999;LWR;Administrative Genius;High;MOZ_karel_monjardim_pott;x
+9512085;Minister of Armament;Roberto Ndevu Mashaba;1936;1964;1999;SD;Military Entrepreneur;High;MOZ_roberto_ndevu_mashaba;x	
+9512086;Minister of Armament;António de Navarro;1936;1964;1999;LWR;Resource Industrialist;High;MOZ_antonio_de_navarro;x
+9512087;Minister of Armament;Manuel Alves Cardiga;1936;1964;1999;LWR;Laissez-Faire Capitalist;High;MOZ_manuel_alves_cardiga;x
+9512088;Minister of Armament;Adolfo Camaraquintinga;1936;1964;1999;SD;laissez-faire capitalist;Medium;unknownminister;x
+9512089;Minister of Security;Kamba Simango;1936;1964;1999;LE;Crime Fighter;High;MOZ_kamba_simango;x
+9512090;Minister of Security;José Albazine;1936;1964;1999;LE;Man of the People;High;MOZ_jose_albazine;x
+9512091;Minister of Security;Roberto Francisco Zixaxa;1936;1964;1999;LWR;Silent Lawyer;Medium;MOZ_roberto_francisco_zixaxa;x
+9512092;Head of Military Intelligence;Roberto Francisco Zixaxa;1936;1964;1999;LWR;Logistics Specialist;Medium;MOZ_roberto_francisco_zixaxa;x
+9512093;Head of Military Intelligence;Kamba Simango;1936;1964;1999;LE;Political Specialist;High;MOZ_kamba_simango;x
+9512094;Chief of Staff;Mateus Sansão Muthemba;1936;1964;1999;LE;school of defence;High;MOZ_mateus_sansao_muthemba;x
+9512095;Chief of Air Force;Patricio Nunes Gomes;1936;1964;1999;LWR;Army Aviation Doctrine;Medium;unknownminister;x
+9512096;Chief of Air Force;José Augusto da Costa Almeida;1936;1964;1999;SC;Army Aviation Doctrine;Medium;MOZ_costa_almeida;x
+9512097;Head of State;Lázaro N'Kavandame;1936;1964;1999;LWR;Pig-headed Isolationist;High;MOZ_lazaro_cavandame;x
+9512098;Head of Government;Lázaro N'Kavandame;1936;1964;1999;LWR;Backroom Backstabber;High;MOZ_lazaro_cavandame;x
+9512099;Foreign Minister;Lázaro N'Kavandame;1936;1964;1999;LWR;Biased Intellectual;High;MOZ_lazaro_cavandame;x
+9512100;Minister of Armament;Lázaro N'Kavandame;1936;1964;1999;LWR;Infantry Proponent;Medium;MOZ_lazaro_cavandame;x
+9512101;Head of State;Under German administration;1963;1964;1999;PA;Weary Stiffneck;High;kai_gercoladmi;x
+9512102;Head of State;Under German administration;1963;1964;1999;SC;Weary Stiffneck;High;kai_gercoladmi;x

@@ -219,3 +219,94 @@ COL;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 175330;Chief of Army;Gabriel Paris Gordillo;1957;2009;2009;PA;Commando Doctrine Army;Very High;M175303;X
 175331;Chief of Navy;Gabriel Paris Gordillo;1957;2009;2009;PA;Decisive Naval Battle Doctrine;Very High;M175303;X
 175332;Chief of Air Force;Gabriel Paris Gordillo;1957;2009;2009;PA;Army Aviation Doctrine;Very High;M175303;X
+9502785;Foreign Minister;Alfonso López Michelsen;1936;1964;1999;SD;The Cloak N Dagger Schemer;High;COL_Alfonso_Lopez_Michelsen;X
+9502786;Head of Military Intelligence;Jorge Eliecer Gaitan;1936;1964;1999;LWR;Logistics Specialist;High;COL_Jorge_Eliecer_Gaitan;X
+9502787;Foreign Minister;Jorge Eliecer Gaitan;1936;1964;1999;LWR;Ideological Crusader;High;COL_Jorge_Eliecer_Gaitan;X
+9502788;Minister of Armament;Esteban Jaramillo;1936;1964;1999;LE;Planned Economy Proponent;Medium;COL_Esteban_Jaramillo;X
+9502789;Minister of Armament;Benito Hernandez;1936;1964;1999;ML;Industrialiser;Medium;unknownminister;X
+9502790;Minister of Armament;Colonel Clemente Escalona Labarces;1936;1964;1999;LWR;Tank Proponent;Medium;COL_Colonel_Clemente_Escalona_Labarces;X
+9502791;Minister of Security;Dr. Jorge Roa Martinez;1936;1964;1999;SD;Compassionate Gentleman;Medium;unknownminister;X
+9502792;Minister of Security;Felix Restrepo Mejia S. J.;1936;1964;1999;SD;Crime Fighter;Very High;COL_Felix_Restrepo_Mejia_S_J;X
+9502793;Head of State;Carlos Arango Vélez;1936;1964;1999;SL;Stern Imperialist;High;unknownminister;X
+9502794;Head of State;Gustavo Rojas Pinilla;1936;1964;1999;FA;Resigned Generalissimo;High;unknownminister;X
+9502795;Head of Government;Carlos Lozano y Lozano;1936;1964;1999;SL;Political Protege;High;unknownminister;X
+9502796;Head of Government;Darío Echandía Olaya;1943;1964;1999;SL;Happy Amateur;High;unknownminister;X
+9502797;Minister of Security;Eduardo Zalamea Borda;1936;1964;1999;LWR;Media Magnate;High;COL_Eduardo_Zalamea_Borda;X
+9502798;Head of Government;Diego Mendoz Perez;1936;1964;1999;LE;Silent Workhorse;High;COL_Diego_Mendoza_Perez;X
+9502799;Head of Government;Gabriel Suarez Orrantia;1936;1964;1999;SC;Happy Amateur;High;COL_Gabriel_Suarez_Orrantia;X
+9502800;Head of Government;Ismael Perdomo Borrero;1936;1964;1999;SD;Spiritual Leader;High;COL_Ismael_Perdomo_Borrero;X
+9502801;Head of Government;Carlos Arango Vélez;1936;1964;1999;SL;Silent Workhorse;High;unknownminister;X
+9502802;Head of Government;Nemesio Camacho Macias;1936;1964;1999;ML;Corporate Suit;High;COL_Nemesio_Camacho_Macias;X
+9502803;Foreign Minister;Julio Cesar Turbay Ayala;1945;1964;1999;FA;Biased Intellectual;High;COL_Julio_Cesar_Turbay_Ayala;X
+9502804;Minister of Armament;Julio Cesar Turbay Ayala;1936;1964;1999;FA;Bank President;High;COL_Julio_Cesar_Turbay_Ayala;X
+9502805;Head of Military Intelligence;Jorge Soto del Corral;1936;1964;1999;SD;Industrial Specialist;Medium;unknownminister;X
+9502806;Head of Military Intelligence;Jose Umana Bernal ;1936;1964;1999;SC;Dismal Enigma;Medium;COL_Jose_Umana_Bernal;X
+9502807;Head of Military Intelligence;Juan Roa Sierra;1936;1964;1999;LWR;Dismal Enigma;Medium;COL_Juan_Roa_Sierra;X
+9502808;Foreign Minister;Juan Jose Antonio Montalvo Berbeo;1936;1964;1999;SC;Iron Fisted Brute;Medium;COL_Juan_Jose_Antonio_Montalvo_Berbeo;X
+9502809;Foreign Minister;Carlos Lozano y Lozano;1936;1964;1999;SL;Great Compromiser;High;unknownminister;X
+9502810;Foreign Minister;Luis López de Mesa;1938;1964;1999;ML;Biased Intellectual;Medium;unknownminister;X
+9502811;Foreign Minister;Antonio José Restrepo;1936;1964;1999;SL;General Staffer;Medium;unknownminister;X
+9502812;Minister of Armament;Antonio José Restrepo;1936;1964;1999;SL;Administrative Genius;Medium;unknownminister;X
+9502813;Foreign Minister;Laureano Gómez Castro;1936;1964;1999;NS;The Cloak N Dagger Schemer;High;unknownminister;X
+9502814;Foreign Minister;Laureano Garcia Ortiz;1936;1964;1999;LWR;Biased Intellectual;High;COL_Laureano_Garcia_Ortiz;X
+9502815;Foreign Minister;Francisco Cardona Santa;1946;1964;1999;SL;General Staffer;High;COL_Francisco_Cardona_Santa;X
+9502816;Chief of Staff;Francisco Cardona Santa;1946;1964;1999;SL;School of Fire Support;High;COL_Francisco_Cardona_Santa;X
+9502817;Chief of Staff;Miguel Abadina Mendez;1946;1964;1999;SC;School of Psychology;High;COL_Miguel_Abadia_Mendez;X
+9502818;Chief of Navy;Baldomero Sanin Caño;1936;1964;1999;PA;Base Control Doctrine;Medium;unknownminister;X
+9502819;Minister of Armament;Mayor Gregorio Obregon;1936;1964;1999;SC;Laissez-Faire Capitalist;Medium;unknownminister;X
+9502820;Head of State;Gilberto Vieira;1936;1964;1999;ST;Totalist President;High;COL_Gilberto_Vieira;X
+9502821;Head of State;Alfredo Vazquez Cobo;1936;1942;1999;SC;Weary Stiffneck;High;AlfredoVasquezCobo;X
+9502822;Head of Military Intelligence;Alfredo Vazquez Carrizosa;1936;1942;1999;FA;Technical Specialist;High;COL_Alfredo_Vazquez_Carrizosa;X
+9502823;Head of State;Eliseo Arango Ramos;1936;1964;1999;NS;Die-hard Reformer;High;COL_Elíseo_Arango_Ramos;X
+9502824;Head of Government;Eliseo Arango Ramos;1936;1964;1999;NS;Backroom Backstabber;High;COL_Elíseo_Arango_Ramos;X
+9502825;Head of Military Intelligence;Eliseo Arango Ramos;1936;1964;1999;NS;Logistics Specialist;High;COL_Elíseo_Arango_Ramos;X
+9502826;Minister of Security;Eliseo Arango Ramos;1936;1964;1999;NS;Prince of Terror;High;COL_Elíseo_Arango_Ramos;X
+9502827;Minister of Armament;Humberto Chica Pinzon;1936;1964;1999;ML;Theoretical Scientist;Medium;unknownminister;X
+9502828;Minister of Security;Humberto Chica Pinzon;1936;1964;1999;ML;Man of the People;Medium;unknownminister;X
+9502829;Foreign Minister;Alejandro Galvis Glavis;1936;1964;1999;SL;Apologetic Clerk;Medium;unknownminister;X
+9502830;Head of State;Pedro Nel Gomez Agudelo;1936;1964;1999;LE;Syndicalist Demagogue;Medium;COL_Pedro_Nel_Gomez_Agudelo;X
+9502831;Minister of Armament;Pedro Nel Ospina Vazquez;1936;1964;1999;SC;Construction Magnate;High;COL_Pedro_Nel_Ospina_Vazquez;X
+9502832;Head of Government;Pedro Nel Gomez Agudelo;1936;1964;1999;LE;Spiritual Leader;Medium;COL_Pedro_Nel_Gomez_Agudelo;X
+9502833;Foreign Minister;Pedro Aquilino Lopez Medina ;1936;1964;1999;LE;Ideological Crusader;Medium;COL_Pedro_Aquilino_Lopez_Medina;X
+9502834;Minister of Armament;Santander Araujo;1936;1964;1999;SL;Military Entrepreneur;Medium;COL_Santander_Araujo;X
+9502835;Chief of Staff;Santander Araujo;1936;1964;1999;SL;School of Mass Combat;Medium;COL_Santander_Araujo;X
+9502836;Minister of Armament;Carlos Arango Vélez;1936;1964;1999;SL;Battle Fleet Proponent;High;unknownminister;X
+9502837;Minister of Armament;Carlos Alberto lleras Restrepo;1936;1964;1999;SL;Resource Industrialist;High;COL_Carlos_Alberto_Lleras_Restrepo;X
+9502838;Foreign Minister;Carlos Alberto lleras Restrepo;1936;1964;1999;SL;Ideological Crusader;High;COL_Carlos_Alberto_Lleras_Restrepo;X
+9502839;Foreign Minister;Carlos Cortés Vargas;1936;1964;1999;NS;Ideological Crusader;High;COL_Carlos_Cortes_Vargas;X
+9502840;Foreign Minister;Carlos Eugenio Restrepo Restrepo;1936;1964;1999;NS;Iron Fisted Brute;High;COL_Carlos_Eugenio_Restrepo_Restrepo;X
+9502841;Head of Military Intelligence;Carlos Eugenio Restrepo Restrepo;1936;1964;1999;NS;Technical Specialist;High;COL_Carlos_Eugenio_Restrepo_Restrepo;X
+9502842;Minister of Armament;Carlos Cortés Vargas;1936;1964;1999;NS;Laissez-Faire Capitalist;High;COL_Carlos_Cortes_Vargas;X
+9502843;Minister of Security;Francisco Montana;1936;1964;1999;NS;Crime Fighter;High;COL_Francisco_Montana;X
+9502844;Chief of Navy;Carlos Cortés Vargas;1936;1964;1999;NS;Open Seas Doctrine;High;COL_Carlos_Cortes_Vargas;X
+9502845;Minister of Armament;Julian Bucheli Ayerbe;1936;1964;1999;SC;Administrative Genius;Medium;COL_Julian_Bucheli_Ayerbe;X
+9502846;Minister of Armament;Dr. Jorge Roa Martinez;1936;1964;1999;SD;Infantry Proponent;Medium;unknownminister;X
+9502847;Head of Military Intelligence;Dr. Jorge Roa Martinez;1936;1964;1999;SD;Technical Specialist;Medium;unknownminister;X
+9502848;Minister of Armament;Gabriel Quintanilla Morales;1946;1964;1999;LE;Battle Fleet Proponent;Medium;unknownminister;X
+9502849;Minister of Armament;Carlos Lozano y Lozano;1936;1964;1999;SL;Laissez-Faire Capitalist;High;unknownminister;X
+9502850;Minister of Security;Francesco José Urrutia Olano;1936;1964;1999;ML;Man of the People;Medium;unknownminister;X
+9502851;Minister of Security;Benito Hernandez;1936;1964;1999;ML;Back Stabber;Medium;unknownminister;X
+9502852;Minister of Security;Benjamin Harrera Cortes;1936;1964;1999;SC;Secret Police Chief;Medium;COL_Alvaro_Gomez_Hurtado;X
+9502853;Minister of Security;Enrique Gomez Hurtado;1936;1964;1999;SC;Crooked Kleptocrat;Medium;unknownminister;X
+9502854;Head of Military Intelligence;Enrique Alfredo Olaya Herrera;1936;1964;1999;SL;Political Specialist;Medium;COL_Enrique_Alfredo_Olaya_Herrera;X
+9502855;Minister of Security;José Vicente Concha Ferriera;1936;1964;1999;SC;Back Stabber;Medium;COL_Jose_Vicente_Concha_Ferreira;X
+9502856;Minister of Security;Santiago Martinez Delgado;1936;1964;1999;LE;Man of the People;Medium;COL_Santiago_Martinez_Delgado;X
+9502857;Minister of Security;Tomas Oziel Eastman Lemus;1936;1964;1999;SL;Efficient Sociopath;Medium;COL_Tomas_Oziel_Eastman_Lemus;X
+9502858;Minister of Security;Tulio Enrique Tascon Quintero;1936;1964;1999;SL;Crime Fighter;Medium;COL_Tulio_Enrique_Tascon_Quintero;X
+9502859;Foreign Minister;Francesco José Urrutia Olano;1936;1964;1999;SL;Great Compromiser;Medium;unknownminister;X
+9502860;Minister of Security;Gustavo Rojas Pinilla;1936;1964;1999;FA;Prince of Terror;Medium;unknownminister;X
+9502861;Head of State;Jose Maria Villarreal;1936;1964;1999;PA;Powerhungry Demagogue;Medium;COL_josemariaVillareal;X
+9502862;Minister of Armament;Alejandro Galvis Glavis;1936;1964;1999;SL;Corrupt Kleptocrat;Medium;unknownminister;X
+9502863;Minister of Security;Darío Echandía Olaya;1956;1964;1999;SL;Silent Lawyer;Medium;unknownminister;X
+9502864;Head of Military Intelligence;Guillermo Padilla Manrique;1945;1964;1999;PA;Dismal Enigma;Medium;unknownminister;X
+9502865;Chief of Army;Colonel Clemente Escalona Labarces;1936;1964;1999;LE;Guns and Butter Doctrine;Medium;COL_Colonel_Clemente_Escalona_Labarces;X
+9502866;Chief of Staff;Gustavo Rojas Pinilla;1936;1964;1999;FA;School of Psychology;Medium;unknownminister;X
+9502867;Head of Government;Luis Bernardo Andrade;1938;1964;1999;ST;Political Protege;Medium;unknownminister;X
+9502868;Chief of Army;Gustavo Rojas Pinilla;1936;1964;1999;FA;Static Defence Doctrine;Medium;unknownminister;X
+9502869;Chief of Navy;Ruben Piedrahita Arango;1936;1964;1999;SC;Indirect Approach Doctrine;Medium;unknownminister;X
+9502870;Chief of Army;Guillermo Padilla Manrique;1936;1964;1999;PA;Guns and Butter Doctrine;Medium;unknownminister;X
+9502871;Minister of Security;Guillermo Padilla Manrique;1936;1964;1999;PA;Health and Safety;Medium;unknownminister;X
+9502872;Chief of Air Force;Camilo Daza Alvarez;1936;1964;1999;FA;Air Superiority Doctrine;Medium;unknownminister;X
+9502873;Head of State;Laureano Gómez Castro;1936;1964;1999;NS;Barking Buffoon;High;unknownminister;X
+9502874;Head of Government;Laureano Gómez Castro;1936;1964;1999;NS;Flamboyant Tough Guy;High;unknownminister;X
+9502875;Head of Government;Laureano Gómez Castro;1940;1964;1999;SC;Flamboyant Tough Guy;High;unknownminister;X

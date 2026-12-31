@@ -12,3 +12,12 @@ BOL;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 205011;Ejercito de Bolivia;100036;3;1890;2000;general_equipment;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 205012;Hans Kundt;100038;2;1921;1939;infantry_focus;individual_courage;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 205013;Yacimientos Petrolíferos Fiscales Bolivianos;TT205013;4;1936;2000;industrial_engineering;chemistry;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000030;Banco Nacional de Bolivia;100037;4;1871;2000;management;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000031;YPFB;100037;4;1937;2000;industrial_engineering;chemistry;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000032;SOBOCE;100037;3;1943;2000;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000033;COMIBOL;100037;3;1969;2000;mechanics;chemistry;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000034;Universidad Mayor de San Andres;100037;2;1930;2000;mathematics;training;management;medicine;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000035;Escuela Militar de Aviacion;100036;4;1947;2000;fighter_tactics;centralized_execution;piloting;mechanics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000036;Walter Arze Rojas;100036;3;1947;2000;fighter_tactics;aircraft_testing;electronics;large_unit_tactics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000037;Industrias de Aceite S.A;100037;4;1944;2000;medicine;management;chemistry;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000038;Hugo Ballivian Rojas;100038;3;1943;2000;centralized_execution;combined_arms_focus;technical_efficiency;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

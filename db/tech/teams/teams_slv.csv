@@ -9,3 +9,13 @@ SLV;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 525008;Leon Rupnik;100628;4;1933;1948;large_unit_tactics;infantry_focus;centralized_execution;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 525009;Josip Plemelj;100629;3;1930;1957;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 525010;Franc Rozman;100630;3;1949;2000;individual_courage;centralized_execution;small_unit_tactics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001001;Svetopolk Pivko;T_SLV_Svetopolk_Pivko;4;1938;2000;aeronautics;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001002;Rikard Salher;T_SLV_Richard_Salcher;3;1930;1941;naval_artillery;small_taskforce_tactics;naval_training;seamanship;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001003;Franc Tavcar;T_SLV_Franc_Tavcar;4;1947;2000;small_unit_tactics;infantry_focus;general_equipment;training;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001004;Avtomontaža;T_SLV_Avtomontaza;4;1933;2000;mechanics;vehicle_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001005;Ivan Vidav;T_SLV_Ivan_Vidav;6;1950;2000;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001006;Milan Plesnicar;T_SLV_Milan_Plesnicar;4;1930;1947;large_unit_tactics;centralized_execution;combined_arms_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001007;Institute Jozef Stefan;100628;3;1949;2000;nuclear_physics;nuclear_engineering;electronics;chemistry;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001008;Franjo Pirc;T_SLV_Franjo_Pirc;4;1936;1954;fighter_tactics;centralized_execution;piloting;individual_courage;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001009;Vladimir Andoljsek;T_SLV_Vladimir_Andoljsek;3;1941;1960;electronics;small_taskforce_tactics;naval_training;seamanship;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001010;Bozidar Kraut;T_SLV_Bozidar_Kraut;4;1944;1966;small_unit_tactics;large_unit_tactics;decentralized_execution;combined_arms_focus;artillery;training;;;;;;;;;;;;;;;;;;;;;;;;;;;x

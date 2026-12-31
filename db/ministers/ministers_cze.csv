@@ -1,192 +1,800 @@
 CZE;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Personality;Loyalty;Picturename;X;
 ;Replacements;;;;;;;;;X;
-120001;Head of State;Edouard Benes;1933;1964;1999;ML;Pig-headed Isolationist;High;2379;X;
-120002;Head of Government;Milan Hodza;1933;1964;1999;ML;Naive Optimist;High;2380;X;
-120003;Foreign Minister;Edouard Benes;1933;1964;1999;ML;Biased Intellectual;High;2379;X;
-120004;Minister of Armament;Josef Kalfus;1933;1964;1999;ML;Resource Industrialist;High;M24004;X;
-120005;Minister of Security;Ivan Derer;1933;1964;1999;ML;Man of the People;Medium;M24005;X;
-120006;Head of Military Intelligence;Frantisek Machník;1933;1964;1999;ML;Logistics Specialist;Very High;M24006;X;
-120007;Chief of Staff;Frantisek Machník;1933;1964;1999;ML;School of Defence;Very High;M24006;X;
-120008;Chief of Army;Ludvik Krejci;1933;1964;1999;ML;Static Defence Doctrine;Medium;M24008;X;
-120009;Chief of Navy;Antonin Hasal;1933;1964;1999;ML;Indirect Approach Doctrine;Medium;M24009;X;
-120010;Chief of Air Force;Emil Janouska;1933;1964;1999;ML;Army Aviation Doctrine;Medium;M24010;X;
-120011;Head of State;Emil Hácha;1938;1964;1999;ML;Insignificant Layman;High;2381;X;
-120012;Head of State;Edouard Benes;1945;1964;1999;ST;Pig-headed Isolationist;High;2379;X;
-120013;Head of State;Jan Syrovy;1933;1964;1999;PA;Resigned Generalissimo;High;2382;X;
-120014;Head of State;Stefan Osusky;1945;1964;1999;SC;Weary Stiffneck;High;M24035;X;
-120015;Head of State;Konrad Henlein;1933;1964;1999;NS;Insignificant Layman;High;M24013;X;
-120016;Head of State;Johann Schwerin von Krosigk;1939;1964;1999;NS;Benevolent Gentleman;High;M24037;X;
-120017;Head of State;Kurt Daluege;1941;1964;1999;NS;Ruthless Powermonger;High;M24038;X;
-120018;Head of State;Karl Hermann Frank;1943;1964;1999;NS;Powerhungry Demagogue;High;M24011;X;
-120019;Head of State;Alois Elias;1945;1964;1999;NS;Resigned Generalissimo;High;M24040;X;
-120020;Head of State;Elias Kohn;1933;1964;1999;ST;Die-hard Reformer;High;M24041;X;
-120021;Head of State;Klement Gottwald;1941;1964;1999;ST;Barking Buffoon;High;M24021;X;
-120022;Head of Government;Ján Srámek;1939;1964;1999;ML;Ambitious Union Boss;High;M24044;X;
-120023;Head of Government;Jan Syrovy;1933;1964;1999;SC;Old General;High;2382;X;
-120024;Head of Government;Rudolf Beran;1938;1964;1999;PA;Political Protege;High;M24012;X;
-120025;Head of Government;Bedrich Homola;1945;1964;1999;SC;Happy Amateur;High;M24047;X;
-120026;Head of Government;Karel Kalemcek;1933;1964;1999;NS;Happy Amateur;High;M24048;X;
-120027;Head of Government;Alois Elias;1939;1964;1999;NS;Old General;High;M24040;X;
-120028;Head of Government;Joseph Jezek;1945;1964;1999;NS;Flamboyant Tough Guy;High;M24016;X;
-120029;Head of Government;Teodor Escherich;1933;1964;1999;ST;Naive Optimist;High;M24051;X;
-120030;Head of Government;Gustav Husak;1943;1964;1999;ST;Political Protege;High;M24022;X;
-120031;Foreign Minister;Kamil Krofta;1933;1964;1999;ML;Great Compromiser;High;M24053;X;
-120032;Foreign Minister;Frantisek Chvalkovsky;1938;1964;1999;ML;Iron Fisted Brute;Very High;M24054;X;
-120033;Foreign Minister;Ján Masaryk;1940;1964;1999;ML;Ideological Crusader;Very High;M24055;X;
-120034;Foreign Minister;Stefan Osusky;1933;1964;1999;SC;Great Compromiser;Very High;M24035;X;
-120035;Foreign Minister;Juraj Slávik;1940;1964;1999;SC;Biased Intellectual;Medium;M24057;X;
-120036;Foreign Minister;Oldrich Otamír;1933;1964;1999;PA;Apologetic Clerk;Medium;M24058;X;
-120037;Foreign Minister;Bedrich Neumann;1945;1964;1999;PA;General Staffer;Medium;M24059;X;
-120038;Foreign Minister;Constantin von Econovec;1933;1964;1999;NS;The Cloak N Dagger Schemer;High;M24060;X;
-120039;Foreign Minister;Konrad Henlein;1939;1964;1999;NS;Ideological Crusader;High;M24013;X;
-120040;Foreign Minister;Jaromir Kricaj;1945;1964;1999;NS;Apologetic Clerk;High;M24062;X;
-120041;Foreign Minister;Vladimir Clementis;1933;1964;1999;ST;Great Compromiser;Medium;M24023;X;
-120042;Foreign Minister;Gustav Husak;1941;1964;1999;ST;Iron Fisted Brute;High;M24022;X;
-120043;Foreign Minister;Rudolf Slansky;1943;1964;1999;ST;the cloak n dagger schemer;High;M24024;X;
-120044;Minister of Armament;Emil Franke;1933;1964;1999;ML;Theoretical Scientist;High;M24066;X;
-120045;Minister of Armament;Karel Basilek;1939;1964;1999;ML;Military Entrepreneur;High;M24068;X;
-120046;Minister of Armament;Ferdinand Veverka;1943;1964;1999;ML;Administrative Genius;Medium;M24069;X;
-120047;Minister of Armament;Emilé Dobricek;1933;1964;1999;PA;Administrative Genius;Low;M24070;X;
-120048;Minister of Armament;Emil Hácha;1939;1964;1999;PA;Balanced budget economy;Low;2381;X;
-120049;Minister of Armament;Frantisek Bekr;1941;1964;1999;SC;Theoretical Scientist;Medium;M24072;X;
-120050;Minister of Armament;Karel Cérny;1943;1964;1999;PA;Infantry Proponent;High;M24073;X;
-120051;Minister of Armament;Antonin Pavlik;1945;1964;1999;PA;Tank Proponent;High;M24074;X;
-120052;Minister of Armament;Ernst Kundt;1933;1964;1999;NS;Resource Industrialist;High;M24014;X;
-120053;Minister of Armament;Otokar Sebrin;1938;1964;1999;NS;laissez-faire capitalist;High;M24076;X;
-120054;Minister of Armament;Karel Kalemcek;1941;1964;1999;NS;Administrative Genius;Low;M24048;X;
-120055;Minister of Armament;Jan Prhcla;1945;1964;1999;NS;Infantry Proponent;Low;M24078;X;
-120056;Minister of Armament;Bohumil Stepanec;1933;1964;1999;ST;Tank Proponent;Medium;M24079;X;
-120057;Minister of Armament;Karel Olmanec;1941;1964;1999;ST;laissez-faire capitalist;Medium;M24080;X;
-120058;Minister of Armament;Rudolf Slansky;1945;1964;1999;ST;Planned economy proponent;Medium;M24024;X;
-120059;Minister of Security;Victor Folancec;1933;1964;1999;ML;Crime Fighter;Medium;M24082;X;
-120060;Minister of Security;Jaromir Kopecky;1939;1964;1999;ML;Prince of Terror;Medium;M24084;X;
-120061;Minister of Security;Ján Srámek;1940;1964;1999;ML;Silent Lawyer;Medium;M24044;X;
-120062;Minister of Security;Ernst Frischer;1943;1964;1999;ML;Back Stabber;Medium;M24086;X;
-120063;Minister of Security;Otakar Eischer;1933;1964;1999;PA;Compassionate Gentleman;Very High;M24087;X;
-120064;Minister of Security;Francois Hodac;1939;1964;1999;SC;Silent Lawyer;Medium;M24088;X;
-120065;Minister of Security;Joseph Jezek;1941;1964;1999;SC;Crime Fighter;Medium;M24016;X;
-120066;Minister of Security;Juraj Slávik;1943;1964;1999;SC;Man of the People;High;M24057;X;
-120067;Minister of Security;Jan Kapras;1945;1964;1999;PA;Prince of Terror;Medium;M24015;X;
-120068;Minister of Security;Johann Schwerin von Krosigk;1939;1964;1999;NS;Man of the People;Medium;M24037;X;
-120069;Minister of Security;Kurt Daluege;1941;1964;1999;NS;Secret police chief;Very High;M24038;X;
-120070;Minister of Security;Karl Hermann Frank;1943;1964;1999;NS;Secret police chief;High;M24011;X;
-120071;Minister of Security;Prokop Drtina;1933;1964;1999;ST;Man of the People;High;M24025;X;
-120072;Minister of Security;Teodor Escherich;1939;1964;1999;ST;Prince of Terror;High;M24051;X;
-120073;Minister of Security;Kristoph Emmerich;1941;1964;1999;ST;Silent Lawyer;Very High;M24097;X;
-120074;Minister of Security;Jozef Zeman;1945;1964;1999;ST;Back Stabber;Very High;M24098;X;
-120075;Head of Military Intelligence;Boris Trumper;1933;1964;1999;ML;Political Specialist;Very High;M24099;X;
-120076;Head of Military Intelligence;Tobias Kaller;1938;1964;1999;ML;Industrial Specialist;Very High;M24100;X;
-120077;Head of Military Intelligence;Boris Kovancok;1943;1964;1999;ML;Technical Specialist;Very High;M24102;X;
-120078;Head of Military Intelligence;Bedrich Homola;1933;1964;1999;SC;Dismal Enigma;Medium;M24047;X;
-120079;Head of Military Intelligence;Bohumil Nemec;1933;1964;1999;PA;Industrial Specialist;High;M24104;X;
-120080;Head of Military Intelligence;Rudolf Beran;1943;1964;1999;PA;Political Specialist;High;M24012;X;
-120081;Head of Military Intelligence;Bohuslav Vseticka;1945;1964;1999;PA;Logistics Specialist;High;M24106;X;
-120082;Head of Military Intelligence;Joseph Jezek;1933;1964;1999;NS;Political Specialist;Very High;M24016;X;
-120083;Head of Military Intelligence;Bohumil Krpec;1941;1964;1999;NS;Logistics Specialist;Very High;M24108;X;
-120084;Head of Military Intelligence;Elias Kohn;1933;1964;1999;ST;Technical Specialist;High;M24041;X;
-120085;Head of Military Intelligence;Rudolf Slansky;1940;1964;1999;ST;Political Specialist;High;M24024;X;
-120086;Head of Military Intelligence;Zdenek Fierlinger;1945;1964;1999;ST;Dismal Enigma;Very High;M24026;X;
-120087;Chief of Staff;Vladimir Kajdos;1933;1964;1999;ML;School of Fire Support;Very High;M24112;X;
-120088;Chief of Staff;Sergej Ján Ingr;1941;1964;1999;ML;School of Manoeuvre;Very High;M24114;X;
-120089;Chief of Staff;Jaroslav Cihak;1943;1964;1999;ML;School of Mass Combat;Very High;M24115;X;
-120090;Chief of Staff;Bruno Sklenkovsky;1945;1964;1999;ML;School of Psychology;Very High;M24116;X;
-120091;Chief of Staff;Ferdinand Catlos;1933;1964;1999;PA;School of Defence;Medium;M24117;X;
-120092;Chief of Staff;Jan Golian;1941;1964;1999;PA;School of Manoeuvre;Very High;M24118;X;
-120093;Chief of Staff;Josef Turanec;1933;1964;1999;NS;School of Psychology;Very High;M24119;X;
-120094;Chief of Staff;Robert Rychtrmoc;1941;1964;1999;NS;School of Manoeuvre;Medium;9710;X;
-120095;Chief of Staff;Ludvik Svoboda;1933;1964;1999;ST;School of Mass Combat;High;M24027;X;
-120096;Chief of Army;Frantisek Zaviska;1938;1964;1999;ML;Guns and Butter Doctrine;Medium;M24123;X;
-120097;Chief of Army;Emil Fiala;1939;1964;1999;ML;Decisive Battle Doctrine;Medium;M24124;X;
-120098;Chief of Army;Sergej Ján Ingr;1941;1964;1999;ML;Elastic Defence Doctrine;Very High;M24114;X;
-120099;Chief of Army;Bohumil Bosek;1943;1964;1999;ML;Armoured Spearhead Doctrine;Very High;M24126;X;
-120100;Chief of Army;Jan Syrovy;1933;1964;1999;PA;Guns and Butter Doctrine;Medium;2382;X;
-120101;Chief of Army;Bedrich Homola;1939;1964;1999;PA;Static Defence Doctrine;Very High;M24047;X;
-120102;Chief of Army;Andrei Vlasov;1943;1964;1999;PA;Decisive Battle Doctrine;High;M24129;X;
-120103;Chief of Army;Rudolf Viest;1945;1964;1999;PA;Armoured Spearhead Doctrine;Medium;M24130;X;
-120104;Chief of Army;Jaroslav Behac;1933;1964;1999;NS;Elastic Defence Doctrine;Medium;M24131;X;
-120105;Chief of Army;Alois Elias;1939;1964;1999;NS;Static Defence Doctrine;Medium;M24040;X;
-120106;Chief of Army;Otto Bláha;1943;1964;1999;NS;Armoured Spearhead Doctrine;Medium;M24018;X;
-120107;Chief of Army;Ludvik Svoboda;1933;1964;1999;ST;Static Defence Doctrine;High;M24027;X;
-120108;Chief of Navy;Jaroslav Cihak;1939;1964;1999;ML;Decisive Naval Battle Doctrine;Medium;M24115;X;
-120109;Chief of Navy;Ferdinand Catlos;1933;1964;1999;PA;Base Control Doctrine;Medium;M24117;X;
-120110;Chief of Navy;Robert Rychtrmoc;1933;1964;1999;NS;Open Seas Doctrine;High;9710;X;
-120111;Chief of Navy;Klement Gottwald;1933;1964;1999;ST;Base Control Doctrine;High;M24021;X;
-120112;Chief of Air Force;Joseph Frantisek;1933;1964;1999;ML;Air Superiority Doctrine;Low;M24140;X;
-120113;Chief of Air Force;Karel Kuttelwascher;1943;1964;1999;ML;Army Aviation Doctrine;Very High;M24142;X;
-120114;Chief of Air Force;Augustin Malar;1933;1964;1999;NS;Vertical Envelopment Doctrine;High;M24020;X;
-120115;Chief of Air Force;Jan Prokop;1933;1964;1999;ST;Vertical Envelopment Doctrine;High;M24030;X;
-120116;Minister of Security;Otakar Eischer;1933;1964;1999;NS;Compassionate Gentleman;Very High;M24087;X;
-120117;Head of Government;Klement Gottwald;1945;1964;1999;ST;Backroom Backstabber;High;M24021;X;
-120118;Head of State;Edouard Benes;1939;1964;1999;ML;Pig-headed Isolationist;High;2379;X;
-120119;Head of Government;Karel Kalemcek;1933;1964;1999;PA;Happy Amateur;High;M24048;X;
-120120;Head of State;Constantin von Econovec;1945;1964;1999;NS;Autocratic Charmer;High;M24060;X;
-120121;Minister of Armament;Rudolf Slansky;1933;1964;1999;ST;Theoretical Scientist;Medium;M24024;X;
-120122;Head of Military Intelligence;Zdenek Fierlinger;1933;1964;1999;ST;Political Specialist;Very High;M24026;X;
-120123;Head of State;Antonin Zapotocky;1953;1964;1999;ST;Pig-headed Isolationist;High;M24151;X;
-120124;Head of Government;Antonin Novotny;1953;1964;1999;ST;Corporate Suit;High;M24152;X;
-120125;Foreign Minister;Viliam Sirocky;1950;1964;1999;ST;Iron Fisted Brute;Medium;M24153;X;
-120126;Minister of Armament;Ludvik Svoboda;1933;1964;1999;ST;Military Entrepreneur;Medium;M24027;X;
-120127;Minister of Armament;Alexej Cepicka;1950;1964;1999;ST;Infantry Proponent;Medium;M24155;X;
-120128;Minister of Security;Vaclav Nosek;1945;1964;1999;ST;Efficient Sociopath;Very High;M24156;X;
-120129;Head of Military Intelligence;Prokop Drtina;1945;1964;1999;ST;Political Specialist;High;M24025;X;
-120130;Head of Military Intelligence;Alexej Cepicka;1948;1964;1999;ST;Logistics Specialist;High;M24155;X;
-120131;Head of Military Intelligence;Stefan Rais;1950;1964;1999;ST;Dismal Enigma;High;M24158;X;
-120132;Chief of Air Force;Heinrich Kostrba;1914;1933;1999;ML;air superiority doctrine;Medium;2383;X;
-120133;Chief of Army;Milan Stefánik;1914;1933;1999;ML;static defence doctrine;Medium;2384;X;
-120134;Chief of Staff;Milan Stefánik;1914;1933;1999;ML;School of Defence;Very High;2384;X;
-120135;Foreign Minister;Edouard Benes;1914;1933;1999;SD;Ideological Crusader;High;2379;X;
-120136;Head of Government;Vlastimil Tusar;1919;1933;1999;SD;Ambitious Union Boss;High;3726;X;
-120137;Head of Government;Ján Cerny;1920;1933;1999;SL;Backroom Backstabber;High;3727;X;
-120138;Head of Government;Edouard Benes;1920;1933;1999;SD;Flamboyant Tough Guy;High;2379;X;
-120139;Head of Government;Antonin Svehla;1922;1933;1999;ML;Happy Amateur;High;3728;X;
-120140;Head of Government;Karel Kramár;1914;1933;1999;ML;Naive Optimist;High;3729;X;
-120141;Head of State;Tomás Masaryk;1914;1938;1999;ML;Popular Figurehead;High;3730;X;
-120142;Minister of Armament;Kyril Horácek;1919;1933;1999;SD;Resource Industrialist;High;3731;X;
-120143;Minister of Armament;Kunes Sonntag;1919;1933;1999;SL;Administrative Genius;High;3732;X;
-120144;Minister of Armament;Karel Englis;1920;1933;1999;SL;Resource Industrialist;High;3733;X;
-120145;Minister of Armament;Waldemar Honacík;1920;1933;1999;SL;Resource Industrialist;High;unknownminister;X;
-120146;Minister of Armament;Augustin Novák;1921;1933;1999;SD;Resource Industrialist;High;3734;X;
-120147;Minister of Armament;Alois Rasín;1922;1933;1999;ML;Laissez-Faire Capitalist;High;3735;X;
-120148;Minister of Armament;Bohdan Becka;1923;1933;1999;SL;Resource Industrialist;High;3736;X;
-120149;Minister of Armament;Alois Rasín;1914;1933;1999;ML;Resource Industrialist;High;3735;X;
-120150;Minister of Security;Ján Cerny;1920;1933;1999;SL;Silent Lawyer;High;3727;X;
-120151;Minister of Security;Ján Malypetr;1922;1933;1999;SL;Crime Fighter;High;3737;X;
-120152;Minister of Security;Antonín Svehla;1914;1933;1999;ML;Man of the People;Medium;3738;X;
-120153;Minister of Security;Emanuel Moravec;1939;1964;1999;NS;Prince of Terror;Low;6074;x;
-120154;Chief of Staff;Emanuel Moravec;1945;1964;1999;NS;School of Defence;Low;6074;x;
-120155;Head of Government;Ján Malypetr;1922;1947;1999;SL;Flamboyant Tough Guy;High;3737;X;
-120156;Head of Government;Antonín Nemec;1917;1933;1999;SD;happy amateur;Medium;unknownminister;X;
-120157;Head of Government;František Udrzal;1929;1938;1999;SL;naive optimist;Medium;unknownminister;X;
-120158;Head of Government;Antonín Hampl;1925;1938;1999;SD;ambitious union boss;Medium;unknownminister;X;
-120159;Head of Military Intelligence;Vladimír Chalupa;1929;1934;1938;ML;logistics specialist;High;9768;X;
-120160;Head of Military Intelligence;Šimon Drgác;1934;1951;1981;SD;logistics specialist;High;9769;X;
-120161;Head of Military Intelligence;František Hájek;1936;1939;1943;ML;technical specialist;High;unknownminister;X;
-120162;Head of Military Intelligence;František Moravec;1939;1948;1967;ML;dismal enigma;High;9770;X;
-120163;Chief of Air Force;Jaroslav Fjafr;1927;1940;1959;ML;air superiority doctrine;High;9771;X;
-120164;Chief of Air Force;Karel Janousek;1940;1945;1972;ML;army aviation doctrine;High;9772;X;
-120165;Head of State;Gustáv Husák;1975;1991;1992;LE;Weary Stiffneck;Very High;CZE1;X;
-120166;Head of Government;Lubomír Štrougal;1970;2020;2020;LE;Ambitious Union Boss;Very High;CZE2;X;
-120167;Foreign Minister;Bohuslav Chnoupek;1971;2004;2005;LE;Biased Intellectual;Very High;CZE3;X;
-120168;Minister of Armament;Milán Václavík;1979;2007;2008;ST;Infantry Proponent;Very High;CZE4;X;
-120169;Minister of Security;Josef Jung;1975;2020;2020;LE;Back Stabber;Very High;M120163;X;
-120170;Head of Military Intelligence;Josef Jung;1975;2013;2013;LE;Dismal Enigma;Very High;M120163;X;
-120171;Chief of Staff;Milán Václavík;1979;2007;2008;ST;School of Fire Support;Very High;CZE4;X;
-120172;Chief of Army;Milán Václavík;1979;2007;2008;ST;Armoured Spearhead Doctrine;Very High;CZE4;X;
-120173;Chief of Navy;Milán Václavík;1979;2007;2008;ST;Indirect Approach Doctrine;Very High;CZE4;X;
-120174;Chief of Air Force;Milán Václavík;1979;2007;2008;ST;Army Aviation Doctrine;Very High;CZE4;X;
-120175;Head of State;Václav Havel;1985;2013;2013;ML;Benevolent Gentleman;Very High;CZE5;X;
-120176;Head of Government;Marián Calfa;1985;2013;2013;SD;Silent Workhorse;Very High;CZE6;X;
-120177;Foreign Minister;Luboš Dobrovský;1985;2013;2013;SL;Great Compromiser;Very High;CZE7;X;
-120178;Minister of Armament;Václav Klaus;1985;2013;2013;ML;Laissez-Faire Capitalist;Very High;CZE8;X;
-120179;Minister of Security;Vladimír Meciar;1985;2013;2013;SC;Back Stabber;Very High;CZE9;X;
-120180;Head of Military Intelligence;Imrich Andrejcák;1985;2013;2013;ML;Logistics Specialist;Very High;CZE10;X;
-120181;Chief of Staff;Miroslav Vacek;1985;2013;2013;SD;School of Manoeuvre;Very High;CZE11;X;
-120182;Chief of Army;Miroslav Vacek;1985;2013;2013;SD;Decisive Battle Doctrine;Very High;CZE11;X;
-120183;Chief of Navy;Miroslav Vacek;1985;2013;2013;SD;Indirect Approach Doctrine;Very High;CZE11;X;
-120184;Chief of Air Force;Miroslav Vacek;1985;2013;2013;SD;Air Superiority Doctrine;Very High;CZE11;X;
-120185;Head of Government;Václav Klaus;1985;2013;2013;ML;Flamboyant Tough Guy;Very High;CZE8;X;
-120186;Minister of Security;Oskar Krejcí;1985;2013;2013;SD;Crime Fighter;Very High;CZE12;X;
-120187;Head of Military Intelligence;Oskar Krejcí;1985;2013;2013;SD;Political Specialist;Very High;CZE12;X;
-120188;Head of State;Otto von Habsburg;1980;2011;2012;SC;Popular Figurehead;High;M115219;X;
-120189;Head of Government;Václav Klaus;1985;2020;2020;SC;Flamboyant Tough Guy;Very High;CZE8;X;
-120190;Foreign Minister;Václav Havel;1985;2013;2013;ML;Great Compromiser;Very High;CZE5;X;
+120001;Head of State;Edouard Benes;1933;1964;1999;ML;Pig-headed Isolationist;High;2379;X
+120002;Head of Government;Milan Hodza;1933;1964;1999;ML;Naive Optimist;High;2380;X
+120003;Foreign Minister;Edouard Benes;1933;1964;1999;ML;Biased Intellectual;High;2379;X
+120004;Minister of Armament;Josef Kalfus;1933;1964;1999;ML;Resource Industrialist;High;M24004;X
+120005;Minister of Security;Ivan Derer;1933;1964;1999;ML;Man of the People;Medium;M24005;X
+120006;Head of Military Intelligence;Frantisek Machník;1933;1964;1999;ML;Logistics Specialist;Very High;M24006;X
+120007;Chief of Staff;Frantisek Machník;1933;1964;1999;ML;School of Defence;Very High;M24006;X
+120008;Chief of Army;Ludvik Krejci;1933;1964;1999;ML;Static Defence Doctrine;Medium;M24008;X
+120009;Chief of Navy;Antonin Hasal;1933;1964;1999;ML;Indirect Approach Doctrine;Medium;M24009;X
+120010;Chief of Air Force;Emil Janouska;1933;1964;1999;ML;Army Aviation Doctrine;Medium;M24010;X
+120011;Head of State;Emil Hácha;1938;1964;1999;ML;Insignificant Layman;High;2381;X
+120012;Head of State;Edouard Benes;1945;1964;1999;ST;Pig-headed Isolationist;High;2379;X
+120013;Head of State;Jan Syrovy;1933;1964;1999;PA;Resigned Generalissimo;High;2382;X
+120014;Head of State;Stefan Osusky;1945;1964;1999;SC;Weary Stiffneck;High;M24035;X
+120015;Head of State;Konrad Henlein;1933;1964;1999;NS;Insignificant Layman;High;M24013;X
+120016;Head of State;Johann Schwerin von Krosigk;1939;1964;1999;NS;Benevolent Gentleman;High;M24037;X
+120017;Head of State;Kurt Daluege;1941;1964;1999;NS;Ruthless Powermonger;High;M24038;X
+120018;Head of State;Karl Hermann Frank;1943;1964;1999;NS;Powerhungry Demagogue;High;M24011;X
+120019;Head of State;Alois Elias;1945;1964;1999;NS;Resigned Generalissimo;High;M24040;X
+120020;Head of State;Elias Kohn;1933;1964;1999;ST;Die-hard Reformer;High;M24041;X
+120021;Head of State;Klement Gottwald;1941;1964;1999;ST;Barking Buffoon;High;M24021;X
+120022;Head of Government;Ján Srámek;1939;1964;1999;ML;Ambitious Union Boss;High;M24044;X
+120023;Head of Government;Jan Syrovy;1933;1964;1999;SC;Old General;High;2382;X
+120024;Head of Government;Rudolf Beran;1938;1964;1999;PA;Political Protege;High;M24012;X
+120025;Head of Government;Bedrich Homola;1945;1964;1999;SC;Happy Amateur;High;M24047;X
+120026;Head of Government;Karel Kalemcek;1933;1964;1999;NS;Happy Amateur;High;M24048;X
+120027;Head of Government;Alois Elias;1939;1964;1999;NS;Old General;High;M24040;X
+120028;Head of Government;Joseph Jezek;1945;1964;1999;NS;Flamboyant Tough Guy;High;M24016;X
+120029;Head of Government;Teodor Escherich;1933;1964;1999;ST;Naive Optimist;High;M24051;X
+120030;Head of Government;Gustav Husak;1943;1964;1999;ST;Political Protege;High;M24022;X
+120031;Foreign Minister;Kamil Krofta;1933;1964;1999;ML;Great Compromiser;High;M24053;X
+120032;Foreign Minister;Frantisek Chvalkovsky;1938;1964;1999;ML;Iron Fisted Brute;Very High;M24054;X
+120033;Foreign Minister;Ján Masaryk;1940;1964;1999;ML;Ideological Crusader;Very High;M24055;X
+120034;Foreign Minister;Stefan Osusky;1933;1964;1999;SC;Great Compromiser;Very High;M24035;X
+120035;Foreign Minister;Juraj Slávik;1940;1964;1999;SC;Biased Intellectual;Medium;M24057;X
+120036;Foreign Minister;Oldrich Otamír;1933;1964;1999;PA;Apologetic Clerk;Medium;M24058;X
+120037;Foreign Minister;Bedrich Neumann;1945;1964;1999;PA;General Staffer;Medium;M24059;X
+120038;Foreign Minister;Constantin von Econovec;1933;1964;1999;NS;The Cloak N Dagger Schemer;High;M24060;X
+120039;Foreign Minister;Konrad Henlein;1939;1964;1999;NS;Ideological Crusader;High;M24013;X
+120040;Foreign Minister;Jaromir Kricaj;1945;1964;1999;NS;Apologetic Clerk;High;M24062;X
+120041;Foreign Minister;Vladimir Clementis;1933;1964;1999;ST;Great Compromiser;Medium;M24023;X
+120042;Foreign Minister;Gustav Husak;1941;1964;1999;ST;Iron Fisted Brute;High;M24022;X
+120043;Foreign Minister;Rudolf Slansky;1943;1964;1999;ST;the cloak n dagger schemer;High;M24024;X
+120044;Minister of Armament;Emil Franke;1933;1964;1999;ML;Theoretical Scientist;High;M24066;X
+120045;Minister of Armament;Karel Basilek;1939;1964;1999;ML;Military Entrepreneur;High;M24068;X
+120046;Minister of Armament;Ferdinand Veverka;1943;1964;1999;ML;Administrative Genius;Medium;M24069;X
+120047;Minister of Armament;Emilé Dobricek;1933;1964;1999;PA;Administrative Genius;Low;M24070;X
+120048;Minister of Armament;Emil Hácha;1939;1964;1999;PA;Balanced budget economy;Low;2381;X
+120049;Minister of Armament;Frantisek Bekr;1941;1964;1999;SC;Theoretical Scientist;Medium;M24072;X
+120050;Minister of Armament;Karel Cérny;1943;1964;1999;PA;Infantry Proponent;High;M24073;X
+120051;Minister of Armament;Antonin Pavlik;1945;1964;1999;PA;Tank Proponent;High;M24074;X
+120052;Minister of Armament;Ernst Kundt;1933;1964;1999;NS;Resource Industrialist;High;M24014;X
+120053;Minister of Armament;Otokar Sebrin;1938;1964;1999;NS;laissez-faire capitalist;High;M24076;X
+120054;Minister of Armament;Karel Kalemcek;1941;1964;1999;NS;Administrative Genius;Low;M24048;X
+120055;Minister of Armament;Jan Prhcla;1945;1964;1999;NS;Infantry Proponent;Low;M24078;X
+120056;Minister of Armament;Bohumil Stepanec;1933;1964;1999;ST;Tank Proponent;Medium;M24079;X
+120057;Minister of Armament;Karel Olmanec;1941;1964;1999;ST;laissez-faire capitalist;Medium;M24080;X
+120058;Minister of Armament;Rudolf Slansky;1945;1964;1999;ST;Planned economy proponent;Medium;M24024;X
+120059;Minister of Security;Victor Folancec;1933;1964;1999;ML;Crime Fighter;Medium;M24082;X
+120060;Minister of Security;Jaromir Kopecky;1939;1964;1999;ML;Prince of Terror;Medium;M24084;X
+120061;Minister of Security;Ján Srámek;1940;1964;1999;ML;Silent Lawyer;Medium;M24044;X
+120062;Minister of Security;Ernst Frischer;1943;1964;1999;ML;Back Stabber;Medium;M24086;X
+120063;Minister of Security;Otakar Eischer;1933;1964;1999;PA;Compassionate Gentleman;Very High;M24087;X
+120064;Minister of Security;Francois Hodac;1939;1964;1999;SC;Silent Lawyer;Medium;M24088;X
+120065;Minister of Security;Joseph Jezek;1941;1964;1999;SC;Crime Fighter;Medium;M24016;X
+120066;Minister of Security;Juraj Slávik;1943;1964;1999;SC;Man of the People;High;M24057;X
+120067;Minister of Security;Jan Kapras;1945;1964;1999;PA;Prince of Terror;Medium;M24015;X
+120068;Minister of Security;Johann Schwerin von Krosigk;1939;1964;1999;NS;Man of the People;Medium;M24037;X
+120069;Minister of Security;Kurt Daluege;1941;1964;1999;NS;Secret police chief;Very High;M24038;X
+120070;Minister of Security;Karl Hermann Frank;1943;1964;1999;NS;Secret police chief;High;M24011;X
+120071;Minister of Security;Prokop Drtina;1933;1964;1999;ST;Man of the People;High;M24025;X
+120072;Minister of Security;Teodor Escherich;1939;1964;1999;ST;Prince of Terror;High;M24051;X
+120073;Minister of Security;Kristoph Emmerich;1941;1964;1999;ST;Silent Lawyer;Very High;M24097;X
+120074;Minister of Security;Jozef Zeman;1945;1964;1999;ST;Back Stabber;Very High;M24098;X
+120075;Head of Military Intelligence;Boris Trumper;1933;1964;1999;ML;Political Specialist;Very High;M24099;X
+120076;Head of Military Intelligence;Tobias Kaller;1938;1964;1999;ML;Industrial Specialist;Very High;M24100;X
+120077;Head of Military Intelligence;Boris Kovancok;1943;1964;1999;ML;Technical Specialist;Very High;M24102;X
+120078;Head of Military Intelligence;Bedrich Homola;1933;1964;1999;SC;Dismal Enigma;Medium;M24047;X
+120079;Head of Military Intelligence;Bohumil Nemec;1933;1964;1999;PA;Industrial Specialist;High;M24104;X
+120080;Head of Military Intelligence;Rudolf Beran;1943;1964;1999;PA;Political Specialist;High;M24012;X
+120081;Head of Military Intelligence;Bohuslav Vseticka;1945;1964;1999;PA;Logistics Specialist;High;M24106;X
+120082;Head of Military Intelligence;Joseph Jezek;1933;1964;1999;NS;Political Specialist;Very High;M24016;X
+120083;Head of Military Intelligence;Bohumil Krpec;1941;1964;1999;NS;Logistics Specialist;Very High;M24108;X
+120084;Head of Military Intelligence;Elias Kohn;1933;1964;1999;ST;Technical Specialist;High;M24041;X
+120085;Head of Military Intelligence;Rudolf Slansky;1940;1964;1999;ST;Political Specialist;High;M24024;X
+120086;Head of Military Intelligence;Zdenek Fierlinger;1945;1964;1999;ST;Dismal Enigma;Very High;M24026;X
+120087;Chief of Staff;Vladimir Kajdos;1933;1964;1999;ML;School of Fire Support;Very High;M24112;X
+120088;Chief of Staff;Sergej Ján Ingr;1941;1964;1999;ML;School of Manoeuvre;Very High;M24114;X
+120089;Chief of Staff;Jaroslav Cihak;1943;1964;1999;ML;School of Mass Combat;Very High;M24115;X
+120090;Chief of Staff;Bruno Sklenkovsky;1945;1964;1999;ML;School of Psychology;Very High;M24116;X
+120091;Chief of Staff;Ferdinand Catlos;1933;1964;1999;PA;School of Defence;Medium;M24117;X
+120092;Chief of Staff;Jan Golian;1941;1964;1999;PA;School of Manoeuvre;Very High;M24118;X
+120093;Chief of Staff;Josef Turanec;1933;1964;1999;NS;School of Psychology;Very High;M24119;X
+120094;Chief of Staff;Robert Rychtrmoc;1941;1964;1999;NS;School of Manoeuvre;Medium;9710;X
+120095;Chief of Staff;Ludvik Svoboda;1933;1964;1999;ST;School of Mass Combat;High;M24027;X
+120096;Chief of Army;Frantisek Zaviska;1938;1964;1999;ML;Guns and Butter Doctrine;Medium;M24123;X
+120097;Chief of Army;Emil Fiala;1939;1964;1999;ML;Decisive Battle Doctrine;Medium;M24124;X
+120098;Chief of Army;Sergej Ján Ingr;1941;1964;1999;ML;Elastic Defence Doctrine;Very High;M24114;X
+120099;Chief of Army;Bohumil Bosek;1943;1964;1999;ML;Armoured Spearhead Doctrine;Very High;M24126;X
+120100;Chief of Army;Jan Syrovy;1933;1964;1999;PA;Guns and Butter Doctrine;Medium;2382;X
+120101;Chief of Army;Bedrich Homola;1939;1964;1999;PA;Static Defence Doctrine;Very High;M24047;X
+120102;Chief of Army;Andrei Vlasov;1943;1964;1999;PA;Decisive Battle Doctrine;High;M24129;X
+120103;Chief of Army;Rudolf Viest;1945;1964;1999;PA;Armoured Spearhead Doctrine;Medium;M24130;X
+120104;Chief of Army;Jaroslav Behac;1933;1964;1999;NS;Elastic Defence Doctrine;Medium;M24131;X
+120105;Chief of Army;Alois Elias;1939;1964;1999;NS;Static Defence Doctrine;Medium;M24040;X
+120106;Chief of Army;Otto Bláha;1943;1964;1999;NS;Armoured Spearhead Doctrine;Medium;M24018;X
+120107;Chief of Army;Ludvik Svoboda;1933;1964;1999;ST;Static Defence Doctrine;High;M24027;X
+120108;Chief of Navy;Jaroslav Cihak;1939;1964;1999;ML;Decisive Naval Battle Doctrine;Medium;M24115;X
+120109;Chief of Navy;Ferdinand Catlos;1933;1964;1999;PA;Base Control Doctrine;Medium;M24117;X
+120110;Chief of Navy;Robert Rychtrmoc;1933;1964;1999;NS;Open Seas Doctrine;High;9710;X
+120111;Chief of Navy;Klement Gottwald;1933;1964;1999;ST;Base Control Doctrine;High;M24021;X
+120112;Chief of Air Force;Joseph Frantisek;1933;1964;1999;ML;Air Superiority Doctrine;Low;M24140;X
+120113;Chief of Air Force;Karel Kuttelwascher;1943;1964;1999;ML;Army Aviation Doctrine;Very High;M24142;X
+120114;Chief of Air Force;Augustin Malar;1933;1964;1999;NS;Vertical Envelopment Doctrine;High;M24020;X
+120115;Chief of Air Force;Jan Prokop;1933;1964;1999;ST;Vertical Envelopment Doctrine;High;M24030;X
+120116;Minister of Security;Otakar Eischer;1933;1964;1999;NS;Compassionate Gentleman;Very High;M24087;X
+120117;Head of Government;Klement Gottwald;1945;1964;1999;ST;Backroom Backstabber;High;M24021;X
+120118;Head of State;Edouard Benes;1939;1964;1999;ML;Pig-headed Isolationist;High;2379;X
+120119;Head of Government;Karel Kalemcek;1933;1964;1999;PA;Happy Amateur;High;M24048;X
+120120;Head of State;Constantin von Econovec;1945;1964;1999;NS;Autocratic Charmer;High;M24060;X
+120121;Minister of Armament;Rudolf Slansky;1933;1964;1999;ST;Theoretical Scientist;Medium;M24024;X
+120122;Head of Military Intelligence;Zdenek Fierlinger;1933;1964;1999;ST;Political Specialist;Very High;M24026;X
+120123;Head of State;Antonin Zapotocky;1953;1964;1999;ST;Pig-headed Isolationist;High;M24151;X
+120124;Head of Government;Antonin Novotny;1953;1964;1999;ST;Corporate Suit;High;M24152;X
+120125;Foreign Minister;Viliam Sirocky;1950;1964;1999;ST;Iron Fisted Brute;Medium;M24153;X
+120126;Minister of Armament;Ludvik Svoboda;1933;1964;1999;ST;Military Entrepreneur;Medium;M24027;X
+120127;Minister of Armament;Alexej Cepicka;1950;1964;1999;ST;Infantry Proponent;Medium;M24155;X
+120128;Minister of Security;Vaclav Nosek;1945;1964;1999;ST;Efficient Sociopath;Very High;M24156;X
+120129;Head of Military Intelligence;Prokop Drtina;1945;1964;1999;ST;Political Specialist;High;M24025;X
+120130;Head of Military Intelligence;Alexej Cepicka;1948;1964;1999;ST;Logistics Specialist;High;M24155;X
+120131;Head of Military Intelligence;Stefan Rais;1950;1964;1999;ST;Dismal Enigma;High;M24158;X
+120132;Chief of Air Force;Heinrich Kostrba;1914;1933;1999;ML;air superiority doctrine;Medium;2383;X
+120133;Chief of Army;Milan Stefánik;1914;1933;1999;ML;static defence doctrine;Medium;2384;X
+120134;Chief of Staff;Milan Stefánik;1914;1933;1999;ML;School of Defence;Very High;2384;X
+120135;Foreign Minister;Edouard Benes;1914;1933;1999;SD;Ideological Crusader;High;2379;X
+120136;Head of Government;Vlastimil Tusar;1919;1933;1999;SD;Ambitious Union Boss;High;3726;X
+120137;Head of Government;Ján Cerny;1920;1933;1999;SL;Backroom Backstabber;High;3727;X
+120138;Head of Government;Edouard Benes;1920;1933;1999;SD;Flamboyant Tough Guy;High;2379;X
+120139;Head of Government;Antonin Svehla;1922;1933;1999;ML;Happy Amateur;High;3728;X
+120140;Head of Government;Karel Kramár;1914;1933;1999;ML;Naive Optimist;High;3729;X
+120141;Head of State;Tomás Masaryk;1914;1938;1999;ML;Popular Figurehead;High;3730;X
+120142;Minister of Armament;Kyril Horácek;1919;1933;1999;SD;Resource Industrialist;High;3731;X
+120143;Minister of Armament;Kunes Sonntag;1919;1933;1999;SL;Administrative Genius;High;3732;X
+120144;Minister of Armament;Karel Englis;1920;1933;1999;SL;Resource Industrialist;High;3733;X
+120145;Minister of Armament;Waldemar Honacík;1920;1933;1999;SL;Resource Industrialist;High;unknownminister;X
+120146;Minister of Armament;Augustin Novák;1921;1933;1999;SD;Resource Industrialist;High;3734;X
+120147;Minister of Armament;Alois Rasín;1922;1933;1999;ML;Laissez-Faire Capitalist;High;3735;X
+120148;Minister of Armament;Bohdan Becka;1923;1933;1999;SL;Resource Industrialist;High;3736;X
+120149;Minister of Armament;Alois Rasín;1914;1933;1999;ML;Resource Industrialist;High;3735;X
+120150;Minister of Security;Ján Cerny;1920;1933;1999;SL;Silent Lawyer;High;3727;X
+120151;Minister of Security;Ján Malypetr;1922;1933;1999;SL;Crime Fighter;High;3737;X
+120152;Minister of Security;Antonín Svehla;1914;1933;1999;ML;Man of the People;Medium;3738;X
+120153;Minister of Security;Emanuel Moravec;1939;1964;1999;NS;Prince of Terror;Low;6074;x
+120154;Chief of Staff;Emanuel Moravec;1945;1964;1999;NS;School of Defence;Low;6074;x
+120155;Head of Government;Ján Malypetr;1922;1947;1999;SL;Flamboyant Tough Guy;High;3737;X
+120156;Head of Government;Antonín Nemec;1917;1933;1999;SD;happy amateur;Medium;unknownminister;X
+120157;Head of Government;František Udrzal;1929;1938;1999;SL;naive optimist;Medium;unknownminister;X
+120158;Head of Government;Antonín Hampl;1925;1938;1999;SD;ambitious union boss;Medium;unknownminister;X
+120159;Head of Military Intelligence;Vladimír Chalupa;1929;1934;1938;ML;logistics specialist;High;9768;X
+120160;Head of Military Intelligence;Šimon Drgác;1934;1951;1981;SD;logistics specialist;High;9769;X
+120161;Head of Military Intelligence;František Hájek;1936;1939;1943;ML;technical specialist;High;unknownminister;X
+120162;Head of Military Intelligence;František Moravec;1939;1948;1967;ML;dismal enigma;High;9770;X
+120163;Chief of Air Force;Jaroslav Fjafr;1927;1940;1959;ML;air superiority doctrine;High;9771;X
+120164;Chief of Air Force;Karel Janousek;1940;1945;1972;ML;army aviation doctrine;High;9772;X
+120165;Head of State;Gustáv Husák;1975;1991;1992;LE;Weary Stiffneck;Very High;CZE1;X
+120166;Head of Government;Lubomír Štrougal;1970;2020;2020;LE;Ambitious Union Boss;Very High;CZE2;X
+120167;Foreign Minister;Bohuslav Chnoupek;1971;2004;2005;LE;Biased Intellectual;Very High;CZE3;X
+120168;Minister of Armament;Milán Václavík;1979;2007;2008;ST;Infantry Proponent;Very High;CZE4;X
+120169;Minister of Security;Josef Jung;1975;2020;2020;LE;Back Stabber;Very High;M120163;X
+120170;Head of Military Intelligence;Josef Jung;1975;2013;2013;LE;Dismal Enigma;Very High;M120163;X
+120171;Chief of Staff;Milán Václavík;1979;2007;2008;ST;School of Fire Support;Very High;CZE4;X
+120172;Chief of Army;Milán Václavík;1979;2007;2008;ST;Armoured Spearhead Doctrine;Very High;CZE4;X
+120173;Chief of Navy;Milán Václavík;1979;2007;2008;ST;Indirect Approach Doctrine;Very High;CZE4;X
+120174;Chief of Air Force;Milán Václavík;1979;2007;2008;ST;Army Aviation Doctrine;Very High;CZE4;X
+120175;Head of State;Václav Havel;1985;2013;2013;ML;Benevolent Gentleman;Very High;CZE5;X
+120176;Head of Government;Marián Calfa;1985;2013;2013;SD;Silent Workhorse;Very High;CZE6;X
+120177;Foreign Minister;Luboš Dobrovský;1985;2013;2013;SL;Great Compromiser;Very High;CZE7;X
+120178;Minister of Armament;Václav Klaus;1985;2013;2013;ML;Laissez-Faire Capitalist;Very High;CZE8;X
+120179;Minister of Security;Vladimír Meciar;1985;2013;2013;SC;Back Stabber;Very High;CZE9;X
+120180;Head of Military Intelligence;Imrich Andrejcák;1985;2013;2013;ML;Logistics Specialist;Very High;CZE10;X
+120181;Chief of Staff;Miroslav Vacek;1985;2013;2013;SD;School of Manoeuvre;Very High;CZE11;X
+120182;Chief of Army;Miroslav Vacek;1985;2013;2013;SD;Decisive Battle Doctrine;Very High;CZE11;X
+120183;Chief of Navy;Miroslav Vacek;1985;2013;2013;SD;Indirect Approach Doctrine;Very High;CZE11;X
+120184;Chief of Air Force;Miroslav Vacek;1985;2013;2013;SD;Air Superiority Doctrine;Very High;CZE11;X
+120185;Head of Government;Václav Klaus;1985;2013;2013;ML;Flamboyant Tough Guy;Very High;CZE8;X
+120186;Minister of Security;Oskar Krejcí;1985;2013;2013;SD;Crime Fighter;Very High;CZE12;X
+120187;Head of Military Intelligence;Oskar Krejcí;1985;2013;2013;SD;Political Specialist;Very High;CZE12;X
+120188;Head of State;Otto von Habsburg;1980;2011;2012;SC;Popular Figurehead;High;M115219;X
+120189;Head of Government;Václav Klaus;1985;2020;2020;SC;Flamboyant Tough Guy;Very High;CZE8;X
+120190;Foreign Minister;Václav Havel;1985;2013;2013;ML;Great Compromiser;Very High;CZE5;X
+9504478;Head of State;Rudolf Slansky;1950;1970;1999;ST;Totalist President;High;M24024;X
+9504479;Head of Government;Rudolf Slansky;1948;1970;1999;ST;Totalist Chairman;High;M24024;X
+9504480;Head of State;Antonin Zapotocky;1941;1957;1999;LE;Syndicalist Demagogue;High;M100000000;X
+9504481;Head of Government;Antonin Zapotocky;1925;1957;1999;LE;Ambitious Union Boss;High;M100000000;X
+9504482;Head of State;Bohumir Smeral;1920;1941;1999;LWR;Weary Stiffneck;High;MBohumir_Smeral;X
+9504483;Foreign Minister;Bohumir Smeral;1920;1941;1999;LWR;Apologetic Clerk;High;MBohumir_Smeral;X
+9504484;Head of State;Karl Kreibich;1925;1958;1999;LWR;Pig-headed Isolationist;High;MKarl_Kreibich;X
+9504485;Foreign Minister;Karl Kreibich;1936;1953;1999;LWR;Ideological Crusader;High;MKarl_Kreibich;X
+9504486;Head of State;Ivan Sekanina;1954;1970;1999;LWR;Benevolent Gentleman;High;MIvan_Sekanina;X
+9504487;Minister of Security;Ivan Sekanina;1945;1970;1999;LWR;Silent Lawyer;High;MIvan_Sekanina;X
+9504488;Head of State;Antonin Hampl;1924;1944;1999;SD;Die-hard Reformer;High;MAntonin_Hampl;X
+9504489;Head of State;Edvard Benes;1936;1948;1999;SD;Die-hard Reformer;High;M24001;X
+9504490;Head of Government;Edvard Benes;1936;1948;1999;SD;Pragmatic Statesman;High;M24001;X
+9504491;Foreign Minister;Edvard Benes;1920;1948;1999;SD;Biased Intellectual;High;M24001;X
+9504492;Head of State;Bozena 'Betty' Karpiskova;1942;1950;1999;SD;Benevolent Gentleman;High;MBozena_Betty_Karpiskova;X
+9504493;Head of Government;Bozena 'Betty' Karpiskova;1942;1950;1999;SD;Pragmatic Statesman;High;MBozena_Betty_Karpiskova;X
+9504494;Head of Military Intelligence;Bozena 'Betty' Karpiskova;1942;1950;1999;SD;Political Specialist;High;MBozena_Betty_Karpiskova;X
+9504495;Head of State;Emanuel Slechta;1948;1970;1999;SD;Die-hard Reformer;High;MEmanuel_Slechta;X
+9504496;Head of Government;Emanuel Slechta;1948;1970;1999;SD;Silent Workhorse;High;MEmanuel_Slechta;X
+9504497;Minister of Armament;Emanuel Slechta;1942;1970;1999;SD;Planned Economy Proponent;High;MEmanuel_Slechta;X
+9504498;Head of State;Zdenek Fierlinger;1950;1970;1999;SD;Barking Buffoon;High;M24026;X
+9504499;Head of Government;Zdenek Fierlinger;1944;1970;1999;SD;Happy Amateur;High;M24026;X
+9504500;Foreign Minister;Zdenek Fierlinger;1938;1961;1999;SD;Iron Fisted Brute;High;M24026;X
+9504501;Head of State;Vaclav Majer;1950;1970;1999;SD;Die-hard Reformer;High;MVaclav_Majer;X
+9504502;Minister of Security;Vaclav Majer;1945;1970;1999;SD;Man of the People;High;MVaclav_Majer;X
+9504503;Head of State;Premysl Samal;1936;1941;1999;SL;Popular Figurehead;High;MPremysl_Samal;X
+9504504;Head of State;Petr Zenkl;1936;1954;1999;SL;Benevolent Gentleman;High;CZE_Zenkl;X
+9504505;Head of Government;Petr Zenkl;1936;1954;1999;SL;Naive Optimist;High;CZE_Zenkl;X
+9504506;Minister of Security;Petr Zenkl;1936;1954;1999;SL;Man of the People;High;CZE_Zenkl;X
+9504507;Head of State;Frantiska Zeminova;1938;1957;1999;SL;Die-hard Reformer;High;MFrantiska_Frana_Zeminova;X
+9504508;Head of Government;Frantiska Zeminova;1936;1957;1999;SL;Silent Workhorse;High;MFrantiska_Frana_Zeminova;X
+9504509;Head of State;Josef Plojhar;1951;1970;1999;SL;Barking Buffoon;High;MJosef_Plojhar;X
+9504510;Head of Government;Josef Plojhar;1951;1970;1999;SL;Backroom Backstabber;High;MJosef_Plojhar;X
+9504511;Minister of Security;Josef Plojhar;1948;1970;1999;SL;Health and Safety;High;MJosef_Plojhar;X
+9504512;Head of State;Vladimir Krajina;1954;1970;1999;SL;Popular Figurehead;High;M100000015;X
+9504513;Head of Military Intelligence;Vladimir Krajina;1946;1970;1999;SL;Political Specialist;High;M100000015;X
+9504514;Head of State;Jan Sramek;1936;1948;1999;ML;Weary Stiffneck;High;M24044;X
+9504515;Head of State;Adolf Prochazka;1948;1970;1999;ML;Benevolent Gentleman;High;MAdolf_Prochazka2;X
+9504516;Minister of Security;Adolf Prochazka;1942;1970;1999;ML;Silent Lawyer;High;MAdolf_Prochazka2;X
+9504517;Head of State;Vratislav Busek;1948;1970;1999;ML;Weary Stiffneck;High;MVratislav_Busek;X
+9504518;Head of Government;Vratislav Busek;1948;1970;1999;ML;Naive Optimist;High;MVratislav_Busek;X
+9504519;Minister of Security;Vratislav Busek;1942;1970;1999;ML;Crime Fighter;High;MVratislav_Busek;X
+9504520;Head of State;Alois Podhajsky;1920;1946;1999;SC;Resigned Generalissimo;High;MAlois_Podhajsky;X
+9504521;Head of State;Richard Fischer;1936;1947;1999;SC;Benevolent Gentleman;High;MRichard_Fischer;X
+9504522;Head of Government;Richard Fischer;1936;1947;1999;SC;Pragmatic Statesman;High;MRichard_Fischer;X
+9504523;Minister of Security;Richard Fischer;1923;1942;1999;SC;Compassionate Gentleman;High;MRichard_Fischer;X
+9504524;Head of State;Bohumil Stasek;1936;1948;1999;SC;Weary Stiffneck;High;MBohumil_Stasek;X
+9504525;Head of Government;Bohumil Stasek;1936;1948;1999;SC;Spiritual Leader;High;MBohumil_Stasek;X
+9504526;Head of State;Adolf I. ze Schwarzenbergu;1936;1955;1999;SC;Die-hard Reformer;High;MAdolph_Schwarzenberg;X
+9504527;Head of State;Josef Cerny;1936;1960;1999;SC;Benevolent Gentleman;High;MJosef_Cerny;X
+9504528;Head of Government;Josef Cerny;1936;1960;1999;SC;Pragmatic Statesman;High;MJosef_Cerny;X
+9504529;Minister of Security;Josef Cerny;1936;1955;1999;SC;Man of the People;High;MJosef_Cerny;X
+9504530;Head of State;Jan Syrovy;1936;1958;1999;SC;Resigned Generalissimo;High;L18035;X
+9504531;Chief of Staff;Jan Syrovy;1936;1953;1999;SC;School of Mass Combat;High;L18035;X
+9504532;Head of State;Frantisek Jezek;1940;1960;1999;SC;Benevolent Gentleman;High;MFrantisek_Jezek;X
+9504533;Head of Government;Frantisek Jezek;1940;1960;1999;SC;Naive Optimist;High;MFrantisek_Jezek;X
+9504534;Minister of Security;Frantisek Jezek;1938;1960;1999;SC;Man of the People;High;MFrantisek_Jezek;X
+9504535;Head of State;Maximilian Ervin z Lobkowicz;1936;1967;1999;SC;Weary Stiffneck;High;MMaximilian_Erwin_Lobkowicz;X
+9504536;Foreign Minister;Maximilian Ervin z Lobkowicz;1920;1967;1999;SC;Great Compromiser;High;MMaximilian_Erwin_Lobkowicz;X
+9504537;Head of State;Josef III. ze Schwarzenbergu;1955;1970;1999;SC;Popular Figurehead;High;MJosef_III_Schwarzenberg;X
+9504538;Head of State;Miloslav Rechcigl;1960;1970;1999;SC;Benevolent Gentleman;High;MMiloslav_Rechcigl_1904;X
+9504539;Minister of Armament;Miloslav Rechcigl;1946;1970;1999;SC;Mixed Economy;High;MMiloslav_Rechcigl_1904;X
+9504540;Head of State;Erwin Zajicek;1960;1970;1999;SC;Die-hard Reformer;High;MErwin_Zajicek;X
+9504541;Head of Government;Erwin Zajicek;1944;1970;1999;SC;Pragmatic Statesman;High;MErwin_Zajicek;X
+9504542;Foreign Minister;Erwin Zajicek;1936;1970;1999;SC;Great Compromiser;High;MErwin_Zajicek;X
+9504543;Head of State;Jan Nepomuk II. ze Schwarzenbergu;1920;1938;1999;PA;Benevolent Gentleman;High;MJan_Nepomuk_II_Schwarzenberg;X
+9504544;Head of State;Karl Hilgenreiner;1927;1944;1999;PA;Weary Stiffneck;High;MKarl_Hilgenreiner;X
+9504545;Head of State;Rudolf Beran;1936;1957;1999;PA;Ruthless Powermonger;High;M24012;X
+9504546;Head of State;Lev Prchala;1936;1963;1999;PA;Stern Imperialist;High;L18029;X
+9504547;Chief of Staff;Lev Prchala;1936;1957;1999;PA;School of Psychology;High;L18029;X
+9504548;Chief of Army;Lev Prchala;1936;1957;1999;PA;Doctrine of Autonomy;High;L18029;X
+9504549;Head of State;Rudolf Lodgman von Auen;1944;1960;1999;PA;Weary Stiffneck;High;MRudolf_Lodgman_vonAuen;X
+9504550;Head of Government;Rudolf Lodgman von Auen;1936;1960;1999;PA;Naive Optimist;High;MRudolf_Lodgman_vonAuen;X
+9504551;Foreign Minister;Rudolf Lodgman von Auen;1936;1960;1999;PA;Apologetic Clerk;High;MRudolf_Lodgman_vonAuen;X
+9504552;Head of State;Ladislav Rasin;1944;1970;1999;PA;Die-hard Reformer;High;MLadislav_Rasin;X
+9504553;Foreign Minister;Ladislav Rasin;1939;1970;1999;PA;The Cloak N Dagger Schemer;High;MLadislav_Rasin;X
+9504554;Head of Military Intelligence;Ladislav Rasin;1936;1970;1999;PA;Political Specialist;High;MLadislav_Rasin;X
+9504555;Head of State;Karel VI ze Schwarzenbergu;1937;1970;1999;FA;Autocratic Charmer;High;MKarel_VI_Schwarzenberg;X
+9504556;Head of State;Rudolf Jung;1936;1957;1999;NS;Powerhungry Demagogue;High;MRudolf_Jung;X
+9504557;Minister of Security;Rudolf Jung;1936;1957;1999;NS;Efficient Sociopath;High;MRudolf_Jung;X
+9504558;Head of Government;Karla Pfeiferova;1940;1960;1999;LE;Ambitious Union Boss;High;MKarla_Pfeiferova;X
+9504559;Head of Government;Jaromir Dolansky;1945;1970;1999;LE;Silent Workhorse;High;MJaromir_Dolansky;X
+9504560;Minister of Armament;Jaromir Dolansky;1940;1970;1999;LE;Planned Economy Proponent;High;MJaromir_Dolansky;X
+9504561;Head of Government;Bohumil Jilek;1941;1957;1999;LWR;Ambitious Union Boss;High;MBohumil_Jilek;X
+9504562;Head of Government;Otto Synek;1954;1970;1999;LWR;Ambitious Union Boss;High;MOtto_Synek;X
+9504563;Foreign Minister;Otto Synek;1945;1970;1999;LWR;Great Compromiser;High;MOtto_Synek;X
+9504564;Head of Government;Rudolf Bechyne;1936;1945;1999;SD;Silent Workhorse;High;M100000007;X
+9504565;Foreign Minister;Rudolf Bechyne;1936;1945;1999;SD;Ideological Crusader;High;M100000007;X
+9504566;Head of Government;Frantisek Modracek;1920;1948;1999;SD;Ambitious Union Boss;High;MFrantisek_Modracek;X
+9504567;Head of Government;Siegfried Taub;1924;1946;1999;SD;Pragmatic Statesman;High;MSiegfried_Taub;X
+9504568;Head of Government;Vojtech Dundr;1926;1949;1999;SD;Political Protege;High;MVojtech_Dundr;X
+9504569;Head of Government;Josef David;1940;1959;1999;SD;Naive Optimist;High;MJosef_Joza_David;X
+9504570;Foreign Minister;Josef David;1925;1959;1999;SD;Biased Intellectual;High;MJosef_Joza_David;X
+9504571;Head of Government;Wenzel Jaksch;1946;1970;1999;SD;Flamboyant Tough Guy;High;MWenzel_Jaksch;X
+9504572;Minister of Security;Wenzel Jaksch;1938;1966;1999;SD;Back Stabber;High;MWenzel_Jaksch;X
+9504573;Head of Government;Ernst Paul;1946;1970;1999;SD;Naive Optimist;High;MErnst_Paul;X
+9504574;Foreign Minister;Ernst Paul;1942;1967;1999;SD;The Cloak N Dagger Schemer;High;MErnst_Paul;X
+9504575;Head of Government;Frantisek Nemec;1950;1968;1999;SD;Silent Workhorse;High;MFrantisek_Nemec;X
+9504576;Minister of Armament;Frantisek Nemec;1942;1968;1999;SD;Planned Economy Proponent;High;MFrantisek_Nemec;X
+9504577;Head of Government;Bohumil Lausman;1948;1970;1999;SD;Silent Workhorse;High;MBohumil_Lausman;X
+9504578;Minister of Armament;Bohumil Lausman;1945;1970;1999;SD;Planned Economy Proponent;High;MBohumil_Lausman;X
+9504579;Head of Government;Prokop Drtina;1948;1970;1999;SD;Naive Optimist;High;M24025;X
+9504580;Minister of Security;Prokop Drtina;1945;1970;1999;SD;Crime Fighter;High;M24025;X
+9504581;Head of Government;Jaroslav Stransky;1940;1959;1999;SL;Pragmatic Statesman;High;MJaroslav_Stransky;X
+9504582;Minister of Security;Jaroslav Stransky;1929;1959;1999;SL;Silent Lawyer;High;MJaroslav_Stransky;X
+9504583;Head of Government;Antonin Pospisil;1951;1970;1999;SL;Ambitious Union Boss;High;MAntonin_Pospisil;X
+9504584;Minister of Armament;Antonin Pospisil;1948;1970;1999;SL;Resource Industrialist;High;MAntonin_Pospisil;X
+9504585;Head of Government;Milada Horakova;1954;1970;1999;SL;Naive Optimist;High;M100000005;X
+9504586;Foreign Minister;Milada Horakova;1946;1970;1999;SL;Ideological Crusader;High;M100000005;X
+9504587;Head of Government;Frantisek Hala;1936;1948;1999;ML;Political Protege;High;MFrantisek_Hala;X
+9504588;Foreign Minister;Frantisek Hala;1936;1950;1999;ML;Apologetic Clerk;High;MFrantisek_Hala;X
+9504589;Head of Government;Antonin Franek;1948;1970;1999;ML;Ambitious Union Boss;High;MAntonin_Franek;X
+9504590;Head of Government;Jan Malypetr;1936;1946;1999;SC;Silent Workhorse;High;M100000006;X
+9504591;Head of Government;Jan Dostalek;1936;1948;1999;SC;Ambitious Union Boss;High;MJan_Dostalek;X
+9504592;Minister of Armament;Jan Dostalek;1929;1953;1999;SC;Construction Magnate;High;MJan_Dostalek;X
+9504593;Head of Government;Jan Cerny;1936;1949;1999;SC;Pragmatic Statesman;High;M100000002;X
+9504594;Minister of Security;Jan Cerny;1936;1949;1999;SC;Compassionate Gentleman;High;M100000002;X
+9504595;Head of Government;Alois Elias;1936;1960;1999;SC;Reformist Soldierhog;High;kaiserreich_Elias;X
+9504596;Chief of Army;Alois Elias;1939;1955;1999;SC;Static Defence Doctrine;High;kaiserreich_Elias;X
+9504597;Head of Government;Adolf Hruby;1939;1957;1999;SC;Naive Optimist;High;MAdolf_Hruby;X
+9504598;Head of Government;Vlastimil Klima;1944;1970;1999;SC;Silent Workhorse;High;MVlastimil_Klima;X
+9504599;Minister of Security;Vlastimil Klima;1939;1970;1999;SC;Silent Lawyer;High;MVlastimil_Klima;X
+9504600;Head of Government;Martin Hrabik;1946;1970;1999;SC;Political Protege;High;MMartin_Hrabik;X
+9504601;Head of Government;Frantisek Hodac;1936;1944;1999;PA;Corporate Suit;High;M100000012;X
+9504602;Head of Government;Moric Hruban;1920;1945;1999;PA;Naive Optimist;High;MMoric_Hruban;X
+9504603;Head of Government;Jiri Stribrny;1936;1955;1999;PA;Flamboyant Tough Guy;High;MJiri_Stribrny;X
+9504604;Head of Government;Hans Schütz;1960;1970;1999;PA;Ambitious Union Boss;High;MHans_Schutz;X
+9504605;Minister of Security;Hans Schütz;1940;1970;1999;PA;Compassionate Gentleman;High;MHans_Schutz;X
+9504606;Head of Government;Hans Krebs;1936;1958;1999;NS;Flamboyant Tough Guy;High;L170;X
+9504607;Minister of Security;Hans Krebs;1936;1958;1999;NS;Prince of Terror;High;L170;X
+9504608;Foreign Minister;Klement Gottwald;1936;1953;1999;ST;Iron Fisted Brute;High;M24021;X
+9504609;Foreign Minister;Gusta Fucikova;1953;1970;1999;ST;The Cloak N Dagger Schemer;High;MGusta_Fucikova;X
+9504610;Foreign Minister;Karol Sliwka;1936;1954;1999;LE;Ideological Crusader;High;MKarol_Sliwka;X
+9504611;Foreign Minister;Anezka Hodinova-Spurna;1946;1963;1999;LE;Iron Fisted Brute;High;MAnezka_Hodinova-Spurna;X
+9504612;Foreign Minister;Richard Slansky;1951;1970;1999;LE;Ideological Crusader;High;MRichard_Slansky;X
+9504613;Foreign Minister;Vaclav David;1953;1970;1999;LE;Apologetic Clerk;High;MVaclav_David;X
+9504614;Foreign Minister;Artur London;1953;1970;1999;LE;The Cloak N Dagger Schemer;High;M100000017;X
+9504615;Foreign Minister;Jaroslav Roucek;1925;1944;1999;LWR;The Cloak N Dagger Schemer;High;MJaroslav_Roucek;X
+9504616;Foreign Minister;Gustav Beuer;1940;1953;1999;LWR;The Cloak N Dagger Schemer;High;MGustav_Beuer;X
+9504617;Foreign Minister;Luisa Landova-Stychova;1936;1955;1999;LWR;Biased Intellectual;High;MLuisa_Landova-Stychova;X
+9504618;Foreign Minister;Rudolf Appelt;1938;1955;1999;LWR;Apologetic Clerk;High;MRudolf_Appelt;X
+9504619;Foreign Minister;Josef Guttmann;1936;1956;1999;LWR;Great Compromiser;High;MJosef_Guttmann;X
+9504620;Foreign Minister;Vaclav Bolen;1936;1957;1999;LWR;Ideological Crusader;High;MVaclav_Bolen;X
+9504621;Foreign Minister;Alois Caslavka;1946;1963;1999;LWR;Great Compromiser;High;MAlois_Caslavka;X
+9504622;Head of Military Intelligence;Alois Caslavka;1946;1963;1999;LWR;Logistics Specialist;High;MAlois_Caslavka;X
+9504623;Foreign Minister;Bohuslav Havranek;1945;1970;1999;LWR;Biased Intellectual;High;MBohuslav_Havranek;X
+9504624;Foreign Minister;Gertruda Sekaninova-Cakrtova;1948;1970;1999;LWR;Ideological Crusader;High;MGertruda_Sekaninova-Cakrtova;X
+9504625;Minister of Security;Gertruda Sekaninova-Cakrtova;1948;1970;1999;LWR;Silent Lawyer;High;MGertruda_Sekaninova-Cakrtova;X
+9504626;Foreign Minister;Antonin Gregor;1952;1970;1999;LWR;Great Compromiser;High;MAntonin_Gregor;X
+9504627;Foreign Minister;Jiri Hajek;1954;1970;1999;LWR;Ideological Crusader;High;MJiri_Hajek;X
+9504628;Foreign Minister;Vavro Hajdu;1956;1970;1999;LWR;Biased Intellectual;High;MVavro_Hajdu;X
+9504629;Foreign Minister;Eugen de Witte;1936;1948;1999;SD;Biased Intellectual;High;MEugen_de_Witte;X
+9504630;Foreign Minister;Jaromir Necas;1936;1948;1999;SD;Ideological Crusader;High;MJaromir_Necas;X
+9504631;Minister of Security;Jaromir Necas;1936;1948;1999;SD;Compassionate Gentleman;High;MJaromir_Necas;X
+9504632;Foreign Minister;Antonin Hobza;1936;1950;1999;SD;Biased Intellectual;High;MAntonin_Hobza;X
+9504633;Minister of Security;Antonin Hobza;1936;1950;1999;SD;Silent Lawyer;High;MAntonin_Hobza;X
+9504634;Foreign Minister;Ivan Markovic;1922;1953;1999;SD;Great Compromiser;High;MIvan_Markovic;X
+9504635;Foreign Minister;Jan Seba;1936;1953;1999;SD;Apologetic Clerk;High;MJan_Seba;X
+9504636;Foreign Minister;Prokop Maxa;1936;1957;1999;SD;The Cloak N Dagger Schemer;High;MProkop_Maxa;X
+9504637;Foreign Minister;Arnost Heidrich;1936;1964;1999;SD;Biased Intellectual;High;MArnost_Heidrich;X
+9504638;Foreign Minister;Volfgang Jankovec;1944;1965;1999;SD;Ideological Crusader;High;MVolfgang_Jankovec;X
+9504639;Minister of Armament;Volfgang Jankovec;1944;1965;1999;SD;Planned Economy Proponent;High;MVolfgang_Jankovec;X
+9504640;Foreign Minister;Josef Veverka;1948;1970;1999;SD;Biased Intellectual;High;MJosef_Veverka;X
+9504641;Foreign Minister;Josef Cyril Kotrly;1948;1970;1999;SD;Great Compromiser;High;MJosef_Cyril_Kotrly;X
+9504642;Minister of Security;Josef Cyril Kotrly;1948;1970;1999;SD;Compassionate Gentleman;High;MJosef_Cyril_Kotrly;X
+9504643;Foreign Minister;Bohuslav Kratochvil;1949;1970;1999;SD;Apologetic Clerk;High;MBohuslav_Kratochvil;X
+9504644;Foreign Minister;Vilem Bernard;1950;1970;1999;SD;Ideological Crusader;High;MVilem_Bernard;X
+9504645;Foreign Minister;Robert Flieder;1936;1953;1999;SL;The Cloak N Dagger Schemer;High;MRobert_Flieder;X
+9504646;Foreign Minister;Jan Opocensky;1936;1955;1999;SL;Great Compromiser;High;MJan_Opocensky;X
+9504647;Foreign Minister;Ruzena Pelantova;1936;1956;1999;SL;Ideological Crusader;High;MRuzena_Pelantova;X
+9504648;Minister of Security;Ruzena Pelantova;1936;1956;1999;SL;Man of the People;High;MRuzena_Pelantova;X
+9504649;Foreign Minister;Ferdinand Veverka;1936;1960;1999;SL;Apologetic Clerk;High;M24069;X
+9504650;Foreign Minister;Jan Jina;1940;1960;1999;SL;Biased Intellectual;High;MJan_Jina;X
+9504651;Foreign Minister;Jan Masaryk;1936;1961;1999;SL;Great Compromiser;High;MJan_Masaryk;X
+9504652;Foreign Minister;Jiri Sedmik;1938;1963;1999;SL;The Cloak N Dagger Schemer;High;MJiri_Sedmik;X
+9504653;Head of Military Intelligence;Jiri Sedmik;1938;1963;1999;SL;Political Specialist;High;MJiri_Sedmik;X
+9504654;Foreign Minister;Hubert Ripka;1940;1965;1999;SL;Ideological Crusader;High;MHubert_Ripka;X
+9504655;Foreign Minister;Heliodor Pika;1942;1967;1999;SL;General Staffer;High;L18028;X
+9504656;Foreign Minister;Jaromir Kopecky;1946;1970;1999;SL;Apologetic Clerk;High;M24084;X
+9504657;Foreign Minister;Frantisek Uhlir;1946;1970;1999;SL;Biased Intellectual;High;MFrantisek_Uhlir;X
+9504658;Foreign Minister;Frantisek Svetlik;1936;1948;1999;ML;Great Compromiser;High;MFrantisek_Svetlik;X
+9504659;Foreign Minister;Hugo Vavrecka;1936;1950;1999;ML;Great Compromiser;High;MHugo_Vavrecka;X
+9504660;Head of Military Intelligence;Hugo Vavrecka;1936;1950;1999;ML;Industrial Specialist;High;MHugo_Vavrecka;X
+9504661;Chief of Navy;Hugo Vavrecka;1936;1950;1999;ML;Merchant Navy Focus;High;MHugo_Vavrecka;X
+9504662;Foreign Minister;Frantisek Borek-Dohalsky;1940;1957;1999;ML;Apologetic Clerk;High;MFrantisek_Borek-Dohalsky;X
+9504663;Foreign Minister;Prokop Kumpost;1944;1959;1999;ML;General Staffer;High;LProkop_Kumpost;X
+9504664;Foreign Minister;Frantisek Dastich;1937;1963;1999;ML;The Cloak N Dagger Schemer;High;MFrantisek_Dastich;X
+9504665;Head of Military Intelligence;Frantisek Dastich;1937;1963;1999;ML;Logistics Specialist;High;MFrantisek_Dastich;X
+9504666;Foreign Minister;Jaromir Smutny;1940;1964;1999;ML;The Cloak N Dagger Schemer;High;MJaromir_Smutny;X
+9504667;Head of Military Intelligence;Jaromir Smutny;1940;1964;1999;ML;Political Specialist;High;MJaromir_Smutny;X
+9504668;Foreign Minister;Julius Fürth;1946;1967;1999;ML;Great Compromiser;High;MJulius_Firt;X
+9504669;Foreign Minister;Bohumir Bunza;1948;1970;1999;ML;Biased Intellectual;High;MBohumir_Bunza;X
+9504670;Minister of Security;Bohumir Bunza;1948;1970;1999;ML;Crime Fighter;High;MBohumir_Bunza;X
+9504671;Foreign Minister;Pavel Schönfeld;1952;1970;1999;ML;Ideological Crusader;High;MPavel_Tigrid;X
+9504672;Foreign Minister;Antonin Hajn;1920;1940;1999;SC;Ideological Crusader;High;MAntonin_Hajn;X
+9504673;Minister of Security;Antonin Hajn;1920;1940;1999;SC;Media Magnate;High;MAntonin_Hajn;X
+9504674;Foreign Minister;Karel Mecir;1936;1940;1999;SC;The Cloak N Dagger Schemer;High;MKarel_Mecir;X
+9504675;Foreign Minister;Robert von Mayr-Harting;1936;1944;1999;SC;Great Compromiser;High;MRobert_Mayr-Harting;X
+9504676;Minister of Security;Robert von Mayr-Harting;1936;1944;1999;SC;Crime Fighter;High;MRobert_Mayr-Harting;X
+9504677;Foreign Minister;Kamil Krofta;1936;1946;1999;SC;Biased Intellectual;High;M24053;X
+9504678;Foreign Minister;Vojtech Mastny;1936;1946;1999;SC;Great Compromiser;High;MVojtech_Mastny;X
+9504679;Foreign Minister;Josef Samalik;1920;1948;1999;SC;Biased Intellectual;High;MJosef_Samalik;X
+9504680;Foreign Minister;Frantisek Peroutka;1926;1949;1999;SC;Apologetic Clerk;High;MFrantisek_Peroutka;X
+9504681;Minister of Armament;Frantisek Peroutka;1926;1949;1999;SC;Laissez-Faire Capitalist;High;MFrantisek_Peroutka;X
+9504682;Foreign Minister;Ondrej Mezl;1936;1952;1999;SC;General Staffer;High;LOndrej_Mezl;X
+9504683;Foreign Minister;Karel Pergler;1936;1954;1999;SC;Ideological Crusader;High;MKarel_Pergler;X
+9504684;Foreign Minister;Zdenko Radslav Kinsky;1938;1970;1999;SC;Ideological Crusader;High;MZdenko_Radslav_Kinsky;X
+9504685;Foreign Minister;Frantisek Berdych;1940;1970;1999;SC;Biased Intellectual;High;MFrantisek_Berdych;X
+9504686;Minister of Security;Frantisek Berdych;1940;1970;1999;SC;Silent Lawyer;High;MFrantisek_Berdych;X
+9504687;Foreign Minister;Jaromir Spacek;1936;1949;1999;PA;Biased Intellectual;High;MJaromir_Spacek;X
+9504688;Foreign Minister;Frantisek Chvalkovsky;1936;1955;1999;PA;Iron Fisted Brute;High;M24054;X
+9504689;Foreign Minister;Richard von Coudenhove-Kalergi;1936;1970;1999;PA;Ideological Crusader;High;MRichard_von_Coudenhove-Kalergi;X
+9504690;Foreign Minister;Josef Matousek Jr;1945;1970;1999;PA;Ideological Crusader;High;MJosef_Matousek_Jr;X
+9504691;Foreign Minister;Johannes ze Schwarzenbergu;1945;1970;1999;PA;Biased Intellectual;High;MJohannes_Nepomuk_Erkinger_Schwarzenberg;X
+9504692;Foreign Minister;Josef Svagrovsky;1936;1943;1999;FA;Great Compromiser;High;MJosef_Svagrovsky;X
+9504693;Foreign Minister;Hermann Aubin;1936;1966;1999;FA;Iron Fisted Brute;High;MHermann_Aubin;X
+9504694;Foreign Minister;Frantisek ze Schwarzenbergu;1948;1970;1999;FA;Apologetic Clerk;High;MFrantisek_Schwarzenberg;X
+9504695;Minister of Armament;Augustin Gustav Kliment;1936;1953;1999;LE;Industrialiser;High;MAugustin_Kliment;X
+9504696;Minister of Armament;Josef Kotas;1942;1961;1999;LE;Resource Industrialist;High;MJosef_Kotas;X
+9504697;Minister of Armament;Otakar Simunek;1954;1970;1999;LE;Industrial Chemist;High;MOtakar_Simunek;X
+9504698;Minister of Armament;Antonin Zmrhal;1936;1954;1999;LWR;Mixed Economy;High;MAntonin_Zmrhal;X
+9504699;Minister of Armament;Jaroslav Kabes;1946;1964;1999;LWR;Bank President;High;MJaroslav_Kabes;X
+9504700;Minister of Armament;Josef Nepomucky;1943;1970;1999;LWR;Mixed Economy;High;MJosef_Nepomucky;X
+9504701;Minister of Armament;Josef Pospisil;1952;1970;1999;LWR;Construction Magnate;High;MJosef_Pospisil;X
+9504702;Minister of Armament;Josef Goldmann;1952;1970;1999;LWR;Pioneer Of Econometrics;High;MJosef_Goldmann;X
+9504703;Minister of Armament;Otakar Pohl;1954;1970;1999;LWR;Bank President;High;MOtakar_Pohl;X
+9504704;Minister of Armament;Jaroslav Kozesnik;1960;1970;1999;LWR;Theoretical Scientist;High;MJaroslav_Kozesnik;X
+9504705;Head of Military Intelligence;Jaroslav Kozesnik;1953;1970;1999;LWR;Industrial Specialist;High;MJaroslav_Kozesnik;X
+9504706;Minister of Armament;Ota Sik;1962;1970;1999;LWR;Administrative Genius;High;MOta_Sik;X
+9504707;Minister of Armament;Emanuel Chobot;1925;1944;1999;SD;Resource Industrialist;High;MEmanuel_Chobot;X
+9504708;Minister of Armament;Karel Brozik;1936;1946;1999;SD;Resource Industrialist;High;MKarel_Brozik;X
+9504709;Minister of Armament;Vilem Brodecky;1935;1949;1999;SD;Construction Magnate;High;MVilem_Brodecky;X
+9504710;Head of Military Intelligence;Vilem Brodecky;1935;1949;1999;SD;Industrial Specialist;High;MVilem_Brodecky;X
+9504711;Minister of Armament;Antonin Remes;1936;1950;1999;SD;Bank President;High;MAntonin_Remes;X
+9504712;Minister of Armament;Jaroslav Nebesar;1936;1954;1999;SD;Keynesian Economy;High;MJaroslav_Nebesar;X
+9504713;Minister of Security;Jaroslav Nebesar;1936;1945;1999;SD;Silent Lawyer;High;MJaroslav_Nebesar;X
+9504714;Minister of Armament;Josef Macek;1928;1962;1999;SD;Keynesian Economy;High;MJosef_Macek;X
+9504715;Minister of Armament;Ludmila Jankovcova;1945;1967;1999;SD;Construction Magnate;High;MLudmila_Jankovcova;X
+9504716;Minister of Armament;Milos Vanek;1945;1967;1999;SD;Keynesian Economy;High;MMilos_Vanek;X
+9504717;Head of Military Intelligence;Milos Vanek;1940;1967;1999;SD;Industrial Specialist;High;MMilos_Vanek;X
+9504718;Minister of Armament;Karel Maiwald;1945;1970;1999;SD;Pioneer Of Econometrics;High;MKarel_Maiwald;X
+9504719;Minister of Armament;Vincenc Nimmerfroh;1949;1970;1999;SD;Administrative Genius;High;MVincenc_Otto_Nimmerfroh;X
+9504720;Minister of Armament;Ladislav Bedrich;1950;1970;1999;SD;Infantry Proponent;High;LLadislav_Bedrich;X
+9504721;Minister of Armament;Jan Reindl;1950;1970;1999;SD;Air Superiority Proponent;High;LJan_Reindl;X
+9504722;Head of Military Intelligence;Jan Reindl;1950;1970;1999;SD;Logistics Specialist;High;LJan_Reindl;X
+9504723;Minister of Armament;Emil Lederer;1931;1940;1999;SL;Mixed Economy;High;MEmil_Lederer;X
+9504724;Minister of Armament;Jan Zahorsky;1923;1942;1999;SL;Construction Magnate;High;MJan_Zahorsky;X
+9504725;Minister of Armament;Jaroslav Kejla;1936;1957;1999;SL;Air Superiority Proponent;High;MJaroslav_Kejla;X
+9504726;Minister of Security;Alois Petr;1936;1951;1999;SL;Back Stabber;High;MAlois_Petr;X
+9504727;Minister of Armament;Frantisek Cechura;1936;1958;1999;SL;Resource Industrialist;High;MFrantisek_Cechura;X
+9504728;Minister of Armament;Jan Kveton;1942;1958;1999;SL;Infantry Proponent;High;LJan_Kveton;X
+9504729;Minister of Armament;Stanislav Bechyne;1936;1962;1999;SL;Construction Magnate;High;MStanislav_Bechyne;X
+9504730;Minister of Armament;Eduard Outrata;1940;1964;1999;SL;Military Entrepreneur;High;MEduard_Outrata;X
+9504731;Head of Military Intelligence;Eduard Outrata;1939;1964;1999;SL;Industrial Specialist;High;MEduard_Outrata;X
+9504732;Minister of Armament;Frantisek Sivera;1940;1964;1999;SL;Construction Magnate;High;MFrantisek_Sivera;X
+9504733;Minister of Armament;Vaclav Hlavaty;1945;1964;1999;SL;Theoretical Scientist;High;MVaclav_Hlavaty;X
+9504734;Minister of Armament;Jiri Hejda;1946;1965;1999;SL;Mixed Economy;High;M100000011;X
+9504735;Minister of Armament;Cyril Cechrak;1945;1970;1999;SL;Pioneer Of Econometrics;High;MCyril_Cechrak;X
+9504736;Minister of Armament;Rudolf Jirkovsky;1950;1970;1999;SL;Industrial Chemist;High;MRudolf_Jirkovsky;X
+9504737;Minister of Armament;Jan Viktor Mladek;1955;1970;1999;SL;Bank President;High;MJan_Viktor_Mladek;X
+9504738;Minister of Armament;Vaclav Votruba;1956;1970;1999;SL;Theoretical Scientist;High;MVaclav_Votruba;X
+9504739;Minister of Armament;Bedrich Albrecht;1936;1941;1999;ML;Tank Proponent;High;MBedrich_Albrecht;X
+9504740;Minister of Armament;Rudolf Mlcoch;1936;1945;1999;ML;Laissez-Faire Capitalist;High;M100000019;X
+9504741;Minister of Armament;Vojtech Kryspin;1936;1948;1999;ML;Tank Proponent;High;MVojtech_Kryspin;X
+9504742;Minister of Armament;Gustav Heidler;1936;1948;1999;ML;Mixed Economy;High;MGustav_Heidler;X
+9504743;Minister of Armament;Frantisek Zaviska;1936;1949;1999;ML;Theoretical Scientist;High;M24123;X
+9504744;Minister of Armament;Mikulas Dolezal;1936;1954;1999;ML;Infantry Proponent;High;LMikulas_Dolezal;X
+9504745;Minister of Armament;Vaclav Holek;1936;1955;1999;ML;Infantry Proponent;High;MVaclav_Holek;X
+9504746;Minister of Armament;Otakar Quadrat;1936;1956;1999;ML;Industrial Chemist;High;MOtakar_Quadrat;X
+9504747;Minister of Armament;Pavel Benes;1936;1956;1999;ML;Air Superiority Proponent;High;MPavel_Benes;X
+9504748;Minister of Armament;Jan Dvoracek;1925;1956;1999;ML;Industrialiser;High;MJan_Dvoracek;X
+9504749;Head of Military Intelligence;Jan Dvoracek;1922;1956;1999;ML;Industrial Specialist;High;MJan_Dvoracek;X
+9504750;Minister of Armament;Frantisek Sazima;1938;1960;1999;ML;Air to Ground Proponent;High;LFrantisek_Sazima;X
+9504751;Minister of Armament;Dominik Cipera;1939;1963;1999;ML;Administrative Genius;High;MDominik_Cipera;X
+9504752;Minister of Armament;Antonin Husnik;1946;1964;1999;ML;Air to Ground Proponent;High;MAntonin_Husnik;X
+9504753;Minister of Armament;Ladislav Karel Feierabend;1941;1965;1999;ML;Administrative Genius;High;MLadislav_Karel_Feierabend;X
+9504754;Minister of Security;Ladislav Karel Feierabend;1938;1965;1999;ML;Man of the People;High;MLadislav_Karel_Feierabend;X
+9504755;Minister of Armament;Bohuslav Stoces;1940;1965;1999;ML;Resource Industrialist;High;MBohuslav_Stoces;X
+9504756;Minister of Armament;Jaroslav Heyrovsky;1942;1967;1999;ML;Theoretical Scientist;High;MJaroslav_Heyrovsky;X
+9504757;Minister of Armament;Vaclav Maria Havel;1945;1967;1999;ML;Construction Magnate;High;MVaclav_Maria_Havel;X
+9504758;Minister of Armament;Antonin Basch;1940;1970;1999;ML;Laissez-Faire Capitalist;High;MAntonin_Basch;X
+9504759;Minister of Armament;Eduard Fusek;1945;1970;1999;ML;Laissez-Faire Capitalist;High;MEduard_Fusek;X
+9504760;Minister of Armament;Alois Vosahlik;1945;1970;1999;ML;Theoretical Scientist;High;MAlois_Vosahlik;X
+9504761;Minister of Armament;Oldrich Meduna;1945;1970;1999;ML;Motorisation Proponent;High;MOldrich_Meduna;X
+9504762;Minister of Armament;Alois Janacek;1946;1970;1999;ML;Construction Magnate;High;MAlois_Janacek;X
+9504763;Minister of Armament;Vaclav Chytil;1948;1970;1999;ML;Bank President;High;MVaclav_Chytil;X
+9504764;Minister of Armament;Josef Matousek Sr;1929;1945;1999;SC;Balanced Budget Economy;High;MJosef_Matousek_Sr;X
+9504765;Minister of Armament;Jaroslav Preiss;1936;1945;1999;SC;Bank President;High;MJaroslav_Preiss;X
+9504766;Minister of Armament;Vilem Pospisil;1936;1943;1999;SC;Balanced Budget Economy;High;MVilem_Pospisil;X
+9504767;Minister of Armament;Josef Solle;1920;1950;1999;SC;Bank President;High;MJosef_Solle;X
+9504768;Minister of Armament;Frantisek Jakubec;1936;1953;1999;SC;Mixed Economy;High;MFrantisek_Jakubec;X
+9504769;Minister of Armament;Karel Skorkovsky;1936;1956;1999;SC;Construction Magnate;High;MKarel_Skorkovsky;X
+9504770;Minister of Armament;Josef Zadina;1938;1957;1999;SC;Mixed Economy;High;MJosef_Zadina;X
+9504771;Minister of Armament;Karel Englis;1920;1960;1999;SC;Administrative Genius;High;MKarel_Englis;X
+9504772;Minister of Armament;Frantisek Machnik;1936;1961;1999;SC;Military Entrepreneur;High;M24006;X
+9504773;Minister of Armament;Hans Lokscha;1936;1965;1999;SC;Mixed Economy;High;MHans_Lokscha;X
+9504774;Minister of Armament;Frantisek Tousek;1940;1967;1999;SC;Laissez-Faire Capitalist;High;MFrantisek_Tousek;X
+9504775;Minister of Armament;Cenek Torn;1946;1970;1999;SC;Mixed Economy;High;MCenek_Torn;X
+9504776;Minister of Armament;Karel Hrdlicka;1938;1970;1999;SC;Motorisation Proponent;High;MKarel_Hrdlicka;X
+9504777;Minister of Armament;Jindrich Kolowrat-Krakowsky;1945;1970;1999;SC;Laissez-Faire Capitalist;High;MJindrich_Kolowrat-Krakowsky;X
+9504778;Minister of Armament;Augustin Novak;1921;1942;1999;PA;Bank President;High;MAugustin_Novak;X
+9504779;Minister of Armament;Tomas Bata;1936;1946;1999;PA;Industrial Paternalist;High;MTomas_Bata;X
+9504780;Minister of Armament;Vladislav Brdlik;1936;1949;1999;PA;Mixed Economy;High;MVladislav_Brdlik;X
+9504781;Minister of Armament;Karl von Skoda;1917;1940;1999;FA;Industrial Paternalist;High;MKarl_von_Skoda;X
+9504782;Minister of Armament;Alfred Rosche;1936;1950;1999;FA;Industrialiser;High;MAlfred_Rosche;X
+9504783;Minister of Security;Alfred Rosche;1936;1950;1999;FA;Back Stabber;High;MAlfred_Rosche;X
+9504784;Minister of Armament;Gustav Hacker;1936;1970;1999;FA;Mixed Economy;High;MGustav_Hacker;X
+9504785;Minister of Armament;Walter Heinrich;1940;1970;1999;FA;Planned Economy Proponent;High;MWalter_Adolf_Franz_Heinrich;X
+9504786;Head of Military Intelligence;Walter Heinrich;1936;1970;1999;FA;Industrial Specialist;High;MWalter_Adolf_Franz_Heinrich;X
+9504787;Minister of Security;Vaclav Kopecky;1938;1961;1999;ST;Media Magnate;High;MVaclav_Kopecky;X
+9504788;Minister of Security;Bruno Köhler;1945;1970;1999;ST;Prince of Terror;High;M100000014;X
+9504789;Minister of Security;Ladislav Kopriva;1946;1970;1999;ST;Prince of Terror;High;MLadislav_Kopriva;X
+9504790;Minister of Security;Otto Fischl;1948;1970;1999;ST;Efficient Sociopath;High;MOtto_Fischl;X
+9504791;Minister of Security;Alexej Cepicka;1948;1970;1999;ST;Secret Police Chief;High;MAlexej_Cepicka;X
+9504792;Minister of Security;Ladislav Stoll;1952;1970;1999;ST;Media Magnate;High;MLadislav_Stoll;X
+9504793;Minister of Security;Bedrich Reicin;1952;1970;1999;ST;Secret Police Chief;High;kaiserreich reicin;X
+9504794;Head of Military Intelligence;Bedrich Reicin;1945;1970;1999;ST;Counterintelligence Specialist;High;kaiserreich reicin;X
+9504795;Minister of Security;Bohuslav Vrbensky;1920;1947;1999;LE;Health and Safety;High;MBohuslav_Vrbensky;X
+9504796;Minister of Security;Vaclav Nosek;1940;1955;1999;LE;Back Stabber;High;MVaclav_Nosek_KSC;X
+9504797;Minister of Security;Zdenek Nejedly;1936;1962;1999;LE;Back Stabber;High;MZdenek_Nejedly;X
+9504798;Minister of Security;Josef Lampa;1940;1963;1999;LE;Efficient Sociopath;High;MJosef_Lampa;X
+9504799;Minister of Security;Jozka Jaburkova;1940;1966;1999;LE;Man of the People;High;MJozka_Jaburkova;X
+9504800;Minister of Security;Jindrich Vesely;1948;1970;1999;LE;Secret Police Chief;High;MJindrich_Vesely;X
+9504801;Minister of Security;Theodor Bartosek;1925;1952;1999;LWR;Silent Lawyer;High;MTheodor_Bartosek;X
+9504802;Minister of Security;Vaclav Vacek;1936;1954;1999;LWR;Compassionate Gentleman;High;MVaclav_Vacek;X
+9504803;Minister of Security;Marie Majerova;1936;1962;1999;LWR;Media Magnate;High;MMarie_Majerova;X
+9504804;Minister of Security;Arno Hais;1945;1963;1999;LWR;Man of the People;High;MArno_Hais;X
+9504805;Minister of Security;Vladimir Prochazka;1946;1966;1999;LWR;Silent Lawyer;High;MVladimir_Prochazka;X
+9504806;Minister of Security;Karel Kliment;1946;1970;1999;LWR;Back Stabber;High;MKarel_Kliment;X
+9504807;Minister of Security;Matylda Synkova;1948;1970;1999;LWR;Health and Safety;High;MMatylda_Synkova;X
+9504808;Minister of Security;Evzen Erban;1950;1970;1999;LWR;Efficient Sociopath;High;MEvzen_Erban;X
+9504809;Minister of Security;Jaroslav Seifert;1950;1970;1999;LWR;Media Magnate;High;MJaroslav_Seifert;X
+9504810;Minister of Security;Josef Pavel;1951;1970;1999;LWR;Back Stabber;High;MJosef_Pavel;X
+9504811;Minister of Security;Frantisek Kriegel;1952;1970;1999;LWR;Health and Safety;High;MFrantisek_Kriegel;X
+9504812;Minister of Security;Otto Schling;1952;1970;1999;LWR;Compassionate Gentleman;High;MOtto_Schling;X
+9504813;Minister of Security;Josef Smrkovsky;1952;1970;1999;LWR;Man of the People;High;MJosef_Smrkovsky;X
+9504814;Minister of Security;Jan Nemec;1954;1970;1999;LWR;Crime Fighter;High;MJan_Nemec;X
+9504815;Minister of Security;Ludwig Czech;1929;1940;1999;SD;Compassionate Gentleman;High;MLudwig_Czech;X
+9504816;Minister of Security;Josef Stivin;1926;1941;1999;SD;Media Magnate;High;MJosef_Stivin;X
+9504817;Minister of Security;Zdenek V. Tobolka;1920;1944;1999;SD;Media Magnate;High;MZdenek_Vaclav_Tobolka;X
+9504818;Minister of Security;Frantiska Plaminkova;1925;1945;1999;SD;Health and Safety;High;M100000020;X
+9504819;Minister of Security;Angelo Goldstein;1936;1947;1999;SD;Compassionate Gentleman;High;MAngelo_Goldstein;X
+9504820;Minister of Security;Alfred Meissner;1920;1948;1999;SD;Silent Lawyer;High;MAlfred_Meissner;X
+9504821;Minister of Security;Vojta Benes;1935;1949;1999;SD;Man of the People;High;MVojtech_Benes;X
+9504822;Minister of Security;Josef Mares;1936;1950;1999;SD;Efficient Sociopath;High;MJosef_Mares;X
+9504823;Minister of Security;Viktor Haas;1936;1952;1999;SD;Man of the People;High;MViktor_Haas;X
+9504824;Minister of Security;Vincenc Charvat;1936;1954;1999;SD;Media Magnate;High;MVincenc_Charvat;X
+9504825;Minister of Security;Irene Kirpal;1936;1956;1999;SD;Compassionate Gentleman;High;MIrene_Kirpal_Kirpalova;X
+9504826;Minister of Security;Josef Lanc;1938;1958;1999;SD;Compassionate Gentleman;High;MJosef_Lanc;X
+9504827;Minister of Security;Evzen Stern;1926;1959;1999;SD;Health and Safety;High;MEvzen_Stern;X
+9504828;Minister of Security;Miroslav Klinger;1940;1963;1999;SD;Health and Safety;High;MMiroslav_Klinger;X
+9504829;Minister of Security;Richard Reitzner;1943;1963;1999;SD;Man of the People;High;MRichard_Reitzner;X
+9504830;Minister of Security;Frantisek Tymes;1945;1965;1999;SD;Back Stabber;High;MFrantisek_Tymes;X
+9504831;Minister of Security;Zdenek Peska;1946;1970;1999;SD;Silent Lawyer;High;MZdenek_Peska;X
+9504832;Minister of Security;Frantisek Blaha;1948;1970;1999;SD;Health and Safety;High;MFrantisek_Blaha_CSSD;X
+9504833;Minister of Security;Viktor Knapp;1952;1970;1999;SD;Silent Lawyer;High;MViktor_Knapp;X
+9504834;Minister of Security;Julius Heidenreich;1952;1970;1999;SD;Media Magnate;High;MJulius_Heidenreich_Dolansky;X
+9504835;Minister of Security;Alois Hajn;1920;1940;1999;SL;Media Magnate;High;MAlois_Hajn;X
+9504836;Minister of Security;Karel Moudry;1936;1948;1999;SL;Silent Lawyer;High;MKarel_Moudry;X
+9504837;Minister of Security;Jan Blahoslav Kozak;1938;1958;1999;SL;Man of the People;High;MJan_Blahoslav_Kozak;X
+9504838;Minister of Security;Otakar Klapka;1940;1961;1999;SL;Silent Lawyer;High;MOtakar_Klapka;X
+9504839;Minister of Security;Frantisek Kovarna;1949;1964;1999;SL;Media Magnate;High;MFrantisek_Kovarna;X
+9504840;Minister of Security;Stanislav Mentl;1938;1970;1999;SL;Health and Safety;High;MStanislav_Mentl;X
+9504841;Minister of Security;Otakar Machotka;1946;1970;1999;SL;Man of the People;High;MOtakar_Machotka;X
+9504842;Minister of Security;Alois Neuman;1946;1970;1999;SL;Back Stabber;High;MAlois_Neuman;X
+9504843;Minister of Security;Oskar Sykora;1946;1970;1999;SL;Silent Lawyer;High;MOskar_Sykora;X
+9504844;Minister of Security;Josef Nestaval;1948;1970;1999;SL;Compassionate Gentleman;High;MJosef_Nestaval;X
+9504845;Minister of Security;Jan Belehradek;1948;1970;1999;SL;Health and Safety;High;MJan_Belehradek;X
+9504846;Minister of Security;Miroslav Kavalir;1950;1970;1999;SL;Health and Safety;High;MMiroslav_Kavalir;X
+9504847;Minister of Security;Jan Krcmar;1936;1948;1999;ML;Compassionate Gentleman;High;MJan_Krcmar;X
+9504848;Minister of Security;Josef Sustr;1934;1943;1999;ML;Crime Fighter;High;MJosef_Sustr;X
+9504849;Minister of Security;Frantisek Weyr;1920;1959;1999;ML;Silent Lawyer;High;MFrantisek_Weyr;X
+9504850;Minister of Security;Jan Vozenilek;1945;1960;1999;ML;Crime Fighter;High;MJan_Vozenilek;X
+9504851;Minister of Security;Jiri Krizek;1940;1963;1999;ML;Silent Lawyer;High;MJiri_Krizek;X
+9504852;Minister of Security;Oldrich Suchy;1939;1967;1999;ML;Compassionate Gentleman;High;MOldrich_Suchy;X
+9504853;Minister of Security;Jan Mertl;1945;1970;1999;ML;Efficient Sociopath;High;MJan_Mertl;X
+9504854;Minister of Security;Ferdinand ;1946;1970;1999;ML;Media Magnate;High;MFerdinand_Peroutka;X
+9504855;Minister of Security;Bedrich Bezdek;1936;1943;1999;SC;Media Magnate;High;MBedrich_Bezdek;X
+9504856;Minister of Security;Bedrich Bobek;1936;1944;1999;SC;Silent Lawyer;High;MBedrich_Bobek;X
+9504857;Minister of Security;Jan Kapras;1936;1945;1999;SC;Man of the People;High;M24015;X
+9504858;Minister of Security;Jindrich Trnobransky;1936;1945;1999;SC;Back Stabber;High;MJindrich_Trnobransky;X
+9504859;Minister of Security;Emil Hacha;1936;1945;1999;SC;Silent Lawyer;High;M24031;X
+9504860;Minister of Security;Josef Schieszl;1936;1946;1999;SC;Man of the People;High;MJosef_Schieszl;X
+9504861;Minister of Security;Vaclav Zboril;1920;1950;1999;SC;Compassionate Gentleman;High;MVaclav_Zboril;X
+9504862;Minister of Security;Eduard Reich;1936;1950;1999;SC;Compassionate Gentleman;High;MEduard_Reich;X
+9504863;Minister of Security;Josef Jezek;1936;1954;1999;SC;Crime Fighter;High;M24016;X
+9504864;Minister of Security;Ladislav Danek;1936;1959;1999;SC;Silent Lawyer;High;MLadislav_Danek;X
+9504865;Minister of Security;Marie Tumlirova;1936;1960;1999;SC;Health and Safety;High;MMarie_Tumlirova;X
+9504866;Minister of Security;Miroslav Rasin;1945;1964;1999;SC;Silent Lawyer;High;MMiroslav_Rasin;X
+9504867;Minister of Security;Jindrich ze Schwarzenbergu;1945;1965;1999;SC;Compassionate Gentleman;High;MJindrich_Schwarzenberg;X
+9504868;Minister of Security;Helena Kozeluhova;1946;1967;1999;SC;Media Magnate;High;MHelena_Kozeluhova;X
+9504869;Minister of Security;Stanislav Broj;1946;1970;1999;SC;Man of the People;High;MStanislav_Broj;X
+9504870;Minister of Security;Bohdan Chudoba;1948;1970;1999;SC;Media Magnate;High;MBohdan_Chudoba;X
+9504871;Minister of Security;Richard Bienert;1936;1950;1999;PA;Crime Fighter;High;M100000008;X
+9504872;Minister of Security;Leon Wolf;1936;1953;1999;PA;Back Stabber;High;MLeon_Wolf;X
+9504873;Minister of Security;Jan Sedlacek;1936;1958;1999;PA;Efficient Sociopath;High;MJan_Sedlacek;X
+9504874;Minister of Security;Jaroslav Krejci;1939;1958;1999;PA;Silent Lawyer;High;M100000016;X
+9504875;Minister of Security;Wilhelm Weizsäcker;1938;1960;1999;FA;Silent Lawyer;High;MWilhelm_Weizsacker;X
+9504876;Head of Military Intelligence;Otto Katz;1940;1965;1999;ST;Dismal Enigma;High;MOtto_Katz;X
+9504877;Head of Military Intelligence;Antonin Novotny;1941;1970;1999;ST;Dismal Enigma;High;M100000001;X
+9504878;Head of Military Intelligence;Jan Sverma;1941;1970;1999;ST;Political Specialist;High;MJan_Sverma;X
+9504879;Head of Military Intelligence;Josef Krosnar;1945;1968;1999;LE;Industrial Specialist;High;MJosef_Krosnar;X
+9504880;Head of Military Intelligence;Jan Kazimour;1954;1970;1999;LE;Industrial Specialist;High;MJan_Kazimour;X
+9504881;Head of Military Intelligence;Jiri Hendrych;1954;1970;1999;LE;Political Specialist;High;MJiri_Hendrych;X
+9504882;Head of Military Intelligence;Alois Muna;1920;1943;1999;LWR;Political Specialist;High;MAlois_Muna;X
+9504883;Head of Military Intelligence;Zdenek Toman;1948;1970;1999;LWR;Dismal Enigma;High;MZdenek_Toman;X
+9504884;Head of Military Intelligence;Ludwig Freund;1948;1970;1999;LWR;Industrial Specialist;High;MLudwig_Freund_Ludvik_Frejka;X
+9504885;Head of Military Intelligence;Josef Frank;1951;1970;1999;LWR;Political Specialist;High;MJosef_Frank;X
+9504886;Head of Military Intelligence;Josef Stavinoha;1952;1970;1999;LWR;Counterintelligence Specialist;High;MJosef_Stavinoha;X
+9504887;Head of Military Intelligence;Emanuel Viktor Voska;1920;1945;1999;SD;Counterintelligence Specialist;High;MEmanuel_Viktor_Voska;X
+9504888;Head of Military Intelligence;Josef Jedlicka;1943;1967;1999;SD;Technical Specialist;High;MJosef_Jedlicka;X
+9504889;Head of Military Intelligence;Villa Bechynova;1945;1967;1999;SD;Dismal Enigma;High;MVilla_Bechynova;X
+9504890;Head of Military Intelligence;Josef Musil;1946;1970;1999;SD;Counterintelligence Specialist;High;MJosef_Musil;X
+9504891;Head of Military Intelligence;Oldrich John;1948;1970;1999;SD;Political Specialist;High;MOldrich_John;X
+9504892;Head of Military Intelligence;Karl Wolfgang Deutsch;1952;1970;1999;SD;Political Specialist;High;MKarl_Wolfgang_Deutsch;X
+9504893;Head of Military Intelligence;Vojtech Cizek;1936;1947;1999;SL;Political Specialist;High;MVojtech_Cizek;X
+9504894;Head of Military Intelligence;Antonin Uhlir;1936;1952;1999;SL;Political Specialist;High;MAntonin_Uhlir;X
+9504895;Head of Military Intelligence;Josef Bartik;1944;1967;1999;SL;Dismal Enigma;High;MJosef_Bartik;X
+9504896;Head of Military Intelligence;Emil Strankmüller;1948;1970;1999;SL;Logistics Specialist;High;MEmil_Strankmuller;X
+9504897;Head of Military Intelligence;Jaromira Zackova-Batkova;1948;1970;1999;SL;Dismal Enigma;High;MJaromira_Zackova-Batkova;X
+9504898;Head of Military Intelligence;Josef Dvorak;1931;1960;1999;ML;Technical Specialist;High;MJosef_Dvorak;X
+9504899;Head of Military Intelligence;Frantisek Hieke;1942;1963;1999;ML;Counterintelligence Specialist;High;MFrantisek_Hieke;X
+9504900;Head of Military Intelligence;Frantisek Burger;1945;1964;1999;ML;Logistics Specialist;High;LFrantisek_Burger-Bartos;X
+9504901;Head of Military Intelligence;Frantisek Moravec;1937;1966;1999;ML;Dismal Enigma;High;L18024;X
+9504902;Head of Military Intelligence;Jan Kopecky;1940;1966;1999;ML;Industrial Specialist;High;MJan_Kopecky;X
+9504903;Head of Military Intelligence;Stepan Adler;1945;1966;1999;ML;Technical Specialist;High;MStepan_Adler;X
+9504904;Head of Military Intelligence;Frantisek Hlavacek;1925;1941;1999;SC;Political Specialist;High;MFrantisek_Hlavacek;X
+9504905;Head of Military Intelligence;Cenek Hauzvic;1920;1952;1999;SC;Logistics Specialist;High;LCenek_Hauzvic;X
+9504906;Head of Military Intelligence;Frantisek Kunik;1937;1958;1999;SC;Technical Specialist;High;MFrantisek_Kunik;X
+9504907;Head of Military Intelligence;Antonin Pesl;1939;1961;1999;SC;Political Specialist;High;MAntonin_Pesl;X
+9504908;Head of Military Intelligence;Adolf Klimek;1936;1970;1999;SC;Political Specialist;High;MAdolf_Klimek;X
+9504909;Head of Military Intelligence;Karel Jindrich Prochazka;1949;1970;1999;SC;Dismal Enigma;High;MKarel_Jindrich_Prochazka;X
+9504910;Head of Military Intelligence;Viktor Stoupal;1920;1944;1999;PA;Political Specialist;High;MViktor_Stoupal;X
+9504911;Head of Military Intelligence;Rudolf Smetanka;1936;1958;1999;PA;Dismal Enigma;High;MRudolf_Smetanka;X
+9504912;Chief of Staff;Cenek Hruska;1948;1960;1999;ST;School of Psychology;High;MCenek_Hruska;X
+9504913;Chief of Staff;Vilem Lobkowicz;1936;1948;1999;LWR;School of Psychology;High;LWilhelm_Lobkowicz;X
+9504914;Head of Military Intelligence;Vilem Lobkowicz;1932;1948;1999;LWR;Logistics Specialist;High;LWilhelm_Lobkowicz;X
+9504915;Chief of Staff;Vladimir Drnec;1940;1960;1999;LWR;School of Fire Support;High;LVladimir_Rudolf_Drnec;X
+9504916;Chief of Army;Vladimir Drnec;1945;1960;1999;LWR;Decisive Battle Doctrine;High;LVladimir_Rudolf_Drnec;X
+9504917;Chief of Staff;Jaroslav Prochazka;1950;1970;1999;LWR;School of Mass Combat;High;LJaroslav_Prochazka;X
+9504918;Chief of Staff;Vladimir Janko;1953;1970;1999;LWR;School of Manoeuvre;High;LVladimir_Janko;X
+9504919;Chief of Army;Vladimir Janko;1953;1970;1999;LWR;Armoured Spearhead Doctrine;High;LVladimir_Janko;X
+9504920;Chief of Staff;Josef Heczko (Hecko);1953;1970;1999;LWR;Commando Doctrine Staff;High;LJosef_Hecko;X
+9504921;Chief of Army;Josef Heczko (Hecko);1953;1970;1999;LWR;Commando Doctrine Army;High;LJosef_Hecko;X
+9504922;Chief of Staff;Simon Drgac;1942;1957;1999;SD;School of Mass Combat;High;L18006;X
+9504923;Head of Military Intelligence;Simon Drgac;1934;1957;1999;SD;Logistics Specialist;High;L18006;X
+9504924;Chief of Staff;Bohumil Bocek;1945;1959;1999;SD;School of Defence;High;L1520705;X
+9504925;Chief of Army;Bohumil Bocek;1947;1959;1999;SD;Elastic Defence Doctrine;High;L1520705;X
+9504926;Chief of Staff;Josef Churavy;1945;1959;1999;SD;School of Fire Support;High;LJosef_Churavy;X
+9504927;Minister of Armament;Josef Churavy;1942;1959;1999;SD;Artillery Proponent;High;LJosef_Churavy;X
+9504928;Chief of Staff;Vaclav Kratochvil;1950;1968;1999;SD;School of Fire Support;High;LVaclav_Kratochvil;X
+9504929;Chief of Army;Vaclav Kratochvil;1952;1968;1999;SD;Decisive Battle Doctrine;High;LVaclav_Kratochvil;X
+9504930;Chief of Staff;Bohumir Lenc (Lomsky);1950;1970;1999;SD;School of Psychology;High;LBohumir_Lomsky;X
+9504931;Chief of Army;Bohumir Lenc (Lomsky);1954;1970;1999;SD;Doctrine of Autonomy;High;LBohumir_Lomsky;X
+9504932;Minister of Armament;Bohumir Lenc (Lomsky);1950;1970;1999;SD;Reformer;High;LBohumir_Lomsky;X
+9504933;Chief of Staff;Vaclav Sara;1936;1958;1999;SL;School of Fire Support;High;LVaclav_Sara;X
+9504934;Chief of Army;Vaclav Sara;1940;1958;1999;SL;Innovative Artillery Officer;High;LVaclav_Sara;X
+9504935;Chief of Staff;Vladimir Kajdos;1939;1958;1999;SL;School of Psychology;High;L18016;X
+9504936;Chief of Staff;Stanislav Uchytil;1949;1970;1999;SL;Commando Doctrine Staff;High;LStanislav_Uchytil;X
+9504937;Chief of Army;Stanislav Uchytil;1954;1970;1999;SL;Commando Doctrine Army;High;LStanislav_Uchytil;X
+9504938;Chief of Staff;Otakar Richter (Rytir);1958;1970;1999;SL;School of Fire Support;High;LOtakar_Rytir;X
+9504939;Chief of Army;Otakar Richter (Rytir);1958;1970;1999;SL;Innovative Artillery Officer;High;LOtakar_Rytir;X
+9504940;Chief of Staff;Frantisek Nosal;1928;1944;1999;ML;School of Defence;High;L1520707;X
+9504941;Chief of Staff;Silvestr Blaha;1936;1947;1999;ML;School of Defence;High;LSilvestr_Blaha;X
+9504942;Chief of Staff;Ludvik Krejci;1933;1955;1999;ML;School of Defence;High;L18020;X
+9504943;Minister of Armament;Ludvik Krejci;1933;1955;1999;ML;Reformer;High;L18020;X
+9504944;Chief of Staff;Bohuslav Fiala;1940;1955;1999;ML;School of Psychology;High;L18009;X
+9504945;Chief of Staff;Bohuslav Vseticka;1942;1958;1999;ML;School of Fire Support;High;L18040;X
+9504946;Chief of Staff;Karel Kutlvasr;1940;1960;1999;ML;School of Mass Combat;High;L18021;X
+9504947;Chief of Staff;Rudolf Krzak;1954;1970;1999;ML;Commando Doctrine Staff;High;LRudolf_Severin_Krzak;X
+9504948;Chief of Army;Rudolf Krzak;1960;1970;1999;ML;Commando Doctrine Army;High;LRudolf_Severin_Krzak;X
+9504949;Chief of Staff;Vladimir Soffr;1957;1970;1999;ML;School of Psychology;High;LVladimir_Soffr;X
+9504950;Minister of Armament;Vladimir Soffr;1949;1970;1999;ML;Reformer;High;LVladimir_Soffr;X
+9504951;Chief of Staff;Ferdinand Otto Miksche;1950;1970;1999;ML;School of Manoeuvre;High;LFerdinand_Otto_Miksche;X
+9504952;Head of Military Intelligence;Ferdinand Otto Miksche;1948;1970;1999;ML;Logistics Specialist;High;LFerdinand_Otto_Miksche;X
+9504953;Chief of Staff;Arnost Hittl;1933;1938;1999;SC;School of Fire Support;High;LArnost_Hittl;X
+9504954;Chief of Staff;Karel Herman;1934;1940;1999;SC;School of Mass Combat;High;LKarel_Herman;X
+9504955;Chief of Staff;Karel Vozenilek;1936;1943;1999;SC;School of Psychology;High;LKarel_Vozenilek;X
+9504956;Chief of Staff;Rudolf Kroutil;1936;1949;1999;SC;School of Fire Support;High;LRudolf_Kroutil;X
+9504957;Chief of Staff;Jaroslav Eminger;1939;1951;1999;SC;School of Manoeuvre;High;kai_CZEemgr;X
+9504958;Chief of Army;Jaroslav Eminger;1939;1951;1999;SC;Armoured Spearhead Doctrine;High;kai_CZEemgr;X
+9504959;Chief of Staff;Vojtech Vladimir Klecanda;1936;1953;1999;SC;School of Psychology;High;LVojtech_Vladimir_Klecanda;X
+9504960;Head of Military Intelligence;Vojtech Vladimir Klecanda;1936;1953;1999;SC;Logistics Specialist;High;LVojtech_Vladimir_Klecanda;X
+9504961;Chief of Staff;Vojtech Luza;1937;1956;1999;SC;School of Manoeuvre;High;L18022;X
+9504962;Chief of Army;Vojtech Luza;1940;1956;1999;SC;Decisive Battle Doctrine;High;L18022;X
+9504963;Chief of Staff;Miroslav Miklik;1942;1957;1999;SC;School of Mass Combat;High;LMiroslav_Miklik;X
+9504964;Chief of Staff;Bruno Sklenovsky;1942;1958;1999;SC;School of Fire Support;High;L18033;X
+9504965;Chief of Staff;Sergej Ingr;1939;1959;1999;SC;School of Defence;High;L18015;X
+9504966;Chief of Army;Sergej Ingr;1944;1959;1999;SC;Elastic Defence Doctrine;High;L18015;X
+9504967;Chief of Staff;Cenek Kudlacek;1947;1961;1999;SC;School of Psychology;High;LCenek_Kudlacek;X
+9504968;Foreign Minister;Cenek Kudlacek;1943;1961;1999;SC;General Staffer;High;LCenek_Kudlacek;X
+9504969;Chief of Staff;Vaclav Moravek;1949;1970;1999;SC;School of Fire Support;High;LVaclav_Moravek;X
+9504970;Chief of Army;Vaclav Moravek;1954;1970;1999;SC;Doctrine of Autonomy;High;LVaclav_Moravek;X
+9504971;Chief of Staff;Josef Vitousek;1935;1943;1999;PA;School of Defence;High;LJosef_Vitousek;X
+9504972;Chief of Staff;Jan Obrucnik;1940;1954;1999;PA;School of Mass Combat;High;LJan_Obrucnik;X
+9504973;Chief of Staff;Robert Rychtrmoc;1935;1940;1999;FA;School of Psychology;High;L18031;X
+9504974;Chief of Army;Karel Klapalek;1945;1958;1999;SD;Elastic Defence Doctrine;High;L1520701;X
+9504975;Chief of Army;Jan Satorie;1946;1959;1999;SD;Guns and Butter Doctrine;High;LJan_Satorie1894;X
+9504976;Minister of Armament;Jan Satorie;1942;1959;1999;SD;Infantry Proponent;High;LJan_Satorie1894;X
+9504977;Chief of Army;Ludvik Svoboda;1943;1960;1999;SD;Doctrine of Autonomy;High;LLudvik_Svoboda;X
+9504978;Chief of Army;Frantisek Janda;1949;1963;1999;SD;Armoured Spearhead Doctrine;High;LFrantisek_Janda;X
+9504979;Chief of Army;Otakar Husak;1936;1950;1999;SL;Guns and Butter Doctrine;High;MOtakar_Husak;X
+9504980;Chief of Army;Josef Koutnak;1938;1955;1999;SL;Armoured Spearhead Doctrine;High;L18018;X
+9504981;Chief of Army;Milos Zak;1942;1956;1999;SL;Elastic Defence Doctrine;High;L1520721;X
+9504982;Head of Military Intelligence;Milos Zak;1936;1956;1999;SL;Logistics Specialist;High;L1520721;X
+9504983;Chief of Army;Zdenek Novak;1942;1956;1999;SL;Decisive Battle Doctrine;High;LZdenek_Novak;X
+9504984;Chief of Army;Jan Cermak;1938;1958;1999;SL;Elastic Defence Doctrine;High;LJan_Cermak;X
+9504985;Chief of Army;Josef Snejdarek;1931;1940;1999;ML;Doctrine of Autonomy;High;L1520709;X
+9504986;Chief of Army;Bedrich Homola;1937;1952;1999;ML;Elastic Defence Doctrine;High;L18012;X
+9504987;Chief of Army;Vladimir Prikryl;1938;1953;1999;ML;Decisive Battle Doctrine;High;LVladimir_Prikryl1888;X
+9504988;Chief of Army;Jaroslav Untermüller;1940;1954;1999;ML;Combat Engineering Doctrine;High;LJaroslav_Untermuller;X
+9504989;Chief of Army;Karel Husarek;1936;1958;1999;ML;Combat Engineering Doctrine;High;L18014;X
+9504990;Head of Military Intelligence;Karel Husarek;1933;1958;1999;ML;Industrial Specialist;High;L18014;X
+9504991;Chief of Army;Antonin Hasal;1939;1958;1999;ML;Guns and Butter Doctrine;High;L18011;X
+9504992;Chief of Army;Karel Palecek;1946;1962;1999;ML;Commando Doctrine Army;High;LKarel_Palecek;X
+9504993;Chief of Air Force;Karel Palecek;1946;1962;1999;ML;Vertical Envelopment Doctrine;High;LKarel_Palecek;X
+9504994;Chief of Army;Frantisek Rezabek;1950;1968;1999;ML;Armoured Spearhead Doctrine;High;LFrantisek_Rezabek;X
+9504995;Chief of Army;Josef Bily;1931;1938;1999;SC;Guns and Butter Doctrine;High;M100000053;X
+9504996;Chief of Army;Ladislav Zboril;1936;1940;1999;SC;Old Cavalry General;High;LLadislav_Zboril;X
+9504997;Chief of Army;Josef Votruba;1936;1940;1999;SC;Elastic Defence Doctrine;High;L18039;X
+9504998;Chief of Army;Josef Ruml;1937;1950;1999;SC;Guns and Butter Doctrine;High;MJosef_Jaroslav_Ruml;X
+9504999;Chief of Army;Jan Netik;1937;1950;1999;SC;Decisive Battle Doctrine;High;LJan_Netik;X
+9505000;Minister of Armament;Jan Netik;1929;1950;1999;SC;Artillery Proponent;High;LJan_Netik;X
+9505001;Chief of Army;Vaclav Nosek;1937;1952;1999;SC;Combat Engineering Doctrine;High;LVaclav_Nosek;X
+9505002;Chief of Army;Miroslav Broz;1940;1957;1999;SC;Old Cavalry General;High;LMiroslav_Broz;X
+9505003;Chief of Army;Frantisek Hrabcik;1942;1959;1999;SC;Doctrine of Autonomy;High;L1520712;X
+9505004;Chief of Army;Alois Liska;1946;1960;1999;SC;Decisive Battle Doctrine;High;L1520704;X
+9505005;Chief of Army;Cenek Weiss;1932;1938;1999;PA;Elastic Defence Doctrine;High;LCenek_Weiss;X
+9505006;Chief of Army;Frantisek Bartos;1936;1945;1999;PA;Guns and Butter Doctrine;High;kai_CZEfrnbrt;X
+9505007;Chief of Army;Eduard Kadlec;1936;1945;1999;PA;Decisive Battle Doctrine;High;L1520706;X
+9505008;Chief of Navy;Jakub Frey;1954;1970;1999;SD;Merchant Navy Focus;High;LJakub_Frey;X
+9505009;Chief of Navy;Josef Holub;1935;1950;1999;ML;Coastal Defence Doctrine;High;LJosef_Holub;X
+9505010;Chief of Navy;Zdenko Hudecek;1922;1952;1999;ML;Indirect Approach Doctrine;High;LZdenek_Eugen_Hudecek;X
+9505011;Chief of Navy;Jan Hakl;1948;1960;1999;ML;Merchant Navy Focus;High;LJan_Hakl;X
+9505012;Chief of Navy;Vaclav Vosecek;1927;1947;1999;SC;Open Seas Doctrine;High;LWenzel_Leopold_Wosecek;X
+9505013;Chief of Air Force;Vaclav Vosecek;1927;1947;1999;SC;Naval Aviation Doctrine;High;LWenzel_Leopold_Wosecek;X
+9505014;Chief of Navy;Vojtech Holub;1927;1948;1999;SC;Merchant Navy Focus;High;MVojtech_Holub;X
+9505015;Chief of Navy;Karel Pavala;1934;1955;1999;SC;Riverine Warfare Doctrine;High;LKarel_Pavala;X
+9505016;Chief of Navy;Borivoj Radon;1919;1942;1999;PA;Coastal Defence Doctrine;High;MBorivoj_Radon;X
+9505017;Chief of Air Force;Josef Hanus;1945;1963;1999;LWR;Army Aviation Doctrine;High;LJosef_Hanus;X
+9505018;Chief of Air Force;Bohuslav Lastovicka;1950;1970;1999;LWR;Air Defence Doctrine;High;LBohuslav_Lastovicka;X
+9505019;Chief of Air Force;Josef Vosahlo;1953;1970;1999;LWR;Tactical Aviation Doctrine;High;LJosef_Vosahlo;X
+9505020;Chief of Air Force;Ludvik Budin;1942;1958;1999;SD;Air Defence Doctrine;High;LLudvik_Budin;X
+9505021;Chief of Air Force;Jaroslav Hlado;1950;1970;1999;SD;Air Superiority Doctrine;High;LJaroslav_Hlado;X
+9505022;Chief of Air Force;Jaroslav Fajfr;1933;1948;1999;SL;Air Defence Doctrine;High;9771;X
+9505023;Chief of Air Force;Alois Vicherek;1938;1957;1999;SL;Army Aviation Doctrine;High;LAlois_Vicherek;X
+9505024;Chief of Air Force;Frantisek Weber;1947;1970;1999;SL;Tactical Aviation Doctrine;High;LFrantisek_Weber;X
+9505025;Chief of Air Force;Vilem Stanovsky;1948;1961;1999;SL;Carpet Bombing Doctrine;High;LVilem_Stanovsky;X
+9505026;Chief of Air Force;Frantisek Fajtl;1951;1970;1999;SL;Air Superiority Doctrine;High;LFrantisek_Fajtl;X
+9505027;Chief of Air Force;Rudolf Holeka;1933;1940;1999;ML;Aviation Organizer;High;L1520711;X
+9505028;Chief of Air Force;Karel Huppner;1936;1949;1999;ML;Vertical Envelopment Doctrine;High;MKarel_Huppner;X
+9505029;Chief of Air Force;Karel Hasek;1937;1955;1999;ML;Air Defence Doctrine;High;LKarel_Hasek;X
+9505030;Chief of Air Force;Augustin Charvat;1938;1958;1999;ML;Aviation Organizer;High;LAugustin_Charvat;X
+9505031;Chief of Air Force;Jaroslav Skala;1943;1959;1999;ML;Army Aviation Doctrine;High;LJaroslav_Skala;X
+9505032;Chief of Air Force;Jan Bervida;1945;1962;1999;ML;Vertical Envelopment Doctrine;High;MJan_Bervida;X
+9505033;Chief of Air Force;Vaclav Korda;1947;1970;1999;ML;Carpet Bombing Doctrine;High;LVaclav_Korda;X
+9505034;Chief of Air Force;Alois Vasatko;1948;1970;1999;ML;Air Superiority Doctrine;High;LAlois_Vasatka;X
+9505035;Chief of Air Force;Vladimir Nedved;1958;1970;1999;ML;Tactical Aviation Doctrine;High;LVladimir_Nedved;X
+9505036;Chief of Air Force;Jindrich Kostrba;1933;1948;1999;SC;Air Superiority Doctrine;High;LJindrich_Kostrba;X
+9505037;Chief of Air Force;Vitezslav Rosik;1945;1955;1999;SC;Tactical Aviation Doctrine;High;LVitezslav_Josef_Rosik;X
+9505038;Chief of Air Force;Julius Arigi;1940;1960;1999;SC;Air Superiority Doctrine;High;6507;X
+9505039;Chief of Air Force;Karel Prochazka;1936;1955;1999;PA;Aviation Organizer;High;L1520716;X
+9505040;Chief of Air Force;Rudolf Pilfousek;1943;1964;1999;FA;Air Defence Doctrine;High;LRudolf_Pilfousek;X
+9505041;Head of State;Felix zu Schwarzenberg;1936;1946;1999;PA;Autocratic Charmer;High;kaiserreich fvschwarzenberg;X
+9505042;Head of State;S.K.u.K.M. Otto I von Habsburg;1936;1964;1999;PA;Young Kaiser;High;unknownminister;X
+9505043;Head of State;J.K.V.Karel VII;1936;1964;1999;SC;Benevolent Gentleman;High;kaiserreich fvschwarzenberg;X
+9505044;Head of State;J.K.V.Vaclav V;1936;1964;1999;SC;Benevolent Gentleman;High;kaiserreich zdensternkai;X
+9505045;Head of State;J.K.V. Zikmund II;1936;1964;1999;PA;German Aristocrat;Very High;CZE_Zikmund;X
+9505046;Head of State;J.K.V. Zikmund II;1936;1964;1999;ML;German Aristocrat;Very High;CZE_Zikmund;X
+9505047;Head of State;J.K.V. Ottokar III;1936;1970;1999;PA;Russian Aristocrat;Very High;CZE_Ottokar;X
+9505048;Head of State;J.K.V. Ottokar III;1936;1970;1999;ML;Russian Aristocrat;Very High;CZE_Ottokar;X
+9505049;Head of Government;Gustáv Husák;1950;1970;1999;LE;Backroom Backstabber;High;M24022;X
+9505050;Minister of Security;Gustáv Husák;1945;1970;1999;LE;Silent Lawyer;High;M24022;X
+9505051;Head of State;Ivan Dérer;1939;1954;1999;SD;Benevolent Gentleman;High;M24005;X
+9505052;Minister of Security;Ivan Dérer;1920;1954;1999;SD;Silent Lawyer;High;M24005;X
+9505053;Head of State;Vavro Srobár;1920;1950;1999;SC;Popular Figurehead;High;M31011;X
+9505054;Head of Government;Viliam Siroký;1953;1970;1999;ST;Totalist Chairman;High;MViliam_Siroky;X
+9505055;Foreign Minister;Viliam Siroký;1950;1970;1999;ST;The Cloak N Dagger Schemer;High;MViliam_Siroky;X
+9505056;Head of Military Intelligence;Viliam Siroký;1947;1970;1999;ST;Political Specialist;High;MViliam_Siroky;X
+9505057;Head of Government;Frantisek Zupka;1953;1970;1999;LE;Ambitious Union Boss;High;MFrantisek_Zupka;X
+9505058;Head of Military Intelligence;Frantisek Zupka;1949;1970;1999;LE;Industrial Specialist;High;MFrantisek_Zupka;X
+9505059;Head of Government;Stefan Major;1925;1957;1999;LWR;Happy Amateur;High;MStefan_Major;X
+9505060;Foreign Minister;Stefan Major;1925;1957;1999;LWR;Apologetic Clerk;High;MStefan_Major;X
+9505061;Head of Government;Milan Hodza;1935;1945;1999;SC;Pragmatic Statesman;High;M24002;X
+9505062;Minister of Security;Milan Hodza;1919;1945;1999;SC;Man of the People;High;M24002;X
+9505063;Head of Government;Milan Rastislav Stefánik;1936;1945;1999;PA;Reformist Soldierhog;High;L70014;X
+9505064;Chief of Army;Milan Rastislav Stefánik;1936;1945;1999;PA;Guns and Butter Doctrine;High;L70014;X
+9505065;Minister of Armament;Milan Rastislav Stefánik;1936;1945;1999;PA;Reformer;High;L70014;X
+9505066;Foreign Minister;Vladimir Clementis;1945;1970;1999;LWR;Biased Intellectual;High;M24023;X
+9505067;Foreign Minister;Stefan Osuský;1936;1970;1999;ML;Great Compromiser;High;M24035;X
+9505068;Foreign Minister;Fedor Hodza;1946;1970;1999;ML;Ideological Crusader;High;MFedor_Hodza;X
+9505069;Foreign Minister;Vladimír Hurban;1930;1949;1999;SC;The Cloak N Dagger Schemer;High;MVladimir_Hurban;X
+9505070;Head of Military Intelligence;Vladimír Hurban;1930;1949;1999;SC;Political Specialist;High;MVladimir_Hurban;X
+9505071;Foreign Minister;Pavol Blaho;1947;1970;1999;SC;Biased Intellectual;High;MPavol_Blaho;X
+9505072;Minister of Armament;Július Duris;1945;1970;1999;ST;Planned Economy Proponent;High;MJulius_Duris;X
+9505073;Minister of Armament;Július Maurer;1936;1961;1999;LE;Industrialiser;High;MJulius_Maurer;X
+9505074;Minister of Armament;Imrich Karvas;1938;1970;1999;ML;Administrative Genius;High;M100000042;X
+9505075;Minister of Armament;Ján Lichner;1942;1970;1999;SC;Mixed Economy;High;MJan_Lichner;X
+9505076;Chief of Navy;Ján Lichner;1942;1970;1999;SC;Merchant Navy Focus;High;MJan_Lichner;X
+9505077;Minister of Security;Karol Bacílek;1943;1970;1999;ST;Prince of Terror;High;MKarol_Bacilek;X
+9505078;Minister of Security;Marek Culen;1925;1957;1999;LE;Man of the People;High;MMarek_Culen;X
+9505079;Minister of Security;Ivan Pietor;1944;1970;1999;ML;Silent Lawyer;High;MIvan_Pietor;X
+9505080;Minister of Security;Vladimír Fajnor;1920;1952;1999;SC;Silent Lawyer;High;M100000047;X
+9505081;Head of Military Intelligence;Stefan Darula;1925;1951;1999;SD;Industrial Specialist;High;MStefan_Darula;X
+9505082;Chief of Staff;Koloman Ladislav Brezány;1950;1970;1999;SD;School of Fire Support;High;LKoloman_Ladislav_Brezany;X
+9505083;Chief of Staff;Rudolf Viest;1936;1955;1999;ML;School of Mass Combat;High;LRudolf_Viest;X
+9505084;Chief of Army;Rudolf Viest;1938;1955;1999;ML;Elastic Defence Doctrine;High;LRudolf_Viest;X
+9505085;Head of Military Intelligence;Rudolf Viest;1936;1955;1999;ML;Logistics Specialist;High;LRudolf_Viest;X

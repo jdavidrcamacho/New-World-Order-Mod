@@ -93,3 +93,70 @@ TIB;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 440203;Head of State;H.H. Dalai Lama Tenzin Gyatso;1950;1980;2020;PA;Popular Figurehead;High;M440203;X
 440204;Head of State;H.H. Dalai Lama Tenzin Gyatso;1980;2020;2020;PA;Popular Figurehead;High;TIB1;X
 440205;Head of Government;Tenzin Tethong;1991;2020;2020;PA;Silent Workhorse;High;TIB2;X
+9516426;Head of State;Dalai Lama Tenzin Gyatso;1936;1964;1999;PA;Benevolent Gentleman;High;M73023_Dalai Lama jeune;x
+9516427;Foreign Minister;Ngagchen Rinpoche;1936;1964;1999;PA;Ideological Crusader;High;M73040_Ngagchen Rinpoche;x
+9516428;Minister of Armament;Mondo ;1936;1964;1999;PA;Theoretical Scientist;High;M73039_Mondo;x
+9516429;Minister of Security;Lhalu Se;1936;1964;1999;PA;Back Stabber;Medium;M73035_Lhalu Se;x
+9516430;Head of Military Intelligence;Jigme Taring;1936;1964;1999;PA;Technical Specialist;High;M73029_Jigme Taring tradi;x
+9516431;Chief of Staff;Changra Depon;1936;1964;1999;PA;School of Defence;High;M73022_Changra Depon;x
+9516432;Chief of Army;Changra Depon;1936;1964;1999;PA;Static Defence Doctrine;High;M73022_Changra Depon;x
+9516433;Chief of Navy;Changra Depon;1936;1964;1999;PA;Decisive Naval Battle Doctrine;High;M73022_Changra Depon;x
+9516434;Chief of Air Force;Changra Depon;1936;1964;1999;PA;Army Aviation Doctrine;High;M73022_Changra Depon;x
+9516435;Head of State;Dalai Lama Tenzin Gyatso;1936;1964;1999;SD;Benevolent Gentleman;High;M73071_Dalai Lama adulte;x
+9516436;Head of State;Panchen Lama Choekyi Gyaltsen ;1944;1964;1999;ST;Popular Figurehead;High;M73058_Panchen Lama;x
+9516437;Head of Government;Langdun;1938;1964;1999;FA;Political Protege;Medium;M73034_Langdun;x
+9516438;Minister of Security;Kyibu;1937;1964;1999;SC;Compassionate Gentleman;High;M73033_Kyibu;x
+9516439;Head of Government;Kunphela;1936;1964;1999;SL;Backroom Backstabber;High;M73032_Kunphela;x
+9516440;Head of Government;Phunwang;1936;1964;1999;LWR;Naive Optimist;High;M73055_Phunwang;x
+9516441;Head of Government;Ngapo Ngawang Jigme;1936;1964;1999;ST;Silent Workhorse;High;M73051_Ngapoi Ngawang Jigme;x
+9516442;Foreign Minister;Lhawang Tobgyal Surkhang;1936;1964;1999;SC;General Staffer;Medium;M73036_Lhawang Tobgyal;x
+9516443;Foreign Minister;Gedun Choephel;1936;1964;1999;SD;Ideological Crusader;High;M73026_Gedun Choephel;x
+9516444;Foreign Minister;Ngapo Ngawang Jigme;1936;1964;1999;LE;Great Compromiser;High;M73051_Ngapoi Ngawang Jigme;x
+9516445;Foreign Minister;Tashi Dorje Phunkhang;1938;1964;1999;PA;iron fisted brute;Medium;;x
+9516446;Foreign Minister;Ngawang Gyaltsen;1938;1964;1999;PA;Great Compromiser;Medium;M73057_Ngawang Gyaltsen;x
+9516447;Foreign Minister;Liushar;1946;1964;1999;PA;Apologetic Clerk;Medium;M73037_Liushar;x
+9516448;Foreign Minister;Changlochen;1938;1964;1999;SC;Biased Intellectual;Medium;M73021_Changlochen;x
+9516449;Foreign Minister;Gyalo Dhondup;1946;1964;1999;PA;Ideological Crusader;Medium;M73028_Gyalo Dhondup;x
+9516450;Minister of Armament;Yarphel Pangdatsang;1936;1964;1999;SL;Laissez-Faire Capitalist;High;M73069_Yarphel Pangdatsang;x
+9516451;Minister of Armament;Kunphela;1937;1964;1999;SL;Administrative Genius;High;M73032_Kunphela;x
+9516452;Minister of Armament;Dodewa;1940;1964;1999;LE;Infantry Proponent;Medium;M73025_Dodewa;x
+9516453;Minister of Armament;Ringang;1937;1964;1999;PA;Resource Industrialist;High;M73063_Ringang;x
+9516454;Head of Military Intelligence;Rabga Pangdatsang;1936;1964;1999;SD;Political Specialist;High;M73056_Rabga Pangdatsang;x
+9516455;Head of Military Intelligence;Reginald Fox;1938;1964;1999;PA;Logistics Specialist;Medium;M73062_Reginald Fox;x
+9516456;Head of Military Intelligence;Phalha;1940;1964;1999;PA;Dismal Enigma;High;M73059_Phalha;x
+9516457;Head of Military Intelligence;George Tsarong;1942;1964;1999;SC;Industrial Specialist;High;M73027_George Tsarong;x
+9516458;Head of Military Intelligence;Changlochen;1936;1964;1999;SD;Logistics Specialist;High;M73021_Changlochen;x
+9516459;Head of Military Intelligence;Rampa;1936;1964;1999;LE;Political Specialist;High;M73061_Rampa;x
+9516460;Minister of Security;Rabga Pangdatsang;1936;1964;1999;SD;Crime Fighter;High;M73056_Rabga Pangdatsang;x
+9516461;Minister of Security;Seksing;1936;1964;1999;PA;Crooked Kleptocrat;Medium;M73065_Seksing;x
+9516462;Minister of Security;Lukhangnga;1938;1964;1999;PA;Silent Lawyer;High;M73038_Lukangnga;x
+9516463;Minister of Security;Kapshoba;1937;1964;1999;SC;Prince of Terror;Medium;M73031_Kapshoba;x
+9516464;Minister of Security;Changlochen;1938;1964;1999;SD;Man of the People;High;M73021_Changlochen;x
+9516465;Minister of Security;Dingja;1941;1964;1999;LE;Man of the People;Medium;M73024_Dingja;x
+9516466;Chief of Staff;Yuthok;1938;1964;1999;SD;School of Manoeuvre;High;M73070_Yuthok;x
+9516467;Chief of Staff;Jigme Taring;1938;1964;1999;SC;School of Fire Support;Medium;M73030_Jigme Taring uniforme;x
+9516468;Chief of Staff;Ragashar;1940;1964;1999;PA;School of Mass Combat;Medium;M73060_Ragashar;x
+9516469;Chief of Staff;Gyalo Dhondup;1944;1964;1999;PA;School of Manoeuvre;Medium;M73028_Gyalo Dhondup;x
+9516470;Chief of Staff;Tobgyal Pangdatsang;1936;1964;1999;SD;School of Fire Support;High;;x
+9516471;Chief of Staff;Ngapo Ngawang Jigme;1936;1964;1999;LE;School of Psychology;High;M73051_Ngapoi Ngawang Jigme;x
+9516472;Chief of Army;Tobgyal Pangdatsang;1938;1964;1999;SD;Guns and Butter Doctrine;High;;x
+9516473;Chief of Army;Yuthok;1936;1964;1999;SD;Decisive Battle Doctrine;High;M73070_Yuthok;x
+9516474;Chief of Army;Tendong Shappe;1938;1964;1999;PA;Decisive Battle Doctrine;Medium;M73067_Tendong Shappe;x
+9516475;Chief of Army;Ragashar;1940;1964;1999;PA;Guns and Butter Doctrine;Medium;M73060_Ragashar;x
+9516476;Chief of Army;Jigme Taring;1938;1964;1999;SC;Elastic Defence Doctrine;High;M73030_Jigme Taring uniforme;x
+9516477;Chief of Army;Ngapo Ngawang Jigme;1936;1964;1999;LE;Elastic Defence Doctrine;High;M73051_Ngapoi Ngawang Jigme;x
+9516478;Chief of Army;Andruk Gonpo Tashi;1946;1964;1999;PA;Elastic Defence Doctrine;High;M73072_Gompo Tashi Andrugtsang;x
+9516479;Chief of Army;Bapa Yeshe;1946;1964;1999;SC;Armoured Spearhead Doctrine;High;unknownminister;x
+9516480;Chief of Air Force;Ngapo Ngawang Jigme;1936;1964;1999;LE;Air Superiority Doctrine;High;M73051_Ngapoi Ngawang Jigme;x
+9516481;Chief of Air Force;Tendong Shappe;1938;1964;1999;PA;Air Superiority Doctrine;Medium;M73067_Tendong Shappe;x
+9516482;Chief of Air Force;Tsarong Dzasa;1936;1964;1999;SC;Army Aviation Doctrine;High;M73068_Tsarong;x
+9516483;Chief of Air Force;Jigme Taring;1938;1964;1999;SC;Air Superiority Doctrine;High;M73030_Jigme Taring uniforme;x
+9516484;Chief of Air Force;Tobgyal Pangdatsang;1938;1964;1999;SD;Army Aviation Doctrine;High;;x
+9516485;Chief of Air Force;Yuthok;1936;1964;1999;SD;Air Superiority Doctrine;High;M73070_Yuthok;x
+9516486;Chief of Navy;Ngapo Ngawang Jigme;1936;1964;1999;LE;Open Seas Doctrine;High;M73051_Ngapoi Ngawang Jigme;x
+9516487;Chief of Navy;Tendong Shappe;1938;1964;1999;PA;Base Control Doctrine;Medium;M73067_Tendong Shappe;x
+9516488;Chief of Navy;Tsarong Dzasa;1936;1964;1999;SC;Decisive Naval Battle Doctrine;High;M73068_Tsarong;x
+9516489;Chief of Navy;Jigme Taring;1938;1964;1999;SC;Open Seas Doctrine;High;M73030_Jigme Taring uniforme;x
+9516490;Chief of Navy;Tobgyal Pangdatsang;1938;1964;1999;SD;Power Projection Doctrine;High;;x
+9516491;Chief of Navy;Yuthok;1936;1964;1999;SD;Base Control Doctrine;High;M73070_Yuthok;x
+9516492;Chief of Navy;Andruk Gonpo Tashi;1946;1964;1999;PA;Power Projection Doctrine;High;M73072_Gompo Tashi Andrugtsang;x

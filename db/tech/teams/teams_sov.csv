@@ -61,3 +61,15 @@ SOV;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 300127;OGPU;T300126;6;1924;1934;rt_user_2;training;small_unit_tactics;individual_courage;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 300128;NKVD;T300128;8;1934;1954;rt_user_2;training;small_unit_tactics;individual_courage;mathematics;electronics;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 300129;KGB;T300129;9;1954;2000;rt_user_2;training;small_unit_tactics;individual_courage;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+9001017;Tupolev OKB;100317;5;1922;1949;aeronautics;bomber_design;munitions;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001018;Kronshtadtskiy Sudoremontnyy Zavod;100317;5;1858;2000;naval_engineering;naval_artillery;mechanics;chemistry;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001019;Dmitriy Karbyshev;T_SOV_Dmitry_Karbyshev;6;1936;1945;centralized_execution;chemistry;general_equipment;training;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001020;Izhorskiye Zavody;T_RUS_Izhora_Plants;5;1722;2000;mechanics;chemistry;general_equipment;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001021;Nizfarm Zavod;T_SOV_Chimpharm;4;1919;2000;chemistry;medicine;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001022;Aleksandr Svechin;T_SOV_Aleksandr_Svechin;7;1930;1943;small_unit_tactics;decentralized_execution;combined_arms_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001023;Lavochkin-Gurevich OKB;T_SOV_MiG;7;1945;2000;aeronautics;fighter_design;general_equipment;rocketry;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001024;Dmitry Grigorovich;T_UKR_Dmitry_Grigorovich;5;1930;1955;aeronautics;fighter_design;bomber_design;mechanics;munitions;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+300130;Hovannes Adamian;T5150391;10;1908;1932;electronics;mechanics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+300131;Anatoly Petrovich Alexandrov;T5150392;7;1930;1994;nuclear_physics;nuclear_engineering;naval_engineering;electronics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+300132;Genrich Altshuller;T300132;10;1926;1998;mathematics;management;mechanics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+300133;Kalinin Polytechnical Institute;T5150394;8;1899;2050;rocketry;mechanics;electronics;industrial_engineering;aeronautics;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;x

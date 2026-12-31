@@ -244,3 +244,187 @@ U08;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 855371;Minister of Security;Wilhelm von Gayl;1932;1964;1999;PA;Prince of Terror;High;M15;X
 855372;Minister of Armament;Johann Schwerin von Krosigk;1932;1964;1999;NS;Resource Industrialist;Very High;M49;X
 855373;Minister of Security;Franz Bracht;1932;1964;1999;SC;Crime Fighter;High;unknownminister;X
+9517220;Head of State;Albert Lebrun;1936;1964;1999;SL;Barking Buffoon;High;M2001;X
+9517221;Head of Government;Albert Sarraut;1936;1964;1999;SL;Happy Amateur;High;M2002;X
+9517222;Foreign Minister;Pierre Etienne Flandin;1936;1964;1999;SL;Ideological Crusader;Low;M2003;X
+9517223;Minister of Armament;Vincent Auriol;1936;1964;1999;SL;Administrative Genius;High;M2004;X
+9517224;Minister of Security;Marx Dormoy;1936;1964;1999;SL;Compassionate Gentleman;Medium;unknownminister;X
+9517225;Head of Military Intelligence;Joseph Paganon;1936;1964;1999;SL;Political Specialist;Medium;unknownminister;X
+9517226;Chief of Staff;Maurice Gamelin;1936;1964;1999;SL;School of Fire Support;Very High;M2007;X
+9517227;Chief of Army;Maurice Gamelin;1936;1964;1999;SL;Static Defence Doctrine;Very High;M2007;X
+9517228;Chief of Air Force;Victor Denain;1936;1964;1999;SL;Carpet Bombing Doctrine;Medium;unknownminister;X
+9517229;Head of State;Vincent Auriol;1947;1964;1999;SL;Autocratic Charmer;High;M2004;X
+9517230;Head of State;Daniel Mayer;1944;1964;1999;SD;Weary Stiffneck;High;unknownminister;X
+9517231;Head of State;Maurice Thorez;1936;1964;1999;ST;Powerhungry Demagogue;High;M2011;X
+9517232;Head of State;Jean de Bourbon;1938;1964;1999;PA;Benevolent Gentleman;High;unknownminister;X
+9517233;Head of Government;Léon Blum;1936;1964;1999;SD;Naive Optimist;High;M2033;X
+9517234;Head of Government;Felix Gouin;1940;1964;1999;SD;Smiling Oilman;High;unknownminister;X
+9517235;Head of Government;Paul Ramadier;1947;1964;1999;SD;Ambitious Union Boss;High;unknownminister;X
+9517236;Head of Government;Camille Chautemps;1937;1964;1999;SL;Silent Workhorse;High;M2036;X
+9517237;Head of Government;Edouard Daladier;1938;1964;1999;SD;Naive Optimist;High;M2037;X
+9517238;Head of Government;Georges Bidault;1946;1964;1999;ML;Old General;High;unknownminister;X
+9517239;Head of Government;Pierre Laval;1936;1964;1999;SC;Flamboyant Tough Guy;High;unknownminister;X
+9517240;Head of Government;André Marie;1938;1964;1999;SC;Happy Amateur;High;unknownminister;X
+9517241;Head of Government;Edouard Herriot;1940;1964;1999;SC;Naive Optimist;High;unknownminister;X
+9517242;Head of Government;Antoine Henri Queuille;1941;1964;1999;SC;Corporate Suit;High;unknownminister;X
+9517243;Head of Government;Jacques Duclos;1936;1964;1999;ST;Backroom Backstabber;High;M2012;X
+9517244;Head of Government;Marcel Cachin;1938;1964;1999;ST;Silent Workhorse;High;M2017;X
+9517245;Head of Government;Jean-Marie Lattre de Tassigny;1938;1964;1999;SC;Old General;High;M2047;X
+9517246;Foreign Minister;Joseph Paul Boncour;1938;1964;1999;SD;Ideological Crusader;Medium;M2049;X
+9517247;Foreign Minister;Pierre Comert;1941;1964;1999;SD;The Cloak N Dagger Schemer;Medium;unknownminister;X
+9517248;Foreign Minister;Léon Blum;1947;1964;1999;SD;Apologetic Clerk;Very High;M2033;X
+9517249;Foreign Minister;Yvon Delbos;1936;1964;1999;SL;Biased Intellectual;Medium;unknownminister;X
+9517250;Foreign Minister;Georges Bonnet;1938;1964;1999;SL;Iron Fisted Brute;Medium;unknownminister;X
+9517251;Foreign Minister;Edouard Daladier;1939;1964;1999;SD;Great Compromiser;High;M2037;X
+9517252;Foreign Minister;George Bidault;1941;1964;1999;ML;General Staffer;High;unknownminister;X
+9517253;Foreign Minister;Pierre Laval;1936;1964;1999;SC;Great Compromiser;Undying;unknownminister;X
+9517254;Foreign Minister;Antoine Henri Queuille;1941;1964;1999;SC;Iron Fisted Brute;High;unknownminister;X
+9517255;Foreign Minister;René Charron;1944;1964;1999;SC;Apologetic Clerk;Medium;unknownminister;X
+9517256;Foreign Minister;Pierre Henri Watier;1947;1964;1999;SC;Biased Intellectual;Medium;unknownminister;X
+9517257;Foreign Minister;René Lucien Massigli;1943;1964;1999;SC;The Cloak N Dagger Schemer;High;unknownminister;X
+9517258;Foreign Minister;Marcel Cachin;1936;1964;1999;ST;Biased Intellectual;Very High;M2017;X
+9517259;Foreign Minister;Marcel Gitton;1940;1964;1999;ST;Apologetic Clerk;Medium;M2020;X
+9517260;Foreign Minister;Laurent Casenove;1943;1964;1999;ST;Great Compromiser;Medium;unknownminister;X
+9517261;Foreign Minister;Jacques Duclos;1947;1964;1999;ST;Ideological Crusader;Very High;M2012;X
+9517262;Foreign Minister;Maurice Bourges-Maunoroy;1938;1964;1999;PA;General Staffer;High;unknownminister;X
+9517263;Minister of Armament;Edouard Daladier;1937;1964;1999;SD;Laissez-Faire Capitalist;Low;M2037;X
+9517264;Minister of Armament;Jean Louis Barthou;1938;1964;1999;SD;Military Entrepreneur;Medium;unknownminister;X
+9517265;Minister of Armament;Leon Jouhaux;1941;1964;1999;SD;Strategic Air Proponent;Medium;unknownminister;X
+9517266;Minister of Armament;Guy Mollet;1946;1964;1999;SD;Theoretical Scientist;Medium;M2071;X
+9517267;Minister of Armament;André Le Troquer;1947;1964;1999;SD;Resource Industrialist;Medium;unknownminister;X
+9517268;Minister of Armament;Raoul Dautry;1936;1964;1999;SL;Theoretical Scientist;High;unknownminister;X
+9517269;Minister of Armament;Louis Loucheur;1937;1964;1999;SL;Air to Ground Proponent;Medium;unknownminister;X
+9517270;Minister of Armament;Albert Sarraut;1938;1964;1999;SL;Laissez-Faire Capitalist;Low;M2002;X
+9517271;Minister of Armament;Marcel Hoden;1939;1964;1999;SL;Air Superiority Proponent;Medium;unknownminister;X
+9517272;Minister of Armament;Georges Bonnet;1941;1964;1999;SL;Resource Industrialist;Medium;unknownminister;X
+9517273;Minister of Armament;Jean Fabry;1936;1964;1999;SC;Resource Industrialist;Medium;unknownminister;X
+9517274;Minister of Armament;Joseph Louis Avenol;1937;1964;1999;SC;Battle Fleet Proponent;Medium;unknownminister;X
+9517275;Minister of Armament;Marie Emile Fayolle;1938;1964;1999;SC;Infantry Proponent;Medium;unknownminister;X
+9517276;Minister of Armament;Edouard Herriot;1939;1964;1999;ML;Laissez-Faire Capitalist;Medium;unknownminister;X
+9517277;Minister of Armament;Paul Marchandeau;1941;1964;1999;SC;Administrative Genius;Medium;unknownminister;X
+9517278;Minister of Armament;André Marie;1941;1964;1999;ML;Air Superiority Proponent;Medium;unknownminister;X
+9517279;Minister of Armament;Antoine Henri Queuille;1942;1964;1999;SC;Air to Ground Proponent;High;unknownminister;X
+9517280;Minister of Armament;Louis Armand;1944;1964;1999;SC;Tank Proponent;Medium;unknownminister;X
+9517281;Minister of Armament;Jules Romains;1947;1964;1999;SC;Submarine Proponent;Medium;unknownminister;X
+9517282;Minister of Armament;Robert Schumann;1940;1964;1999;ML;Administrative Genius;Medium;M2088;X
+9517283;Minister of Armament;Edmond Michelet;1944;1964;1999;SC;Laissez-Faire Capitalist;Medium;unknownminister;X
+9517284;Minister of Armament;René Pleven;1945;1964;1999;ML;Resource Industrialist;High;unknownminister;X
+9517285;Minister of Armament;George Lévy;1936;1964;1999;ST;Administrative Genius;Medium;M2014;X
+9517286;Minister of Armament;Laurent Casenove;1938;1964;1999;ST;Theoretical Scientist;Medium;unknownminister;X
+9517287;Minister of Armament;Jean Jerome;1940;1964;1999;ST;Laissez-Faire Capitalist;Medium;unknownminister;X
+9517288;Minister of Armament;Benoit Frachon;1942;1964;1999;ST;Battle Fleet Proponent;Medium;unknownminister;X
+9517289;Minister of Armament;Auguste Lecoeur;1944;1964;1999;ST;Military Entrepreneur;Medium;M2095;X
+9517290;Minister of Armament;Daniel Renoult;1947;1964;1999;ST;Theoretical Scientist;Medium;M2096;X
+9517291;Minister of Armament;Jacques de Guillebon;1938;1964;1999;PA;Resource Industrialist;Medium;unknownminister;X
+9517292;Minister of Security;Pierre Auguste Chardigny;1936;1964;1999;SD;Prince of Terror;Low;unknownminister;X
+9517293;Minister of Security;Julien Luchaire;1937;1964;1999;SD;Efficient Sociopath;Medium;M2099;X
+9517294;Minister of Security;Adrien Tixier;1938;1964;1999;SD;Compassionate Gentleman;Very High;M2100;X
+9517295;Minister of Security;Henri Bonnet;1938;1964;1999;SD;Back Stabber;Medium;M2101;X
+9517296;Minister of Security;Paul Ramadier;1941;1964;1999;SD;Crime Fighter;High;unknownminister;X
+9517297;Minister of Security;Albert Lebrun;1946;1964;1999;SD;Silent Lawyer;Medium;M2001;X
+9517298;Minister of Security;Jules Moch;1947;1964;1999;SL;Man of the People;High;unknownminister;X
+9517299;Minister of Security;Pierre Pené;1936;1964;1999;SL;Silent Lawyer;Medium;unknownminister;X
+9517300;Minister of Security;Arthur Fontaine;1937;1964;1999;SL;Efficient Sociopath;Medium;unknownminister;X
+9517301;Minister of Security;Henri Roy;1938;1964;1999;SL;Man of the People;Medium;M2107;X
+9517302;Minister of Security;Louis-Georges Mandel;1940;1964;1999;SL;Crime Fighter;Low;unknownminister;X
+9517303;Minister of Security;Jean Maillet;1947;1964;1999;SL;Back Stabber;High;unknownminister;X
+9517304;Minister of Security;Joseph Paganon;1936;1964;1999;SC;Silent Lawyer;Medium;unknownminister;X
+9517305;Minister of Security;Gaston Alexandre Clauzel;1938;1964;1999;SC;Man of the People;High;unknownminister;X
+9517306;Minister of Security;René Nicolau;1941;1964;1999;SC;Compassionate Gentleman;High;unknownminister;X
+9517307;Minister of Security;André Marie;1947;1964;1999;ML;Prince of Terror;Medium;unknownminister;X
+9517308;Minister of Security;Camille Chautemps;1940;1964;1999;SC;Man of the People;Medium;M2036;X
+9517309;Minister of Security;Robert Schumann;1944;1964;1999;ML;Crime Fighter;Medium;M2088;X
+9517310;Minister of Security;André Le Troquer;1945;1964;1999;SC;Compassionate Gentleman;Medium;unknownminister;X
+9517311;Minister of Security;Lucien Micol;1936;1964;1999;ST;Crime Fighter;High;M2015;X
+9517312;Minister of Security;Claudine Chomat;1937;1964;1999;ST;Efficient Sociopath;Medium;M2118;X
+9517313;Minister of Security;Henri Gourdeaux;1938;1964;1999;ST;Silent Lawyer;High;M2119;X
+9517314;Minister of Security;Jean-Marie Clamamus;1940;1964;1999;ST;Man of the People;Medium;M2120;X
+9517315;Minister of Security;Maurice Thorez;1944;1964;1999;ST;Prince of Terror;Very High;M2011;X
+9517316;Minister of Security;Eugene Dunoyer de Segonzac;1938;1964;1999;PA;Compassionate Gentleman;Very High;unknownminister;X
+9517317;Head of Military Intelligence;Roger Salengro;1936;1964;1999;SD;Industrial Specialist;Medium;M2123;X
+9517318;Head of Military Intelligence;Felix Gouin;1937;1964;1999;SD;Technical Specialist;Medium;unknownminister;X
+9517319;Head of Military Intelligence;Daniel Mayer;1941;1964;1999;SD;Logistics Specialist;Medium;unknownminister;X
+9517320;Head of Military Intelligence;André Le Troquer;1947;1964;1999;SD;Dismal Enigma;Medium;unknownminister;X
+9517321;Head of Military Intelligence;Maurice Delage;1941;1964;1999;SL;Technical Specialist;High;unknownminister;X
+9517322;Head of Military Intelligence;Aimé Lepercq;1947;1964;1999;SL;Industrial Specialist;High;unknownminister;X
+9517323;Head of Military Intelligence;René Nicolau;1936;1964;1999;SC;Dismal Enigma;High;unknownminister;X
+9517324;Head of Military Intelligence;Jacques Brunschwig;1938;1964;1999;SC;Naval Intelligence Specialist;High;unknownminister;X
+9517325;Head of Military Intelligence;André Marie;1940;1964;1999;ML;Technical Specialist;Medium;unknownminister;X
+9517326;Head of Military Intelligence;Charles Luizet;1940;1964;1999;ML;Technical Specialist;High;unknownminister;X
+9517327;Head of Military Intelligence;André de Wawrin-Passy;1942;1964;1999;SC;Logistics Specialist;High;unknownminister;X
+9517328;Head of Military Intelligence;Roger Lantenois;1944;1964;1999;SC;Industrial Specialist;High;unknownminister;X
+9517329;Head of Military Intelligence;André Boulloche;1946;1964;1999;SC;Dismal Enigma;High;unknownminister;X
+9517330;Head of Military Intelligence;Waldeck Rochet;1936;1964;1999;ST;Dismal Enigma;High;M2016;X
+9517331;Head of Military Intelligence;Jean-Marie Clamamus;1938;1964;1999;ST;Industrial Specialist;Medium;M2120;X
+9517332;Head of Military Intelligence;Henri Gourdeaux;1941;1964;1999;ST;Logistics Specialist;High;M2119;X
+9517333;Head of Military Intelligence;Gustave Guéhenneux;1947;1964;1999;ST;Technical Specialist;Medium;unknownminister;X
+9517334;Head of Military Intelligence;Paul Repiton-Preneuf;1938;1964;1999;PA;Logistics Specialist;Medium;unknownminister;X
+9517335;Chief of Staff;Jean-Marie Lattre de Tassigny;1936;1964;1999;SC;School of Mass Combat;Medium;M2047;X
+9517336;Chief of Staff;Pierre-Armand Billotte;1942;1964;1999;SC;School of Fire Support;Medium;unknownminister;X
+9517337;Chief of Staff;Pierre Bourges-Maunory;1944;1964;1999;SC;School of Psychology;High;unknownminister;X
+9517338;Chief of Staff;Marcel Cachin;1936;1964;1999;ST;School of Fire Support;Medium;M2017;X
+9517339;Chief of Army;Leon Victor Bourgeois;1936;1964;1999;SD;Guns and Butter Doctrine;Medium;unknownminister;X
+9517340;Chief of Army;Jean-Marie Lattre de Tassigny;1940;1964;1999;SC;Armoured Spearhead Doctrine;Medium;M2047;X
+9517341;Chief of Army;Pierre Auguste Chardigny;1941;1964;1999;SL;Elastic Defence Doctrine;Medium;unknownminister;X
+9517342;Chief of Army;Jean Bertin-Boussus;1940;1964;1999;SC;Elastic Defence Doctrine;Medium;unknownminister;X
+9517343;Chief of Army;André Marty;1936;1964;1999;ST;Guns and Butter Doctrine;Medium;M2018;X
+9517344;Chief of Army;Pierre Fabien;1940;1964;1999;ST;Decisive Battle Doctrine;Medium;unknownminister;X
+9517345;Chief of Navy;Joseph Paul Boncour;1938;1964;1999;SD;Base Control Doctrine;High;M2170;X
+9517346;Chief of Navy;Jean Gout;1944;1964;1999;SD;Power Projection Doctrine;High;unknownminister;X
+9517347;Chief of Navy;César Campinchi;1940;1964;1999;ML;Indirect Approach Doctrine;Very High;unknownminister;X
+9517348;Chief of Navy;Etienne Schlumberger;1940;1964;1999;SC;Decisive Naval Battle Doctrine;High;unknownminister;X
+9517349;Chief of Navy;André Marty;1936;1964;1999;ST;Indirect Approach Doctrine;Medium;M2018;X
+9517350;Chief of Navy;Charles Tillon;1944;1964;1999;ST;Base Control Doctrine;High;unknownminister;X
+9517351;Chief of Navy;Pierre Richard;1938;1964;1999;PA;Decisive Naval Battle Doctrine;High;unknownminister;X
+9517352;Chief of Air Force;Marcel Deat;1938;1964;1999;SD;Air Superiority Doctrine;Low;unknownminister;X
+9517353;Chief of Air Force;Pierre Cot;1940;1964;1999;SD;Army Aviation Doctrine;Very High;unknownminister;X
+9517354;Chief of Air Force;Joseph Vuillemin;1938;1964;1999;SL;Air Superiority Doctrine;Very High;unknownminister;X
+9517355;Chief of Air Force;Guy La Chambre;1940;1964;1999;SL;Vertical Envelopment Doctrine;Medium;unknownminister;X
+9517356;Chief of Air Force;Robert Rossi;1940;1964;1999;SC;Army Aviation Doctrine;Very High;unknownminister;X
+9517357;Chief of Air Force;Martial Valín;1940;1964;1999;SC;Air Superiority Doctrine;Very High;unknownminister;X
+9517358;Chief of Air Force;Raymond Roques;1944;1964;1999;SC;Carpet Bombing Doctrine;Very High;unknownminister;X
+9517359;Chief of Air Force;Marcel Gitton;1936;1964;1999;ST;Air Superiority Doctrine;Medium;M2020;X
+9517360;Chief of Air Force;Charles Tillon;1940;1964;1999;ST;Army Aviation Doctrine;High;unknownminister;X
+9517361;Head of Government;Robert Schumann;1947;1964;1999;SL;Corporate Suit;High;M2088;X
+9517362;Foreign Minister;Maurice Dejean;1940;1964;1999;ML;Great Compromiser;High;unknownminister;X
+9517363;Foreign Minister;René Pleven;1942;1964;1999;ML;Biased Intellectual;High;unknownminister;X
+9517364;Chief of Army;Alphonse Georges;1939;1964;1999;SC;Static Defence Doctrine;High;L24082;X
+9517365;Head of State;Albert Lebrun;1936;1964;1999;SC;Barking Buffoon;Very High;M2001;X
+9517366;Head of State;Camille Chautemps;1940;1964;1999;SL;Popular Figurehead;Very High;M2036;X
+9517367;Head of Government;Louis-Georges Mandel;1940;1964;1999;SL;Backroom Backstabber;Medium;unknownminister;X
+9517368;Minister of Security;Yvon Delbos;1940;1964;1999;SL;Silent Lawyer;High;unknownminister;X
+9517369;Foreign Minister;Charles-Emmanuel Mast;1940;1964;1999;PA;General Staffer;High;L24224;X
+9517370;Minister of Armament;Marie-Pierre Koenig;1940;1964;1999;SC;Military Entrepreneur;Very High;L24107;X
+9517371;Head of Government;Robert Schumann;1947;1964;1999;ML;Corporate Suit;High;M2088;X
+9517372;Head of Government;René Pleven;1950;1964;1999;ML;Political Protege;High;unknownminister;X
+9517373;Head of Government;Edgar Faure;1952;1964;1999;SD;Backroom Backstabber;High;unknownminister;X
+9517374;Head of Government;Antoine Pinay;1952;1964;1999;ML;Silent Workhorse;High;unknownminister;X
+9517375;Head of Government;René Mayer;1953;1964;1999;SL;Naive Optimist;High;unknownminister;X
+9517376;Head of Government;Joseph Laniel;1953;1964;1999;SC;Flamboyant Tough Guy;High;unknownminister;X
+9517377;Foreign Minister;Robert Schumann;1948;1964;1999;ML;Biased Intellectual;High;M2088;X
+9517378;Minister of Armament;Pierre-Henri Teitgen;1947;1964;1999;ML;Laissez-Faire Capitalist;Medium;unknownminister;X
+9517379;Minister of Armament;René Mayer;1948;1964;1999;SL;Tank Proponent;Medium;unknownminister;X
+9517380;Minister of Armament;Paul Ramadier;1948;1964;1999;SL;Resource Industrialist;Medium;unknownminister;X
+9517381;Minister of Armament;Jules Moch;1950;1964;1999;SD;Battle Fleet Proponent;Medium;unknownminister;X
+9517382;Minister of Armament;Georges Bidault;1951;1964;1999;ML;Infantry Proponent;Medium;unknownminister;X
+9517383;Minister of Security;Antoine Henri Queuille;1950;1964;1999;SC;Back Stabber;Medium;unknownminister;X
+9517384;Minister of Security;Charles Brune;1951;1964;1999;SD;Silent Lawyer;Medium;unknownminister;X
+9517385;Minister of Security;Leon Martinaud-Deplat;1953;1964;1999;SC;Compassionate Gentleman;Medium;unknownminister;X
+9517386;Head of Military Intelligence;Robert Lecourt;1948;1964;1999;SC;Industrial Specialist;Medium;unknownminister;X
+9517387;Head of Military Intelligence;René Mayer;1949;1964;1999;SL;Logistics Specialist;Medium;unknownminister;X
+9517388;Head of Military Intelligence;Edgar Faure;1951;1964;1999;SD;Dismal Enigma;Medium;unknownminister;X
+9517389;Head of Military Intelligence;Leon Martinaud-Deplat;1952;1964;1999;SC;Political Specialist;Medium;unknownminister;X
+9517390;Head of Military Intelligence;Paul Ribeyre;1953;1964;1999;SC;Naval Intelligence Specialist;Medium;unknownminister;X
+9517391;Head of State;Vincent Auriol;1947;1964;1999;SC;Autocratic Charmer;Medium;M2004;X
+9517392;Head of State;S.K.M. François III;1936;1964;1999;PA;German Aristocrat;High;Kaiserreich_U08_Francois_III;X
+9517393;Minister of Security;Pierre Laval;1942;1964;1999;PA;Prince of Terror;Medium;unknownminister;X
+9517394;Head of Military Intelligence;Pierre Laval;1942;1964;1999;PA;Political Specialist;Medium;unknownminister;X
+9517395;Head of State;S.M.R. Charles XI;1936;1964;1999;SC;Russian Aristocrat;High;Kaiserreich_U08_Charles_XI;X
+9517396;Head of State;S.M.R. Charles XI;1936;1964;1999;PA;Russian Aristocrat;High;Kaiserreich_U08_Charles_XI;X
+9517397;Head of Government;Zinovy Peshkov;1936;1964;1999;SC;Old General;High;kai_Zinovipechkoff;X
+9517398;Head of Government;Zinovy Peshkov;1936;1964;1999;PA;Old General;High;kai_Zinovipechkoff;X
+9517399;Head of State;S.M.R. Rene I;1936;1964;1999;PA;Autocratic Charmer;High;kai_rnefbrbprm;X
+9517400;Head of Government;Aristide Briand;1914;1964;1999;SL;Backroom Backstabber;Medium;kaiserreich briand;X
+9517401;Head of State;S.M.R. Alphonse I;1936;1964;1999;SC;Insignificant Layman;High;unknownminister;x
+9517402;Head of State;S.M.R. Jacques II;1937;1964;1999;SC;Powerhungry Demagogue;High;unknownminister;x
+9517403;Head of State;Francis Xavier de Borbón-Parma;1936;1964;1999;FA;Autocratic Charmer;High;M10034;X

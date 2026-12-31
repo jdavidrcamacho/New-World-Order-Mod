@@ -1,62 +1,83 @@
 UES;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;Speciality4;Speciality5;Speciality6;Speciality7;Speciality8;Speciality9;Speciality10;Speciality11;Speciality12;Speciality13;Speciality14;Speciality15;Speciality16;Speciality17;Speciality18;Speciality19;Speciality20;Speciality21;Speciality22;Speciality23;Speciality24;Speciality25;Speciality26;Speciality27;Speciality28;Speciality29;Speciality30;Speciality31;Speciality32;x
-399;Alan Turing;T300;9;1930;1970;mathematics;electronics;mechanics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
-398;de Havilland;T304;7;1930;1970;aeronautics;electronics;technical_efficiency;chemistry;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
-397;Enfield Arsenal;T305;7;1930;1970;mechanics;artillery;general_equipment;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
-396;John Brown & Co.;T310;6;1930;1970;naval_engineering;naval_artillery;technical_efficiency;electronics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
-395;Leyland;T311;8;1930;1970;mechanics;technical_efficiency;artillery;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
-394;Robert Watson-Watt;T312;7;1930;1970;electronics;management;mechanics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
-393;Royal Small Arms Factory;T313;6;1930;1970;mechanics;general_equipment;training;artillery;chemistry;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
-392;Vauxhall;T315;7;1930;1970;mechanics;chemistry;artillery;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
-391;Vickers-Armstrong;T316;5;1930;1970;mechanics;aeronautics;technical_efficiency;artillery;naval_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
-390;Alan Brooke;T317;6;1930;1970;centralized_execution;large_unit_tactics;combined_arms_focus;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
-389;Andrew Cunningham;T318;8;1930;1970;naval_training;large_taskforce_tactics;centralized_execution;seamanship;carrier_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
-388;Charles Portal;T321;6;1930;1970;bomber_tactics;aircraft_testing;centralized_execution;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
-387;Dudley Pound;T323;6;1930;1970;large_taskforce_tactics;seamanship;naval_training;centralized_execution;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
-386;Frank Whittle;T329;7;1930;1970;rocketry;aeronautics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
-385;George Paget Thomson;T330;5;1930;1970;nuclear_physics;nuclear_engineering;chemistry;general_equipment;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
-386;Bertrand Goldschmidt;T1427;7;1946;2000;nuclear_physics;nuclear_engineering;mathematics;chemistry;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-387;Dassault Aviation;T1426;8;1947;2000;rocketry;aeronautics;electronics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-388;CEMAA;T1430;4;1950;2000;fighter_tactics;bomber_tactics;piloting;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-389;Raoul Salan;T1428;4;1948;1960;centralized_execution;combined_arms_focus;individual_courage;infantry_focus;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-390;Commissariat l'Énergie Atomique;T5100;7;1945;2000;nuclear_physics;nuclear_engineering;mathematics;chemistry;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-391;Sud Aviation;T51002;6;1957;1971;rt_user_1;avionics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-392;Aérospatiale;T51003;7;1957;2000;rt_user_1;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-393;DGSE;T510002;8;1982;2013;rt_user_2;training;mathematics;individual_courage;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-394;Jules Joseph Pire;100603;4;1942;1951;centralized_execution;large_unit_tactics;training;infantry_focus;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-395;Studiecentrum voor Kernenergie;T70100;3;1945;2000;nuclear_physics;nuclear_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-396;Instituut voor Ruimte-aeronomie;T70101;4;1945;2000;rocketry;aeronautics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-397;Para-Commando;T70102;3;1942;2000;small_unit_tactics;airborne_training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-398;Blohm & Voss;T1;7;1900;2000;naval_engineering;naval_artillery;technical_efficiency;submarine_design;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-399;Konrad Zuse;T5;7;1900;2000;mathematics;electronics;mechanics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-400;Krupp;100089;9;1900;2000;industrial_engineering;mechanics;technical_efficiency;artillery;vehicle_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-401;MAN;T8;8;1900;2000;mechanics;vehicle_engineering;artillery;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-402;Mauser Werke;100090;8;1900;2000;general_equipment;mechanics;training;munitions;rt_user_3;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-403;Messerschmitt;T10;9;1900;2000;fighter_design;aeronautics;rocketry;mechanics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-404;Opel;T11;7;1900;2000;mechanics;management;technical_efficiency;vehicle_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-405;Porsche;T12;9;1900;2000;mechanics;vehicle_engineering;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-406;Rheinmetall;100004;7;1900;2000;artillery;mechanics;training;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-407;Siemens;100091;8;1900;2000;electronics;industrial_engineering;technical_efficiency;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-408;Volkswagen;T15;6;1900;2000;mechanics;vehicle_engineering;technical_efficiency;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-409;Werner Heisenberg;T16;7;1927;1976;nuclear_physics;nuclear_engineering;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-410;Erich von Manstein;T20;8;1930;2000;combined_arms_focus;small_unit_tactics;decentralized_execution;training;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-411;Heinz Guderian;T22;9;1930;2000;combined_arms_focus;small_unit_tactics;decentralized_execution;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-412;Naval Academy Mürwik;T7014;6;1900;2000;seamanship;small_taskforce_tactics;naval_training;centralized_execution;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-413;Alfred Bülowius;T7015;6;1930;2000;piloting;training;bomber_tactics;combined_arms_focus;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-414;Josef Kammhuber;T7016;6;1930;2000;centralized_execution;fighter_tactics;bomber_tactics;piloting;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-415;Smilo von Lüttwitz;100604;6;1945;1960;training;small_unit_tactics;combined_arms_focus;decentralized_execution;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-416;Adolf Heusinger;100605;7;1954;2000;training;small_unit_tactics;combined_arms_focus;centralized_execution;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-417;Jäger Kampfschule;100130;7;1900;1999;Airborne_Training;Mountain_Training;small_unit_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-418;Deutsche Werft;T630101;6;1914;1999;naval_engineering;technical_efficiency;naval_artillery;electronics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-419;Bayer;T630102;8;1945;1999;chemistry;medicine;industrial_engineering;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-420;BASF;T630103;7;1945;1999;chemistry;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-421;Focke-Wulf;T26;8;1923;1999;fighter_design;aeronautics;rocketry;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-422;Dornier;T630105;7;1943;1999;bomber_design;aeronautics;rocketry;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-423;Bundesnachrichtendienst;T6300000;7;1945;2013;rt_user_2;training;individual_courage;small_unit_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-424;Bölkow Entwicklungen KG.;T6300001;5;1948;1968;rt_user_1;aeronautics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-425;Messerschmitt-Bölkow-Blohm;T6300002;7;1968;2000;rt_user_1;aeronautics;aircraft_testing;avionics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-426;Korps Mariniers;T15100;5;1945;2000;marine_training;small_unit_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-427;Koninklijke Landmacht;T15101;6;1945;2000;training;combined_arms_focus;infantry_focus;small_unit_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-428;Reactorcentrum Nederland;T15102;4;1945;2000;nuclear_physics;nuclear_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-429;Bureau Nationale Veiligheid;T150220;5;1945;1946;rt_user_2;training;individual_courage;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-430;Centrale Veiligheidsdienst;T150220;5;1946;1949;rt_user_2;training;individual_courage;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-431;Binnenlandse Veiligheidsdienst;T150220;7;1949;2002;rt_user_2;training;individual_courage;small_unit_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+1620001;Alan Turing;T300;9;1930;1970;mathematics;electronics;mechanics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1620002;de Havilland;T304;7;1930;1970;aeronautics;electronics;technical_efficiency;chemistry;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1620003;Enfield Arsenal;T305;7;1930;1970;mechanics;artillery;general_equipment;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1620004;John Brown & Co.;T310;6;1930;1970;naval_engineering;naval_artillery;technical_efficiency;electronics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1620005;Leyland;T311;8;1930;1970;mechanics;technical_efficiency;artillery;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1620006;Robert Watson-Watt;T312;7;1930;1970;electronics;management;mechanics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1620007;Royal Small Arms Factory;T313;6;1930;1970;mechanics;general_equipment;training;artillery;chemistry;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1620008;Vauxhall;T315;7;1930;1970;mechanics;chemistry;artillery;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1620009;Vickers-Armstrong;T316;5;1930;1970;mechanics;aeronautics;technical_efficiency;artillery;naval_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1620010;Alan Brooke;T317;6;1930;1970;centralized_execution;large_unit_tactics;combined_arms_focus;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1620011;Andrew Cunningham;T318;8;1930;1970;naval_training;large_taskforce_tactics;centralized_execution;seamanship;carrier_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1620012;Charles Portal;T321;6;1930;1970;bomber_tactics;aircraft_testing;centralized_execution;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1620013;Dudley Pound;T323;6;1930;1970;large_taskforce_tactics;seamanship;naval_training;centralized_execution;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1620014;Frank Whittle;T329;7;1930;1970;rocketry;aeronautics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1620015;George Paget Thomson;T330;5;1930;1970;nuclear_physics;nuclear_engineering;chemistry;general_equipment;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1620016;Bertrand Goldschmidt;T1427;7;1946;1999;nuclear_physics;nuclear_engineering;mathematics;chemistry;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+1620017;Dassault Aviation;T1426;8;1947;1999;rocketry;aeronautics;electronics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+1620018;CEMAA;T1430;4;1950;1999;fighter_tactics;bomber_tactics;piloting;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+1620019;Raoul Salan;T1428;4;1948;1960;centralized_execution;combined_arms_focus;individual_courage;infantry_focus;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+1620020;Commissariat l'Énergie Atomique;T5100;7;1945;1999;nuclear_physics;nuclear_engineering;mathematics;chemistry;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+1620021;Sud Aviation;T51002;6;1957;1971;rt_user_1;avionics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+1620022;Aérospatiale;T51003;7;1957;1999;rt_user_1;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+1620023;DGSE;T510002;8;1982;1999;rt_user_2;training;mathematics;individual_courage;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+1620024;Jules Joseph Pire;100603;4;1942;1951;centralized_execution;large_unit_tactics;training;infantry_focus;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+1620025;Studiecentrum voor Kernenergie;T70100;3;1945;1999;nuclear_physics;nuclear_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+1620026;Instituut voor Ruimte-aeronomie;T70101;4;1945;1999;rocketry;aeronautics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+1620027;Para-Commando;T70102;3;1942;1999;small_unit_tactics;airborne_training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+1620028;Blohm & Voss;T1;7;1900;1999;naval_engineering;naval_artillery;technical_efficiency;submarine_design;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+1620029;Konrad Zuse;T5;7;1900;1999;mathematics;electronics;mechanics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+1620030;Krupp;100089;9;1900;1999;industrial_engineering;mechanics;technical_efficiency;artillery;vehicle_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+1620031;MAN;T8;8;1900;1999;mechanics;vehicle_engineering;artillery;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+1620032;Mauser Werke;100090;8;1900;1999;general_equipment;mechanics;training;munitions;rt_user_3;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+1620033;Messerschmitt;T10;9;1900;1999;fighter_design;aeronautics;rocketry;mechanics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+1620034;Opel;T11;7;1900;1999;mechanics;management;technical_efficiency;vehicle_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+1620035;Porsche;T12;9;1900;1999;mechanics;vehicle_engineering;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+1620036;Rheinmetall;100004;7;1900;1999;artillery;mechanics;training;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+1620037;Siemens;100091;8;1900;1999;electronics;industrial_engineering;technical_efficiency;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+1620038;Volkswagen;T15;6;1900;1999;mechanics;vehicle_engineering;technical_efficiency;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+1620039;Werner Heisenberg;T16;7;1927;1976;nuclear_physics;nuclear_engineering;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+1620040;Erich von Manstein;T20;8;1930;1999;combined_arms_focus;small_unit_tactics;decentralized_execution;training;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+1620041;Heinz Guderian;T22;9;1930;1999;combined_arms_focus;small_unit_tactics;decentralized_execution;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+1620042;Naval Academy Mürwik;T7014;6;1900;1999;seamanship;small_taskforce_tactics;naval_training;centralized_execution;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+1620043;Alfred Bülowius;T7015;6;1930;1999;piloting;training;bomber_tactics;combined_arms_focus;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+1620044;Josef Kammhuber;T7016;6;1930;1999;centralized_execution;fighter_tactics;bomber_tactics;piloting;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+1620045;Smilo von Lüttwitz;100604;6;1945;1960;training;small_unit_tactics;combined_arms_focus;decentralized_execution;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+1620046;Adolf Heusinger;100605;7;1954;1999;training;small_unit_tactics;combined_arms_focus;centralized_execution;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+1620047;Jäger Kampfschule;100130;7;1900;1999;Airborne_Training;Mountain_Training;small_unit_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+1620048;Deutsche Werft;T630101;6;1914;1999;naval_engineering;technical_efficiency;naval_artillery;electronics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+1620049;Bayer;T630102;8;1945;1999;chemistry;medicine;industrial_engineering;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+1620050;BASF;T630103;7;1945;1999;chemistry;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+1620051;Focke-Wulf;T26;8;1923;1999;fighter_design;aeronautics;rocketry;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+1620052;Dornier;T630105;7;1943;1999;bomber_design;aeronautics;rocketry;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+1620053;Bundesnachrichtendienst;T6300000;7;1945;1999;rt_user_2;training;individual_courage;small_unit_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+1620054;Bölkow Entwicklungen KG.;T6300001;5;1948;1968;rt_user_1;aeronautics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+1620055;Messerschmitt-Bölkow-Blohm;T6300002;7;1968;1999;rt_user_1;aeronautics;aircraft_testing;avionics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+1620056;Korps Mariniers;T15100;5;1945;1999;marine_training;small_unit_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+1620057;Koninklijke Landmacht;T15101;6;1945;1999;training;combined_arms_focus;infantry_focus;small_unit_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+1620058;Reactorcentrum Nederland;T15102;4;1945;1999;nuclear_physics;nuclear_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+1620059;Bureau Nationale Veiligheid;T150220;5;1945;1946;rt_user_2;training;individual_courage;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+1620060;Centrale Veiligheidsdienst;T150220;5;1946;1949;rt_user_2;training;individual_courage;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+1620061;Binnenlandse Veiligheidsdienst;T150220;7;1949;1999;rt_user_2;training;individual_courage;small_unit_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+1620062;Giulio Natta;T1821;5;1933;1999;chemistry;management;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1620063;Istituto Nazionale Fisica Nucleare;100194;4;1950;1999;nuclear_physics;nuclear_engineering;chemistry;electronics;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1620064;Scuola di sanita' militare;100202;4;1950;1999;medicine;nuclear_engineering;training;electronics;nuclear_physics;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1620065;Universita' La Sapienza;100193;4;1900;1999;mathematics;mechanics;chemistry;electronics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1620066;Ansaldo;100195;4;1900;1999;munitions;mechanics;electronics;mechanics;artillery;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1620067;Beretta;T1801;4;1800;1999;training;general_equipment;munitions;management;chemistry;rt_user_3;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1620068;FIAT;T1808;5;1900;1999;mechanics;management;technical_efficiency;vehicle_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1620069;Ansaldo Navale;T1804;5;1900;1999;naval_engineering;technical_efficiency;naval_artillery;submarine_design;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1620070;Cantieri Navali Riuniti;T1805;6;1906;1999;naval_engineering;technical_efficiency;naval_artillery;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1620071;Macchi;100199;7;1951;1999;aeronautics;rocketry;fighter_design;aircraft_testing;avionics;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1620072;Reggiane Aeronautica;100198;6;1951;1999;aeronautics;rocketry;fighter_design;aircraft_testing;avionics;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1620073;SIAI-Marchetti;T25047;6;1943;1983;aeronautics;aircraft_testing;naval_artillery;bomber_design;rocketry;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1620074;Italo Balbo;T1815;6;1928;1960;bomber_tactics;centralized_execution;piloting;fighter_tactics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1620075;Rino Fougier;T1818;4;1930;1963;bomber_tactics;centralized_execution;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1620076;Scuola Centrale di Alpinismo;100180;4;1900;1999;small_unit_tactics;mountain_training;airborne_training;artillery;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1620077;SIFAR;T250002;7;1949;1965;rt_user_2;training;small_unit_tactics;individual_courage;mathematics;management;;;;;;;;;;;;;;;;;;;;;;;;;;;
+1620078;SID;T250002;7;1965;1977;rt_user_2;training;small_unit_tactics;individual_courage;mathematics;management;;;;;;;;;;;;;;;;;;;;;;;;;;;
+1620079;SISMI;T250004;7;1977;1999;rt_user_2;training;small_unit_tactics;individual_courage;mathematics;management;;;;;;;;;;;;;;;;;;;;;;;;;;;
+1620080;Agusta;T2500005;8;1952;1999;rt_user_1;aeronautics;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+1620081;Agip;T_ITA_Agip;6;1969;1999;chemistry;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1620082;Federico Faggin;NWO3_TT_ENGINEER;6;1941;1999;electronics;technical_efficiency;mechanics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

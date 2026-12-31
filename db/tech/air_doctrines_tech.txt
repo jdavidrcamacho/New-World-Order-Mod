@@ -1088,7 +1088,7 @@ technology =
     component = { id = 27015 name = TECH_CMP_AD_51_5_NAME type = piloting difficulty = 4 }
     required  = { 27000 }
     effects =
-    { command = { type = deactivate which = 27070 }
+    {
       command = { type = max_organization which = air value = 1 }
       command = { type = morale which = interceptor value = 5 }
       command = { type = aa_batteries value = 5 }
@@ -1241,7 +1241,7 @@ technology =
     component = { id = 27075 name = TECH_CMP_AD_57_5_NAME type = piloting difficulty = 5 }
     required  = { 27000 }
     effects =
-    { command = { type = deactivate which = 27010 }
+    {
       command = { type = max_organization which = multi_role value = 10 }
       command = { type = morale which = air value = 2 }
 	  command = { type = task_efficiency which = air_superiority value = 0.25 }	
@@ -1427,7 +1427,7 @@ technology =
     component = { id = 27145 name = TECH_CMP_AD_64_5_NAME type = centralized_execution difficulty = 5 }
     required  = { 27000 }
     effects =
-    { command = { type = deactivate which = 27210 }
+    {
       command = { type = task_efficiency which = interdiction value = 0.1 }
       command = { type = max_organization which = tactical_bomber value = 3 }
       command = { type = morale which = tactical_bomber value = 3 }
@@ -1596,7 +1596,7 @@ technology =
     component = { id = 27215 name = TECH_CMP_AD_71_5_NAME type = centralized_execution difficulty = 5 }
     required  = { 27000 }
     effects =
-    { command = { type = deactivate which = 27140 }
+    {
       command = { type = task_efficiency which = ground_attack value = 0.1 }
       command = { type = max_organization which = cas value = 3 }
       command = { type = morale which = cas value = 3 }
@@ -1882,7 +1882,7 @@ technology =
     component = { id = 27315 name = TECH_CMP_AD_81_5_NAME type = bomber_tactics difficulty = 5 }
     required  = { 27000 9460 }
     effects =
-    { command = { type = deactivate which = 27320 }
+    {
        command = { type = max_organization which = strategic_bomber value = 3 }
        command = { type = morale which = strategic_bomber value = 15 }
     }
@@ -1893,7 +1893,7 @@ technology =
     name      = TECH_APP_AD_82_NAME
     position  = { x = 112 y = 231 }
 	picture   = "DH27320"
-    year      = 1951
+    year      = 1956
    # No Pilot Training Needed
     component = { id = 27321 name = TECH_CMP_AD_82_1_NAME type = centralized_execution difficulty = 5 }
     # Unmanned Vehicle Spirit
@@ -1906,7 +1906,7 @@ technology =
     component = { id = 27325 name = TECH_CMP_AD_82_5_NAME type = training difficulty = 5 }
     required  = { 27000 7130 }
     effects =
-    { command = { type = deactivate which = 27310 }
+    {
       command = { type = morale which = flying_bomb value = 30 }
       command = { type = morale which = flying_rocket value = 30 }
     }
@@ -2025,9 +2025,7 @@ technology =
     component = { id = 27375 name = TECH_CMP_AD_87_5_NAME type = centralized_execution difficulty = 8 double_time = yes }
     required  = { 27360 }
     effects =
-    { command = { type = deactivate which = 27380 }
-      command = { type = deactivate which = 27390 }
-      command = { type = deactivate which = 27400 }
+    {
       command = { type = building_prod_mod which = flak value = 50 }
       command = { type = max_organization which = interceptor value = 6 }
       command = { type = morale which = interceptor value = 10 }
@@ -2054,9 +2052,7 @@ technology =
     component = { id = 27385 name = TECH_CMP_AD_88_5_NAME type = bomber_tactics difficulty = 8 double_time = yes }
     required  = { 27360 }
     effects =
-    { command = { type = deactivate which = 27370 }
-      command = { type = deactivate which = 27390 }
-      command = { type = deactivate which = 27400 }
+    {
       command = { type = max_organization which = strategic_bomber value = 6 }
       command = { type = morale which = strategic_bomber value = 10 }       
     }
@@ -2080,9 +2076,7 @@ technology =
     component = { id = 27395 name = TECH_CMP_AD_89_5_NAME type = centralized_execution difficulty = 8 double_time = yes }
     required  = { 27360 }
     effects =
-    { command = { type = deactivate which = 27370 }
-      command = { type = deactivate which = 27380 }
-      command = { type = deactivate which = 27400 }
+    {
       command = { type = morale which = flying_bomb value = 15 }
       command = { type = morale which = flying_rocket value = 15 }
       command = { type = building_prod_mod which = flak value = 50 }
@@ -2107,9 +2101,7 @@ technology =
     component = { id = 27405 name = TECH_CMP_AD_90_5_NAME type = submarine_tactics difficulty = 8 double_time = yes }
     required  = { 27360 }
     effects =
-    { command = { type = deactivate which = 27370 }
-      command = { type = deactivate which = 27380 }
-      command = { type = deactivate which = 27390 }
+    {
       command = { type = morale which = flying_bomb value = 15 }
       command = { type = morale which = flying_rocket value = 15 }
       command = { type = morale which = nuclear_submarine value = 15 }
@@ -2766,7 +2758,6 @@ technology =
     required  = { 2830 }
     effects =
     { command = { type = max_organization which = multi_role value = 2 }
-      command = { type = deactivate which = 5000 }
       command = { type = morale which = multi_role value = 5 }
       command = { type = morale which = air value = 5 }
       command = { type = task_efficiency which = air_superiority value = 0.25 }
@@ -2794,7 +2785,6 @@ technology =
     effects =
     { command = { type = max_organization which = air value = 2 }
       command = { type = task_efficiency which = air_scramble value = 0.25 }
-      command = { type = deactivate which = 2840 }
       command = { type = morale which = interceptor value = 5 }
       command = { type = aa_batteries value = 5 }
     }
@@ -3979,6 +3969,58 @@ technology =
       command = { type = morale which = multi_role value = 30 }
       command = { type = morale which = cag value = 30 }
       command = { type = morale which = escort value = 30 }
+    }
+  }
+  # Unmanned Reconnaissance Air Doctrine
+  application =
+  { id        = 27610
+    name      = TECH_APP_AD_154_NAME
+    desc      = TECH_APP_AD_154_DESC
+    position  = { x = 428 y = 474 }
+    picture   = "7380"
+    year      = 1998
+    # Persistent UAV Patrol Patterns
+    component = { id = 27611 name = TECH_CMP_AD_154_1_NAME type = fighter_tactics difficulty = 16 }
+    # Remote Pilot Training
+    component = { id = 27612 name = TECH_CMP_AD_154_2_NAME type = piloting difficulty = 16 }
+    # Real-Time Sensor Downlinks
+    component = { id = 27613 name = TECH_CMP_AD_154_3_NAME type = electronics difficulty = 16 }
+    # Joint Target Handoff
+    component = { id = 27614 name = TECH_CMP_AD_154_4_NAME type = centralized_execution difficulty = 16 }
+    # Airspace Deconfliction Procedures
+    component = { id = 27615 name = TECH_CMP_AD_154_5_NAME type = training difficulty = 16 double_time = yes }
+    required  = { 7370 31000 }
+    effects =
+    { command = { type = intelligence which = us value = 3 }
+      command = { type = army_detection which = us value = 3 }
+      command = { type = task_efficiency which = ground_attack value = 0.25 }
+      command = { type = task_efficiency which = interdiction value = 0.25 }
+    }
+  }
+  # Precision Air Campaign Doctrine
+  application =
+  { id        = 27620
+    name      = TECH_APP_AD_155_NAME
+    desc      = TECH_APP_AD_155_DESC
+    position  = { x = 537 y = 474 }
+    picture   = "7380"
+    year      = 2000
+    # Dynamic Targeting Cells
+    component = { id = 27621 name = TECH_CMP_AD_155_1_NAME type = centralized_execution difficulty = 17 }
+    # Precision Weapon Allocation
+    component = { id = 27622 name = TECH_CMP_AD_155_2_NAME type = bomber_tactics difficulty = 17 }
+    # Satellite-Aided Strike Planning
+    component = { id = 27623 name = TECH_CMP_AD_155_3_NAME type = mathematics difficulty = 17 }
+    # Suppression Package Integration
+    component = { id = 27624 name = TECH_CMP_AD_155_4_NAME type = fighter_tactics difficulty = 17 }
+    # Joint Air Operations Center
+    component = { id = 27625 name = TECH_CMP_AD_155_5_NAME type = training difficulty = 17 double_time = yes }
+    required  = { 27610 31010 }
+    effects =
+    { command = { type = task_efficiency which = air_superiority value = 0.25 }
+      command = { type = task_efficiency which = runway_cratering value = 0.25 }
+      command = { type = task_efficiency which = installation_strike value = 0.25 }
+      command = { type = strategic_attack which = tactical_bomber value = 2 }
     }
   }
 }

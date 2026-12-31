@@ -58,3 +58,13 @@ MLY;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 500116;Head of Government;Mahathir Mohamad;1981;2020;2020;SC;Naive Optimist;Medium;M500116;X
 500117;Head of State;Iskandar of Johor;1984;2011;2011;SC;Popular Figurehead;Medium;M500117;X
 500118;Head of State;Azlan Muhibbuddin of Perak;1989;2020;2020;SC;Stern Imperialist;Medium;M500118;X
+9511742;Chief of Staff;Lau Yew;1936;1964;1999;LE;School of Mass Combat;Medium;MLY_lau_yew;x
+9511743;Chief of Army;Lau Yew;1936;1964;1999;LE;Guns and Butter Doctrine;Medium;MLY_lau_yew;x
+9511744;Minister of Security;Ibrahim bin Haji Yaacob;1936;1964;1999;LE;Silent Lawyer;Medium;MLY_ibrahim_yaacob;x
+9511745;Head of Military Intelligence;Ibrahim bin Haji Yaacob;1936;1964;1999;LE;Political Specialist;Medium;MLY_ibrahim_yaacob;x
+9511746;Head of State;Yusof bin Ishak;1936;1964;1999;LWR;Barking Buffoon;High;MLY_yusof_ishak;x
+9511747;Head of Government;Yusof bin Ishak;1936;1964;1999;LWR;Flamboyant Tough Guy;High;MLY_yusof_ishak;x
+9511748;Minister of Armament;Aziz bin Ishak;1936;1964;1999;LWR;Resource Industrialist;Medium;MLY_aziz_ishak;x
+9511749;Minister of Security;Ishak Haji Muhammad;1936;1964;1999;LWR;Crime Fighter;High;MLY_ishak_haji;x
+9511750;Head of State;Under German administration;1963;1964;1999;PA;Weary Stiffneck;High;kai_gercoladmi;x
+9511751;Head of State;Under German administration;1963;1964;1999;SC;Weary Stiffneck;High;kai_gercoladmi;x

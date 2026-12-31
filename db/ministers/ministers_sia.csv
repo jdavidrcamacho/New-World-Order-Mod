@@ -144,3 +144,63 @@ SIA;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 290223;Head of Government;Kriangsak Chomanan;1977;2004;2004;PA;Political Protege;Very High;M290223;X
 290224;Head of Government;Chatichai Choonhavan;1988;1999;1999;PA;Old General;Very High;M290224;X
 290225;Head of Government;Anand Panyarachun;1991;1993;1993;PA;Smiling Oilman;Very High;M290225;X
+9515272;Head of Government;Phot Phahonyothin;1936;1947;1999;PA;Old General;High;unknownminister;X
+9515273;Minister of Armament;Phot Phahonyothin;1936;1947;1999;SC;Infantry Proponent;Medium;unknownminister;X
+9515274;Chief of Air Force;Muni M. Vechayanrangsarit;1937;1970;1999;ML;Army Aviation Doctrine;High;unknownminister;X
+9515275;Head of Government;Khuang Aphaiwong;1944;1968;1999;PA;Silent Workhorse;High;unknownminister;X
+9515276;Head of Government;Khuang Aphaiwong;1946;1968;1999;ML;Silent Workhorse;High;unknownminister;X
+9515277;Head of Government;Phot Phahonyothin;1939;1947;1999;SC;Old General;High;unknownminister;X
+9515278;Foreign Minister;Direk Jayanama;1941;1967;1999;ML;Great Compromiser;Low;unknownminister;X
+9515279;Minister of Armament;Vivadhanajaya Jayanta;1936;1961;1999;SC;Bank President;Medium;MVivadhanajaya_Jayanta;X
+9515280;Minister of Armament;Muni M. Vechayanrangsarit;1937;1970;1999;ML;Air to Ground Proponent;High;unknownminister;X
+9515281;Minister of Armament;Phraya Chalerm Akat;1936;1956;1999;PA;Air to Ground Proponent;Medium;M62061;X
+9515282;Minister of Armament;Phraya Preechacholayudha;1936;1964;1999;SC;Battle Fleet Proponent;Medium;unknownminister;X
+9515283;Minister of Armament;Direk Jayanama;1945;1967;1999;ML;Laissez-Faire Capitalist;Low;unknownminister;X
+9515284;Minister of Armament;Khuang Aphaiwong;1941;1968;1999;ML;Construction Magnate;Medium;unknownminister;X
+9515285;Minister of Armament;Pao Pienlert Boripanyutakit;1936;1970;1999;PA;Military Entrepreneur;Medium;unknownminister;X
+9515286;Minister of Security;Phot Phahonyothin;1939;1947;1999;SC;Crime Fighter;Medium;unknownminister;X
+9515287;Chief of Staff;Luang Sinthusongkhramchai;1936;1970;1999;PA;Commando Doctrine Staff;High;unknownminister;X
+9515288;Chief of Staff;Jira Wichitsongkhram;1945;1970;1999;ML;School of Manoeuvre;High;unknownminister;X
+9515289;Chief of Army;Phot Phahonyothin;1936;1947;1999;SC;Elastic Defence Doctrine;Low;unknownminister;X
+9515290;Chief of Navy;Luang Sinthusongkhramchai;1936;1970;1999;PA;Power Projection Doctrine;High;unknownminister;X
+9515291;Chief of Air Force;Phraya Chalerm Akat;1936;1956;1999;PA;Aviation Organizer;Medium;M62061;X
+9515292;Chief of Navy;Mahidol Adulyadej;1936;1964;1999;ML;Indirect Approach Doctrine;Medium;SIA_mahidol;X
+9515293;Minister of Armament;Mahidol Adulyadej;1936;1964;1999;ML;Submarine Proponent;Medium;SIA_mahidol;X
+9515294;Head of State;Pridi Phanomyong;1936;1964;1999;SD;Die-hard Reformer;Medium;M62005;X
+9515295;Foreign Minister;Pridi Phanomyong;1936;1964;1999;SD;Great Compromiser;Low;M62005;X
+9515296;Head of Government;Pridi Phanomyong;1936;1964;1999;SD;Silent Workhorse;High;M62005;X
+9515297;Minister of Security;Buddhadasa Bhikkhu;1936;1964;1999;SD;Man of the People;Medium;SIA_buddhadasa;X
+9515298;Minister of Security;Rangsit Prayurasakdi;1936;1951;1999;SC;Health and Safety;High;MRangsit_Prayurasakdi;X
+9515299;Minister of Security;Adul Adulyadejarat;1936;1970;1999;FA;Secret Police Chief;High;MAdul_Adulyadejarat;X
+9515300;Foreign Minister;Pao Pienlert Boripanyutakit;1936;1970;1999;PA;General Staffer;Medium;unknownminister;X
+9515301;Foreign Minister;Wan Waithayakorn;1936;1970;1999;SC;Ideological Crusader;Medium;MWan_Waithayakorn;X
+9515302;Minister of Armament;Sarasas Phonkhan;1936;1970;1999;SL;Mixed Economy;High;MPhra_Sarasas_Phonkhan;X
+9515303;Minister of Armament;Manopakorn Nititada;1936;1949;1999;FA;Resource Industrialist;High;MPhraya_Manopakorn_Nititada;X
+9515304;Minister of Armament;Pin Malakul;1938;1970;1999;SC;Theoretical Scientist;High;MPin_Malakul;X
+9515305;Minister of Armament;Rachadapisek Sonakul;1940;1964;1999;SL;Theoretical Scientist;High;MRachadapisek_Sonakul;X
+9515306;Minister of Armament;Leng Srisomwong;1942;1970;1999;ML;Bank President;High;MLeng_Srisomwong;X
+9515307;Minister of Armament;Pridi Phanomyong;1936;1964;1999;SD;Administrative Genius;High;M62005;X
+9515308;Head of Military Intelligence;Pridi Phanomyong;1936;1964;1999;SD;Industrial Specialist;High;M62005;X
+9515309;Head of Military Intelligence;Khuang Aphaiwong;1936;1968;1999;ML;Technical Specialist;High;unknownminister;X
+9515310;Head of Military Intelligence;Phraya Songsuradet;1936;1964;1999;ML;Logistics Specialist;High;LPhraya_Songsuradet;X
+9515311;Minister of Armament;Phraya Songsuradet;1936;1964;1999;ML;Reformer;High;LPhraya_Songsuradet;X
+9515312;Chief of Staff;Phraya Songsuradet;1936;1964;1999;ML;School of Psychology;High;LPhraya_Songsuradet;X
+9515313;Chief of Army;Phraya Songsuradet;1936;1964;1999;ML;Combat Engineering Doctrine;High;LPhraya_Songsuradet;X
+9515314;Chief of Staff;Sri Sitthisongkhram;1936;1964;1999;SC;School of Defence;High;LPhraya_Sri_Sitthisongkhram;X
+9515315;Chief of Army;Sri Sitthisongkhram;1936;1964;1999;SC;Guns and Butter Doctrine;High;LPhraya_Sri_Sitthisongkhram;X
+9515316;Chief of Army;Phichit Kriangsakphichit;1936;1964;1999;SC;Static Defence Doctrine;High;LPhichit_Kriangsakphichit;X
+9515317;Chief of Air Force;Phichit Kriangsakphichit;1936;1964;1999;SC;Air Defence Doctrine;High;LPhichit_Kriangsakphichit;X
+9515318;Chief of Staff;Boworadet Kritsadakorn;1936;1954;1999;FA;School of Mass Combat;High;LBoworadet_Kritsadakorn;X
+9515319;Chief of Army;Boworadet Kritsadakorn;1936;1954;1999;FA;Guns and Butter Doctrine;High;LBoworadet_Kritsadakorn;X
+9515320;Head of Government;Boworadet Kritsadakorn;1936;1954;1999;FA;Local Tyrant;High;LBoworadet_Kritsadakorn;X
+9515321;Head of Government;Luang Sinthusongkhramchai;1936;1970;1999;PA;Old Admiral;High;unknownminister;X
+9515322;Chief of Air Force;Phraya Wehasayan Silpasit;1936;1964;1999;PA;Army Aviation Doctrine;High;unknownminister;X
+9515323;Chief of Navy;Thaharn Khumhirun;1936;1970;1999;SC;Base Control Doctrine;High;LThaharn_Khumhirun;X
+9515324;Chief of Navy;Abhakara Kiartivongse;1936;1943;1999;SC;Hydrographic Service Proponent;High;MAbhakara_Kiartivongse;X
+9515325;Chief of Navy;Luang Supachalasai;1936;1966;1999;ML;Riverine Warfare Doctrine;High;LLuang_Supachalasai;X
+9515326;Minister of Security;Luang Supachalasai;1936;1966;1999;ML;Health and Safety;High;LLuang_Supachalasai;X
+9515327;Head of Government;Rama VII;1936;1964;1999;PA;Naive Optimist;Low;SIA_rama_vii;X
+9515328;Head of Government;Rama VIII;1936;1964;1999;PA;Happy Amateur;High;M62001;X
+9515329;Chief of Air Force;Fuen R. Ritthakhanee;1947;1970;1999;PA;Army Aviation Doctrine;High;unknownminister;X
+9515330;Chief of Air Force;Luang Athuekthewadet;1941;1964;1999;SD;Naval Aviation Doctrine;High;LBunchiam_Komonmit;X
+9515331;Chief of Air Force;Chalermkiat Vatthanangkun;1949;1970;1999;ML;Air Superiority Doctrine;High;LChalermkiat_Vatthanangkun;X

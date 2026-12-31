@@ -143,3 +143,126 @@ BLR;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 470149;Chief of Army;Michal Vituska;1970;2006;2006;SC;Commando Doctrine Army;Very High;BLR9;X
 470150;Chief of Navy;Michal Vituska;1970;2006;2006;SC;Base Control Doctrine;Very High;BLR9;X
 470151;Chief of Air Force;Michal Vituska;1970;2006;2006;SC;Army Aviation Doctrine;Very High;BLR9;X
+9501062;Head of State;S.K.M. Vladimir I;1936;1964;1999;PA;German Aristocrat;High;unknownminister;X
+9501063;Head of Military Intelligence;Aleksandr Osatkin-Vladimirsky;1936;1955;1999;LE;Industrial Specialist;High;unknownminister;X
+9501064;Minister of Security;Sigismund von Hohenzollern;1936;1964;1999;FA;Prince of Terror;Medium;kaiserreich SigismundH;X
+9501065;Chief of Army;Panteleimon Ponomarenko;1942;1970;1999;ST;Doctrine of Autonomy;Medium;kai_panponk;X
+9501066;Chief of Air Force;Aleksey Blagoveshchensky;1945;1970;1999;SD;Air Superiority Doctrine;Medium;LAleksey_Blagoveshchensky;X
+9501067;Head of State;Vasil Zacharka;1936;1943;1999;PA;Autocratic Charmer;High;KR_Zakharka;X
+9501068;Head of Government;Vasil Zacharka;1936;1943;1999;PA;Happy Amateur;High;KR_Zakharka;X
+9501069;Head of Government;Vasil Zacharka;1936;1943;1999;SC;Corporate Suit;High;KR_Zakharka;X
+9501070;Foreign Minister;Jazep Varonka;1936;1952;1999;PA;Ideological Crusader;High;KR_Voronko;X
+9501071;Foreign Minister;Vatslav Lastovsky;1936;1964;1999;FA;Ideological Crusader;High;KR_Lastovsky;X
+9501072;Minister of Armament;Yan Gamarnik;1936;1964;1999;NS;Industrialiser;Medium;kai_Gamarnik;X
+9501073;Minister of Armament;Arkadz Smolic;1936;1964;1999;PA;Administrative Genius;High;KR_Smolich;X
+9501074;Minister of Armament;Leonard Zayats;1936;1964;1999;PA;Mixed Economy;Medium;KR_LZayats;X
+9501075;Head of Military Intelligence;Pyotr Ivashutin;1945;1970;1999;SC;Counterintelligence Specialist;High;MPeter_Ivanovich_Ivashutin;X
+9501076;Minister of Security;Yan Gamarnik;1936;1964;1999;NS;Back Stabber;Medium;kai_Gamarnik;X
+9501077;Minister of Security;Yan Sereda;1936;1964;1999;PA;Crime Fighter;Medium;KR_Sereda;X
+9501078;Minister of Security;Anton Ovsyanik;1936;1964;1999;PA;Efficient Sociopath;Medium;KR_Ovsyanik;X
+9501079;Head of Military Intelligence;Panteleimon Ponomarenko;1938;1970;1999;ST;Industrial Specialist;Medium;kai_panponk;X
+9501080;Head of Military Intelligence;Kastus Jezavitau;1936;1964;1999;NS;Logistics Specialist;Medium;KR_Ezavitov;X
+9501081;Head of Military Intelligence;Yan Gamarnik;1936;1964;1999;NS;Political Specialist;Medium;kai_Gamarnik;X
+9501082;Head of Military Intelligence;Vatslav Ivanovsky;1936;1964;1999;FA;Dismal Enigma;Medium;KR_Ivanonsky;X
+9501083;Chief of Staff;S.K.M. Vladimir I;1936;1964;1999;PA;School of Fire Support;Medium;unknownminister;X
+9501084;Chief of Staff;Kastus Jezavitau;1936;1964;1999;FA;School of Defence;Medium;KR_Ezavitov;X
+9501085;Chief of Navy;Piotr Bronevitsky;1936;1950;1999;SC;Base Control Doctrine;Medium;LPyotr_Semenovich_Bronevitsky;X
+9501086;Chief of Air Force;Ivan Bogoslov;1936;1964;1999;SC;Air Superiority Doctrine;Medium;LIvan_Efremovich_Bogoslov;X
+9501087;Chief of Air Force;Iosif Skrobuk;1936;1949;1999;PA;Army Aviation Doctrine;Medium;LIosif_Vasilevich_Skrobuk;X
+9501088;Head of State;S.K.M. Sigismund I;1936;1964;1999;FA;Ruthless Dictator;Medium;kaiserreich SigismundH;X
+9501089;Head of Government;Panteleimon Rozhnovsky;1936;1964;1999;FA;Backroom Backstabber;High;M517018;X
+9501090;Minister of Armament;Pavel O. Sukhi;1939;1970;1999;PA;Air Superiority Proponent;High;Pavel_Sukhi;X
+9501091;Chief of Air Force;Pavel O. Sukhi;1936;1970;1999;PA;Air Superiority Doctrine;High;Pavel_Sukhi;X
+9501092;Head of State;The Tsar Of All Russians;1936;1964;1999;SC;Popular Figurehead;High;unknownminister;X
+9501093;Head of State;The Tsar Of All Russians;1936;1964;1999;PA;Popular Figurehead;High;unknownminister;X
+9501094;Head of State;Under Russian protectorate;1936;1964;1999;PA;Weary Stiffneck;High;rusprotectorate;X
+9501095;Head of State;Under Russian protectorate;1936;1964;1999;SC;Weary Stiffneck;High;rusprotectorate;X
+9501096;Head of State;Stanislav Bulak-Balakhovich;1936;1953;1999;PA;Weary Stiffneck;High;BlrBalahovich;X
+9501097;Head of Government;Stanislav Bulak-Balakhovich;1936;1953;1999;SC;Old General;High;BlrBalahovich;X
+9501098;Head of Government;Stanislav Bulak-Balakhovich;1936;1953;1999;PA;Old General;High;BlrBalahovich;X
+9501099;Chief of Army;Stanislav Bulak-Balakhovich;1936;1953;1999;PA;Old Cavalry General;High;BlrBalahovich;X
+9501100;Head of State;Branislav Taraskevic;1936;1964;1999;LE;Weary Stiffneck;High;kai_Tarashkievich;X
+9501101;Head of State;Siarhiej Prytycki;1936;1964;1999;LE;Syndicalist Demagogue;High;kai_Prytytski;X
+9501102;Head of State;Yan Gamarnik;1936;1964;1999;ST;Totalist President;High;kai_Gamarnik;X
+9501103;Head of Government;Aliaksandr Carviakou;1936;1964;1999;ST;Silent Workhorse;High;kai_charvyakow;X
+9501104;Head of Government;Iosif Adamovic;1936;1964;1999;ST;Old General;High;kai_adamovich;X
+9501105;Head of Government;Maksim Tank;1947;1970;1999;LE;Happy Amateur;High;kai_tank;X
+9501106;Foreign Minister;Aliaksandr Carviakou;1936;1964;1999;ST;Ideological Crusader;High;kai_charvyakow;X
+9501107;Foreign Minister;Branislav Taraskevic;1936;1964;1999;LE;Biased Intellectual;High;kai_Tarashkievich;X
+9501108;Foreign Minister;Symon Rak-Michajlouski ;1936;1964;1999;LE;Apologetic Clerk;High;kai_symonrak;X
+9501109;Minister of Armament;Panteleimon Ponomarenko;1938;1970;1999;ST;Resource Industrialist;High;kai_panponk;X
+9501110;Minister of Security;Viera Charuzaja;1936;1964;1999;LE;Man of the People;High;kai_viercharuz;X
+9501111;Head of Military Intelligence;Zinoviy Katsnelson;1936;1962;1999;ST;Industrial Specialist;High;kai_antkacn;X
+9501112;Chief of Staff;Vasil Korz;1936;1964;1999;ST;School of Psychology;High;kai_vslkor;X
+9501113;Chief of Army;Paval Korzun;1936;1964;1999;ST;Armoured Spearhead Doctrine;High;unknownminister;X
+9501114;Chief of Army;Vasil Korz;1936;1964;1999;ST;Guns and Butter Doctrine;High;kai_vslkor;X
+9501115;Chief of Air Force;Nikolay Gastello;1948;1970;1999;ST;Carpet Bombing Doctrine;High;kai_nklgst;X
+9501116;Chief of Air Force;Barys Kouzan;1936;1964;1999;ST;Air Superiority Doctrine;High;kai_barkuz;X
+9501117;Head of State;Partisan Council;1936;1964;1999;PA;Weary Stiffneck;High;rusprotectorate;X
+9501118;Head of Government;Partisan Council;1936;1964;1999;SC;Old General;Very High;rusprotectorate;X
+9501119;Minister of Armament;Dzmitryj Pryscepau;1936;1964;1999;LWR;Mixed Economy;High;MDzmitryj_Pryscepau;X
+9501120;Head of State;Apanas Kavalyow;1937;1970;1999;ST;Totalist President;High;MAfanasy_Kovalyov;X
+9501121;Head of Government;Apanas Kavalyow;1937;1970;1999;ST;Totalist Chairman;High;MAfanasy_Kovalyov;X
+9501122;Head of State;Ivan Bylinski;1940;1970;1999;LWR;Insignificant Layman;High;MIvan_Bylinsky;X
+9501123;Head of Government;Ivan Bylinski;1940;1970;1999;LWR;Naive Optimist;High;MIvan_Bylinsky;X
+9501124;Minister of Armament;Ivan Bylinski;1940;1970;1999;LWR;Planned Economy Proponent;High;MIvan_Bylinsky;X
+9501125;Minister of Security;Kuzma Kiselev;1937;1970;1999;SD;Health and Safety;High;MKuzma_Kiselev;X
+9501126;Foreign Minister;Kuzma Kiselev;1944;1970;1999;SD;Great Compromiser;High;MKuzma_Kiselev;X
+9501127;Head of Government;Kuzma Kiselev;1944;1970;1999;SD;Silent Workhorse;High;MKuzma_Kiselev;X
+9501128;Minister of Armament;Bernard Lapuk;1943;1970;1999;SD;Oil Baron;High;MBernard_Borisovich_Lapuk;X
+9501129;Minister of Armament;Isaak Bruk;1947;1970;1999;SD;Theoretical Scientist;High;MIsaak_Semonovich_Bruk;X
+9501130;Chief of Navy;Nikolai Zayats;1936;1950;1999;SL;Open Seas Doctrine;Medium;LNikolai_Filippovich_Zayats;X
+9501131;Chief of Navy;Georgiy Kholostyakov;1950;1970;1999;ML;Indirect Approach Doctrine;Medium;LGeorgiy_Kholostyakov;X
+9501132;Minister of Armament;Georgiy Kholostyakov;1950;1970;1999;ML;Submarine Proponent;Medium;LGeorgiy_Kholostyakov;X
+9501133;Chief of Air Force;Avenir Konstenchik;1936;1960;1999;FA;Carpet Bombing Doctrine;Medium;LAvenir_Markovich_Konstenchik;X
+9501134;Chief of Air Force;Evgeniy Nikolaenko;1946;1970;1999;ML;Army Aviation Doctrine;Medium;LEvgeny_Makarovich_Nikolaenko;X
+9501135;Chief of Army;Maksym Antonyuk;1936;1961;1999;SC;Guns and Butter Doctrine;High;LMaksym_Antonovych_Antonyuk;X
+9501136;Chief of Staff;Markian Germanovich;1936;1970;1999;ML;School of Mass Combat;High;LMarkian_Germanovich;X
+9501137;Chief of Army;Markian Germanovich;1936;1970;1999;ML;Elastic Defence Doctrine;High;LMarkian_Germanovich;X
+9501138;Minister of Armament;Markian Germanovich;1936;1970;1999;ML;Reformer;High;LMarkian_Germanovich;X
+9501139;Minister of Armament;Alyaksey Goreglyad;1938;1970;1999;LWR;Tank Proponent;High;MAleksey_Adamovich_Goreglyad;X
+9501140;Minister of Security;Boleslav Kenevich;1945;1970;1999;LWR;Prince of Terror;High;LBoleslav_Albinovich_Kenevich;X
+9501141;Head of Military Intelligence;Semyon Kremer;1936;1970;1999;LWR;Dismal Enigma;High;LSemyon_Davidovich_Kremer;X
+9501142;Chief of Staff;Evgeniy Leoshenya;1943;1970;1999;SD;School of Defence;High;LEvgeny_Varfolomeevich_Leoshenya;X
+9501143;Chief of Staff;Valentin Penkovskiy;1947;1970;1999;LWR;School of Fire Support;High;LValentin_Antonovich_Penkovsky;X
+9501144;Chief of Army;Valentin Penkovskiy;1947;1970;1999;LWR;Decisive Battle Doctrine;High;LValentin_Antonovich_Penkovsky;X
+9501145;Chief of Army;Bronislav Poltorzhitskiy;1946;1969;1999;SD;Guns and Butter Doctrine;High;LBronislav_Iosifovich_Poltorzhitsky;X
+9501146;Minister of Armament;Bronislav Poltorzhitskiy;1946;1969;1999;SD;Military Entrepreneur;High;LBronislav_Iosifovich_Poltorzhitsky;X
+9501147;Chief of Staff;Nikolay Rogovskiy;1936;1964;1999;SD;School of Fire Support;High;LNikolai_Mikhailovich_Rogovsky;X
+9501148;Head of Military Intelligence;Georgiy Sidorovich;1942;1970;1999;LWR;Technical Specialist;High;LGeorgy_Stepanovich_Sidorovich;X
+9501149;Head of Military Intelligence;Pyotr Sharangovich;1936;1964;1999;PA;Logistics Specialist;High;LPotr_Mikhailovich_Sharangovich;X
+9501150;Chief of Staff;Pyotr Sharangovich;1936;1964;1999;PA;School of Manoeuvre;High;LPotr_Mikhailovich_Sharangovich;X
+9501151;Chief of Army;Pyotr Sharangovich;1936;1964;1999;PA;Decisive Battle Doctrine;High;LPotr_Mikhailovich_Sharangovich;X
+9501152;Minister of Security;Minay Shmyryov;1936;1964;1999;LWR;Crime Fighter;High;LMinay_Filippovich_Shmyryov;X
+9501153;Chief of Army;Ivan Yakubovskiy;1946;1970;1999;ML;Armoured Spearhead Doctrine;High;LIvan_Yakubovsky;X
+9501154;Minister of Armament;Yakov L. Askoldov;1936;1964;1999;LWR;Military Entrepreneur;High;MYakov_Lazarevich_Askoldov;X
+9501155;Minister of Armament;Grigoriy Kazarnovskiy;1936;1955;1999;SD;Steel Magnate;High;MGrigory_Yefimovich_Kazarnovsky;X
+9501156;Minister of Armament;Mikhail Kurako;1936;1942;1999;ML;Steel Magnate;High;MMikhail_Konstantinovich_Kurako;X
+9501157;Minister of Armament;Iosif Gurevich;1949;1970;1999;ML;Oil Baron;High;MJoseph_Lvovich_Gurevich;X
+9501158;Minister of Armament;Pyotr Papkovich;1936;1952;1999;SC;Battle Fleet Proponent;High;MPyotr_Fedorovich_Papkovich;X
+9501159;Minister of Armament;Maksym Antonyuk;1936;1961;1999;SC;Infantry Proponent;High;LMaksym_Antonovych_Antonyuk;X
+9501160;Minister of Armament;Prochar Lasiukou;1942;1970;1999;SC;Air to Ground Proponent;High;MProkhor_Alekseevich_Losyukov;X
+9501161;Foreign Minister;Pyotr Makhrov;1936;1964;1999;SC;General Staffer;High;LPyotr_Semyonovich_Makhrov;X
+9501162;Head of Military Intelligence;Pyotr Makhrov;1936;1964;1999;SC;Logistics Specialist;High;LPyotr_Semyonovich_Makhrov;X
+9501163;Chief of Staff;Pyotr Makhrov;1936;1964;1999;SC;School of Defence;High;LPyotr_Semyonovich_Makhrov;X
+9501164;Chief of Army;Pyotr Makhrov;1936;1964;1999;SC;Guns and Butter Doctrine;High;LPyotr_Semyonovich_Makhrov;X
+9501165;Chief of Staff;Lev Dovator;1944;1970;1999;SL;School of Manoeuvre;High;LLev_Mikhailovich_Dovator;X
+9501166;Chief of Army;Lev Dovator;1942;1970;1999;SL;Old Cavalry General;High;LLev_Mikhailovich_Dovator;X
+9501167;Chief of Staff;Paul Vent;1936;1970;1999;SC;School of Fire Support;High;LPavel_Fyodorovich_Wendt;X
+9501168;Foreign Minister;Paul Vent;1936;1970;1999;SC;General Staffer;High;LPavel_Fyodorovich_Wendt;X
+9501169;Minister of Armament;Paul Vent;1936;1970;1999;SC;Motorisation Proponent;High;LPavel_Fyodorovich_Wendt;X
+9501170;Chief of Staff;Pavel Vakulich;1936;1965;1999;SD;School of Mass Combat;High;LPavel_Ivanovich_Vakulich;X
+9501171;Minister of Armament;Pavel Vakulich;1936;1965;1999;SD;Infantry Proponent;High;LPavel_Ivanovich_Vakulich;X
+9501172;Head of State;Mikola Abramchyk;1943;1970;1999;SC;Die-hard Reformer;High;MMikola_Abramchyk;X
+9501173;Head of Government;Mikola Abramchyk;1943;1970;1999;SC;Ambitious Union Boss;High;MMikola_Abramchyk;X
+9501174;Foreign Minister;Ivan Yermachenka;1925;1970;1999;PA;The Cloak N Dagger Schemer;High;MIvan_Yermachenka;X
+9501175;Minister of Security;Ivan Yermachenka;1925;1970;1999;PA;Efficient Sociopath;High;MIvan_Yermachenka;X
+9501176;Chief of Staff;Ivan Yermachenka;1925;1970;1999;PA;School of Psychology;High;MIvan_Yermachenka;X
+9501177;Foreign Minister;Vincent Zuk-Hryskievic;1945;1970;1999;PA;Biased Intellectual;High;MVincent_Zuk-Hryskievic;X
+9501178;Minister of Security;Vincent Zuk-Hryskievic;1945;1970;1999;PA;Media Magnate;High;MVincent_Zuk-Hryskievic;X
+9501179;Minister of Armament;Vaclau Ivanouski;1920;1950;1999;SC;Mixed Economy;High;MVaclau_Ivanouski;X
+9501180;Minister of Security;Vaclau Ivanouski;1920;1950;1999;SC;Man of the People;High;MVaclau_Ivanouski;X
+9501181;Head of Military Intelligence;Vincent Hadleuski;1936;1958;1999;FA;Political Specialist;High;MVincent_Hadleuski;X
+9501182;Head of Government;Zinoviy Katsnelson;1936;1962;1999;ST;Totalist Chairman;High;kai_antkacn;X
+9501183;Minister of Armament;Zinoviy Katsnelson;1936;1962;1999;ST;Industrialiser;High;kai_antkacn;X
+9501184;Minister of Security;Zinoviy Katsnelson;1936;1962;1999;ST;Efficient Sociopath;High;kai_antkacn;X

@@ -75,3 +75,95 @@ TUN;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 535125;Chief of Army;Mustapha Saheb Ettabaa;1985;2020;2020;SC;Static Defence Doctrine;Very High;TUN14;X
 535126;Chief of Navy;Mustapha Saheb Ettabaa;1985;2020;2020;SC;Base Control Doctrine;Very High;TUN14;X
 535127;Chief of Air Force;Mustapha Saheb Ettabaa;1985;2020;2020;SC;Army Aviation Doctrine;Very High;TUN14;X
+9516586;Head of State;H.R.M. Muhammad VII al-Munsif;1936;1964;1999;PA;Die-hard Reformer;High;unknownminister;x
+9516587;Head of Government;Ali Bach Hamba;1936;1964;1999;PA;Flamboyant Tough Guy;High;Hamba;x
+9516588;Head of Government;Mohamed Salah Ben Mrad;1936;1964;1999;PA;Backroom Backstabber;High;unknown;x
+9516589;Foreign Minister;Mohamed Salah Ben Mrad;1936;1964;1999;PA;Biased Intellectual;High;unknown;x
+9516590;Foreign Minister;Ali Douagi;1936;1964;1999;PA;Ideological Crusader;High;Douagi;x
+9516591;Foreign Minister;Mahmoud Aslan;1936;1964;1999;PA;The Cloak N Dagger Schemer;High;unknown;x
+9516592;Foreign Minister;Slim Dziri;1936;1964;1999;PA;General Staffer;High;Dziri;x
+9516593;Minister of Armament;Slim Dziri;1936;1964;1999;PA;Military Entrepreneur;High;Dziri;x
+9516594;Minister of Armament;Ali Bach Hamba;1936;1964;1999;PA;Resource Industrialist;High;Hamba;x
+9516595;Minister of Armament;Mohamed Salah Ben Mrad;1936;1964;1999;PA;Theoretical Scientist;High;unknown;x
+9516596;Minister of Armament;Mahmoud El Materi;1936;1964;1999;PA;Air Superiority Proponent;High;Materi;x
+9516597;Minister of Armament;Mongi Slim;1936;1964;1999;PA;air to ground proponent;High;unknownminister;x
+9516598;Minister of Armament;Mustafa Elkatipzade;1936;1964;1999;PA;Submarine Proponent;High;Elkatipzade;x
+9516599;Minister of Security;Mongi Slim;1936;1964;1999;PA;Crime Fighter;High;unknownminister;x
+9516600;Minister of Security;Ali Bach Hamba;1936;1964;1999;PA;Silent Lawyer;High;Hamba;x
+9516601;Minister of Security;Mohamed Salah Ben Mrad;1936;1964;1999;PA;Back Stabber;High;unknown;x
+9516602;Minister of Security;Mahmoud Aslan;1936;1964;1999;PA;Efficient Sociopath;High;unknown;x
+9516603;Head of Military Intelligence;Mohamed Bach Hamba;1936;1964;1999;PA;Naval Intelligence Specialist;High;unknown;x
+9516604;Head of Military Intelligence;Ali Bach Hamba;1936;1964;1999;PA;Industrial Specialist;High;Hamba;x
+9516605;Head of Military Intelligence;Mohamed Salah Ben Mrad;1936;1964;1999;PA;Technical Specialist;High;unknown;x
+9516606;Head of Military Intelligence;Mahmoud Aslan;1936;1964;1999;PA;Dismal Enigma;High;unknown;x
+9516607;Chief of Staff;Slim Dziri;1936;1964;1999;PA;School of Manoeuvre;High;Dziri;x
+9516608;Chief of Staff;Ali Bach Hamba;1936;1964;1999;PA;School of Psychology;High;Hamba;x
+9516609;Chief of Army;Slim Dziri;1936;1964;1999;PA;elastic defence doctrine;High;Dziri;x
+9516610;Chief of Army;Ali Bach Hamba;1936;1964;1999;PA;Guns and Butter Doctrine;High;Hamba;x
+9516611;Chief of Navy;Mohamed Bach Hamba;1936;1964;1999;PA;Open Seas Doctrine;High;unknown;x
+9516612;Chief of Navy;Mustafa Elkatipzade;1936;1964;1999;PA;Indirect Approach Doctrine;High;Elkatipzade;x
+9516613;Chief of Air Force;Mahmoud El Materi;1936;1964;1999;PA;Air Superiority Doctrine;High;Materi;x
+9516614;Chief of Air Force;Mongi Slim;1936;1964;1999;PA;Army Aviation Doctrine;High;unknownminister;x
+9516615;Head of State;H.R.M. Muhammad VIII al-Amin;1936;1964;1999;PA;Powerhungry Demagogue;High;unknownminister;x
+9516616;Head of Government;M'Hamed Chenik;1936;1964;1999;PA;Corporate Suit;High;unknownminister;x
+9516617;Head of Government;Hedi Nouira;1936;1964;1999;SC;Backroom Backstabber;Medium;unknownminister;x
+9516618;Foreign Minister;Hamouda Shadrani;1936;1964;1999;SC;The Cloak N Dagger Schemer;Medium;unknownminister;x
+9516619;Minister of Armament;Ahmed Tlili;1936;1964;1999;SC;air to sea proponent;Medium;unknownminister;x
+9516620;Minister of Armament;Shaykh Mohammed Jallouli;1936;1964;1999;SC;Theoretical Scientist;High;unknownminister;x
+9516621;Minister of Armament;Sadok Mokkadem;1936;1964;1999;SC;Battle fleet Proponent;Medium;unknownminister;x
+9516622;Minister of Armament;Hamouda Shadrani;1936;1964;1999;SC;Corrupt Kleptocrat;Medium;unknownminister;x
+9516623;Minister of Armament;Mohamed Salah Mzali;1936;1964;1999;SC;Infantry Proponent;High;Mzali;X
+9516624;Minister of Security;M'Hamed Chenik;1936;1964;1999;SC;Man of the People;Medium;unknownminister;x
+9516625;Minister of Security;Hamouda Shadrani;1936;1964;1999;SC;Crooked Kleptocrat;Medium;unknownminister;x
+9516626;Head of Military Intelligence;Shaykh Mohammed Jallouli;1936;1964;1999;SC;Technical Specialist;High;unknownminister;x
+9516627;Head of Military Intelligence;Hedi Nouira;1936;1964;1999;SC;Political Specialist;Medium;unknownminister;x
+9516628;Chief of Staff;Mohamed Salah Mzali;1936;1964;1999;SC;School of Mass Combat;High;Mzali;X
+9516629;Chief of Army;Mohamed Salah Mzali;1936;1964;1999;SC;Decisive Battle Doctrine;High;Mzali;X
+9516630;Chief of Navy;Ahmed Tlili;1936;1964;1999;SC;Power Projection Doctrine;Medium;unknownminister;x
+9516631;Chief of Air Force;Ali Belhaouane;1936;1964;1999;SC;Air Superiority Doctrine;Medium;unknownminister;x
+9516632;Head of State;Hedi Lakhoue;1936;1964;1999;SL;Insignificant Layman;High;unknownminister;x
+9516633;Minister of Armament;Mustapha Kaak;1936;1964;1999;SL;Resource Industrialist;Medium;unknownminister;x
+9516634;Chief of Staff;Mohammed Masmoudi;1945;1964;1999;SL;School of Psychology;Medium;unknownminister;x
+9516635;Chief of Staff;Slaheddine Bekkouche;1936;1964;1999;SL;School of Fire Support;Medium;unknownminister;x
+9516636;Chief of Army;Mohammed Masmoudi;1945;1964;1999;SL;Guns and Butter Doctrine;Medium;unknownminister;x
+9516637;Chief of Army;Slaheddine Bekkouche;1936;1964;1999;SL;Armoured Spearhead Doctrine;Medium;unknownminister;x
+9516638;Head of Government;Shaykh Tahar ben Ammar;1936;1964;1999;SD;Naive Optimist;High;M532011;x
+9516639;Foreign Minister;Chedli Klibi;1936;1964;1999;SD;The Cloak N Dagger Schemer;High;Klibi;X
+9516640;Foreign Minister;Habib Bourguiba;1936;1964;1999;SD;Biased Intellectual;Medium;M532015;x
+9516641;Minister of Armament;Habib Bourguiba;1936;1964;1999;SD;Theoretical Scientist;Medium;M532015;x
+9516642;Minister of Armament;Abdallah Farhat;1936;1964;1999;SD;Submarine Proponent;Medium;unknownminister;x
+9516643;Minister of Armament;Abdelaziz Thâalbi;1936;1964;1999;SD;Administrative Genius;High;Thâalbi;X
+9516644;Minister of Armament;Hassen Belkhodja;1936;1964;1999;SD;Resource Industrialist;High;Belkhodja;X
+9516645;Minister of Security;Bahi Ladgham;1936;1964;1999;SD;Man of the People;High;unknownminister;x
+9516646;Minister of Security;Abdelaziz Thâalbi;1936;1964;1999;SD;Efficient Sociopath;High;Thâalbi;X
+9516647;Head of Military Intelligence;Chedli Klibi;1936;1964;1999;SD;Dismal Enigma;High;Klibi;X
+9516648;Head of Military Intelligence;Hassen Belkhodja;1936;1964;1999;SD;Industrial Specialist;High;Belkhodja;X
+9516649;Chief of Staff;Hédi Saïdi;1936;1964;1999;SD;School of Defence;High;unknown;X
+9516650;Chief of Staff;Habib Chatty;1936;1964;1999;SD;School of Manoeuvre;High;Chatty;X
+9516651;Chief of Army;Hédi Saïdi;1936;1964;1999;SD;Static Defence Doctrine;High;unknown;X
+9516652;Chief of Army;Habib Chatty;1936;1964;1999;SD;elastic defence doctrine;High;Chatty;X
+9516653;Chief of Navy;Abdallah Farhat;1936;1964;1999;SD;Indirect Approach Doctrine;Medium;unknownminister;x
+9516654;Chief of Navy;Taieb Mehiri;1944;1964;1999;SD;Decisive Naval Battle Doctrine;Medium;unknownminister;x
+9516655;Head of State;Georges Adda;1936;1964;1999;LWR;Die-hard Reformer;Very High;Adda;X
+9516656;Head of State;Mhamed Hachemi Baccouche;1936;1964;1999;LWR;Autocratic Charmer;Very High;Baccouche;X
+9516657;Head of Government;Georges Adda;1936;1964;1999;LWR;Ambitious Union Boss;Very High;Adda;X
+9516658;Head of Government;Mhamed Hachemi Baccouche;1936;1964;1999;LWR;Naive Optimist;Very High;Baccouche;X
+9516659;Foreign Minister;Georges Adda;1936;1964;1999;LWR;Ideological Crusader;Very High;Adda;X
+9516660;Foreign Minister;Mhamed Hachemi Baccouche;1936;1964;1999;LWR;Biased Intellectual;Very High;Baccouche;X
+9516661;Foreign Minister;Mohamed Fadhel Ben Achour;1936;1964;1999;LWR;Apologetic Clerk;High;Achour;X
+9516662;Minister of Armament;Georges Adda;1936;1964;1999;LWR;Administrative Genius;Very High;Adda;X
+9516663;Minister of Armament;Mhamed Hachemi Baccouche;1936;1964;1999;LWR;Theoretical Scientist;Very High;Baccouche;X
+9516664;Minister of Security;Mohamed Fadhel Ben Achour;1936;1964;1999;LWR;Efficient Sociopath;Very High;Achour;X
+9516665;Head of Military Intelligence;Georges Adda;1936;1964;1999;LWR;Political Specialist;Very High;Adda;X
+9516666;Head of Military Intelligence;Mhamed Hachemi Baccouche;1936;1964;1999;LWR;Technical Specialist;Very High;Baccouche;X
+9516667;Head of Military Intelligence;Mohamed Fadhel Ben Achour;1936;1964;1999;LWR;Dismal Enigma;Very High;Achour;X
+9516668;Head of State;Under Italian Administration;1936;1964;1999;PA;Stern Imperialist;Very High;LBY_under_italian_protection;x
+9516669;Head of Government;Giuseppe Tellera;1936;1964;1999;FA;Political Protege;Medium;LBY_giuseppe_tellera;x
+9516670;Foreign Minister;Ettore Bastico;1936;1964;1999;FA;General Staffer;High;unknownminister;x
+9516671;Minister of Armament;Giacomo Acerbo;1936;1964;1999;FA;Military Entrepreneur;High;unknownminister;x
+9516672;Minister of Security;Umberto Ricci;1936;1964;1999;FA;Silent Lawyer;High;unknownminister;x
+9516673;Head of Military Intelligence;Giovanni Messe;1936;1964;1999;PA;Logistics Specialist;Medium;unknownminister;x
+9516674;Chief of Staff;Lorenzo Dalmazzo;1936;1964;1999;PA;School of Manoeuvre;Medium;unknownminister;x
+9516675;Chief of Army;Mario Berti;1936;1964;1999;SC;Guns and Butter Doctrine;Medium;LBY_mario_berti;x
+9516676;Chief of Air Force;Giulio Gavotti;1936;1964;1999;PA;Army Aviation Doctrine;Medium;LBY_giulio_gavotti;x
+9516677;Chief of Navy;Stefano de Laurentiis;1936;1964;1999;PA;Base Control Doctrine;Medium;unknownminister;x

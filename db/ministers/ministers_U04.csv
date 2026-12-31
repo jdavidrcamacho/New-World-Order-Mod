@@ -67,3 +67,182 @@ U04;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 835066;Chief of Staff;Henri-Léon Caillault;1938;1941;1953;PA;School of Psychology;Medium;9888;X
 835067;Chief of Staff;Georges Catroux;1941;1944;1970;SL;School of Defence;Medium;L24029;X
 835068;Chief of Air Force;Jean-François Jannekeyn;1940;1943;1972;SC;Air Superiority Doctrine;Medium;L24199;X
+9516863;Head of State;Mamadou Dia;1936;1964;1999;ST;Powerhungry Demagogue;Very High;AFR_mamadou_dia;x
+9516864;Head of State;Léopold Sédar Senghor;1936;1964;1999;LWR;Popular Figurehead;Very High;unknownminister;x
+9516865;Head of Government;Mamadou Dia;1936;1964;1999;ST;Ambitious Union Boss;Very High;AFR_mamadou_dia;x
+9516866;Head of Government;Léopold Sédar Senghor;1936;1964;1999;LWR;Naive Optimist;Very High;unknownminister;x
+9516867;Foreign Minister;Mohamadou Djibrilla Maïga;1936;1964;1999;LE;Apologetic Clerk;Very High;Maiga;x
+9516868;Foreign Minister;Mahamane Alassane Haidara;1936;1964;1999;LWR;The Cloak N Dagger Schemer;Very High;Haidara;x
+9516869;Foreign Minister;Edward Francis Small;1936;1964;1999;LWR;Ideological Crusader;Very High;unknown;x
+9516870;Foreign Minister;Tiemoko Garan Kouyaté;1936;1964;1999;LE;Biased Intellectual;Very High;unknown;x
+9516871;Foreign Minister;Blaise Diagne;1936;1964;1999;LWR;General Staffer;Very High;AFR_blaise_diagne;x
+9516872;Foreign Minister;Lamine Guèye;1936;1964;1999;LE;Great Compromiser;Very High;AFR_lamine_gueye;x
+9516873;Foreign Minister;Modibo Keita;1936;1964;1999;LE;iron fisted brute;Very High;AFR_modibo_keita;x
+9516874;Minister of Armament;Mohamadou Djibrilla Maïga;1936;1964;1999;LE;Administrative Genius;Very High;Maiga;x
+9516875;Minister of Armament;Tiemoko Garan Kouyaté;1936;1964;1999;LE;Theoretical Scientist;Very High;unknown;x
+9516876;Minister of Armament;Blaise Diagne;1936;1964;1999;LWR;Military Entrepreneur;Very High;AFR_blaise_diagne;x
+9516877;Minister of Armament;Abdallah Soumare;1936;1964;1999;LWR;Tank Proponent;Very High;unknownminister;x
+9516878;Minister of Armament;Oumar Ousseynou;1936;1964;1999;LWR;Air Superiority Proponent;Very High;unknownminister;x
+9516879;Minister of Armament;Boubou Hama;1936;1964;1999;LWR;Infantry Proponent;Very High;Hama;x
+9516880;Minister of Armament;Barcourgné Courmo;1936;1964;1999;LWR;Strategic Air Proponent;Very High;unknown;x
+9516881;Minister of Armament;Aoua Keita;1936;1964;1999;LE;Resource Industrialist;Very High;unknownminister;x
+9516882;Minister of Armament;Ibrahima Diallo;1936;1964;1999;LWR;Battle fleet Proponent;Very High;Diallo;x
+9516883;Minister of Armament;Mahamane Alassane Haidara;1936;1964;1999;LWR;Corrupt Kleptocrat;Very High;Haidara;x
+9516884;Minister of Armament;Lamine Guèye;1936;1964;1999;LE;Laissez-Faire Capitalist;Very High;AFR_lamine_gueye;x
+9516885;Minister of Armament;Yacouba Sido;1936;1964;1999;LWR;Submarine Proponent;Very High;Sido;x
+9516886;Minister of Armament;Daniel Ouézzin Coulibaly;1936;1964;1999;LWR;air to ground proponent;Very High;Daniel_Ouezzin_Coulibaly;x
+9516887;Minister of Armament;Soce Ousmane Diop;1936;1964;1999;LWR;air to sea proponent;Very High;Diop4;x
+9516888;Minister of Security;Lamine Guèye;1936;1964;1999;LE;Crime Fighter;Very High;AFR_lamine_gueye;x
+9516889;Minister of Security;Mohamadou Djibrilla Maïga;1936;1964;1999;LE;Man of the People;Very High;Maiga;x
+9516890;Minister of Security;Mamadou Konaté;1936;1964;1999;LWR;Efficient Sociopath;Very High;unknownminister;x
+9516891;Minister of Security;Modibo Keita;1936;1964;1999;LE;Prince of Terror;Very High;AFR_modibo_keita;x
+9516892;Minister of Security;Tiemoko Garan Kouyaté;1936;1964;1999;LE;Silent Lawyer;Very High;unknown;x
+9516893;Minister of Security;Mahamane Alassane Haidara;1936;1964;1999;LWR;Crooked Kleptocrat;Very High;Haidara;x
+9516894;Minister of Security;Edward Francis Small;1936;1964;1999;LWR;Compassionate Gentleman;Very High;unknown;x
+9516895;Minister of Security;Mamadou Dia;1936;1964;1999;ST;Back Stabber;Very High;AFR_mamadou_dia;x
+9516896;Head of Military Intelligence;Mohamadou Djibrilla Maïga;1936;1964;1999;LE;Political Specialist;Very High;Maiga;x
+9516897;Head of Military Intelligence;Tiemoko Garan Kouyaté;1936;1964;1999;LE;Technical Specialist;Very High;unknown;x
+9516898;Head of Military Intelligence;Mahamane Alassane Haidara;1936;1964;1999;LWR;Dismal Enigma;Very High;Haidara;x
+9516899;Head of Military Intelligence;Blaise Diagne;1936;1964;1999;LWR;Logistics Specialist;Very High;AFR_blaise_diagne;x
+9516900;Head of Military Intelligence;Aoua Keita;1936;1964;1999;LE;Industrial Specialist;Very High;unknownminister;x
+9516901;Head of Military Intelligence;Hamani Diori;1936;1964;1999;LE;Naval Intelligence Specialist;Very High;unknownminister;x
+9516902;Chief of Staff;Boubou Hama;1936;1964;1999;LWR;School of Mass Combat;Very High;Hama;x
+9516903;Chief of Staff;Abdallah Soumare;1936;1964;1999;LWR;School of Fire Support;Very High;unknownminister;x
+9516904;Chief of Staff;Daniel Ouézzin Coulibaly;1936;1964;1999;LWR;School of Defence;Very High;Daniel_Ouezzin_Coulibaly;x
+9516905;Chief of Staff;Henri Guissou;1936;1964;1999;LE;School of Manoeuvre;Very High;Guissou;x
+9516906;Chief of Staff;Blaise Diagne;1936;1964;1999;LWR;School of Psychology;Very High;AFR_blaise_diagne;x
+9516907;Chief of Army;Boubou Hama;1936;1964;1999;LWR;Decisive Battle Doctrine;Very High;Hama;x
+9516908;Chief of Army;Abdallah Soumare;1936;1964;1999;LWR;Armoured Spearhead Doctrine;Very High;unknownminister;x
+9516909;Chief of Army;Daniel Ouézzin Coulibaly;1936;1964;1999;LWR;Static Defence Doctrine;Very High;Daniel_Ouezzin_Coulibaly;x
+9516910;Chief of Army;Henri Guissou;1936;1964;1999;LE;Elastic Defence Doctrine;Very High;Guissou;x
+9516911;Chief of Army;Blaise Diagne;1936;1964;1999;LWR;Guns and Butter Doctrine;Very High;AFR_blaise_diagne;x
+9516912;Chief of Navy;Yacouba Sido;1936;1964;1999;LWR;Indirect Approach Doctrine;Very High;Sido;x
+9516913;Chief of Navy;Mamadou M'Bodje;1936;1964;1999;LWR;Base Control Doctrine;Very High;M'Bodje;x
+9516914;Chief of Navy;Ibrahima Diallo;1936;1964;1999;LWR;Decisive Naval Battle Doctrine;Very High;Diallo;x
+9516915;Chief of Navy;Hamani Diori;1936;1964;1999;LE;Open Seas Doctrine;Very High;unknownminister;x
+9516916;Chief of Navy;Soce Ousmane Diop;1936;1964;1999;LWR;Power Projection Doctrine;Very High;Diop4;x
+9516917;Chief of Air Force;Soce Ousmane Diop;1936;1964;1999;LWR;Naval Aviation Doctrine;Very High;Diop4;x
+9516918;Chief of Air Force;Daniel Ouézzin Coulibaly;1936;1964;1999;LWR;Army Aviation Doctrine;Very High;Daniel_Ouezzin_Coulibaly;x
+9516919;Chief of Air Force;Oumar Ousseynou;1936;1964;1999;LWR;Air Superiority Doctrine;Very High;unknownminister;x
+9516920;Chief of Air Force;Barcourgné Courmo;1936;1964;1999;LWR;Carpet Bombing Doctrine;Very High;unknown;x
+9516921;Chief of Air Force;Mamadou M'Bodje;1936;1964;1999;LWR;Vertical Envelopment Doctrine;Very High;M'Bodje;x
+9516922;Head of State;H.R.M. Yusuf;1936;1964;1999;PA;Powerhungry Demagogue;Very High;unknown;x
+9516923;Head of State;H.R.M. Ahmed Koulamallah;1936;1964;1999;PA;Ruthless Powermonger;Very High;AFR_ahmed_koulamallah;x
+9516924;Head of State;Tierno Bokar;1936;1964;1999;PA;Popular Figurehead;Very High;unknown;x
+9516925;Head of Government;Ibrahim Niass;1936;1964;1999;PA;spiritual leader;Very High;Niass;x
+9516926;Head of Government;Shekna Ahmeda Hamahullah bin Muhammad bin Seydina Umar;1936;1964;1999;PA;spiritual leader;Very High;unknown;x
+9516927;Head of Government;Tierno Bokar;1936;1964;1999;PA;spiritual leader;Very High;unknown;x
+9516928;Foreign Minister;Birago Diop;1936;1964;1999;PA;Apologetic Clerk;Very High;Diop1;x
+9516929;Foreign Minister;Farimang Mamadi Singateh;1936;1964;1999;PA;The Cloak N Dagger Schemer;Very High;unknown;x
+9516930;Foreign Minister;Tierno Bokar;1936;1964;1999;PA;Ideological Crusader;Very High;unknown;x
+9516931;Foreign Minister;Serigne Saliou Mbacké;1936;1964;1999;PA;Biased Intellectual;Very High;Mbacké1;x
+9516932;Foreign Minister;Mohamed Bechir-Sow;1936;1964;1999;PA;General Staffer;Very High;Sow;x
+9516933;Foreign Minister;Ousmane Diop Socé;1936;1964;1999;PA;Great Compromiser;Very High;Diop3;x
+9516934;Foreign Minister;Outel Bono;1945;1964;1999;PA;iron fisted brute;Very High;Outel_Bono;x
+9516935;Minister of Armament;Tierno Bokar;1936;1964;1999;PA;Administrative Genius;Very High;unknown;x
+9516936;Minister of Armament;Serigne Saliou Mbacké;1936;1964;1999;PA;Theoretical Scientist;Very High;Mbacké1;x
+9516937;Minister of Armament;Mohamed Bechir-Sow;1936;1964;1999;PA;Military Entrepreneur;Very High;Sow;x
+9516938;Minister of Armament;Alhaji Alieu Ebrima Cham Joof;1944;1964;1999;PA;Tank Proponent;Very High;Joof;x
+9516939;Minister of Armament;Assan Musa Camara;1936;1964;1999;PA;Air Superiority Proponent;Very High;unknown;x
+9516940;Minister of Armament;Ebrima Joof;1936;1964;1999;PA;Infantry Proponent;Very High;unknown;x
+9516941;Minister of Armament;Mahamat Yakouma;1944;1964;1999;PA;Strategic Air Proponent;Very High;unknown;x
+9516942;Minister of Armament;Ousmane Diop Socé;1936;1964;1999;PA;Resource Industrialist;Very High;Diop3;x
+9516943;Minister of Armament;Amadou Karim Gaye;1936;1964;1999;PA;Battle fleet Proponent;Very High;Gaye;x
+9516944;Minister of Armament;Farimang Mamadi Singateh;1936;1964;1999;PA;Corrupt Kleptocrat;Very High;unknown;x
+9516945;Minister of Armament;Birago Diop;1936;1964;1999;PA;Laissez-Faire Capitalist;Very High;Diop1;x
+9516946;Minister of Armament;Diongolo Traore;1936;1964;1999;PA;Submarine Proponent;Very High;Traore;x
+9516947;Minister of Armament;Mamadou Ouédraogo;1936;1964;1999;PA;air to ground proponent;Very High;Ouédraogo;x
+9516948;Minister of Armament;Serigne Mouhamadou Lamine Bara Mbacké;1945;1964;1999;PA;air to sea proponent;Very High;Mbacké2;x
+9516949;Minister of Security;Tierno Bokar;1936;1964;1999;PA;Crime Fighter;Very High;unknown;x
+9516950;Minister of Security;Mamadou Ouédraogo;1936;1964;1999;PA;Man of the People;Very High;Ouédraogo;x
+9516951;Minister of Security;Birago Diop;1936;1964;1999;PA;Efficient Sociopath;Very High;Diop1;x
+9516952;Minister of Security;Outel Bono;1945;1964;1999;PA;Prince of Terror;Very High;Outel_Bono;x
+9516953;Minister of Security;Serigne Saliou Mbacké;1936;1964;1999;PA;Silent Lawyer;Very High;Mbacké1;x
+9516954;Minister of Security;Farimang Mamadi Singateh;1936;1964;1999;PA;Crooked Kleptocrat;Very High;unknown;x
+9516955;Minister of Security;Ousmane Diop Socé;1936;1964;1999;PA;Compassionate Gentleman;Very High;Diop3;x
+9516956;Minister of Security;Ahmed Kotoko;1936;1964;1999;PA;Back Stabber;Very High;Ahmed_Kotoko;x
+9516957;Head of Military Intelligence;Ahmed Kotoko;1936;1964;1999;PA;Political Specialist;Very High;Ahmed_Kotoko;x
+9516958;Head of Military Intelligence;Serigne Saliou Mbacké;1936;1964;1999;PA;Technical Specialist;Very High;Mbacké1;x
+9516959;Head of Military Intelligence;Farimang Mamadi Singateh;1936;1964;1999;PA;Dismal Enigma;Very High;unknown;x
+9516960;Head of Military Intelligence;Mohamed Bechir-Sow;1936;1964;1999;PA;Logistics Specialist;Very High;Sow;x
+9516961;Head of Military Intelligence;Ousmane Diop Socé;1936;1964;1999;PA;Industrial Specialist;Very High;Diop3;x
+9516962;Head of Military Intelligence;Garan Fabou Kouyaté;1945;1964;1999;PA;Naval Intelligence Specialist;Very High;unknown;x
+9516963;Chief of Staff;Ebrima Joof;1936;1964;1999;PA;School of Mass Combat;Very High;unknown;x
+9516964;Chief of Staff;Alhaji Alieu Ebrima Cham Joof;1944;1964;1999;PA;School of Fire Support;Very High;Joof;x
+9516965;Chief of Staff;Mamadou Ouédraogo;1936;1964;1999;PA;School of Defence;Very High;Ouédraogo;x
+9516966;Chief of Staff;Nazi Boni;1936;1964;1999;PA;School of Manoeuvre;Very High;Boni;x
+9516967;Chief of Staff;Mohamed Bechir-Sow;1936;1964;1999;PA;School of Psychology;Very High;Sow;x
+9516968;Chief of Army;Ebrima Joof;1936;1964;1999;PA;Decisive Battle Doctrine;Very High;unknown;x
+9516969;Chief of Army;Alhaji Alieu Ebrima Cham Joof;1944;1964;1999;PA;Armoured Spearhead Doctrine;Very High;Joof;x
+9516970;Chief of Army;Mamadou Ouédraogo;1936;1964;1999;PA;Static Defence Doctrine;Very High;Ouédraogo;x
+9516971;Chief of Army;Nazi Boni;1936;1964;1999;PA;Elastic Defence Doctrine;Very High;Boni;x
+9516972;Chief of Army;Mohamed Bechir-Sow;1936;1964;1999;PA;Guns and Butter Doctrine;Very High;Sow;x
+9516973;Chief of Navy;Diongolo Traore;1936;1964;1999;PA;Indirect Approach Doctrine;Very High;Traore;x
+9516974;Chief of Navy;Oumar Ba;1936;1964;1999;PA;Base Control Doctrine;Very High;Ba;x
+9516975;Chief of Navy;Amadou Karim Gaye;1936;1964;1999;PA;Decisive Naval Battle Doctrine;Very High;Gaye;x
+9516976;Chief of Navy;Garan Fabou Kouyaté;1945;1964;1999;PA;Open Seas Doctrine;Very High;unknown;x
+9516977;Chief of Navy;Serigne Mouhamadou Lamine Bara Mbacké;1945;1964;1999;PA;Power Projection Doctrine;Very High;Mbacké2;x
+9516978;Chief of Air Force;Serigne Mouhamadou Lamine Bara Mbacké;1945;1964;1999;PA;Naval Aviation Doctrine;Very High;Mbacké2;x
+9516979;Chief of Air Force;Mamadou Ouédraogo;1936;1964;1999;PA;Army Aviation Doctrine;Very High;Ouédraogo;x
+9516980;Chief of Air Force;Assan Musa Camara;1936;1964;1999;PA;Air Superiority Doctrine;Very High;unknown;x
+9516981;Chief of Air Force;Mahamat Yakouma;1944;1964;1999;PA;Carpet Bombing Doctrine;Very High;unknown;x
+9516982;Chief of Air Force;Oumar Ba;1936;1964;1999;PA;Vertical Envelopment Doctrine;Very High;Ba;x
+9516983;Head of State;Cecil Conton;1936;1964;1999;ML;Benevolent Gentleman;Very High;unknown;x
+9516984;Head of Government;Abdoulaye Sadji;1936;1964;1999;ML;Flamboyant Tough Guy;Very High;Sadji;x
+9516985;Foreign Minister;Amadou Hampâté Bâ;1936;1964;1999;ML;Ideological Crusader;Very High;Bâ;x
+9516986;Foreign Minister;Yorgui Koli;1936;1964;1999;ML;General Staffer;Very High;unknownminister;x
+9516987;Foreign Minister;Christophe Kalenzaga;1936;1964;1999;ML;Apologetic Clerk;Very High;Kalenzaga;x
+9516988;Foreign Minister;Cecil Conton;1936;1964;1999;ML;Great Compromiser;Very High;unknown;x
+9516989;Minister of Armament;Cecil Conton;1936;1964;1999;ML;Resource Industrialist;Very High;unknown;x
+9516990;Minister of Armament;Yorgui Koli;1936;1964;1999;ML;Military Entrepreneur;Very High;unknownminister;x
+9516991;Minister of Armament;Nouhoun Sigué;1936;1964;1999;ML;Infantry Proponent;Very High;Sigué;x
+9516992;Minister of Armament;Armand Pierre Angrand;1936;1964;1999;ML;Tank Proponent;Very High;Angrand;x
+9516993;Minister of Armament;Louis Le Gros;1936;1964;1999;ML;air to sea proponent;Very High;Gros;x
+9516994;Minister of Armament;John Mahoney;1936;1964;1999;ML;Submarine Proponent;Very High;unknown;x
+9516995;Minister of Armament;Diène Faye;1936;1964;1999;ML;Strategic Air Proponent;Very High;unknown;x
+9516996;Minister of Armament;Amadou Hampâté Bâ;1936;1964;1999;ML;Corrupt Kleptocrat;Very High;Bâ;x
+9516997;Minister of Security;Christophe Kalenzaga;1936;1964;1999;ML;Back Stabber;Very High;Kalenzaga;x
+9516998;Minister of Security;Cecil Conton;1936;1964;1999;ML;Man of the People;Very High;unknown;x
+9516999;Minister of Security;Abdoulaye Sadji;1936;1964;1999;ML;Crime Fighter;Very High;Sadji;x
+9517000;Minister of Security;Amadou Hampâté Bâ;1936;1964;1999;ML;Crooked Kleptocrat;Very High;Bâ;x
+9517001;Head of Military Intelligence;Cecil Conton;1936;1964;1999;ML;Industrial Specialist;Very High;unknown;x
+9517002;Head of Military Intelligence;Yorgui Koli;1936;1964;1999;ML;Logistics Specialist;Very High;unknownminister;x
+9517003;Head of Military Intelligence;Tertulien Vieyra;1936;1964;1999;ML;Naval Intelligence Specialist;Very High;unknown;x
+9517004;Chief of Staff;Yorgui Koli;1936;1964;1999;ML;School of Psychology;Very High;unknownminister;x
+9517005;Chief of Staff;Nouhoun Sigué;1936;1964;1999;ML;School of Mass Combat;Very High;Sigué;x
+9517006;Chief of Staff;Armand Pierre Angrand;1936;1964;1999;ML;School of Fire Support;Very High;Angrand;x
+9517007;Chief of Army;Yorgui Koli;1936;1964;1999;ML;Guns and Butter Doctrine;Very High;unknownminister;x
+9517008;Chief of Army;Nouhoun Sigué;1936;1964;1999;ML;Decisive Battle Doctrine;Very High;Sigué;x
+9517009;Chief of Army;Armand Pierre Angrand;1936;1964;1999;ML;Armoured Spearhead Doctrine;Very High;Angrand;x
+9517010;Chief of Navy;Louis Le Gros;1936;1964;1999;ML;Power Projection Doctrine;Very High;Gros;x
+9517011;Chief of Navy;John Mahoney;1936;1964;1999;ML;Indirect Approach Doctrine;Very High;unknown;x
+9517012;Chief of Navy;Tertulien Vieyra;1936;1964;1999;ML;Open Seas Doctrine;Very High;unknown;x
+9517013;Chief of Air Force;Louis Le Gros;1936;1964;1999;ML;Naval Aviation Doctrine;Very High;Gros;x
+9517014;Chief of Air Force;Diène Faye;1936;1964;1999;ML;Carpet Bombing Doctrine;Very High;unknown;x
+9517015;Head of State;Pierre Sarr N'Jie;1936;1964;1999;SL;Die-hard Reformer;Very High;N'Jie;x
+9517016;Head of Government;Pierre Sarr N'Jie;1936;1964;1999;SL;Ambitious Union Boss;Very High;N'Jie;x
+9517017;Foreign Minister;Ahmad ibn al-Amin al-Shinqiti;1936;1964;1999;SL;Biased Intellectual;Very High;unknown;x
+9517018;Foreign Minister;Baréma Bocoum;1936;1964;1999;SL;iron fisted brute;Very High;Bocoum;x
+9517019;Foreign Minister;Fily Dabo Sissoko;1936;1964;1999;SL;The Cloak N Dagger Schemer;Very High;AFR_fily_dabo_sissoko;x
+9517020;Minister of Armament;Gontchomé Sahoulba;1936;1964;1999;SL;Administrative Genius;Very High;AFR_gontchome_sahoulba;x
+9517021;Minister of Armament;Ngalandou Diouf;1936;1964;1999;SL;air to ground proponent;Very High;Diouf;x
+9517022;Minister of Armament;Burama Konte;1936;1964;1999;SL;Air Superiority Proponent;Very High;unknown;x
+9517023;Minister of Armament;Abbas Guèye;1936;1964;1999;SL;Battle fleet Proponent;Very High;unknownminister;x
+9517024;Minister of Armament;Ahmad ibn al-Amin al-Shinqiti;1936;1964;1999;SL;Theoretical Scientist;Very High;unknown;x
+9517025;Minister of Armament;Quatre Sou Quatre;1936;1964;1999;SL;Laissez-Faire Capitalist;Very High;unknown;x
+9517026;Minister of Security;Pierre Sarr N'Jie;1936;1964;1999;SL;Silent Lawyer;Very High;N'Jie;x
+9517027;Minister of Security;Fily Dabo Sissoko;1936;1964;1999;SL;Efficient Sociopath;Very High;AFR_fily_dabo_sissoko;x
+9517028;Minister of Security;Baréma Bocoum;1936;1964;1999;SL;Prince of Terror;Very High;Bocoum;x
+9517029;Minister of Security;Quatre Sou Quatre;1936;1964;1999;SL;Compassionate Gentleman;Very High;unknown;x
+9517030;Head of Military Intelligence;Quatre Sou Quatre;1936;1964;1999;SL;Political Specialist;Very High;unknown;x
+9517031;Head of Military Intelligence;Ahmad ibn al-Amin al-Shinqiti;1936;1964;1999;SL;Technical Specialist;Very High;unknown;x
+9517032;Head of Military Intelligence;Fily Dabo Sissoko;1936;1964;1999;SL;Dismal Enigma;Very High;AFR_fily_dabo_sissoko;x
+9517033;Chief of Staff;Ngalandou Diouf;1936;1964;1999;SL;School of Defence;Very High;Diouf;x
+9517034;Chief of Staff;Louis Mbarick Fall;1936;1964;1999;SL;School of Manoeuvre;Very High;Fall;x
+9517035;Chief of Army;Ngalandou Diouf;1936;1964;1999;SL;Static Defence Doctrine;Very High;Diouf;x
+9517036;Chief of Army;Louis Mbarick Fall;1936;1964;1999;SL;Elastic Defence Doctrine;Very High;Fall;x
+9517037;Chief of Navy;Abbas Guèye;1936;1964;1999;SL;Decisive Naval Battle Doctrine;Very High;unknownminister;x
+9517038;Chief of Navy;Aboubakar Sangoulé Lamizana;1936;1964;1999;SL;Base Control Doctrine;Very High;Aboubakar_Sangoule_Lamizana;x
+9517039;Chief of Air Force;Ngalandou Diouf;1936;1964;1999;SL;Army Aviation Doctrine;Very High;Diouf;x
+9517040;Chief of Air Force;Aboubakar Sangoulé Lamizana;1936;1964;1999;SL;Vertical Envelopment Doctrine;Very High;Aboubakar_Sangoule_Lamizana;x
+9517041;Chief of Air Force;Burama Konte;1936;1964;1999;SL;Air Superiority Doctrine;Very High;unknown;x

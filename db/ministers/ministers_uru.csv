@@ -146,3 +146,123 @@ URU;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 195235;Head of Government;Gonzalo Aguirre;1985;2020;2020;SC;Naive Optimist;Medium;M195235;X
 195236;Head of State;Jorge Batlle;1990;2020;2020;SC;Ruthless Powermonger;Medium;M195236;X
 195237;Head of State;Luis Alberto Lacalle;1990;2020;2020;SC;Powerhungry Demagogue;Medium;M195237;X
+9521902;Head of State;M.S.R. Carol II;1936;1964;1999;SC;Benevolent Gentleman;High;M22001;x
+9521903;Head of Government;Gheorghe Tatarescu;1936;1964;1999;SC;Silent Workhorse;High;M22002;x
+9521904;Foreign Minister;Nicolae Titulescu;1936;1964;1999;SC;Great Compromiser;Medium;unknownminister;x
+9521905;Minister of Armament;Constantin Bratianu;1936;1964;1999;SC;Resource Industrialist;High;unknownminister;x
+9521906;Minister of Security;Istrate Micescu;1936;1964;1999;SC;Silent Lawyer;Medium;unknownminister;x
+9521907;Head of Military Intelligence;Mihail Moruzov;1936;1964;1999;SC;Logistics Specialist;Very High;unknownminister;x
+9521908;Chief of Staff;Ion Antonescu;1936;1964;1999;FA;School of Psychology;High;M22007;x
+9521909;Chief of Army;Marin Ceausu;1936;1964;1999;SC;Static Defence Doctrine;Low;unknownminister;x
+9521910;Chief of Navy;Nicolae Caranfil;1936;1964;1999;SC;Decisive Naval Battle Doctrine;Low;unknownminister;x
+9521911;Chief of Air Force;Dante Vizante;1936;1964;1999;SC;Air Superiority Doctrine;Medium;unknownminister;x
+9521912;Head of State;M.S.R. Carol II;1936;1964;1999;SL;Benevolent Gentleman;High;M22001;x
+9521913;Head of State;M.S.R. Carol II;1936;1964;1999;PA;Benevolent Gentleman;High;M22001;x
+9521914;Head of State;M.S.R. Mihai I;1939;1964;1999;SC;Insignificant Layman;High;unknownminister;x
+9521915;Head of State;M.S.R. Mihai I;1939;1964;1999;FA;Insignificant Layman;High;unknownminister;x
+9521916;Head of State;M.S.R. Mihai I;1939;1964;1999;ST;Insignificant Layman;High;unknownminister;x
+9521917;Head of State;M.S.R. Constantin I. Parhon;1936;1964;1999;ST;Powerhungry Demagogue;High;unknownminister;x
+9521918;Head of State;M.S.R. Carol II;1936;1964;1999;NS;Benevolent Gentleman;High;M22001;x
+9521919;Head of State;M.S.R. Mihai I;1939;1964;1999;NS;Insignificant Layman;High;unknownminister;x
+9521920;Head of Government;Octavian Goga;1936;1964;1999;SL;Happy Amateur;High;unknownminister;x
+9521921;Head of Government;Miron Cristea;1938;1964;1999;PA;Ambitious Union Boss;High;M22042;x
+9521922;Head of Government;Armand Calinescu;1939;1964;1999;SL;Smiling Oilman;High;unknownminister;x
+9521923;Head of Government;Gheorghe Argeseanu;1939;1964;1999;SL;Silent Workhorse;High;unknownminister;x
+9521924;Head of Government;Constantin Argetoianu;1939;1964;1999;SL;Political Protege;High;unknownminister;x
+9521925;Head of Government;Ion Gigurtu;1940;1964;1999;SL;Corporate Suit;High;unknownminister;x
+9521926;Head of Government;Ion Antonescu;1936;1964;1999;FA;Old General;High;M22007;x
+9521927;Head of Government;Constantin Sanatescu;1944;1964;1999;PA;Old General;High;unknownminister;x
+9521928;Head of Government;Nicolae Radescu;1944;1964;1999;SC;Happy Amateur;High;unknownminister;x
+9521929;Head of Government;Petru Groza;1936;1964;1999;ST;Backroom Backstabber;High;M22022;x
+9521930;Head of Government;Gheorghe Gheorghiu-Dej;1942;1964;1999;ST;Political Protege;High;M22052;x
+9521931;Head of Government;Corneliu Codreanu;1936;1964;1999;NS;Flamboyant Tough Guy;High;M22053;x
+9521932;Head of Government;Horia Sima;1938;1964;1999;NS;Happy Amateur;High;kaiserreich_horiasima;x
+9521933;Head of Government;Iuliu Maniu;1936;1964;1999;SD;Naive Optimist;High;M22055;x
+9521934;Head of Government;Constantin Bratianu;1945;1964;1999;SC;Corporate Suit;High;unknownminister;x
+9521935;Foreign Minister;Victor Antonescu;1936;1964;1999;SC;Great Compromiser;Medium;;x
+9521936;Foreign Minister;Istrate Micescu;1936;1964;1999;SL;Great Compromiser;Medium;unknownminister;x
+9521937;Foreign Minister;Gheorghe Tatarescu;1938;1964;1999;PA;Iron Fisted Brute;Medium;M22002;x
+9521938;Foreign Minister;Nicolae Petrescu-Comnen;1938;1964;1999;PA;Apologetic Clerk;Medium;unknownminister;x
+9521939;Foreign Minister;Grigore Gafencu;1939;1964;1999;SL;Biased Intellectual;Low;unknownminister;x
+9521940;Foreign Minister;Ion Gigurtu;1940;1964;1999;SC;Ideological Crusader;Medium;unknownminister;x
+9521941;Foreign Minister;Constantin Argetoianu;1939;1964;1999;SC;General Staffer;Medium;unknownminister;x
+9521942;Foreign Minister;Mihail Manoilescu;1940;1964;1999;SL;Apologetic Clerk;Medium;unknownminister;x
+9521943;Foreign Minister;Mihail Sturdza;1940;1964;1999;FA;Ideological Crusader;Medium;unknownminister;x
+9521944;Foreign Minister;Ion Antonescu;1936;1964;1999;FA;General Staffer;Medium;M22007;x
+9521945;Foreign Minister;Mihai Antonescu;1940;1964;1999;FA;The Cloak N Dagger Schemer;Low;unknownminister;x
+9521946;Foreign Minister;Grigore Niculesco-Buzesti;1944;1964;1999;PA;Apologetic Clerk;Medium;unknownminister;x
+9521947;Foreign Minister;Constantin Visoianu;1944;1964;1999;SC;The Cloak N Dagger Schemer;Medium;unknownminister;x
+9521948;Foreign Minister;Gheorghe Tatarescu;1936;1964;1999;LE;Iron Fisted Brute;Medium;M22002;x
+9521949;Foreign Minister;Ana Pauker;1947;1964;1999;ST;Ideological Crusader;Very High;unknownminister;x
+9521950;Foreign Minister;Corneliu Codreanu;1937;1964;1999;NS;Ideological Crusader;Low;M22053;x
+9521951;Foreign Minister;Constantin I. Parhon;1937;1964;1999;ST;Great Compromiser;Low;unknownminister;x
+9521952;Foreign Minister;Iuliu Hossu;1936;1964;1999;SD;Great Compromiser;Medium;unknownminister;x
+9521953;Foreign Minister;Ion Antonescu;1940;1964;1999;NS;General Staffer;Medium;M22012;x
+9521954;Foreign Minister;Georges Oprescu;1938;1964;1999;SD;Biased Intellectual;Medium;unknownminister;x
+9521955;Minister of Armament;Virgil Madgearu;1936;1964;1999;SL;Administrative Genius;Medium;unknownminister;x
+9521956;Minister of Armament;Caius Brediceanu;1938;1964;1999;PA;laissez-faire capitalist;High;unknownminister;x
+9521957;Minister of Armament;Constantin Bratianu;1939;1964;1999;SL;Resource Industrialist;High;unknownminister;x
+9521958;Minister of Armament;Iuliu Maniu;1939;1964;1999;SC;Administrative Genius;Medium;M22055;x
+9521959;Minister of Armament;Constantin Antoniade;1940;1964;1999;SL;laissez-faire capitalist;Low;unknownminister;x
+9521960;Minister of Armament;Gheorghe Potopeanu;1940;1964;1999;FA;Military Entrepreneur;High;unknownminister;x
+9521961;Minister of Armament;Gheorghe Dobre;1942;1964;1999;FA;Infantry Proponent;High;unknownminister;x
+9521962;Minister of Armament;Nicolae Stoenescu;1944;1964;1999;PA;Tank Proponent;Medium;unknownminister;x
+9521963;Minister of Armament;Mihail Racovitza;1944;1964;1999;SC;Infantry Proponent;High;unknownminister;x
+9521964;Minister of Armament;Constantin Papanace;1943;1964;1999;NS;Administrative Genius;Low;unknownminister;x
+9521965;Minister of Armament;Vasile Luca;1936;1964;1999;ST;Administrative Genius;High;unknownminister;x
+9521966;Minister of Security;Armand Calinescu;1936;1964;1999;SL;Prince of Terror;High;unknownminister;x
+9521967;Minister of Security;Cesare Vaida-Voievod;1938;1964;1999;PA;Crime Fighter;Medium;unknownminister;x
+9521968;Minister of Security;Ion Mihalache;1939;1964;1999;SL;Man of the People;Low;unknownminister;x
+9521969;Minister of Security;Vasile Goldis;1940;1964;1999;SL;Man of the People;Medium;unknownminister;x
+9521970;Minister of Security;Istrate Micescu;1940;1964;1999;FA;Crime Fighter;Medium;unknownminister;x
+9521971;Minister of Security;David Popescu;1941;1964;1999;FA;Prince of Terror;Medium;unknownminister;x
+9521972;Minister of Security;Ion Boiteanu;1944;1964;1999;PA;Man of the People;Medium;unknownminister;x
+9521973;Minister of Security;Nicolae Radescu;1944;1964;1999;SC;Compassionate Gentleman;High;unknownminister;x
+9521974;Minister of Security;Aurel Aldea;1945;1964;1999;SC;Back Stabber;Medium;unknownminister;x
+9521975;Minister of Security;Horia Sima;1940;1964;1999;NS;Efficient Sociopath;High;kaiserreich_horiasima;x
+9521976;Minister of Security;Ion Petrovicescu;1943;1964;1999;NS;Efficient Sociopath;Low;unknownminister;x
+9521977;Minister of Security;Teohari Georgescu;1936;1964;1999;ST;Back Stabber;High;unknownminister;x
+9521978;Head of Military Intelligence;Helene Vacaresco;1936;1964;1999;SL;Dismal Enigma;Medium;unknownminister;x
+9521979;Head of Military Intelligence;Nicolae Stoenescu;1938;1964;1999;PA;Political Specialist;Medium;unknownminister;x
+9521980;Head of Military Intelligence;Nicolas Titulesco;1939;1964;1999;SL;Industrial Specialist;Medium;unknownminister;x
+9521981;Head of Military Intelligence;Gheorghe Savoia;1939;1964;1999;SC;Logistics Specialist;Low;unknownminister;x
+9521982;Head of Military Intelligence;Iosif Iacobici;1940;1964;1999;FA;Logistics Specialist;Very High;unknownminister;x
+9521983;Head of Military Intelligence;Petre Antonescu;1941;1964;1999;FA;Dismal Enigma;Very High;unknownminister;x
+9521984;Head of Military Intelligence;Eugen Cristescu;1943;1964;1999;NS;Dismal Enigma;Very High;unknownminister;x
+9521985;Head of Military Intelligence;Demetre Jancovici;1936;1964;1999;ST;Political Specialist;Medium;unknownminister;x
+9521986;Head of Military Intelligence;Serghei Nicolau;1946;1964;1999;ST;Technical Specialist;High;unknownminister;x
+9521987;Chief of Staff;Mihail Racovitza;1938;1964;1999;SL;School of Manoeuvre;High;unknownminister;x
+9521988;Chief of Staff;Florea Tenescu;1938;1964;1999;PA;School of Defence;Low;unknownminister;x
+9521989;Chief of Staff;Ioan Ilcusu;1939;1964;1999;SL;School of Defence;Medium;unknownminister;x
+9521990;Chief of Staff;Constantin Pantazi;1939;1964;1999;SC;School of Defence;High;unknownminister;x
+9521991;Chief of Staff;Victor Antonescu;1940;1964;1999;FA;School of Mass Combat;High;M22007;x
+9521992;Chief of Staff;Radu Korne;1943;1964;1999;FA;School of Manoeuvre;High;unknownminister;x
+9521993;Chief of Staff;Constantin Sanatescu;1944;1964;1999;PA;School of Fire Support;High;unknownminister;x
+9521994;Chief of Staff;Gheorghe-Sinaia Ionescu;1944;1964;1999;SC;School of Defence;Medium;unknownminister;x
+9521995;Chief of Staff;Mihail Lascar;1945;1964;1999;ST;School of Mass Combat;Very High;unknownminister;x
+9521996;Chief of Staff;Platon Chirnoaga;1936;1964;1999;NS;School of Psychology;High;unknownminister;x
+9521997;Chief of Staff;Gheorghe Argeseanu;1940;1964;1999;NS;School of Fire Support;Medium;unknownminister;x
+9521998;Chief of Staff;Ion Antonescu;1943;1964;1999;NS;School of Psychology;High;M22012;x
+9521999;Chief of Army;Costin Ionascu;1938;1964;1999;SL;Static Defence Doctrine;High;unknownminister;x
+9522000;Chief of Army;Gheorghe Mihail;1938;1964;1999;PA;Decisive Battle Doctrine;Medium;unknownminister;x
+9522001;Chief of Army;Gheorghe Tatarescu;1939;1964;1999;SC;Guns and Butter Doctrine;Medium;unknownminister;x
+9522002;Chief of Army;Ilie Steflea;1940;1964;1999;FA;Guns and Butter Doctrine;High;unknownminister;x
+9522003;Chief of Army;Constantin Sanatescu;1944;1964;1999;PA;Elastic Defence Doctrine;High;unknownminister;x
+9522004;Chief of Army;Nicolae Radescu;1944;1964;1999;SC;Decisive Battle Doctrine;High;unknownminister;x
+9522005;Chief of Army;Damian Rascu;1945;1964;1999;ST;Armoured Spearhead Doctrine;Medium;unknownminister;x
+9522006;Chief of Army;Alexandru Ioanitiu;1938;1964;1999;NS;Armoured Spearhead Doctrine;Medium;unknownminister;x
+9522007;Chief of Navy;Horia Macellariu;1938;1964;1999;PA;Indirect Approach Doctrine;High;unknownminister;x
+9522008;Chief of Navy;Ioan Georgescu;1943;1964;1999;FA;Indirect Approach Doctrine;Medium;unknownminister;x
+9522009;Chief of Navy;Nicolae Sova;1944;1964;1999;PA;Base Control Doctrine;High;unknownminister;x
+9522010;Chief of Navy;Nicolai Duca di Silvania;1944;1964;1999;SC;Open Seas Doctrine;High;unknownminister;x
+9522011;Chief of Navy;Gheorghe Iliesca;1945;1964;1999;ST;Power Projection Doctrine;Medium;unknownminister;x
+9522012;Chief of Air Force;Gheorghe Jienescu;1938;1964;1999;PA;Army Aviation Doctrine;High;unknownminister;x
+9522013;Chief of Air Force;Ermil Gheorghiu;1940;1964;1999;FA;Air Superiority Doctrine;Medium;unknownminister;x
+9522014;Chief of Air Force;Paul Teodorescu;1944;1964;1999;PA;Carpet Bombing Doctrine;Medium;unknownminister;x
+9522015;Chief of Air Force;Gheorghe Vasiliu;1944;1964;1999;SC;Naval Aviation Doctrine;Low;unknownminister;x
+9522016;Chief of Air Force;Emanoil Ionescu;1936;1964;1999;ST;Army Aviation Doctrine;High;unknownminister;x
+9522017;Head of State;Petru Groza;1936;1964;1999;ST;Powerhungry Demagogue;High;M22022;x
+9522018;Foreign Minister;Simon Bughici;1952;1964;1999;ST;Apologetic Clerk;Very High;unknownminister;x
+9522019;Foreign Minister;Elena Vararesco;1936;1964;1999;SD;General Staffer;Medium;Elena_Vararesco;x
+9522020;Head of State;Gheorghe Tatarescu;1936;1964;1999;SC;Insignificant Layman;High;M22002;x
+9522021;Head of State;Gheorghe Tatarescu;1936;1964;1999;PA;Insignificant Layman;Medium;M22002;x

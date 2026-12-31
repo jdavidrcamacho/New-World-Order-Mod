@@ -131,3 +131,101 @@ VEN;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 180220;Head of Government;Jaime Lusinchi;1984;2015;2015;ML;Old Airmarshal;Medium;M180219;X
 180221;Head of State;Eduardo Fernandez;1988;2020;2020;SL;Autocratic Charmer;Medium;M180221;X
 180222;Head of Government;Eduardo Fernandez;1988;2020;2020;SL;Old Admiral;Medium;M180221;X
+9522489;Head of Government;Juan Bautista Pérez;1936;1964;1999;SC;Political Protege;High;Kaiserreich Juan Bautista Pérez;X
+9522490;Foreign Minister;Esteban Gíl Borges;1936;1964;1999;SC;Biased Intellectual;Medium;unknownminister;X
+9522491;Minister of Security;Santiago Key Ayala;1936;1964;1999;SL;Silent Lawyer;Medium;unknownminister;X
+9522492;Head of Military Intelligence;Santiago Key Ayala;1936;1964;1999;SL;Dismal Enigma;Medium;unknownminister;X
+9522493;Chief of Staff;Isaías Medina Angarita;1936;1964;1999;ML;School of Psychology;Low;unknownminister;X
+9522494;Chief of Army;Isaías Medina Angarita;1936;1964;1999;ML;Static Defence Doctrine;Low;unknownminister;X
+9522495;Chief of Air Force;David Lopez Henriques;1936;1964;1999;SD;Army Aviation Doctrine;Medium;unknownminister;X
+9522496;Head of State;Juan Bautista Fuenmayor;1936;1964;1999;LWR;Popular Figurehead;High;Kaiserreich Juan Bautista Fuenmayor;X
+9522497;Head of State;Isidoro Ruiz Tuerro;1936;1964;1999;FA;Resigned Generalissimo;High;unknownminister;X
+9522498;Head of State;Juan Bautista Pérez;1936;1964;1999;SC;Popular Figurehead;High;Kaiserreich Juan Bautista Pérez;X
+9522499;Head of State;Eleazar López Contreras;1936;1964;1999;SC;Barking Buffoon;High;Kaiserreich Eleazar López Contreras;X
+9522500;Chief of Army;Eleazar López Contreras;1936;1964;1999;SC;Doctrine of Autonomy;High;Kaiserreich Eleazar López Contreras;X
+9522501;Chief of Staff;Eleazar López Contreras;1936;1964;1999;SC;School of Psychology;High;Kaiserreich Eleazar López Contreras;X
+9522502;Head of State;Isaías Medina Angarita;1936;1964;1999;ML;Resigned Generalissimo;High;unknownminister;X
+9522503;Head of State;Rafael Caldera;1936;1964;1999;SC;Insignificant Layman;High;VEN_Rafael_Antonio_Caldera_Rodriguez;X
+9522504;Head of State;Carlos Delgado Chalbaud;1948;1964;1999;FA;Resigned Generalissimo;Medium;unknownminister;X
+9522505;Head of State;Marcos Perez Jimenez;1936;1964;1999;FA;Barking Buffoon;Medium;unknownminister;X
+9522506;Head of State;Wolfgang Larrazábal Ugueto;1936;1948;1999;LWR;Powerhungry Demagogue;Medium;unknownminister;X
+9522507;Head of State;Wolfgang Larrazábal Ugueto;1948;1964;1999;ML;Powerhungry Demagogue;Medium;unknownminister;X
+9522508;Head of Government;Isidoro Ruiz Tuerro;1936;1964;1999;FA;Old General;High;unknownminister;X
+9522509;Head of Government;Juan Bautista Fuenmayor;1936;1964;1999;LWR;Political Protege;High;Kaiserreich Juan Bautista Fuenmayor;X
+9522510;Head of Government;Eleazar López Contreras;1936;1964;1999;SC;Happy Amateur;High;Kaiserreich Eleazar López Contreras;X
+9522511;Head of Government;Isaías Medina Angarita;1936;1964;1999;ML;Old General;High;unknownminister;X
+9522512;Head of Government;Rafael Caldera;1936;1964;1999;SC;Happy Amateur;High;VEN_Rafael_Antonio_Caldera_Rodriguez;X
+9522513;Minister of Security;Rafael Caldera;1936;1964;1999;SC;Efficient Sociopath;High;VEN_Rafael_Antonio_Caldera_Rodriguez;X
+9522514;Head of Government;Rómulo Gallegos Freire;1947;1964;1999;SD;Ambitious Union Boss;Medium;unknownminister;X
+9522515;Head of Government;Luis Felipe Llovera Paez;1936;1964;1999;PA;Old Airmarshal;High;unknownminister;X
+9522516;Chief of Army;Luis Felipe Llovera Paez;1936;1964;1999;PA;Guns and Butter Doctrine;High;unknownminister;X
+9522517;Minister of Security;Luis Felipe Llovera Paez;1936;1964;1999;PA;Health and Safety;High;unknownminister;X
+9522518;Head of Government;Marcos Perez Jimenez;1936;1964;1999;FA;Old General;High;unknownminister;X
+9522519;Head of Government;Wolfgang Larrazábal Ugueto;1936;1948;1999;LWR;Backroom Backstabber;Medium;unknownminister;X
+9522520;Head of Government;Wolfgang Larrazábal Ugueto;1948;1964;1999;ML;Backroom Backstabber;Medium;unknownminister;X
+9522521;Foreign Minister;Pedro Leon Castro;1936;1964;1999;SD;Biased Intellectual;Medium;unknownminister;X
+9522522;Foreign Minister;Caracciola Parra Peréz;1941;1964;1999;SC;Apologetic Clerk;Medium;unknownminister;X
+9522523;Foreign Minister;Gustavo Herrera Grau;1936;1964;1999;SC;Iron Fisted Brute;Medium;unknownminister;X
+9522524;Minister of Armament;Gustavo Herrera Grau;1936;1964;1999;SC;Mixed Economy;Medium;unknownminister;X
+9522525;Minister of Armament;Maria Cruz Salmeron Acosta;1936;1964;1999;SD;Corrupt Kleptocrat;Medium;VEN_Maria_Cruz_Salmeron_Acosta;X
+9522526;Foreign Minister;Humberto Tejera;1936;1964;1999;LE;Biased Intellectual;Medium;VEN_Humberto_Tejera;X
+9522527;Foreign Minister;Jose Antonio Ramos Sucre;1936;1964;1999;SD;Great Compromiser;Medium;VEN_Jose_Antonio_Ramos_Sucre;X
+9522528;Foreign Minister;Jose Rafael Pocaterra;1936;1964;1999;SD;The Cloak N Dagger Schemer;Medium;VEN_Jose_Rafael_Pocaterra;X
+9522529;Foreign Minister;Juan Pablo Perez Alfonso;1936;1964;1999;LE;Apologetic Clerk;Medium;VEN_Juan_Pablo_Perez_Alfonso;X
+9522530;Foreign Minister;Mario Briceno Iragorry;1936;1964;1999;PA;Ideological Crusader;Medium;VEN_Mario_Briceno_Iragorry;X
+9522531;Foreign Minister;Juan Oropeza Riera;1936;1964;1999;SL;Apologetic Clerk;Medium;VEN_Juan_Oropeza_Riera;X
+9522532;Foreign Minister;Gonzalo Barrios;1936;1964;1999;SC;Iron Fisted Brute;Medium;unknownminister;X
+9522533;Minister of Armament;Alberto Romulo Adriani Mazzei;1936;1964;1999;SC;Resource Industrialist;Low;VEN_Alberto_Romulo_Adriani_Mazzei;X
+9522534;Minister of Armament;Eloy Lares Martinez;1936;1964;1999;LWR;Laissez-Faire Capitalist;Medium;unknownminister;X
+9522535;Minister of Armament;Eloy Tarazona;1936;1964;1999;LE;Keynesian Economy;Medium;VEN_Eloy_Tarazona;X
+9522536;Head of Government;Eloy Lares Martinez;1936;1964;1999;LWR;Ambitious Union Boss;Medium;unknownminister;X
+9522537;Minister of Security;Francisco Pelliser;1936;1964;1999;PA;Crime Fighter;Medium;unknownminister;X
+9522538;Minister of Armament;Francisco Pelliser;1936;1964;1999;PA;Infantry Proponent;Medium;unknownminister;X
+9522539;Minister of Security;Jose Cipriano Castro Ruiz;1936;1964;1999;PA;Crime Fighter;Medium;VEN_Jose_Cipriano_Castro_Ruiz;X
+9522540;Minister of Security;Dr. Antonio Jose Villegas;1936;1964;1999;SL;Silent Lawyer;Medium;unknownminister;X
+9522541;Head of State;Elias Toro;1936;1964;1999;SL;Barking Buffoon;Medium;;X
+9522542;Minister of Armament;Dr. Antonio Jose Villegas;1936;1964;1999;SL;Balanced Budget Economy;Medium;unknownminister;X
+9522543;Minister of Security;Cesar Zumeta;1939;1964;1999;SC;Compassionate Gentleman;Medium;unknownminister;X
+9522544;Head of Government;Cesar Zumeta;1939;1964;1999;SC;Corporate Suit;Medium;unknownminister;X
+9522545;Minister of Security;Concepcion Quijada Gonzalez;1936;1964;1999;ML;Compassionate Gentleman;Medium;unknownminister;X
+9522546;Head of Government;Lisandro Alverado;1936;1964;1999;SD;Happy Amateur;Medium;VEN_Juan_Oropeza_Riera;X
+9522547;Minister of Security;Isidoro Ruiz Tuerro;1936;1964;1999;FA;Prince of Terror;Medium;unknownminister;X
+9522548;Head of Military Intelligence;Pedro Leon Castro;1936;1964;1999;SD;Dismal Enigma;Medium;unknownminister;X
+9522549;Minister of Security;Pedro Leon Castro;1936;1964;1999;SD;Crooked Kleptocrat;Medium;unknownminister;X
+9522550;Head of Military Intelligence;Diogenes Escalante;1936;1964;1999;SD;Industrial Specialist;Medium;unknownminister;X
+9522551;Head of State;Diogenes Escalante;1936;1964;1999;SD;Popular Figurehead;Medium;unknownminister;X
+9522552;Head of Government;Diogenes Escalante;1936;1964;1999;SD;Naive Optimist;Medium;unknownminister;X
+9522553;Head of Military Intelligence;Augusto Salvador Mijares Izquierdo;1936;1964;1999;SL;Political Specialist;Medium;VEN_Augusto_Salvador_Mijares_Izquierdo;X
+9522554;Head of Military Intelligence;Fernando Paz Castillo;1936;1964;1999;SD;Industrial Specialist;Medium;VEN_Fernando_Paz_Castillo;X
+9522555;Head of Military Intelligence;Federico Carlos Brandt Casanova;1936;1964;1999;SC;Political Specialist;Medium;VEN_Federico_Carlos_Brandt_Casanova;X
+9522556;Head of Military Intelligence;Pedro Emillio Coll;1936;1964;1999;ML;Political Specialist;Medium;VEN_Pedro_Emilio_Coll;X
+9522557;Head of Military Intelligence;Ramon Diaz Sanchez;1936;1964;1999;LWR;Technical Specialist;Medium;VEN_Rafael_Antonio_Caldera_Rodriguez;X
+9522558;Minister of Armament;Pedro P. Azpurua;1936;1964;1999;ML;Construction Magnate;Medium;unknownminister;X
+9522559;Minister of Armament;Santiago Aguerrevere Michelena;1936;1964;1999;SL;Balanced Budget Economy;Medium;VEN_Santiago_Aguerrevere_Michelena;X
+9522560;Chief of Staff;Arturo Uslar Pietri;1936;1964;1999;FA;School of Fire Support;Medium;VEN_Arturo_Uslar_Pietri;X
+9522561;Chief of Staff;Antonio Casas Gonzalez;1936;1964;1999;LWR;School of Psychology;Medium;unknownminister;X
+9522562;Chief of Army;Pedro Elías Gutierrez;1936;1964;1999;PA;Static Defence Doctrine;Medium;unknownminister;X
+9522563;Chief of Army;Carlos Delgado Chalbaud;1936;1964;1999;FA;Guns and Butter Doctrine;Medium;unknownminister;X
+9522564;Chief of Staff;Carlos Delgado Chalbaud;1936;1964;1999;FA;School of Mass Combat;Medium;unknownminister;X
+9522565;Minister of Armament;Carlos Delgado Chalbaud;1936;1964;1999;FA;Military Entrepreneur;Medium;unknownminister;X
+9522566;Chief of Navy;Carlos Delgado Chalbaud;1936;1964;1999;FA;Decisive Naval Battle Doctrine;Medium;unknownminister;X
+9522567;Chief of Staff;Víctor Sánchez Croes;1940;1964;1999;PA;School of Manoeuvre;Medium;unknownminister;X
+9522568;Chief of Army;Tomas Contreras Villalobos;1941;1964;1999;NS;Decisive Battle Doctrine;Low;unknownminister;X
+9522569;Chief of Army;Marcos Perez Jimenez;1936;1964;1999;FA;Elastic Defence Doctrine;Medium;unknownminister;X
+9522570;Chief of Army;Wolfgang Larrazábal Ugueto;1936;1948;1999;LWR;Armoured Spearhead Doctrine;Medium;unknownminister;X
+9522571;Chief of Army;Wolfgang Larrazábal Ugueto;1948;1964;1999;ML;Armoured Spearhead Doctrine;Medium;unknownminister;X
+9522572;Chief of Navy;Wolfgang Larrazábal Ugueto;1936;1948;1999;LWR;Base Control Doctrine;Medium;unknownminister;X
+9522573;Chief of Navy;Wolfgang Larrazábal Ugueto;1948;1964;1999;ML;Base Control Doctrine;Medium;unknownminister;X
+9522574;Chief of Navy;Tomas Contreras Villalobos;1936;1964;1999;NS;Indirect Approach Doctrine;Low;unknownminister;X
+9522575;Chief of Air Force;Tomas Contreras Villalobos;1936;1964;1999;NS;Naval Aviation Doctrine;Medium;unknownminister;X
+9522576;Head of State;Tomas Contreras Villalobos;1936;1964;1999;NS;Resigned Generalissimo;Medium;unknownminister;X
+9522577;Minister of Security;Guillermo Griffiths Escardo;1936;1964;1999;SC;Compassionate Gentleman;Medium;unknownminister;X
+9522578;Minister of Security;Issac Jose Pardo Soublette;1936;1964;1999;SD;Silent Lawyer;Medium;VEN_Isaac_Jose_Pardo_Soublette;X
+9522579;Minister of Security;Miguel Otero Silva;1936;1964;1999;LE;Media Magnate;Medium;VEN_Miguel_Otero_Silva;X
+9522580;Head of Government;Guillermo Tell Villegas Pulido;1936;1949;1999;ML;Naive Optimist;Medium;VEN_Guillermo_Tell_Villegas_Pulido;X
+9522581;Head of State;Guillermo Machado Morales;1942;1964;1999;LE;Syndicalist Demagogue;High;;X
+9522582;Minister of Armament;Guillermo Machado Morales;1942;1964;1999;LE;Resource Industrialist;High;;X
+9522583;Minister of Security;Guillermo Machado Morales;1942;1964;1999;LE;Back Stabber;High;VEN_Gustavo_Machado;X
+9522584;Head of Government;Rufino Blanco Fombona ;1936;1964;1999;SL;Flamboyant Tough Guy;Medium;VEN_Rufino_Blanco_Fombona;X
+9522585;Head of Government;Salvador de la Plaza;1936;1964;1999;LE;Silent Workhorse;Medium;VEN_Salvador_de_la_Plaza;X
+9522586;Chief of Air Force;Jose Antonio Olavirra Jimenez;1947;1964;1999;PA;Army Aviation Doctrine;Medium;VEN_Jose_Antonio_Olavarria_Jimenez;X

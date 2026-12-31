@@ -21,6 +21,6 @@ event = {
 deathdate = { day = 29 month = december year = 1999 }
 	
 	action = {
-		command = { type = ai which = "PHI_1936.ai" }
+		command = { type = ai which = "phi_1936.ai" }
 	}
 }

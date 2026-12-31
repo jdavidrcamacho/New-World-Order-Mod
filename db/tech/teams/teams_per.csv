@@ -12,3 +12,13 @@ PER;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 150011;Ahmad Shah Qajar;100755;2;1909;1925;small_unit_tactics;infantry_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 1500000;SAVAK;T1500000;4;1957;1980;rt_user_2;individual_courage;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 1500001;MISIRI;T1500001;6;1984;2013;rt_user_2;individual_courage;training;small_unit_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000846;Shahbaz Aircraft Factory;Tech_Shahbaz;3;1937;1951;aeronautics;bomber_design;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000847;Bushehr Ship Repair;T_PER_Bushehr;2;1936;1948;naval_engineering;general_equipment;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000848;Mauser Persien;Persianmausertech;5;1930;1953;artillery;general_equipment;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000849;Teheran Arsenal;T_PER_Teheran_Arsenal;3;1938;1953;artillery;mechanics;general_equipment;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000850;Ministry of Energy;Imperial Oil;5;1936;2000;chemistry;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000851;Moussa Nazm Al Saltaneh;Moussatech;4;1920;1942;maneuver_tactics;cavalry_tactics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000852;Kerim Kerimov;T_AZB_Kerim_Kerimov;5;1945;2000;rocketry;aeronautics;mechanics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000853;Iran Aircraft Industries;T_PER_Iran_Aircraft_Industries;5;1951;2000;aeronautics;fighter_design;bomber_design;electronics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000854;SADRA Shipyard;T_PER_SADRA;3;1948;2000;naval_engineering;naval_artillery;electronics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000855;Officers College;T_PER_Officers_College;3;1921;2000;small_unit_tactics;individual_courage;infantry_focus;artillery;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

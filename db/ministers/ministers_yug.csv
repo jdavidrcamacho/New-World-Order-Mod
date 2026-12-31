@@ -105,3 +105,21 @@ YUG;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 100103;Chief of Navy;Petar Pesic;1922;1942;1945;PA;decisive naval battle doctrine;Medium;L46058;X
 100104;Chief of Army;Dusan Simovic;1941;1946;1963;PA;decisive battle doctrine;Medium;M20033;X
 100105;Chief of Navy;Dusan Simovic;1941;1946;1963;PA;decisive naval battle doctrine;Medium;M20033;X
+9522998;Minister of Armament;Boguljub Jevtic;1936;1964;1999;PA;Corrupt Kleptocrat;Medium;unknownminister;x
+9522999;Head of Military Intelligence;Borivoje Josimovic;1936;1964;1999;PA;Political Specialist;Medium;L46013;x
+9523000;Head of State;N.K.V. Petar II;1941;1964;1999;SC;Benevolent Gentleman;High;M20011;x
+9523001;Head of State;N.K.V. Petar II;1941;1964;1999;FA;Barking Buffoon;High;M20011;x
+9523002;Head of State;N.K.V. Petar II;1941;1964;1999;NS;Popular Figurehead;High;M20011;x
+9523003;Head of State;N.K.V. Petar II;1936;1964;1999;ML;Autocratic Charmer;High;M20011;x
+9523004;Head of Government;Draza Mihailovic;1936;1964;1999;SC;Naive Optimist;High;unknownminister;x
+9523005;Head of State;Milutin Nedic;1936;1964;1999;FA;Resigned Generalissimo;High;L46026;x
+9523006;Head of Government;Dragisa Cvetkovic;1936;1964;1999;FA;Corporate Suit;High;M20032;x
+9523007;Head of State;Pavle Karadjordjevic;1936;1964;1999;SC;Benevolent Gentleman;High;M20001;x
+9523008;Head of State;N.K.V. Aleksander II;1936;1964;1999;SC;Benevolent Gentleman;High;kaiserreich Aleksander II;x
+9523009;Head of State;N.K.V. Aleksander II;1936;1964;1999;FA;Stern Imperialist;High;kaiserreich Aleksander II;x
+9523010;Head of State;N.K.V. Michael I Petrovic-Njegos;1936;1964;1999;SC;Popular Figurehead;High;michaelpetronje kai;x
+9523011;Head of State;N.K.V. Danilo I Petrovic-Njegos;1936;1964;1999;FA;Autocratic Charmer;High;M544011;x
+9523012;Head of State;N.K.V. Michael I Petrovic-Njegos;1936;1964;1999;FA;Autocratic Charmer;High;michaelpetronje kai;x
+9523013;Head of State;N.K.V. Danilo I Petrovic-Njegos;1936;1964;1999;SC;Popular Figurehead;High;M544011;x
+9523014;Head of State;Petar Bojovic;1936;1964;1999;FA;Resigned Generalissimo;High;kaiserreich Bojovic;x
+9523015;Chief of Army;Petar Bojovic;1936;1964;1999;FA;Static Defence Doctrine;Medium;kaiserreich Bojovic;x

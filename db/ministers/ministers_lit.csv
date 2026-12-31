@@ -157,3 +157,86 @@ LIT;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 140217;Chief of Navy;Arvydas Pocius;1985;2020;2020;ML;Indirect Approach Doctrine;Very High;LIT5;X
 140218;Chief of Air Force;Arvydas Pocius;1985;2020;2020;ML;Army Aviation Doctrine;Very High;LIT5;X
 140219;Head of State;H.M. Mindaugas III;1985;2020;2020;SC;Insignificant Layman;High;LIT6;X
+9510794;Head of State;J.K.D. Mindaugaas III;1936;1964;1999;FA;German Aristocrat;High;kaiserreich mindaugasiii;X
+9510795;Chief of Navy;Antanas Kaskelis;1936;1944;1999;FA;Merchant Navy Focus;High;LAntanas_Kaskelis;X
+9510796;Head of State;Antanas Smetona;1940;1964;1999;PA;Benevolent Gentleman;High;unknownminister;X
+9510797;Head of Government;Pranciskus Misiunas;1938;1964;1999;NS;Happy Amateur;High;unknownminister;X
+9510798;Head of Government;Kazimiera Zilenskiene;1945;1964;1999;PA;Flamboyant Tough Guy;High;unknownminister;X
+9510799;Head of Government;J.K.D. Mindaugas III;1938;1964;1999;FA;Backroom Backstabber;High;kaiserreich mindaugasiii;X
+9510800;Head of Government;Justas Paleckis;1936;1964;1999;SD;Smiling Oilman;High;M28021;X
+9510801;Foreign Minister;Karolis Vinewicius;1945;1964;1999;PA;Iron Fisted Brute;Medium;unknownminister;X
+9510802;Foreign Minister;Karolis Didziulis-Grosmanas;1941;1964;1999;ST;The Cloak N Dagger Schemer;Medium;unknownminister;X
+9510803;Minister of Armament;Vincentas Latozaitis;1940;1964;1999;NS;Strategic Air Proponent;Medium;unknownminister;X
+9510804;Chief of Staff;Povilas Plechavicius;1936;1970;1999;NS;School of Manoeuvre;Medium;M28155;X
+9510805;Minister of Armament;Antanas Sanirka;1945;1964;1999;ST;Air to Sea Proponent;Medium;unknownminister;X
+9510806;Minister of Security;Jurgis Vintelaichus;1940;1964;1999;PA;Crooked Kleptocrat;Medium;unknownminister;X
+9510807;Minister of Security;Mecislovas Reinys;1945;1964;1999;PA;Efficient Sociopath;Medium;unknownminister;X
+9510808;Head of Military Intelligence;Kazimiera Zilenskiene;1941;1964;1999;PA;Industrial Specialist;High;unknownminister;X
+9510809;Head of Military Intelligence;Juozas Maciunas;1936;1964;1999;SC;Political Specialist;Medium;unknownminister;X
+9510810;Head of Military Intelligence;Antanas Ceponis;1945;1964;1999;SC;Dismal Enigma;Medium;unknownminister;X
+9510811;Head of Military Intelligence;Vincentas Leskys;1938;1964;1999;ST;Industrial Specialist;Medium;unknownminister;X
+9510812;Minister of Armament;Juoza Barzda-Bradauskas;1938;1964;1999;SC;Infantry Proponent;Medium;unknownminister;X
+9510813;Chief of Staff;Vincas Vitkauskas;1939;1965;1999;LE;School of Manoeuvre;High;LVincas_Vitkauskas;X
+9510814;Chief of Army;Albinas Cepas-Cepauskas;1938;1964;1999;LE;Decisive Battle Doctrine;Medium;unknownminister;X
+9510815;Chief of Army;Povilas Plechavicius;1936;1970;1999;NS;Doctrine of Autonomy;Medium;M28155;X
+9510816;Chief of Army;Vincas Vitkauskas;1938;1964;1999;LE;Elastic Defence Doctrine;High;LVincas_Vitkauskas;X
+9510817;Chief of Army;Feliksas Baltusis-Zemaitis;1940;1964;1999;ST;Guns and Butter Doctrine;Medium;LFeliksas_Baltusis-Zemaitis;X
+9510818;Chief of Navy;Adomas Daugirdas;1936;1970;1999;SC;Indirect Approach Doctrine;Medium;LAdomas_Daugirdas;X
+9510819;Chief of Navy;Teodoras Daukantas;1936;1960;1999;FA;Coastal Defence Doctrine;High;LTeodoras_Daukantas;X
+9510820;Chief of Navy;Povilas Labanauskas;1946;1970;1999;PA;Decisive Naval Battle Doctrine;Medium;LPovilas_Julius_Labanauskas;X
+9510821;Chief of Air Force;Jurgis Kovas;1940;1970;1999;LE;Air Superiority Doctrine;High;LJurgis_Kovas;X
+9510822;Chief of Air Force;Jonas Liorentas;1940;1970;1999;SC;Army Aviation Doctrine;High;LJonas_Liorentas;X
+9510823;Minister of Security;Aleksandras Guzevicius;1941;1970;1999;ST;Secret Police Chief;Medium;unknownminister;X
+9510824;Chief of Air Force;Vaclovas Zukas;1942;1970;1999;SD;Vertical Envelopment Doctrine;Medium;LVaclovas_Zukas;X
+9510825;Head of State;Oskaras Milasius;1936;1964;1999;SC;Die-hard Reformer;High;kaiserreich oscarmilosz;X
+9510826;Head of Government;Oskaras Milasius;1936;1964;1999;SC;Silent Workhorse;High;kaiserreich oscarmilosz;X
+9510827;Foreign Minister;Oskaras Milasius;1936;1939;1999;SC;Biased Intellectual;Medium;kaiserreich oscarmilosz;X
+9510828;Head of State;The Tsar Of All Russians;1936;1964;1999;SC;Popular Figurehead;High;unknownminister;X
+9510829;Head of State;The Tsar Of All Russians;1936;1964;1999;PA;Popular Figurehead;High;unknownminister;X
+9510830;Head of State;Under Russian protectorate;1936;1964;1999;PA;Weary Stiffneck;High;rusprotectorate;X
+9510831;Head of State;Under Russian protectorate;1936;1964;1999;SC;Weary Stiffneck;High;rusprotectorate;X
+9510832;Head of State;Vincas Mickevecius;1936;1964;1999;PA;Weary Stiffneck;High;LitMickevicius;X
+9510833;Head of Government;Vincas Mickevecius;1936;1964;1999;PA;Backroom Backstabber;Very High;LitMickevicius;X
+9510834;Head of Government;Vincas Mickevecius;1936;1964;1999;SC;Backroom Backstabber;Very High;LitMickevicius;X
+9510835;Foreign Minister;Kazys Bizauskas;1936;1964;1999;SC;Biased Intellectual;Very High;kai_litkaszbz;X
+9510836;Head of Government;Mykolas Birziska;1936;1964;1999;ML;Backroom Backstabber;Very High;kai_litmklsbrz;X
+9510837;Minister of Armament;Vytautas Petrulis;1936;1964;1999;PA;Laissez-Faire Capitalist;Very High;kai_litvtspr;X
+9510838;Foreign Minister;Vladas Pozela;1936;1964;1999;SD;Ideological Crusader;Very High;kai_litvldspzl;X
+9510839;Minister of Armament;Jeronimas Pleckaitis;1936;1964;1999;SD;Resource Industrialist;Very High;kai_litjrnmplct;X
+9510840;Minister of Security;Juozas Paplauskas;1936;1964;1999;SD;Man of the People;Very High;kai_litjzspp;X
+9510841;Head of Military Intelligence;Vladas Sirutavicius;1936;1964;1999;SD;Industrial Specialist;Very High;kai_litvldssr;X
+9510842;Head of State;J.K.D. Mindaugaas III;1936;1964;1999;SC;German Aristocrat;High;kaiserreich mindaugasiii;X
+9510843;Head of Government;Jonas Pakalka;1939;1964;1999;SD;Political Protege;Very High;kai_litjnspklk;X
+9510844;Minister of Armament;Jackus Sondeckis;1939;1964;1999;SD;Laissez-Faire Capitalist;Very High;kai_litjcksson;X
+9510845;Foreign Minister;Kipras Bielinis;1936;1964;1999;SD;Biased Intellectual;Very High;kai_litkprsbilns;X
+9510846;Minister of Security;Vladas Nagius-Nagevicius;1936;1954;1999;SC;Health and Safety;High;MVladas_Nagius-Nagevicius;X
+9510847;Minister of Armament;Juozas Matulis;1940;1970;1999;SC;Theoretical Scientist;High;MJuozas_Matulis;X
+9510848;Minister of Armament;Juozas Grigiskis;1936;1964;1999;PA;Air Superiority Proponent;High;MJuozas_Grigiskis;X
+9510849;Minister of Armament;Antanas Gustaitis;1936;1964;1999;FA;Air to Ground Proponent;Medium;L130033;X
+9510850;Chief of Air Force;Ceslovas Januskevicius;1936;1970;1999;ML;Naval Aviation Doctrine;High;LCeslovas_Januskevicius;X
+9510851;Chief of Air Force;Antanas Maciuika;1938;1970;1999;FA;Air Superiority Doctrine;High;LAntanas_Maciuika;X
+9510852;Chief of Air Force;Petras Masys;1941;1970;1999;LE;Army Aviation Doctrine;High;LPetras_Masys;X
+9510853;Chief of Air Force;Juozas Narakas;1936;1970;1999;NS;Air Superiority Doctrine;High;LJuozas_Narakas;X
+9510854;Head of Military Intelligence;Leonardas Peseckas;1936;1970;1999;PA;Technical Specialist;High;LLeonardas_Peseckas;X
+9510855;Chief of Air Force;Ignas Sesplaukis;1936;1970;1999;SC;Vertical Envelopment Doctrine;High;LIgnas_Sesplaukis;X
+9510856;Chief of Staff;Stasys Dirmantas;1936;1970;1999;ML;School of Fire Support;High;LStasys_Dirmantas;X
+9510857;Chief of Army;Zenonas Gerulaitis;1937;1964;1999;SL;Guns and Butter Doctrine;High;LZenonas_Gerulaitis;X
+9510858;Chief of Army;Vladas Karvelis;1938;1970;1999;ST;Static Defence Doctrine;Medium;unknownminister;X
+9510859;Minister of Armament;Petras Kubiliunas;1938;1964;1999;NS;Reformer;Medium;LPetras_Kubiliunas;X
+9510860;Minister of Security;Vladas Miezelis;1938;1970;1999;SL;Compassionate Gentleman;High;LVladas_Miezelis;X
+9510861;Minister of Armament;Klemensas Popeliucka;1938;1958;1999;SC;Administrative Genius;High;LKlemensas_Popeliucka;X
+9510862;Chief of Staff;Stasys Pundzevicius;1939;1970;1999;SC;School of Mass Combat;High;LStasys_Pundzevicius;X
+9510863;Chief of Army;Jonas Sutkus;1936;1964;1999;NS;Guns and Butter Doctrine;High;unknownminister;X
+9510864;Chief of Staff;Adolfas Urbsas;1945;1970;1999;ST;School of Mass Combat;High;unknownminister;X
+9510865;Chief of Staff;Vincas Zilys;1939;1970;1999;LWR;School of Fire Support;High;LVincas_Zilys;X
+9510866;Chief of Army;Antanas Sidabras;1936;1964;1999;PA;Armoured Spearhead Doctrine;High;LAntanas_Sidabras;X
+9510867;Chief of Army;Pranas Grebliauskas;1939;1964;1999;SD;Armoured Spearhead Doctrine;High;LPranas_Grebliauskas;X
+9510868;Chief of Staff;Vytautas Bulvicius;1941;1970;1999;ML;School of Defence;High;LVytautas_Bulvicius;X
+9510869;Chief of Army;Vytautas Bulvicius;1941;1970;1999;ML;Decisive Battle Doctrine;High;LVytautas_Bulvicius;X
+9510870;Chief of Staff;Vincentas Zaliaduonis;1943;1970;1999;ML;Commando Doctrine Staff;High;LVincentas_Zaliaduonis;X
+9510871;Chief of Army;Vincentas Zaliaduonis;1943;1970;1999;ML;Doctrine of Autonomy;High;LVincentas_Zaliaduonis;X
+9510872;Chief of Army;Kazys Tallat-Kelpsa;1935;1968;1999;SC;Old Cavalry General;High;L130020;X
+9510873;Chief of Navy;Juozas Tamosauskas;1940;1965;1999;SC;Riverine Warfare Doctrine;High;LJuozas_Tamosauskas;X
+9510874;Minister of Armament;Vytautas Andrius Graiciunas;1938;1968;1999;ML;Administrative Genius;High;MVytautas_Andrius_Graiciunas;X
+9510875;Minister of Armament;Martynas Ycas;1936;1941;1999;SC;Industrialiser;High;MMartynas_Ycas;X
+9510876;Minister of Armament;Jonas Vailokaitis;1936;1956;1999;SC;Mixed Economy;High;M28063;X

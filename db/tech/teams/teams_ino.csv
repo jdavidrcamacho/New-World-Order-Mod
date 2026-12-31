@@ -8,3 +8,13 @@ INO;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 270007;Indonesian Navy Training Grounds;T10402;2;1900;2000;small_taskforce_tactics;naval_training;centralized_execution;seamanship;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 2700000;Badan Koordinasi Intelijen Negara;T2700000;4;1946;2011;rt_user_2;training;individual_courage;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 2700001;Indonesian Aerospace;T2700001;6;1976;2011;rt_user_1;aeronautics;avionics;bomber_design;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000643;NIVB;TINONIVB;3;1940;1946;aeronautics;fighter_design;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000644;MARINA;TINOMARINA;3;1939;1945;naval_engineering;naval_artillery;electronics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000645;Artillerie Constructie Winkel;TINOARTCW;4;1930;1950;artillery;mechanics;general_equipment;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000646;Bataafse Petroleum Maatschappij;T_INO_Bataafse_Petroleum;4;1930;1957;chemistry;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000647;KNIL;TINOKNIL;2;1930;1945;small_unit_tactics;large_unit_tactics;centralized_execution;decentralized_execution;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000648;LAPAN;TINOLAPAN;3;1962;2000;rocketry;aeronautics;mechanics;mathematics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000649;IPTN;TINOIPTN;3;1946;2000;aeronautics;fighter_design;bomber_design;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000650;PAL;TINOPAL;4;1945;2000;naval_engineering;naval_artillery;submarine_design;electronics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000651;PSM;TINOPSM;6;1950;2000;artillery;mechanics;general_equipment;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000652;Sukarno;TINOSukarno;5;1943;2000;management;industrial_engineering;centralized_execution;individual_courage;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

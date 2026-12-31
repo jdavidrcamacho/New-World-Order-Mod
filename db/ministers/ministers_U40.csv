@@ -11,3 +11,49 @@ U40;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 1015009;Chief of Army;Walter Braemer;1933;1964;1999;NS;Armoured Spearhead Doctrine;Very High;7205;X
 1015010;Chief of Navy;Erich Raeder;1933;1964;1999;NS;Decisive Naval Battle Doctrine;High;2642;X
 1015011;Chief of Air Force;Hermann Göring;1933;1964;1999;NS;The Iron Knight;Very High;2643;X
+9520798;Head of State;Sultan Mohamoud Ali Shire;1936;1964;1999;PA;Pig-headed Isolationist;Very High;U40_Mohamoud Ali Shire;X
+9520799;Head of Government;Abdallah al-Qutbi;1936;1964;1999;PA;Spiritual Leader;Very High;U40_Abdallah al-Qutbi;X
+9520800;Foreign Minister;Ali Yusuf Kenadid;1936;1964;1999;PA;Apologetic Clerk;Very High;U40_Ali Yusuf Kenadid;X
+9520801;Minister of Armament;Osman Yusuf Kenadid;1936;1964;1999;PA;Planned Economy Proponent;Very High;U40_Osman Yusuf Kenadid;X
+9520802;Minister of Security;Abdurahman Sheikh Nuur;1936;1964;1999;PA;Compassionate Gentleman;Medium;unknown;X
+9520803;Head of Military Intelligence;Hasna Doreh;1936;1964;1999;PA;Dismal Enigma;Very High;unknown;X
+9520804;Chief of Staff;Osman Mahamuud;1936;1964;1999;PA;School of Fire Support;Very High;U40_Osman Mahamuud;X
+9520805;Chief of Army;Osman Mahamuud;1936;1964;1999;PA;Elastic Defence Doctrine;Medium;U40_Osman Mahamuud;X
+9520806;Chief of Navy;Sultan Olol Dinle;1936;1964;1999;PA;Base Control Doctrine;Very High;U40_Olol Dinle;X
+9520807;Chief of Air Force;Sultan Olol Dinle;1936;1964;1999;PA;Naval Aviation Doctrine;Very High;U40_Olol Dinle;X
+9520808;Head of State;Abdulahi Issa Mohamud;1944;1964;1999;SC;Popular Figurehead;High;unknownminister;X
+9520809;Head of State;Sir Arthur Lawrance;1939;1964;1999;SL;Barking Buffoon;High;unknownminister;X
+9520810;Head of Government;Herbert Pike-Pease;1939;1964;1999;SL;Political Protege;High;unknownminister;X
+9520811;Foreign Minister;Enrico Anzelotti;1944;1964;1999;SC;The Cloak N Dagger Schemer;High;unknownminister;X
+9520812;Foreign Minister;Sir Douglas Hall;1939;1964;1999;SL;Great Compromiser;High;unknownminister;X
+9520813;Foreign Minister;Mohammed Haji Egal;1945;1964;1999;SL;Iron Fisted Brute;High;unknownminister;X
+9520814;Minister of Armament;Graeme Sinclair-Lockhart;1939;1964;1999;SL;Resource Industrialist;Medium;unknownminister;X
+9520815;Minister of Armament;Gabaar Baaka;1945;1964;1999;SL;Tank Proponent;Medium;unknownminister;X
+9520816;Minister of Security;Leslie Sandford;1939;1964;1999;SL;Crime Fighter;Medium;unknownminister;X
+9520817;Minister of Security;Dr. Rashid Ali Shermake;1945;1964;1999;SL;Compassionate Gentleman;Medium;unknownminister;X
+9520818;Head of Military Intelligence;Francesco Caroselli;1944;1964;1999;SC;Political Specialist;Medium;M575021;X
+9520819;Head of Military Intelligence;Henry E. Fitzalan-Howard;1939;1964;1999;SL;Logistics Specialist;Medium;M575022;X
+9520820;Head of Military Intelligence;Gerald Fisher;1944;1964;1999;SL;Industrial Specialist;Medium;M575023;X
+9520821;Chief of Staff;A.L.W. Soames;1939;1964;1999;SL;School of Manoeuvre;Medium;unknownminister;X
+9520822;Chief of Army;Richard McCreery;1939;1964;1999;SL;Armoured Spearhead Doctrine;Medium;unknownminister;X
+9520823;Chief of Army;Muhammed Siad Barre;1945;1964;1999;SL;Guns and Butter Doctrine;Medium;M575026;X
+9520824;Chief of Navy;Harold Burrogh;1939;1964;1999;SL;Indirect Approach Doctrine;Medium;unknownminister;X
+9520825;Chief of Air Force;Robert Oxland;1939;1964;1999;SL;Vertical Envelopment Doctrine;Medium;unknownminister;X
+9520826;Head of State;Under German administration;1963;1964;1999;PA;Weary Stiffneck;High;kai_gercoladmi;X
+9520827;Head of State;Under German administration;1963;1964;1999;SC;Weary Stiffneck;High;kai_gercoladmi;X
+9520828;Head of State;Yasin Haji Osman Sharmarke;1936;1970;1999;SD;Stern Imperialist;Very High;U40_Yasin Haji Osman Sharmarke;X
+9520829;Head of Government;Aden Abdullah Osman Daar;1936;1970;1999;SD;Ambitious Union Boss;Very High;U40_Aden Abdullah Osman Daar;X
+9520830;Foreign Minister;Haji Bashir Ismail Yusuf;1936;1970;1999;SD;Great Compromiser;Very High;U40_Haji Bashir Ismail Yusuf;X
+9520831;Head of State;Under Russian protectorate;1963;1964;1999;PA;Weary Stiffneck;High;rusprotectorate;X
+9520832;Head of State;Under Russian protectorate;1963;1964;1999;SC;Weary Stiffneck;High;rusprotectorate;X
+9520833;Head of State;Rodolfo Graziani;1963;1964;1999;FA;Insignificant Layman;High;unknownminister;x
+9520834;Head of Government;Ruggero Santini;1936;1964;1999;PA;old airmarshal;High;unknownminister;x
+9520835;Foreign Minister;Enrico Martini;1963;1964;1999;FA;Ideological Crusader;High;unknownminister;x
+9520836;Minister of Armament;Giovanni Fornari;1963;1964;1999;FA;Military Entrepreneur;Medium;unknownminister;x
+9520837;Minister of Security;Carlo de Simone;1963;1964;1999;FA;Back Stabber;Medium;unknownminister;x
+9520838;Head of Military Intelligence;Gustavo Pesenti;1963;1964;1999;FA;Dismal Enigma;Medium;unknownminister;x
+9520839;Chief of Staff;Raffaele Orlando;1963;1964;1999;PA;School of Fire Support;Medium;unknownminister;x
+9520840;Chief of Army;Federico Romero;1963;1964;1999;PA;Elastic Defence Doctrine;Medium;unknownminister;x
+9520841;Chief of Navy;Lorenzo Gasparri;1963;1964;1999;PA;Decisive Naval Battle Doctrine;Medium;unknownminister;x
+9520842;Chief of Air Force;Ernesto di Ferro;1963;1964;1999;PA;Naval Aviation Doctrine;Medium;unknownminister;x
+9520843;Head of State;Under Italian Administration;1936;1964;1999;PA;Stern Imperialist;Very High;LBY_under_italian_protection;x

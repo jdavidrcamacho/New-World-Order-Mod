@@ -122,3 +122,74 @@ AFG;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 155230;Chief of Navy;Burhanuddin Rabbani;1980;2013;2013;PA;Indirect Approach Doctrine;Very High;AFG6;X
 155231;Chief of Air Force;Burhanuddin Rabbani;1980;2013;2013;PA;Army Aviation Doctrine;Very High;AFG6;X
 155232;Head of State;H.M. Muhammed Zahir;1980;2007;2008;PA;Benevolent Gentleman;Very High;2138;X
+9500000;Head of Government;Muhammed Hashim;1936;1964;1999;PA;Happy Amateur;High;M54002;X
+9500001;Minister of Armament;Abdul Majid Zabuli;1936;1964;1999;PA;Bank President;High;AFG_abdul_majid_zabuli;X
+9500002;Minister of Security;Muhammed Hashim;1936;1964;1999;PA;Secret Police Chief;Medium;M54002;X
+9500003;Chief of Navy;Muhammed Zahir;1936;1964;1999;PA;Indirect Approach Doctrine;Medium;M54001;X
+9500004;Chief of Staff;Malik Habibullah Kalakani;1936;1964;1999;NS;School of Mass Combat;High;AFGHab;X
+9500005;Minister of Security;Inayatullah Khan Seraj;1936;1964;1999;PA;Silent Lawyer;Very High;AFGIna;X
+9500006;Head of Government;Shah Mahmud Khan;1939;1964;1999;PA;Political Protege;High;AFG_Shah Mahmud Khan;X
+9500007;Head of Military Intelligence;Abdul Hadi Dawai;1937;1964;1999;PA;Political Specialist;High;AFGDaw;X
+9500008;Foreign Minister;Amanullah Khan;1939;1964;1999;FA;Ideological Crusader;Low;AFGAma;X
+9500009;Foreign Minister;Mohammed Daoud;1939;1970;1999;FA;Great Compromiser;Medium;M54007;X
+9500010;Foreign Minister;Ghulam Nabi Charkhi;1936;1964;1999;PA;General Staffer;Medium;AFG_Ghulam Nabi Charkhi;X
+9500011;Head of Government;Abdul Hadi Dawai;1936;1970;1999;PA;Flamboyant Tough Guy;Very High;AFGDaw;X
+9500012;Chief of Staff;Shah Mahmud Khan;1936;1970;1999;PA;School of Defence;Very High;AFG_Shah Mahmud Khan;X
+9500013;Minister of Armament;Shah Mahmud Khan;1936;1970;1999;PA;Keynesian Economy;Very High;AFG_Shah Mahmud Khan;X
+9500014;Foreign Minister;Mohammed Etemadi Khan;1944;1964;1999;PA;The Cloak N Dagger Schemer;Medium;unknownminister;X
+9500015;Minister of Armament;Mohammed Nadir Shah;1936;1964;1999;PA;Reformer;Low;AFGNad;X
+9500016;Chief of Army;Mohammed Nadir Shah;1936;1970;1999;PA;Doctrine of Autonomy;High;AFGNad;X
+9500017;Minister of Armament;Muhammad Nauruz;1936;1970;1999;FA;Planned Economy Proponent;Very High;unknown;X
+9500018;Foreign Minister;Muhammad Nauruz;1936;1970;1999;FA;Iron Fisted Brute;Very High;unknown;X
+9500019;Head of Government;Khalilullah Khalili;1936;1970;1999;NS;Spiritual Leader;Very High;AFG_Khalilullah Khalili;X
+9500020;Minister of Security;Khalilullah Khalili;1936;1970;1999;NS;Man of the People;Very High;AFG_Khalilullah Khalili;X
+9500021;Chief of Army;Mirza Ali Khan;1936;1970;1999;NS;Doctrine of Autonomy;Very High;AFG_Mirza Ali Khan;X
+9500022;Head of Military Intelligence;Mirza Ali Khan;1936;1970;1999;NS;Logistics Specialist;Very High;AFG_Mirza Ali Khan;X
+9500023;Minister of Armament;Habibullah Khan Tarzi;1936;1964;1999;PA;Balanced Budget Economy;High;AFG_Habibullah Khan Tarzi;X
+9500024;Minister of Security;Ali Muhammed Khan;1939;1964;1999;PA;Efficient Sociopath;Medium;unknownminister;X
+9500025;Minister of Security;Muhammed Zahir;1941;1964;1999;PA;Man of the People;Medium;M54001;X
+9500026;Minister of Security;Abdul Majid Zabuli;1945;1964;1999;SL;Health and Safety;High;AFG_abdul_majid_zabuli;X
+9500027;Minister of Security;Asadullah Seraj Khan;1947;1964;1999;SC;Compassionate Gentleman;High;unknownminister;X
+9500028;Head of Military Intelligence;Mohammed Kabir Ludin;1936;1964;1999;PA;Political Specialist;Medium;AFG_Mohammed Kabir Ludin;X
+9500029;Foreign Minister;Mohammed Kabir Ludin;1938;1964;1999;PA;Apologetic Clerk;Medium;AFG_Mohammed Kabir Ludin;X
+9500030;Foreign Minister;Habibullah Khan Tarzi;1939;1964;1999;SC;Biased Intellectual;Very High;AFG_Habibullah Khan Tarzi;X
+9500031;Head of Military Intelligence;Ali Muhammed Khan;1940;1964;1999;PA;Naval Intelligence Specialist;Medium;unknownminister;X
+9500032;Head of Military Intelligence;Abdul Majid Zabuli;1943;1964;1999;SL;Dismal Enigma;High;AFG_abdul_majid_zabuli;X
+9500033;Chief of Staff;Ahmad Ali Khan Solaiman;1936;1964;1999;PA;Commando Doctrine Staff;Medium;AFG_Ahmad Ali Khan Solaiman;X
+9500034;Chief of Staff;Shah Wali Khan;1936;1970;1999;SC;School of Manoeuvre;Medium;M54042;X
+9500035;Chief of Army;Shah Wali Khan;1936;1970;1999;SC;Old Cavalry General;Medium;M54042;X
+9500036;Chief of Army;Ghulam Nabi Charkhi;1942;1964;1999;PA;Elastic Defence Doctrine;Medium;AFG_Ghulam Nabi Charkhi;X
+9500037;Chief of Navy;Muhammed Hashim;1939;1964;1999;PA;Base Control Doctrine;Medium;M54002;X
+9500038;Chief of Navy;Mohammed Etemadi Khan;1943;1964;1999;PA;Indirect Approach Doctrine;Medium;unknownminister;X
+9500039;Chief of Navy;Ali Muhammed Khan;1944;1964;1999;PA;Power Projection Doctrine;Medium;unknownminister;X
+9500040;Head of Government;Shah Wali Khan;1936;1970;1999;PA;Silent Workhorse;Medium;M54042;X
+9500041;Chief of Air Force;Shah Wali Khan;1938;1970;1999;SC;Carpet Bombing Doctrine;Medium;M54042;X
+9500042;Chief of Air Force;Muhammed Zahir;1939;1964;1999;PA;Army Aviation Doctrine;Medium;M54001;X
+9500043;Head of State;HRH Inayatullah Khan Seraj;1936;1964;1999;PA;Autocratic Charmer;High;AFGIna;X
+9500044;Minister of Armament;Mohammed Hashim Maiwandwal;1951;1964;1999;SD;Industrialiser;Medium;unknownminister;X
+9500045;Head of State;HRH Amanullah Khan;1936;1964;1999;FA;Die-hard Reformer;Very High;AFGAma;X
+9500046;Head of Government;Inayatullah Khan Seraj;1936;1964;1999;FA;Happy Amateur;High;AFGIna;X
+9500047;Head of State;Mohammed Nadir Shah;1936;1964;1999;SC;Benevolent Gentleman;High;AFGNad;X
+9500048;Head of State;Malik Habibullah Kalakani;1936;1964;1999;NS;Powerhungry Demagogue;High;AFGHab;X
+9500049;Head of Government;Malik Habibullah Kalakani;1936;1964;1999;NS;Local Tyrant;High;AFGHab;X
+9500050;Head of Government;Mohammed Nadir Shah;1936;1964;1999;SC;Old General;High;AFGNad;X
+9500051;Head of State;Abdul Majid Zabuli;1936;1964;1999;SL;Pig-headed Isolationist;Low;AFG_abdul_majid_zabuli;X
+9500052;Head of Government;Abdul Majid Zabuli;1936;1964;1999;SL;Corporate Suit;Low;AFG_abdul_majid_zabuli;X
+9500053;Minister of Armament;Abdul Majid Zabuli;1936;1964;1999;SL;Bank President;Low;AFG_abdul_majid_zabuli;X
+9500054;Minister of Security;Dada Amir Haider Khan;1936;1964;1999;LE;Man of the People;Low;AFG_dada_amir_haider_khan;X
+9500055;Head of Military Intelligence;Dada Amir Haider Khan;1936;1964;1999;LE;Political Specialist;Low;AFG_dada_amir_haider_khan;X
+9500056;Minister of Armament;Ghulam Mohammad Farhad;1939;1964;1999;SD;Resource Industrialist;Medium;AFG_ghulam_mohammad_farhad;X
+9500057;Foreign Minister;Ghulam Mohammad Farhad;1939;1964;1999;SD;Biased Intellectual;Medium;AFG_ghulam_mohammad_farhad;X
+9500058;Head of State;Mir Gul Khan Nasir;1944;1964;1999;LWR;Stern Imperialist;Low;AFG_gul_khan_nasir;X
+9500059;Head of Government;Mir Gul Khan Nasir;1944;1964;1999;LWR;Happy Amateur;Low;AFG_gul_khan_nasir;X
+9500060;Head of State;Khan Abdul Ghaffar Khan;1936;1964;1999;LWR;Popular Figurehead;Low;AFG_khan_abdul_ghaffar_khan;X
+9500061;Head of Government;Dada Amir Haider Khan;1936;1964;1999;LE;Silent Workhorse;Low;AFG_dada_amir_haider_khan;X
+9500062;Head of Government;Khan Abdul Ghaffar Khan;1936;1964;1999;LWR;Flamboyant Tough Guy;Low;AFG_khan_abdul_ghaffar_khan;X
+9500063;Foreign Minister;Mohammed Hashim Maiwandwal;1949;1964;1999;SD;Great Compromiser;Medium;unknownminister;X
+9500064;Head of Government;Nur Muhammad Taraki;1947;1964;1999;ST;Silent Workhorse;Low;AFG_nur_muhammad_taraki;X
+9500065;Foreign Minister;Abdul Hadi Dawai;1936;1964;1999;PA;Great Compromiser;Medium;AFGDaw;X
+9500066;Minister of Armament;Ahmad Ali Khan Solaiman;1936;1970;1999;PA;Military Entrepreneur;Very High;AFG_Ahmad Ali Khan Solaiman;X
+9500067;Chief of Staff;Oskar von Niedermayer;1920;1950;1999;PA;School of Fire Support;High;LOskar_von_Niedermayer;X
+9500068;Chief of Army;Oskar von Niedermayer;1920;1950;1999;PA;Decisive Battle Doctrine;High;LOskar_von_Niedermayer;X
+9500069;Head of Military Intelligence;Oskar von Niedermayer;1920;1950;1999;PA;Logistics Specialist;High;LOskar_von_Niedermayer;X
+9500070;Chief of Navy;Kurt Wagner;1920;1950;1999;PA;Merchant Navy Focus;High;LKurt_Albert_Wagner;X

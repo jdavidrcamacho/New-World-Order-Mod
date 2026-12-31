@@ -22,3 +22,11 @@ AUS;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 115021;Theresianische Militärakademie;100032;5;1751;2000;training;individual_courage;infantry_focus;small_unit_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 1150000;Heeresnachrichtenamt;T1150000;5;1945;2013;rt_user_2;training;individual_courage;small_unit_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;X
 1150001;Glock Ges.m.b.H.;T1150001;6;1963;2000;rt_user_3;general_equipment;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000248;Hirtenberger-Hopfner Flugzeugfabrik;T_AUS_Hirtenberger-Hopfner;5;1920;2000;aeronautics;fighter_design;general_equipment;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000249;Cantieri Navali Triestino;kaiserreich_hajo;4;1908;1945;naval_engineering;naval_artillery;submarine_design;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000250;Zbrojovka Brno;T64089;6;1918;2000;artillery;general_equipment;munitions;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000251;Hirtenberger Patronen-Fabrik;T_AUS_Wollersdorfer_Werke;6;1897;2000;mechanics;chemistry;general_equipment;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000252;Pharmabüro Bayer;Bayerlog_KR;5;1927;2000;medicine;chemistry;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000253;Sigismund Schilhawsky von Bahnbrück;T_AUS_Sigismund_von_Bahnbruck;6;1932;1937;small_unit_tactics;large_unit_tactics;infantry_focus;combined_arms_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000254;Anselm Franz;T_AUS_Anselm_Franz;6;1939;2000;rocketry;aeronautics;mechanics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000255;Lohner-Bartini Werke;T_AUS_Bartini_Stal7;5;1923;2000;aeronautics;fighter_design;bomber_design;mechanics;munitions;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;x

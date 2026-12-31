@@ -98,3 +98,47 @@ DOM;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 320219;Head of Government;Carlos Morales Troncoso;1986;2020;2020;SC;Happy Amateur;Medium;M320219;X
 320220;Head of State;Salvador Jorge Blanco;1985;2013;2013;SD;Weary Stiffneck;Very High;DOM1;X
 320221;Head of Government;Salvador Jorge Blanco;1985;2013;2013;SD;Naive Optimist;Very High;DOM1;X
+9505258;Head of State;Frank Felix Miranda;1936;1964;1999;LWR;Popular Figurehead;High;unknownminister;x
+9505259;Head of Government;Mario Imbert McGregor;1960;1964;1999;ML;Corporate Suit;High;unknownminister;x
+9505260;Foreign Minister;Antonio Leyba Pou;1938;1964;1999;PA;Ideological Crusader;Medium;unknownminister;x
+9505261;Minister of Armament;Francisco Cutricos;1936;1964;1999;ML;Corrupt Kleptocrat;Low;unknownminister;x
+9505262;Minister of Armament;Mario Imbert McGregor;1960;1964;1999;ML;Resource Industrialist;Medium;unknownminister;x
+9505263;Minister of Security;Antonio Leyba Pou;1938;1964;1999;PA;Man of the People;Medium;unknownminister;x
+9505264;Head of Military Intelligence;Mario Imbert McGregor;1960;1964;1999;ML;Dismal Enigma;Medium;unknownminister;x
+9505265;Chief of Staff;Jesus da Costa-Ruiz;1938;1964;1999;SC;School of Mass Combat;Medium;unknownminister;x
+9505266;Chief of Staff;Victor Vinas Roman;1936;1964;1999;ML;School of Fire Support;Medium;unknownminister;x
+9505267;Chief of Army;Victor Vinas Roman;1936;1964;1999;ML;Decisive Battle Doctrine;Medium;unknownminister;x
+9505268;Chief of Air Force;Frank Felix Miranda;1936;1964;1999;LWR;Naval Aviation Doctrine;Medium;unknownminister;x
+9505269;Head of State;Juan Bosch;1939;1964;1999;SD;Die-hard Reformer;High;unknownminister;x
+9505270;Head of Government;Jesus de Galindez;1936;1964;1999;ML;Flamboyant Tough Guy;High;unknownminister;x
+9505271;Minister of Armament;Enrique Mirabal;1936;1964;1999;SL;Laissez-Faire Capitalist;Low;DOM_mirabal;x
+9505272;Head of Military Intelligence;Porfirio Rubirosa;1939;1964;1999;PA;Dismal Enigma;High;DOM_rubirosa;x
+9505273;Foreign Minister;Porfirio Rubirosa;1939;1964;1999;PA;The cloak n dagger schemer;High;DOM_rubirosa;x
+9505274;Head of State;Jose Eugenio Kunhardt;1936;1964;1999;LWR;Die-hard Reformer;High;DOM_kunhardt;x
+9505275;Head of Government;Jose Eugenio Kunhardt;1936;1964;1999;LWR;Corporate Suit;High;DOM_kunhardt;x
+9505276;Minister of Armament;Jose Eugenio Kunhardt;1936;1964;1999;LWR;Military Entrepreneur;High;DOM_kunhardt;x
+9505277;Head of State;Filareto Kavernido;1936;1964;1999;LE;Popular Figurehead;High;DOM_filareto;x
+9505278;Minister of Security;Filareto Kavernido;1936;1964;1999;LE;Man of the People;High;DOM_filareto;x
+9505279;Head of Government;Jose Ramon Lopez Lora;1936;1964;1999;LWR;Silent Workhorse;High;unknownminister;x
+9505280;Foreign Minister;Jose Ramon Lopez Lora;1936;1964;1999;LWR;Great Compromiser;High;unknownminister;x
+9505281;Head of State;Rafael Estrella Ure?a;1936;1964;1999;SD;Autocratic Charmer;High;DOM_urena;x
+9505282;Foreign Minister;Rafael Estrella Ure?a;1936;1964;1999;SD;Biased Intellectual;High;DOM_urena;x
+9505283;Chief of Staff;Frank Felix Miranda;1936;1964;1999;LWR;School of Psychology;Medium;unknownminister;x
+9505284;Head of Military Intelligence;Ramon Marrero Aristy;1943;1964;1999;LE;Political Specialist;High;DOM_marrero;x
+9505285;Head of Government;Hector Porfirio Quezada;1946;1964;1999;ST;Ambitious Union Boss;High;DOM_hector;x
+9505286;Minister of Security;Hector Porfirio Quezada;1946;1964;1999;ST;Man of the People;High;DOM_hector;x
+9505287;Head of State;Mauricio Baez;1940;1964;1999;LE;Pig-headed Isolationist;High;DOM_baez;x
+9505288;Head of Government;Mauricio Baez;1940;1964;1999;LE;Ambitious Union Boss;High;DOM_baez;x
+9505289;Foreign Minister;Mauricio Baez;1940;1964;1999;LE;Iron fisted brute;High;DOM_baez;x
+9505290;Head of State;Felix Evaristo Mejia;1936;1964;1999;SD;Benevolent Gentleman;High;DOM_mejia;x
+9505291;Head of Government;Felix Evaristo Mejia;1936;1964;1999;SD;Flamboyant Tough Guy;High;DOM_mejia;x
+9505292;Foreign Minister;Felix Evaristo Mejia;1936;1964;1999;SD;Ideological Crusader;High;DOM_mejia;x
+9505293;Foreign Minister;Tomas Baez Diaz;1939;1964;1999;LWR;Apologetic Clerk;High;DOM_diaz;x
+9505294;Head of Military Intelligence;Tomas Baez Diaz;1939;1964;1999;LWR;Political Specialist;High;DOM_diaz;x
+9505295;Minister of Security;Tomas Baez Diaz;1939;1964;1999;LWR;Crime Fighter;High;DOM_diaz;x
+9505296;Minister of Armament;Ercilia Pepin;1936;1964;1999;SD;Laissez-Faire Capitalist;Low;DOM_pepin;x
+9505297;Minister of Armament;Antonio de la Maza;1942;1964;1999;SD;Administrative Genius;Low;DOM_maza;x
+9505298;Chief of Army;Juan Tomas Diaz;1936;1964;1999;LWR;Decisive Battle Doctrine;Low;DOM_juan;x
+9505299;Chief of Staff;Juan Tomas Diaz;1936;1964;1999;LWR;School of Defence;Low;DOM_juan;x
+9505300;Minister of Armament;Juan Tomas Diaz;1936;1964;1999;LWR;Infantry Proponent;Low;DOM_juan;x
+9505301;Head of State;Fredi Valdez;1940;1964;1999;LE;Stern Imperialist;High;unknown;x

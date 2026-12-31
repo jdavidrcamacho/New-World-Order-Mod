@@ -34,7 +34,7 @@ deathdate = { day = 29 month = december year = 1999 }
 	action_a = {
 		command = { type = setflag which = SOV_Aggresion_Scandanavia }
 		command = { type = ai which = "switch/SOV_Aggression_Scandanavia.ai" }
-		command = { type = ai which = "Air_Ground.ai" }
+		command = { type = ai which = "air_ground.ai" }
 	}
 }
 
@@ -70,7 +70,7 @@ deathdate = { day = 29 month = december year = 1999 }
 	action_a = {
 		command = { type = setflag which = SOV_Aggresion_Europe }
 		command = { type = ai which = "switch/SOV_Aggression_EasternEurope.ai" }
-		command = { type = ai which = "Air_Ground.ai" }
+		command = { type = ai which = "air_ground.ai" }
 	}
 }
 
@@ -107,7 +107,7 @@ deathdate = { day = 29 month = december year = 1999 }
 	action_a = {
 		command = { type = setflag which = SOV_Aggresion_Europe }
 		command = { type = ai which = "switch/SOV_Aggression_Baklans.ai" }
-		command = { type = ai which = "Air_Ground.ai" }
+		command = { type = ai which = "air_ground.ai" }
 	}
 }
 ################
@@ -140,7 +140,7 @@ deathdate = { day = 29 month = december year = 1999 }
 	action_a = {
 		command = { type = setflag which = SOV_Aggresion_Europe }
 		command = { type = ai which = "switch/SOV_Aggression_Baklans.ai" }
-		command = { type = ai which = "Air_Ground.ai" }
+		command = { type = ai which = "air_ground.ai" }
 	}
 }
 
@@ -176,7 +176,7 @@ deathdate = { day = 29 month = december year = 1999 }
 	action_a = {
 		command = { type = setflag which = SOV_Aggresion_Europe }
 		command = { type = ai which = "switch/SOV_Aggression_WesternEurope.ai" }
-		command = { type = ai which = "Air_Ground.ai" }
+		command = { type = ai which = "air_ground.ai" }
 	}
 }
 
@@ -209,7 +209,7 @@ deathdate = { day = 29 month = december year = 1999 }
 	action_a = {
 		command = { type = setflag which = SOV_Aggresion_Europe }
 		command = { type = ai which = "switch/SOV_Aggression_WesternEurope.ai" }
-		command = { type = ai which = "Air_Ground.ai" }
+		command = { type = ai which = "air_ground.ai" }
 	}
 }
 ################
@@ -242,7 +242,7 @@ deathdate = { day = 29 month = december year = 1999 }
 	action_a = {
 		command = { type = setflag which = SOV_Aggresion_Europe }
 		command = { type = ai which = "switch/SOV_Aggression_EasternEurope.ai" }
-		command = { type = ai which = "Air_Ground.ai" }
+		command = { type = ai which = "air_ground.ai" }
 	}
 }
 ################
@@ -276,7 +276,7 @@ deathdate = { day = 29 month = december year = 1999 }
 	action_a = {
 		command = { type = setflag which = SOV_Aggresion_Europe }
 		command = { type = ai which = "switch/SOV_Aggression_WesternEurope.ai" }
-		command = { type = ai which = "Air_Ground.ai" }
+		command = { type = ai which = "air_ground.ai" }
 	}
 }
 
@@ -313,7 +313,7 @@ deathdate = { day = 29 month = december year = 1999 }
 		command = { type = setflag which = SOV_Aggresion_Europe }
 		command = { type = setflag which = SOV_Aggresion_MiddleEast }
 		command = { type = ai which = "switch/SOV_Aggression_WesternEurope.ai" }
-		command = { type = ai which = "Air_Ground.ai" }
+		command = { type = ai which = "air_ground.ai" }
 	}
 }
 
@@ -348,7 +348,7 @@ deathdate = { day = 29 month = december year = 1999 }
 	action_a = {
 		command = { type = setflag which = SOV_Aggresion_Asia }
 		command = { type = ai which = "switch/SOV_Aggression_China.ai" }
-		command = { type = ai which = "Air_Ground.ai" }
+		command = { type = ai which = "air_ground.ai" }
 		command = { type = sleepevent which = 2011022 }
 	}
 }
@@ -378,7 +378,7 @@ deathdate = { day = 29 month = december year = 1999 }
 	action_a = {
 		command = { type = setflag which = SOV_Aggresion_Asia }
 		command = { type = ai which = "switch/SOV_Aggression_China.ai" }
-		command = { type = ai which = "Air_Ground.ai" }
+		command = { type = ai which = "air_ground.ai" }
 		command = { type = sleepevent which = 2011022 }
 	}
 }
@@ -414,7 +414,7 @@ deathdate = { day = 29 month = december year = 1999 }
 	action_a = {
 		command = { type = setflag which = SOV_Aggresion_Asia }
 		command = { type = ai which = "switch/SOV_Aggression_China.ai" }
-		command = { type = ai which = "Air_Ground.ai" }
+		command = { type = ai which = "air_ground.ai" }
 		command = { type = sleepevent which = 2011022 }
 	}
 }

@@ -122,3 +122,151 @@ MON;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 300205;Head of State;Jambyn Batmönkh;1984;1998;1998;LE;Weary Stiffneck;Very High;MON1;X
 300206;Head of Government;Jambyn Batmönkh;1974;1998;1998;LE;Happy Amateur;Very High;MON1;X
 300207;Head of State;Jumdjaagijn Tsedenbal;1970;1992;1992;ST;Weary Stiffneck;High;M94041;X
+9511752;Head of State;Agdanbuugiyn Amar;1936;1964;1999;SC;Benevolent Gentleman;High;M94001;X
+9511753;Head of Government;Dogijavyn Luvsanshara;1936;1964;1999;FA;Happy Amateur;High;unknownminister;X
+9511754;Foreign Minister;Peljidiyn Genden;1936;1964;1999;FA;Great Compromiser;Very High;unknownminister;X
+9511755;Minister of Armament;Jambyn Lhümbe;1936;1964;1999;FA;Military Entrepreneur;Very High;unknownminister;X
+9511756;Minister of Security;Jamtsangryin Damdinsüren;1936;1964;1999;FA;Efficient Sociopath;Very High;unknownminister;X
+9511757;Head of Military Intelligence;Khorloogiin Choibalsan;1936;1964;1999;ST;Logistics Specialist;Very High;L330002;X
+9511758;Chief of Staff;Chimid;1936;1964;1999;FA;School of Psychology;Very High;unknownminister;X
+9511759;Chief of Army;Chimid;1936;1964;1999;FA;Elastic Defence Doctrine;Very High;unknownminister;X
+9511760;Chief of Navy;V.G. Pyrselov;1936;1964;1999;FA;Riverine Warfare Doctrine;Medium;unknownminister;X
+9511761;Minister of Security;Ulaan Khüü;1944;1964;1999;LWR;Efficient Sociopath;High;MONUla;X
+9511762;Chief of Staff;Andrey S. Bakich;1936;1953;1999;NS;School of Mass Combat;High;MON_Bakich;X
+9511763;Chief of Army;Andrey S. Bakich;1936;1953;1999;NS;Decisive Battle Doctrine;High;MON_Bakich;X
+9511764;Minister of Armament;Andrey S. Bakich;1936;1953;1999;NS;Military Entrepreneur;High;MON_Bakich;X
+9511765;Chief of Staff;Georgiy Yartsev;1936;1958;1999;PA;School of Defence;High;Yartsev;X
+9511766;Chief of Army;Georgiy Yartsev;1936;1958;1999;PA;Elastic Defence Doctrine;High;Yartsev;X
+9511767;Minister of Armament;Georgiy Yartsev;1936;1958;1999;PA;Infantry Proponent;High;Yartsev;X
+9511768;Head of Military Intelligence;Georgiy Yartsev;1936;1958;1999;PA;Logistics Specialist;High;Yartsev;X
+9511769;Chief of Army;Nikolay Kazagrandi;1936;1961;1999;SC;Combat Engineering Doctrine;High;Kazangradi;X
+9511770;Chief of Navy;Nikolay Kazagrandi;1936;1961;1999;SC;Coastal Defence Doctrine;High;Kazangradi;X
+9511771;Chief of Staff;Pavel Papengut;1936;1970;1999;SC;School of Fire Support;High;LPavel_Petrovich_Papengut;X
+9511772;Chief of Army;Pavel Papengut;1936;1970;1999;SC;Decisive Battle Doctrine;High;LPavel_Petrovich_Papengut;X
+9511773;Minister of Armament;Ferdynand Ossendowski;1936;1948;1999;PA;Theoretical Scientist;High;MONOss;X
+9511774;Chief of Air Force;Petr Bessonov;1936;1963;1999;FA;Army Aviation Doctrine;High;Kai_Bessonov;X
+9511775;Chief of Staff;Ilya Baldynov;1945;1970;1999;SC;School of Manoeuvre;High;LIlya_Vasilievich_Baldynov;X
+9511776;Chief of Army;Ilya Baldynov;1945;1970;1999;SC;Old Cavalry General;High;LIlya_Vasilievich_Baldynov;X
+9511777;Head of State;Dansrabilegyin Dogsam;1937;1964;1999;PA;Insignificant Layman;High;unknownminister;X
+9511778;Head of State;Gomgchigryn Bumtsend;1940;1964;1999;NS;Powerhungry Demagogue;High;unknownminister;X
+9511779;Head of State;Buma Tsende;1946;1964;1999;NS;Ruthless Powermonger;High;unknownminister;X
+9511780;Head of Government;Dashiyin Damba;1937;1964;1999;PA;Smiling Oilman;High;unknownminister;X
+9511781;Head of Government;Khorloogiin Choibalsan;1939;1964;1999;ST;Old General;High;unknownminister;X
+9511782;Head of Government;Andrey S. Bakich;1936;1953;1999;NS;Respected War Hero;Very High;MON_Bakich;X
+9511783;Head of Government;Jumdjaagijn Tsedenbal;1942;1964;1999;NS;Corporate Suit;High;unknownminister;X
+9511784;Foreign Minister;Dogijavyn Luvsanshara;1936;1964;1999;FA;Iron Fisted Brute;High;unknownminister;X
+9511785;Foreign Minister;Banzarjavyn Baasanjav;1937;1964;1999;PA;Biased Intellectual;High;unknownminister;X
+9511786;Foreign Minister;Dashiyin Damba;1939;1964;1999;PA;The Cloak N Dagger Schemer;High;unknownminister;X
+9511787;Foreign Minister;Marcel Rosenberg;1940;1964;1999;NS;Biased Intellectual;Very High;unknownminister;X
+9511788;Foreign Minister;Jumdjaagijn Tsedenbal;1941;1964;1999;NS;Iron Fisted Brute;Very High;unknownminister;X
+9511789;Foreign Minister;Khorloogiin Choibalsan;1944;1964;1999;ST;General Staffer;Very High;unknownminister;X
+9511790;Minister of Armament;Tsengubal Badrach;1937;1964;1999;FA;Air to Ground Proponent;Medium;unknownminister;X
+9511791;Minister of Armament;Zalbengryin Sereeter;1939;1964;1999;PA;Theoretical Scientist;Medium;unknownminister;X
+9511792;Minister of Armament;Battur;1940;1964;1999;NS;Air to Sea Proponent;Medium;unknownminister;X
+9511793;Minister of Armament;Khorloogiin Choibalsan;1942;1964;1999;ST;Resource Industrialist;Very High;unknownminister;X
+9511794;Minister of Armament;Jamsrangyin Sambuu;1944;1964;1999;NS;Laissez-Faire Capitalist;High;unknownminister;X
+9511795;Minister of Armament;Gomgchigryn Bumtsend;1946;1964;1999;NS;Military Entrepreneur;Very High;unknownminister;X
+9511796;Minister of Security;Dagva;1936;1964;1999;FA;Prince of Terror;Low;unknownminister;X
+9511797;Minister of Security;Dansrabilegyin Dogsam;1937;1964;1999;PA;Compassionate Gentleman;Medium;unknownminister;X
+9511798;Minister of Security;Buyannmeh;1939;1964;1999;PA;Silent Lawyer;Very Low;unknownminister;X
+9511799;Minister of Security;Dashdoorov;1940;1964;1999;NS;Crooked Kleptocrat;High;unknownminister;X
+9511800;Minister of Security;Jamsrangyin Sambuu;1942;1964;1999;NS;Back Stabber;High;unknownminister;X
+9511801;Minister of Security;Mikhailovna Kollontay;1944;1964;1999;NS;Man of the People;Low;unknownminister;X
+9511802;Minister of Security;Nyambuu;1946;1964;1999;NS;Crime Fighter;High;unknownminister;X
+9511803;Head of Military Intelligence;Dorgijavyn Luvsansambuu;1937;1964;1999;FA;Political Specialist;Medium;unknownminister;X
+9511804;Head of Military Intelligence;Dashnyam;1939;1964;1999;PA;Logistics Specialist;Medium;unknownminister;X
+9511805;Head of Military Intelligence;Nyambuu;1940;1964;1999;NS;Industrial Specialist;High;unknownminister;X
+9511806;Head of Military Intelligence;Dashdorj;1942;1964;1999;NS;Political Specialist;High;unknownminister;X
+9511807;Head of Military Intelligence;Dashzegve;1944;1964;1999;NS;Logistics Specialist;High;unknownminister;X
+9511808;Head of Military Intelligence;Buyannmeh;1946;1964;1999;NS;Naval Intelligence Specialist;Very High;unknownminister;X
+9511809;Chief of Staff;Li Shouxin;1936;1964;1999;PA;School of Mass Combat;Medium;unknownminister;X
+9511810;Chief of Staff;Khorloogiin Choibalsan;1937;1964;1999;ST;School of Manoeuvre;Very High;L330002;X
+9511811;Chief of Staff;Ölziytrygyn Badrak;1939;1964;1999;PA;School of Defence;Very High;unknownminister;X
+9511812;Chief of Staff;Buma Tsende;1940;1964;1999;NS;School of Defence;Very High;unknownminister;X
+9511813;Chief of Army;Li Shouxin;1937;1964;1999;PA;Guns and Butter Doctrine;Medium;unknownminister;X
+9511814;Chief of Army;Ölziytrygyn Badrak;1937;1964;1999;PA;Static Defence Doctrine;Very High;unknownminister;X
+9511815;Chief of Army;Khorloogiin Choibalsan;1936;1964;1999;ST;Guns and Butter Doctrine;Very High;L330002;X
+9511816;Chief of Navy;Haidav;1937;1964;1999;FA;Power Projection Doctrine;Medium;unknownminister;X
+9511817;Chief of Navy;Ganbaatar;1937;1964;1999;PA;Base Control Doctrine;Medium;unknownminister;X
+9511818;Chief of Navy;Gomgchigryn Bumtsend;1940;1964;1999;NS;Base Control Doctrine;Very High;unknownminister;X
+9511819;Chief of Navy;Dashdorj;1942;1964;1999;NS;Indirect Approach Doctrine;High;unknownminister;X
+9511820;Chief of Air Force;Haidav;1937;1964;1999;FA;Army Aviation Doctrine;Medium;unknownminister;X
+9511821;Chief of Air Force;Ganbaatar;1936;1964;1999;PA;Vertical Envelopment Doctrine;Medium;unknownminister;X
+9511822;Chief of Air Force;Gomgchigryn Bumtsend;1942;1964;1999;NS;Vertical Envelopment Doctrine;Very High;unknownminister;X
+9511823;Chief of Air Force;Buyannmeh;1936;1964;1999;NS;Carpet Bombing Doctrine;Very High;unknownminister;X
+9511824;Head of State;Roman Ungern von Sternberg;1936;1964;1999;NS;Mad Baron;Very High;unknownminister;X
+9511825;Head of Military Intelligence;Ignaz Trebitsch-Lincoln;1936;1964;1999;NS;Dismal Enigma;Medium;Kaiserreich Ignaz Trebitsch-Lincoln;X
+9511826;Minister of Armament;Viktor A.F. Polinov;1936;1964;1999;PA;Administrative Genius;Medium;unknownminister;X
+9511827;Chief of Air Force;Piotr Orlov;1936;1964;1999;PA;Army Aviation Doctrine;Medium;unknownminister;X
+9511828;Minister of Security;Kunimu Khan;1937;1964;1999;PA;Compassionate Gentleman;Very High;unknownminister;X
+9511829;Chief of Staff;Roman Ungern von Sternberg;1936;1964;1999;NS;School of Mass Combat;Very High;unknownminister;X
+9511830;Minister of Security;Roman Ungern von Sternberg;1936;1964;1999;NS;Prince of Terror;Very High;Mrus UvS;X
+9511831;Chief of Army;Tögs-Ochiryn Namnansüren;1936;1964;1999;PA;Elastic Defence Doctrine;High;MONTog;X
+9511832;Head of Government;Jalkhanz Khutagt Sodnomyn Damdinbazar;1936;1964;1999;FA;Flamboyant Tough Guy;High;MONDam;X
+9511833;Head of Military Intelligence;Jalkhanz Khutagt Sodnomyn Damdinbazar;1936;1964;1999;FA;Industrial Specialist;High;MONDam;X
+9511834;Chief of Army;Magsarjav;1936;1947;1999;PA;Doctrine of Autonomy;High;MONMar;X
+9511835;Head of State;Yünsiyebü Byambyn Rinchen;1936;1964;1999;SL;Benevolent Gentleman;High;MONYun;X
+9511836;Head of Government;Borjigin Dashdorjiin Natsagdorj;1936;1964;1999;LE;Flamboyant Tough Guy;High;MONBorj;X
+9511837;Minister of Security;7th Changkya Khutukhtu;1936;1964;1999;FA;Man of the People;High;MONChang;X
+9511838;Head of Government;Wu Heling;1936;1964;1999;ML;Naive Optimist;High;MONWu;X
+9511839;Minister of Security;Wu Heling;1936;1964;1999;ML;Silent Lawyer;High;MONWu;X
+9511840;Foreign Minister;Tserendondovyn Navaanneren;1936;1964;1999;LE;Great Compromiser;High;unknownminister;X
+9511841;Head of Military Intelligence;Ulaan Khüü;1936;1970;1999;LWR;Dismal Enigma;High;MONUla;X
+9511842;Chief of Staff;Ulaan Khüü;1944;1970;1999;LWR;School of Mass Combat;High;MONUla;X
+9511843;Minister of Armament;Jamsrangiin Tseveen;1936;1964;1999;SL;Laissez-Faire Capitalist;High;MONJam;X
+9511844;Minister of Armament;Mikhail Diterikhs;1936;1940;1999;NS;Military Entrepreneur;High;MONDit;X
+9511845;Chief of Army;Mikhail Diterikhs;1936;1940;1999;NS;Decisive Battle Doctrine;High;MONDit;X
+9511846;Chief of Air Force;Valentin Veselovsky;1936;1964;1999;FA;Air Superiority Doctrine;High;kai_Veselovsky;X
+9511847;Head of State;The Tsar Of All Russians;1936;1964;1999;SC;Popular Figurehead;High;unknownminister;X
+9511848;Head of State;The Tsar Of All Russians;1936;1964;1999;PA;Popular Figurehead;High;unknownminister;X
+9511849;Head of State;Under Russian protectorate;1936;1964;1999;PA;Weary Stiffneck;High;rusprotectorate;X
+9511850;Head of State;Under Russian protectorate;1936;1964;1999;SC;Weary Stiffneck;High;rusprotectorate;X
+9511851;Head of State;Damdin Sükhbaatar;1936;1964;1999;LE;Ruthless Powermonger;High;M94020;X
+9511852;Head of State;T.K.Z. Genghis Khan II;1936;1964;1999;NS;Mad Baron;Very High;kai_Ungern_Khan;X
+9511853;Foreign Minister;Ivan Serebrennikov;1936;1964;1999;FA;General Staffer;High;kai_Ivan_Serebrennikov;X
+9511854;Minister of Security;Ivan Serebrennikov;1936;1964;1999;FA;Prince of Terror;High;kai_Ivan_Serebrennikov;X
+9511855;Minister of Armament;Ivan Serebrennikov;1936;1964;1999;FA;Resource Industrialist;High;kai_Ivan_Serebrennikov;X
+9511856;Head of Government;Boris Rezukhin;1936;1964;1999;NS;Old General;High;Rezukhin;X
+9511857;Head of State;T.K.Z. Zhelne Khatun;1936;1964;1999;FA;Popular Figurehead;High;Princess_Zhulne;X
+9511858;Head of State;T.K.Z. Genghis Khan III;1936;1964;1999;FA;Popular Figurehead;Very High;UngernSon;X
+9511859;Head of State;7th Changkya Khutukhtu;1936;1964;1999;FA;Popular Figurehead;Very High;MONChang;X
+9511860;Head of State;Boris Rezukhin;1936;1964;1999;NS;Resigned Generalissimo;High;Rezukhin;X
+9511861;Head of Government;7th Changkya Khutukhtu;1936;1964;1999;FA;Spiritual Leader;Very High;MONChang;X
+9511862;Head of State;Tribal Council;1936;1964;1999;FA;Weary Stiffneck;Very High;kai_tribalcouncil;X
+9511863;Head of Government;Amagaiin Bajudai;1936;1964;1999;FA;Naive Optimist;Very High;kai_Amgaiinbajudai;X
+9511864;Chief of Army;Amagaiin Bajudai;1936;1964;1999;FA;Elastic Defence Doctrine;High;kai_Amgaiinbajudai;X
+9511865;Chief of Navy;Amagaiin Bajudai;1936;1964;1999;FA;Merchant Navy Focus;High;kai_Amgaiinbajudai;X
+9511866;Minister of Armament;Montoiin Ninjin;1936;1964;1999;FA;Resource Industrialist;High;kai_Montoiinninjin;X
+9511867;Foreign Minister;Ochiriin Dauletbai;1936;1964;1999;FA;Iron Fisted Brute;Very High;kai_Ochiriindauletbai;X
+9511868;Head of Military Intelligence;Anujiin Goroncho;1936;1964;1999;FA;Political Specialist;High;kai_Anujiingoroncho;X
+9511869;Minister of Security;Anujiin Goroncho;1936;1964;1999;FA;Compassionate Gentleman;High;kai_Anujiingoroncho;X
+9511870;Minister of Security;Yandagiin Tsagan;1936;1964;1999;FA;Prince of Terror;High;kai_Yandagiintsagan;X
+9511871;Chief of Army;Bumdaiin Gunga;1936;1964;1999;FA;Decisive Battle Doctrine;High;kai_Bumdaiingunga;X
+9511872;Chief of Staff;Bumdaiin Gunga;1936;1964;1999;FA;School of Defence;High;kai_Bumdaiingunga;X
+9511873;Chief of Air Force;Dodzamiin Shombon;1936;1964;1999;FA;Army Aviation Doctrine;High;kai_Dodzamiinshombon;X
+9511874;Head of State;Ma Zhongying;1936;1964;1999;PA;Weary Stiffneck;High;L153003;X
+9511875;Head of State;Ma Lin;1936;1964;1999;PA;Resigned Generalissimo;High;M750058;X
+9511876;Head of State;Ma Shaowu;1936;1964;1999;PA;Weary Stiffneck;High;M750062;X
+9511877;Chief of Staff;Mikhail Tornovsky;1936;1947;1999;PA;School of Manoeuvre;High;Tornovsky;X
+9511878;Chief of Army;Mikhail Tornovsky;1936;1947;1999;PA;Old Cavalry General;High;Tornovsky;X
+9511879;Minister of Security;Mikhail Tornovsky;1936;1947;1999;PA;Compassionate Gentleman;High;Tornovsky;X
+9511880;Chief of Staff;Ganjuurjab;1939;1970;1999;FA;School of Manoeuvre;High;LHan_Shaoyue;X
+9511881;Chief of Army;Ganjuurjab;1939;1970;1999;FA;Old Cavalry General;High;LHan_Shaoyue;X
+9511882;Chief of Army;Jengjuurjab;1943;1970;1999;FA;Guns and Butter Doctrine;High;LZhengzhu_Erzhab;X
+9511883;Minister of Armament;Jengjuurjab;1943;1970;1999;FA;Infantry Proponent;High;LZhengzhu_Erzhab;X
+9511884;Foreign Minister;Jengjuurjab;1943;1970;1999;FA;General Staffer;High;LZhengzhu_Erzhab;X
+9511885;Head of Government;Gelegdorjiin Demid;1940;1970;1999;FA;Reformist Soldierhog;High;LGelegdorjiin_Demid;X
+9511886;Minister of Armament;Gelegdorjiin Demid;1936;1970;1999;FA;Reformer;High;LGelegdorjiin_Demid;X
+9511887;Chief of Staff;Gelegdorjiin Demid;1936;1970;1999;FA;School of Manoeuvre;High;LGelegdorjiin_Demid;X
+9511888;Chief of Army;Gelegdorjiin Demid;1936;1970;1999;FA;Old Cavalry General;High;LGelegdorjiin_Demid;X
+9511889;Head of Government;Ulaan Khüü;1950;1970;1999;LWR;Silent Workhorse;High;MONUla;X
+9511890;Chief of Staff;Butochiin Tsog;1948;1970;1999;LWR;School of Fire Support;High;LButochiin_Tsog;X
+9511891;Chief of Army;Butochiin Tsog;1956;1970;1999;LWR;Decisive Battle Doctrine;High;LButochiin_Tsog;X
+9511892;Chief of Air Force;Butochiin Tsog;1956;1970;1999;LWR;Army Aviation Doctrine;High;LButochiin_Tsog;X
+9511893;Chief of Staff;Jamiyan Lkhagvasuren;1953;1970;1999;LWR;School of Manoeuvre;High;L330012;X
+9511894;Chief of Army;Jamiyan Lkhagvasuren;1955;1970;1999;LWR;Armoured Spearhead Doctrine;High;L330012;X
+9511895;Head of Military Intelligence;Jamiyan Lkhagvasuren;1944;1970;1999;LWR;Logistics Specialist;High;L330012;X
+9511896;Minister of Armament;Jamiyan Lkhagvasuren;1953;1970;1999;LWR;Reformer;High;L330012;X
+9511897;Chief of Staff;Batyn Dorji;1953;1970;1999;LWR;School of Psychology;High;LBatyn_Dorji;X
+9511898;Chief of Army;Batyn Dorji;1956;1970;1999;LWR;Old Cavalry General;High;LBatyn_Dorji;X
+9511899;Foreign Minister;Batyn Dorji;1953;1970;1999;LWR;General Staffer;High;LBatyn_Dorji;X

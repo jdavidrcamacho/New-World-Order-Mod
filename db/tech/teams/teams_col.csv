@@ -14,3 +14,9 @@ COL;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 175013;Telephone Colombian Company;100067;3;1884;2000;industrial_engineering;electronics;mechanics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 175014;Tropical Oil Company;100068;6;1921;2000;industrial_engineering;chemistry;mechanics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 1700000;Departamento Administrativo de Seguridad;T1700000;4;1960;2012;rt_user_2;training;individual_courage;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000060;HACEB;100067;5;1940;2000;mathematics;mechanics;electronics;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000061;Pontifical Bolivarian University;100067;5;1955;2000;mathematics;training;management;rocketry;electronics;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000062;Taller Nacional de Artes Mecanicas;100066;3;1930;2000;general_equipment;industrial_engineering;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000063;Auto Tecnica Colombiana S.A;100067;4;1941;2000;mechanics;vehicle_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000064;Infanteria de Marina de Colombia;100068;4;1936;2000;marine_training;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000065;Empresa Colombiana de Petroleos S.A.;100068;5;1936;2000;chemistry;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

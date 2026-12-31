@@ -11,3 +11,13 @@ TRA;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 785010;Votkinsky Zavod Association;T14709;6;1900;2000;industrial_engineering;mechanics;chemistry;artillery;general_equipment;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 785011;Chelyabinsk Military Academy;T10401;4;1900;2000;large_unit_tactics;infantry_focus;combined_arms_focus;centralized_execution;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 785012;Transural Air Force Cadet Center;T10402;3;1930;2000;centralized_execution;bomber_tactics;fighter_tactics;piloting;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001070;Taganrog Aircraft Factory;T_GEO_Giorgi_Beriashvili;4;1930;2000;aeronautics;fighter_design;mechanics;munitions;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001071;Novorossijsk Shipyards;T88893;2;1930;2000;naval_engineering;naval_artillery;mechanics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001072;Fedor Tokarev;T7239;5;1930;1949;artillery;general_equipment;management;infantry_focus;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001073;Armavirzavod;T10401;3;1930;2000;mechanics;chemistry;general_equipment;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001074;Maksim Saburov;kaiserreich_Maksim_Saburov;5;1936;2000;management;industrial_engineering;centralized_execution;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001075;Novocherkassk Cossack School;T_TRA_Cossack_School;4;1930;2000;small_unit_tactics;decentralized_execution;individual_courage;cavalry_tactics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001076;Vladimir Levkov;T_TRA_Vladimir_Izrailevich_Levkov;4;1930;1954;aeronautics;technical_efficiency;avionics;aircraft_testing;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001077;Taganrog Shipyard;T_TRA_Taganrog_Shipyard;3;1930;2000;naval_engineering;naval_artillery;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001078;Vladimir Ivanov;T_TRA_Vladimir_Vasilevich_Ivanov;4;1928;1946;small_unit_tactics;large_unit_tactics;centralized_execution;artillery;combined_arms_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001079;Russo-Balt Taganrog Plant;T_TRA_Russo-Balt;3;1930;2000;mechanics;general_equipment;munitions;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

@@ -54,7 +54,7 @@ deathdate = { day = 29 month = december year = 1999 }
 	action_a = {
 		command = { type = local_setflag which = ASTGroundAir }
 		command = { type = local_clrflag which = ASTNavalAir }
-		command = { type = ai which = "Air_Ground.ai" }
+		command = { type = ai which = "air_ground.ai" }
 	}
 }
 event = {
@@ -79,7 +79,7 @@ deathdate = { day = 29 month = december year = 1999 }
 	action_a = {
 		command = { type = local_clrflag which = ASTGroundAir }
 		command = { type = local_setflag which = ASTNavalAir }
-		command = { type = ai which = "Air_Naval.ai" }
+		command = { type = ai which = "air_naval.ai" }
 	}
 }
 ################

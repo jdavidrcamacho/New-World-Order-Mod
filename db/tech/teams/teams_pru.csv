@@ -15,3 +15,13 @@ PRU;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 185014;Sapolio;T2602;3;1890;2000;industrial_engineering;chemistry;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 185015;Ejercito de Peru;T2603;3;1890;2000;general_equipment;artillery;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 1850150;SIN;T1850150;4;1960;2000;rt_user_2;individual_courage;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000050;Compania de Aviacion Faucett;T1850150;3;1928;2000;aeronautics;fighter_design;bomber_design;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000051;Taller Central de Aviacion;T1850150;4;1933;2000;aeronautics;mechanics;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000052;Arsenal Naval del Callao;T1850150;4;1944;2000;naval_engineering;naval_artillery;mechanics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000053;Servicio Central de Artilleria;T1850150;4;1944;2000;artillery;general_equipment;munitions;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000054;Ferreyros;T1850150;3;1922;2000;mechanics;technical_efficiency;vehicle_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000055;General Motors del Peru S.A.;T1850150;4;1945;2000;mechanics;general_equipment;vehicle_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000056;Compania Peruana de Vapores;T1850150;4;1906;2000;naval_engineering;general_equipment;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000057;Empresas Electricas Asociadas;T1850150;4;1906;2000;electronics;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000058;International Petroleum Company;T1850150;4;1917;2000;chemistry;industrial_engineering;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000059;UNMSM;T1850150;3;1551;2000;medicine;chemistry;training;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

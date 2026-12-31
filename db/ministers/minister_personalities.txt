@@ -1904,7 +1904,7 @@
 	}
 	
 	minister =  { 
-		trait		= "ger_mil_m2" #Heinrich August Meißner
+		trait		= "ger_mil_m2" #Heinrich August Meiï¿½ner
 		id			= 119
 		name		= NPERSONALITY_ger_mil_m2
 		desc		= DPERSONALITY_ger_mil_m2
@@ -2132,7 +2132,7 @@
 	}
 
 	minister =  { 
-		trait		= "The Iron Knight" #Hermann Göring Chief of hair
+		trait		= "The Iron Knight" #Hermann Gï¿½ring Chief of hair
 		id			= 136
 		name		= NPERSONALITY_GOERING
 		desc		= DPERSONALITY_GOERING
@@ -3154,3 +3154,1439 @@ minister = {
 		command	 = { type = dissent value = 0.2500 } #Expectations of a better future
 		command	 = { type = production which = consumer value = 0.2000 }#Expectations of a better future
 	}
+
+### NWO3 imported Kaiserreich minister personalities ###
+minister =  {
+trait		= "Admiral Dictator"
+id			= 13308001
+name		= NPERSONALITY_ADMIRAL_DICTATOR
+desc		= DPERSONALITY_ADMIRAL_DICTATOR
+position	= headofstate
+value		= 0
+command		= { type = dissent value = 0.1500 }
+command		= { type = research which = naval value = -0.3000 }
+command		= { type = research which = infantry value = 0.0500 }
+command		= { type = research which = armor value = 0.0500 }
+command		= { type = production which = production value = 0.0500 }
+command		= { type = resource which = energy value = 0.0500 }
+command		= { type = resource which = metal value = 0.0500 }
+command		= { type = resource which = rare_materials value = 0.0500 }
+command		= { type = unit which = battleship value = -0.0500 }
+command		= { type = unit which = battlecruiser value = -0.0500 }
+command		= { type = unit which = heavy_cruiser value = -0.0500 }
+command		= { type = unit which = light_cruiser value = -0.0500 }
+command		= { type = unit which = destroyer value = -0.0500 }
+command		= { type = unit which = armor value = 0.0100 }
+command		= { type = unit which = light_armor value = 0.0100 }
+command		= { type = unit which = land when = morale value = -0.0100 }
+command		= { type = unit which = navy when = morale value = 0.0500 }
+}
+
+minister =  {
+	trait		= "Air Defence Doctrine"
+	id			= 13308002
+	name		= NPERSONALITY_AIR_DEFENCE_DOCTRINE
+	desc		= DPERSONALITY_AIR_DEFENCE_DOCTRINE
+	position	= chiefofair
+	value		= 0
+	command		= { type = province which = flak value = -0.1500 }
+	command		= { type = province which = radar_station value = -0.1000 }
+	command		= { type = extra which = anti_air value = -0.1500 }
+	command		= { type = extra which = sp_rct_artillery value = -0.1000 }
+	command		= { type = extra which = anti_air when = defence value = 0.0500 }
+	command		= { type = extra which = sp_rct_artillery when = defence value = 0.0500 }
+}
+
+minister = {
+	trait		= "All-American Worker" # Jack Reed HoS
+	id			= 13308003
+	name    	= NPERSONALITY_REED
+	desc    	= DPERSONALITY_REED
+	position	= headofstate
+	value   	= 0
+	command		= { type = dissent value = -0.1500 }
+	command		= { type = production which = consumer value = -0.1000 }
+	command 	= { type = unit when = morale value = 0.0500 }
+	command		= { type = unit when = organisation value = -0.0500 }
+	command		= { type = intelligence_network when = national value = 3 }
+	command		= { type = unit which = militia when = defence value = 0.0300 }
+	command		= { type = unit which = militia when = attack value = 0.0300 }
+}
+
+minister =  {
+trait		= "American Tyrant"
+id			= 13308004
+name		= NPERSONALITY_AMERICAN_TYRANT
+desc		= DPERSONALITY_AMERICAN_TYRANT
+position	= headofstate
+value		= 0
+command 	= { type = diplomacy_chances which = influence_nation when = close_government_type value = 5 }
+command 	= { type = diplomacy_chances which = alliance when = close_government_type value = 5 }
+command		= { type = diplomacy_cost when = democracies value = 0.1500 }
+command 	= { type = diplomacy_chances which = influence_nation when = democracies value = -10 }
+command 	= { type = diplomacy_chances which = alliance when = democracies value = -25 }
+command		= { type = dissent value = 0.1000 }
+command		= { type = unit which = land value = -0.0800 }
+command		= { type = unit which = air value = -0.0400 }
+command		= { type = unit which = navy value = -0.0400 }
+command		= { type = production which = consumer value = 0.1500 }
+command 	= { type = production which = supplies value = 0.1500 }
+command		= { type = unit when = organisation value = 0.0400 }
+command		= { type = unit when = morale value = 0.0400 }
+}
+
+minister =  {
+trait		= "Aristocratic Emperor" #Dmitri Pavlovich Romanov (tsar)
+id			= 13308005
+name		= NPERSONALITY_ARISTOCRATIC_EMPEROR
+desc		= DPERSONALITY_ARISTOCRATIC_EMPEROR
+position	= HeadOfState
+value		= 0
+command		= { type = diplomacy_cost value = -0.1000 }
+command 	= { type = diplomacy_chances which = influence_nation value = 5 }
+command 	= { type = diplomacy_chances which = influence_nation when = close_government_type value = 5 }
+command 	= { type = diplomacy_chances which = trade value = 5 }
+command		= { type = production which = production value = -0.0500 }
+command		= { type = dissent value = -0.0500 }
+command 	= { type = unit when = morale value = 0.0200 }
+}
+
+minister =  {
+	trait		= "Army Reform Committee" #Secret PRK minister
+	id			= 13308006
+	name        = NPERSONALITY_Reform_Committee
+	desc        = DPERSONALITY_Reform_Committee
+	position    = ArmamentMinister
+	value		= 0
+	command		= { type = resource which = money value = -0.1000 }
+	command     = { type = production which = supplies value = 0.0800 }
+	command     = { type = production which = upgrading value = -0.1200 }
+	command		= { type = research which = land_doctrines value = -0.0500 }
+}
+
+minister =  {
+	trait		= "Artillery Proponent" #includes AA, SAM, rocket arty
+	id			= 13308007
+	name		= NPERSONALITY_ARTILLERY_PROPONENT
+	desc		= DPERSONALITY_ARTILLERY_PROPONENT
+	position	= ArmamentMinister
+	value		= 0
+	command		= { type = research which = armor value = -0.0750 }
+	command		= { type = research which = infantry value = -0.0250 }
+	command		= { type = extra which = artillery value = -0.1200 }
+	command		= { type = extra which = glider_artillery value = -0.1200 }
+	command		= { type = extra which = super_heavy_artillery value = -0.1200 }
+	command		= { type = extra which = sp_artillery value = -0.1200 }
+	command		= { type = extra which = anti_air value = -0.1200 }
+	command		= { type = extra which = sp_rct_artillery value = -0.1200 } #SP-AA
+	command		= { type = extra which = b_01 value = -0.1200 } #AT
+}
+
+minister =  {
+	trait		= "Aviation Organizer"
+	id			= 13308008
+	name		= NPERSONALITY_AVIATION_ORGANIZER
+	desc		= DPERSONALITY_AVIATION_ORGANIZER
+	position	= chiefofair
+	value		= 0
+	command		= { type = research which = aircraft value = -0.1000 }
+	command		= { type = unit which = air value = -0.0750 }
+}
+
+minister =  {
+trait		= "Bank President"
+id			= 13308009
+name		= NPERSONALITY_BANK_PRESIDENT
+desc		= DPERSONALITY_BANK_PRESIDENT
+position	= ArmamentMinister
+value		= 0
+command 	= { type = resource which = money value = 0.3500 }
+command		= { type = production which = consumer value = -0.0500 }
+command		= { type = production which = supplies value = -0.1000 }
+command		= { type = production which = upgrading value = 0.0500 }
+}
+
+minister =  {
+	trait		= "Brilliant Marine Engineer" #Aleksey Krylov, etc
+	id			= 13308010
+	name		= NPERSONALITY_BRILLIANT_MARINE_ENGINEER
+	desc		= DPERSONALITY_BRILLIANT_MARINE_ENGINEER
+	position	= ArmamentMinister
+	value		= 0
+	command		= { type = research which = naval value = -0.1200 }
+	command		= { type = unit which = navy value = -0.0500 }
+	command		= { type = intelligence_report which = navy value = 1 }
+}
+
+minister =  {
+trait		= "Carrier Proponent"
+id			= 13308011
+name		= NPERSONALITY_CARRIER_PROPONENT
+desc		= DPERSONALITY_CARRIER_PROPONENT
+position	= ArmamentMinister
+value		= 0
+command		= { type = research which = naval value = -0.1000 }
+command		= { type = unit which = carrier value = -0.0300 }
+command		= { type = unit which = light_carrier value = -0.0300 } #added - Maxian
+command		= { type = unit which = escort_carrier value = -0.0300 }
+}
+
+minister =  {
+trait		= "Charming President" #Dmitri Pavlovich Romanov (president)
+id			= 13308012
+name		= NPERSONALITY_CHARMING_PRESIDENT
+desc		= DPERSONALITY_CHARMING_PRESIDENT
+position	= HeadOfState
+value		= 0
+command		= { type = diplomacy_cost value = -0.1000 }
+command 	= { type = diplomacy_chances which = influence_nation value = 5 }
+command 	= { type = diplomacy_chances which = trade value = 5 }
+command		= { type = production which = production value = -0.0500 }
+command		= { type = dissent value = -0.1000 }
+}
+
+minister =  {
+	trait		= "Coastal Defence Doctrine"
+	id			= 13308013
+	name		= NPERSONALITY_COASTAL_DEFENCE_DOCTRINE
+	desc		= DPERSONALITY_COASTAL_DEFENCE_DOCTRINE
+	position	= chiefofnavy
+	value		= 0
+	command		= { type = unit which = garrison when = defence value = 0.0300 }
+	command		= { type = extra which = artillery when = defence value = 0.0300 }
+	command		= { type = province which = coastalfort value = -0.1200 }
+	command		= { type = unit which = light_cruiser when = defence value = 0.0500 } #alas gunboats and coastal battleships don't exist in KR
+	command		= { type = unit which = destroyer when = defence value = 0.0500 }
+}
+
+minister =  {
+	trait		= "Combat Engineering Doctrine"
+	id			= 13308014
+	name		= NPERSONALITY_COMBAT_ENGINEER_DOCTRINE
+	desc		= DPERSONALITY_COMBAT_ENGINEER_DOCTRINE
+	position	= ChiefOfArmy 
+	value		= 0
+	command		= { type = unit when = speed value = 0.0500 }
+	command		= { type = extra which = engineer when = attack value = 0.1000 }
+	command		= { type = extra which = engineer when = defence value = 0.0500 }
+	command		= { type = extra which = engineer when = organisation value = 0.0500 }
+	command		= { type = extra which = engineer when = morale value = 0.0500 }
+	command		= { type = tc_mod value = 0.0500 }
+}
+
+minister =  {
+trait		= "Corporation"
+id			= 13308015
+name		= NPERSONALITY_CORPORATION
+desc		= DPERSONALITY_CORPORATION
+position	= HeadOfState
+value		= 0
+command		= { type = resource which = money value = 0.2500 }
+command     = { type = production which = consumer value = -0.1500 }
+command		= { type = dissent value = 0.2000 }
+command		= { type = leader_skill value = -0.2000 }
+}
+
+minister =  {
+	trait		= "Counter-Insurgency Doctrine" 
+	id			= 13308016
+	name		= NPERSONALITY_ANTIPARTISAN_DOCTRINE
+	desc		= DPERSONALITY_ANTIPARTISAN_DOCTRINE
+	position	= ChiefOfArmy
+	value		= 0
+	command		= { type = dissent value = 0.1500 }
+	command		= { type = unit when = morale value = -0.0200 }
+	command		= { type = unit which = militia when = organisation value = 0.1000 }
+	command		= { type = unit which = militia when = morale value = 0.1500 }
+	command		= { type = unit which = militia when = attack value = 0.0800 }
+	command		= { type = extra which = police when = attack value = 0.0600 }
+	command		= { type = intelligence_chances which = found_partisans when = national value = -6 }
+}
+
+minister =  {
+	trait		= "Counterintelligence Specialist"
+	id			= 13308017
+	name		= NPERSONALITY_COUNTERINTELLIGENCE_SPECIALIST
+	desc		= DPERSONALITY_COUNTERINTELLIGENCE_SPECIALIST
+	position	= MinisterOfIntelligence
+	value		= 0
+	command		= { type = intelligence_network when = national value = 3 }
+	command		= { type = intelligence_chances which = all when = national value = -4 }
+}
+
+minister =  {
+	trait		= "Der Alte Chinese" #Alexander von Falkenhausen
+	id			= 13308018
+	name		= NPERSONALITY_VON_FALKENHAUSEN
+	desc		= DPERSONALITY_VON_FALKENHAUSEN
+	position	= HeadOfGovernment
+	value		= 0
+	command		= { type = production which = production value = 0.0300 }
+	command		= { type = resource which = energy value = 0.0300 }
+	command		= { type = resource which = metal value = 0.0300 }
+	command		= { type = resource which = rare_materials value = 0.0300 }
+	command		= { type = unit value = -0.0300 }
+	command 	= { type = production which = supplies value = 0.0800 }
+	command 	= { type = production which = upgrading value = -0.0600 }
+	command		= { type = unit which = land when = morale value = 0.0600 }
+	command		= { type = research which = land_doctrines value = -0.0300 }
+	command 	= { type = dissent value = -0.1000 }
+}
+
+minister =  { 
+	trait		= "Endeavouring Unifyer" # Feisal HoS
+	id			= 13308019
+	name    	= NPERSONALITY_FEISAL
+	desc    	= DPERSONALITY_FEISAL
+	position	= headofstate
+	value   	= 0
+	command		= { type = dissent value = -0.1500 }
+	command		= { type = unit when = morale value = 0.1000 }
+	command		= { type = unit which = cavalry when = attack value = -0.2500 }
+	command		= { type = unit which = cavalry value = -0.0750 }
+	command		= { type = unit when = morale value = 0.0500 }
+	command		= { type = unit when = speed value = 0.1000 }        
+	command		= { type = leader_skill value = 0.0250 }
+	command		= { type = production which = supplies value = 0.1000 } 
+	command		= { type = populationgrowth when = national value = 0.0500 }
+	command		= { type = diplomacy_chances which = influence_nation value = 10 }
+	command		= { type = diplomacy_cost which = trade when = same_alignment value = -0.2500 }
+	command		= { type = diplomacy_cost which = offer_trade_agreement when = same_alignment value = -0.5000 }
+	command		= { type = intelligence_report which = land value = 1 }        
+	command		= { type = detection which = land value = 10 }        
+	command		= { type = stockpile value = 0.1000 }
+	command		= { type = supply_consumption value = -0.1000 }
+	
+}
+
+minister =  {
+	trait		= "Federalist Patriot" #Chen Jiongming
+	id			= 13308020
+	name		= NPERSONALITY_CHEN_JIONGMING
+	desc		= DPERSONALITY_CHEN_JIONGMING
+	position	= HeadOfState
+	value		= 0
+	command		= { type = dissent value = -0.0500 }
+	command		= { type = diplomacy_cost when = close_government_type value = -0.1000 }
+	command 	= { type = diplomacy_chances which = trade when = close_government_type value = 10 }
+	command		= { type = diplomacy_chances which = alliance when = close_government_type value = 10 }
+	command		= { type = province which = ic value = -0.0500 }
+	command		= { type = province which = infra value = -0.1000 }
+	command		= { type = production which = consumer value = 0.1000 }
+	command		= { type = production which = supplies value = -0.0500 }
+}
+
+minister =  {
+trait		= "Gentleman Politician" #Jinnah
+id			= 13308021
+name        = NPERSONALITY_GENTLEMAN_POLITICIAN
+desc        = DPERSONALITY_GENTLEMAN_POLITICIAN
+position    = headofgovernment
+value		= 0
+command		= { type = dissent value = -0.1000 }
+command     = { type = production which = consumer value = -0.0500 }
+command     = { type = production which = supplies value = 0.0500 }
+command     = { type = leader_skill value = 0.1000 }
+command		= { type = province which = ic value = -0.0200 }
+command		= { type = diplomacy_chances which = alliance when = dictatorships value = -10 }
+command		= { type = diplomacy_chances which = alliance when = democracies value = 15 }
+command     = { type = diplomacy_chances which = influence_nation value = 5 }
+command		= { type = unit which = land when = morale value = 0.1000 }
+}
+
+minister =  {
+trait		= "German Aristocrat" #S.K.H. Adalbert von Preußen (BEL), S.K.H François III (U08), S.H. Adolf Friedrich I (United Baltic Duchy), S.K.H Frederick I (SPA), Nikolaus I. von Oldenburg (SCO), S.K.H Charles III auf Saxe-Coburg Gotha (U16), Louis Ferdinand von Preußen (U16), S.K.H. Rupprecht I (U17), Louis, Prince of Hesse (U21), Franz Maria von Bayern (U22)
+id			= 13308022
+name		= NPERSONALITY_GERMAN_ARISTOCRAT
+desc		= DPERSONALITY_GERMAN_ARISTOCRAT
+position	= headofstate
+value		= 0
+command		= { type = dissent value = 0.1000 }
+command		= { type = resource which = money value = 0.0500 }
+command		= { type = production which = consumer value = 0.0500 }
+command		= { type = production which = production value = -0.0300 }
+command		= { type = stockpile which = industry when = peace value = -0.0500 }
+command		= { type = belligerence which = declare_war value = 0.2000 }
+command		= { type = intelligence_chances which = coup when = national value = 15 }
+
+}
+
+minister =  {
+trait		= "Go-Meiji"
+id			= 13308023
+name        = NPERSONALITY_GOMEIJI
+desc        = DPERSONALITY_GOMEIJI
+position    = HeadOfState
+value        = 0
+command        = { type = dissent value = -0.0750 }
+command        = { type = production which = consumer value = -0.0300 }
+command        = { type = production which = supplies value = 0.0900 }
+command        = { type = production which = upgrading value = -0.0700 }
+command        = { type = unit which = land when = morale value = 0.0800 }
+command        = { type = research which = land_doctrines value = 0.0400 }
+}
+
+minister =  {
+	trait		= "Gradov" #Stanislav Vaupshasov (Stanislovas Vaupšas)
+	id			= 13308024
+	name		= NPERSONALITY_GRADOV
+	desc		= DPERSONALITY_GRADOV
+	position	= MinisterOfIntelligence
+	value		= 0
+	command		= { type = intelligence_chances which = disrupt_techteam value = 2 }
+	command		= { type = intelligence_chances which = nuclear_sabotage value = 2 }
+	command		= { type = intelligence_chances which = sabotage_industry value = 8 }
+	command 	= { type = intelligence_chances which = found_partisans value = 8 }
+	command		= { type = intelligence_report which = land value = 2 }
+	command		= { type = intelligence_report which = production value = 1 }
+}
+
+minister =  {
+trait		= "Great Soul" #Gandhi minister of security
+id			= 13308025
+name		= NPERSONALITY_GREATSOUL
+desc		= DPERSONALITY_GREATSOUL
+position	= MinisterOfSecurity
+value		= 0
+command		= { type = production which = consumer value = -0.0500 } #Things last longer
+command		= { type = dissent value = -0.1500 }
+command		= { type = unit which = garrison value = 0.1500 }
+command		= { type = extra which = police value = 0.2000 }
+command		= { type = populationgrowth value = 0.1500 }
+}
+
+minister =  {
+trait		= "Great Soul2" #Gandhi head of state
+id			= 13308026
+name		= NPERSONALITY_GREATSOUL
+desc		= DPERSONALITY_GREATSOUL
+position	= headofstate
+value		= 0
+command		= { type = dissent value = -0.1000 }
+command		= { type = resource which = money value = 0.0500 }
+command		= { type = belligerence which = peace value = -0.4000 }
+command		= { type = belligerence which = war value = -0.3000 }
+command		= { type = belligerence which = declare_war value = 0.2000 }
+command		= { type = unit when = morale value = 0.0500 }
+command     = { type = unit which = militia when = cost value = -0.05 }
+command     = { type = unit which = militia when = morale value = 0.20 }
+command     = { type = unit which = militia when = defence value = 0.05 }
+command		= { type = production which = upgrading value = 0.0500 }
+}
+
+minister =  {
+trait		= "Hirohito"
+id			= 13308027
+name		= NPERSONALITY_SHOWA_EMPEROR
+desc		= DPERSONALITY_SHOWA_EMPEROR
+position	= HeadOfState
+value		= 0
+command		= { type = diplomacy_cost value = 0.1000 }
+command		= { type = dissent value = -0.1500 }
+command		= { type = production which = consumer value = -0.0500 }
+command 	= { type = resource which = money value = -0.0800 }
+command 	= { type = unit when = morale value = 0.1200 }
+}
+
+minister = {
+	trait		= "His Eyes Have Seen The Glory" # William Pelley HoS
+	id			= 13308028
+	name    	= NPERSONALITY_PELLEY
+	desc    	= DPERSONALITY_PELLEY
+	position	= headofstate
+	value   	= 0
+	command		= { type = production which = production when = non_national value = -0.1000 }
+	command		= { type = populationgrowth value = -0.1000 }
+	command		= { type = unit when = morale value = 0.3000 }
+	command		= { type = dissent value = -0.5000 }
+	command		= { type = diplomacy_chances which = alliance when = democracies value = -15 }
+	command		= { type = diplomacy_chances which = influence_nation value = -10 }
+	command		= { type = leader_skill value = -0.0500 }
+	command		= { type = belligerence which = peace value = -0.4000 }
+	command		= { type = belligerence which = war value = 0.2000 }
+	command		= { type = stockpile value = 0.1000 }
+}
+
+minister =  {
+	trait		= "Hydrographic Service Proponent"
+	id			= 13308029
+	name		= NPERSONALITY_HYDROGRAPHIC_SERVICE
+	desc		= DPERSONALITY_HYDROGRAPHIC_SERVICE
+	position	= chiefofnavy
+	value		= 0
+	command		= { type = extra which = naval_asw when = attack value = 0.0300 }
+	command		= { type = extra which = naval_asw when = defence value = 0.0300 }
+	command		= { type = extra which = naval_radar_s when = attack value = 0.0300 }
+	command		= { type = extra which = naval_radar_s when = defence value = 0.0300 }
+	command		= { type = extra which = naval_torpedoes_l when = attack value = 0.0300 } #aircraft/heli deployed hydrophones
+	command		= { type = extra which = naval_torpedoes_l when = defence value = 0.0300 }
+	command 	= { type = detection which = navy value = 0.1200 }
+}
+
+minister =  {
+	trait		= "Industrial Paternalist" #ie, Henry Ford, Carl Friedrich von Siemens, Carl Köttgen, Ettore Conti, Sam McLaughlin, Claude-Joseph Gignoux, René Belin, Robert Buron
+	id			= 13308030
+	name		= NPERSONALITY_INDUSTRIAL_PATERNALIST
+	desc		= DPERSONALITY_INDUSTRIAL_PATERNALIST
+	position	= ArmamentMinister
+	value		= 0
+	command		= { type = production which = production value = 0.0300 }
+	command		= { type = production which = supplies value = 0.1000 }
+	command		= { type = dissent value = -0.0500 }
+	command		= { type = production which = consumer value = 0.0300 }
+	command 	= { type = resource which = money value = -0.1000 }
+}
+
+minister =  {
+trait		= "Industrialiser" 
+id			= 13308031
+name		= NPERSONALITY_INDUSTRIALISER
+desc		= DPERSONALITY_INDUSTRIALISER
+position	= ArmamentMinister
+value		= 0
+command		= { type = province which = ic value = -0.0750 } #increased from 5% - Maxian
+command		= { type = province which = infra value = -0.1200 } #increased from 10% - Maxian
+command		= { type = resource which = energy value = 0.0200 }
+command		= { type = resource which = metal value = 0.0200 }
+command		= { type = resource which = rare_materials value = 0.0200 }
+command		= { type = resource which = oil value = 0.0200 }
+command		= { type = extra which = engineer value = -0.0200 }
+command		= { type = dissent value = 0.1200 } #reduced from 15% - Maxian
+command		= { type = populationgrowth when = national value = -0.1200 } #reduced from 15% - Maxian
+command		= { type = production which = consumer value = 0.1500 }
+command		= { type = tc_mod value = -0.1000 }
+}
+
+minister =  {
+	trait		= "Innovative Artillery Officer" #Bruchmüller, Nenonen, Martinek, Carl Thoholte, Lesley McNair, Carlos Brewer, etc
+	id			= 13308032
+	name		= NPERSONALITY_INNOVATIVE_ARTILLERY_OFFICER
+	desc		= DPERSONALITY_INNOVATIVE_ARTILLERY_OFFICER
+	position	= ChiefOfArmy
+	value		= 0
+	command		= { type = extra which = artillery when = attack value = 0.0600 }
+	command		= { type = extra which = artillery when = defence value = 0.0600 }
+	command		= { type = extra which = glider_artillery when = attack value = 0.0300 }
+	command		= { type = extra which = glider_artillery when = defence value = 0.0300 }
+	command		= { type = extra which = sp_artillery when = attack value = 0.0600 }
+	command		= { type = extra which = sp_artillery when = defence value = 0.0600 }
+	command		= { type = extra which = anti_air when = attack value = 0.0300 }
+	command		= { type = extra which = anti_air when = defence value = 0.0300 }
+	command		= { type = extra which = sp_rct_artillery when = attack value = 0.0300 } #SP-AA
+	command		= { type = extra which = sp_rct_artillery when = defence value = 0.0300 }
+	command		= { type = extra which = naval_radar_s when = attack value = 0.0300 }
+	command		= { type = extra which = naval_radar_s when = defence value = 0.0300 }
+	command		= { type = extra which = naval_radar_l when = attack value = 0.0300 }
+	command		= { type = extra which = naval_radar_l when = defence value = 0.0300 }
+}
+
+minister =  {
+trait		= "Kaiser-I-Hind" #Osman Ali Khan
+id			= 13308033
+name		= NPERSONALITY_KAISERHIND
+desc		= DPERSONALITY_KAISERHIND
+position	= headofstate
+value		= 0
+command		= { type = unit when = morale value = 0.1000 }
+command		= { type = unit which = land value = -0.0750 }
+command		= { type = production which = supplies value = 0.1000 }
+command		= { type = leader_skill value = -0.0250 }
+command		= { type = belligerence which = peace value = -0.4000 }
+command		= { type = belligerence which = war value = 0.2000 }
+}
+
+minister =  {
+trait		= "Liberal Tsar" #Vladimir Romanov (constitutional)
+id			= 13308034
+name		= NPERSONALITY_LIBERAL_TSAR
+desc		= DPERSONALITY_LIBERAL_TSAR
+position	= HeadOfState
+value		= 0
+command 	= { type = diplomacy_chances which = offer_non_aggression when = opposite_alignment value = 5 }
+command 	= { type = diplomacy_chances which = trade value = 2 }
+command		= { type = dissent value = -0.0300 }
+command		= { type = production which = consumer value = -0.0300 }
+command		= { type = populationgrowth when = non_national value = 0.0800 }
+command 	= { type = unit when = morale value = 0.0200 }
+}
+
+minister =  {
+trait		= "Mad Baron" #Ungern von Sternberg (MON)
+id			= 13308035
+name		= NPERSONALITY_MAD_BARON
+desc		= DPERSONALITY_MAD_BARON
+position	= headofstate
+value		= 0
+command 	= { type = unit which = cavalry when = attack value = 0.1000 }
+command 	= { type = unit which = cavalry value = -0.1000 }
+command		= { type = dissent value = 0.0500 }
+command		= { type = production which = consumer value = -0.0500 }
+command		= { type = research value = 0.0500 }
+command		= { type = belligerence which = war value = 0.5000 }
+command		= { type = intelligence_report which = land value = 2 }
+command		= { type = production which = production value = 0.0500 }
+command		= { type = resource which = energy value = 0.0500 }
+command		= { type = resource which = metal value = 0.0500 }
+command		= { type = resource which = rare_materials value = 0.0500 }
+command		= { type = populationgrowth value = -0.0500 }
+command		= { type = supply_consumption value = 0.0500 }
+command 	= { type = unit when = organisation value = 0.0500 }
+command 	= { type = unit when = morale value = -0.0500 }
+}
+
+minister =  {
+trait		= "Madame Sun" #Soong Ching-ling (CHI)
+id			= 13308036
+name		= NPERSONALITY_MADAME
+desc		= DPERSONALITY_MADAME
+position	= headofstate
+value		= 0
+command		= { type = dissent value = -0.1000 }
+command		= { type = production which = consumer value = -0.1000 }
+command		= { type = belligerence which = declare_war value = 0.1000 }
+command     = { type = unit which = all when = morale value = 0.05 }
+command     = { type = unit which = all when = organisation value = 0.05 }
+command		= { type = resource which = money value = 0.0250 }
+}
+
+minister =  {
+	trait		= "Merchant Navy Focus"
+	id			= 13308037
+	name		= NPERSONALITY_MERCHANT_NAVY_FOCUS
+	desc		= DPERSONALITY_MERCHANT_NAVY_FOCUS
+	position	= chiefofnavy
+	value		= 0
+	command		= { type = unit which = transport when = time value = -0.1000 }
+	command		= { type = diplomacy_cost which = trade when = all value = -0.2500 }
+	command     = { type = tc_mod value = 0.0500 }
+	command     = { type = stockpile which = all when = all value = 0.1500 }
+	command		= { type = intelligence_report which = navy value = 1 }
+}
+
+minister =  {
+	trait		= "rearmament industrialist"
+	id			= 13308090
+	name		= "Rearmament Industrialist"
+	desc		= "This minister concentrates industry on refitting and modernizing the armed forces, reducing upgrade costs at the expense of broader industrial flexibility."
+	position	= ArmamentMinister
+	value		= 0
+	command		= { type = production which = upgrading value = -0.1200 }
+}
+
+minister =  {
+trait		= "Moderate Kaiser"
+id			= 13308038
+name		= NPERSONALITY_MODERATE_KAISER
+desc		= DPERSONALITY_MODERATE_KAISER
+position	= headofstate
+value		= 0
+command		= { type = diplomacy_cost when = dictatorships value = 0.0500 }
+command		= { type = dissent value = -0.0500 }
+command		= { type = production which = consumer value = -0.0500 }
+command 	= { type = resource which = money value = -0.0600 }
+command		= { type = unit when = morale value = 0.0200 }
+}
+
+minister =  {
+trait		= "Modernday Dombrowski" #Makhno
+id			= 13308039
+name		= NPERSONALITY_MODERNDOMBROWSKI
+desc		= DPERSONALITY_MODERNDOMBROWSKI
+position	= headofstate
+value		= 0
+command     = { type = research which = infantry when = time value = -0.05 }
+command     = { type = unit which = cavalry when = cost value = -0.075 }
+command     = { type = unit which = motorized when = cost value = -0.05 }
+command     = { type = unit which = infantry when = cost value = -0.05 }
+command     = { type = unit which = d_01 when = cost value = -0.05 }
+command     = { type = unit which = militia when = cost value = -0.05 }
+command     = { type = unit which = militia when = morale value = 0.20 }
+command     = { type = unit which = infantry when = morale value = 0.20 }
+command     = { type = unit which = d_01 when = morale value = 0.20 }
+command     = { type = unit which = cavalry when = defence value = 0.05 }
+command     = { type = unit which = motorized when = defence value = 0.05 }
+command     = { type = unit which = infantry when = defence value = 0.05 }
+command     = { type = unit which = d_01 when = defence value = 0.05 }
+command     = { type = unit which = militia when = defence value = 0.05 }
+command		= { type = production which = upgrading value = -0.0500 }
+command     = { type = intelligence_report which = land value = 2 }
+}
+
+minister =  {
+	trait		= "Motorisation Proponent"
+	id			= 13308040
+	name		= NPERSONALITY_MOTOR_PROPONENT
+	desc		= DPERSONALITY_MOTOR_PROPONENT
+	position	= ArmamentMinister
+	value		= 0
+	command		= { type = research which = armor value = -0.0500 }
+	command		= { type = research which = infantry value = -0.0500 }
+	command		= { type = unit which = motorized value = -0.0300 }
+	command		= { type = unit which = cavalry value = -0.0300 }
+	command		= { type = extra which = armored_car value = -0.0300 }
+	command		= { type = extra which = sp_rct_artillery value = -0.0300 }
+}
+
+minister =  {
+trait		= "New Generation Autocrat" #Vladimir Romanov (autocrat)
+id			= 13308041
+name		= NPERSONALITY_NEWGENERATION_AUTOCRAT
+desc		= DPERSONALITY_NEWGENERATION_AUTOCRAT
+position	= HeadOfState
+value		= 0
+command 	= { type = diplomacy_chances which = influence_nation when = close_government_type value = 5 }
+command 	= { type = diplomacy_chances which = alliance when = close_government_type value = 5 }
+command		= { type = dissent value = -0.0500 }
+command		= { type = production which = consumer value = -0.0500 }
+command		= { type = production which = production when = non_national value = 0.0500 }
+command		= { type = resource which = energy value = 0.0150 }
+command		= { type = resource which = metal value = 0.0150 }
+command		= { type = resource which = rare_materials value = 0.0150 }
+command		= { type = populationgrowth when = non_national value = 0.0500 }
+command 	= { type = unit when = morale value = 0.0300 }
+}
+
+minister =  {
+trait		= "O" #Ormonde Winter - Minister Of Intelligence
+id			= 13308042
+name		= NPERSONALITY_O
+desc		= DPERSONALITY_O
+position	= MinisterOfIntelligence
+value		= 0
+command		= { type = intelligence_network when = all value = 3 }
+command		= { type = intelligence_report which = land value = 1 }
+command     = { type = intelligence_chances which = minister_assassination when = national value = -10 }
+command		= { type = detection which = land value = 10 }
+command		= { type = extra which = police when = organisation value = 0.250 }
+command		= { type = extra which = police when = morale value = 0.0500 }
+command		= { type = dissent value = 0.0500 }
+}
+
+minister =  {
+	trait		= "Old Cavalry General"
+	id			= 13308043
+	name		= NPERSONALITY_CAVALRY_DOCTRINE
+	desc		= DPERSONALITY_CAVALRY_DOCTRINE
+	position	= ChiefOfArmy 
+	value		= 0
+	command		= { type = unit which = cavalry when = attack value = 0.0500 }
+	command		= { type = unit which = cavalry when = defence value = 0.0500 }
+	command		= { type = unit when = speed value = 0.0500 }
+	command		= { type = unit when = organisation which = cavalry value = 0.0800 }
+	command		= { type = unit when = organisation which = infantry value = 0.0500 }
+	command		= { type = extra which = rocket_artillery when = attack value = 0.0300 }
+	command		= { type = extra which = rocket_artillery when = defence value = 0.0300 }
+	command		= { type = unit which = light_armor value = 0.1000 } #armor in secondary role
+	command		= { type = unit which = armor value = 0.1000 }
+}
+
+minister =  {
+	trait		= "Pioneer Of Econometrics" #ie, Jacob Marschak, Ragnar Frisch, Trygve Haavelmo, Jan Tinbergen, Tjalling Koopmans, Harold Hotelling, Henry Schultz, François Perroux, Charles Bettelheim
+	id			= 13308044
+	name		= NPERSONALITY_ECONOMETRICS
+	desc		= DPERSONALITY_ECONOMETRICS
+	position	= ArmamentMinister
+	value		= 0
+	command		= { type = production which = production value = 0.0300 }
+	command		= { type = production which = consumer value = -0.1000 }
+	command		= { type = production which = supplies value = 0.0500 }
+	command		= { type = research which = industry value = -0.0500 }
+	command		= { type = intelligence_report which = production value = 1 }
+}
+
+minister =  {
+trait		= "Pragmatic Statesman" #Zhou En Lai (CHC)
+id			= 13308045
+name		= NPERSONALITY_PRAGMATIC_STATESMAN
+desc		= DPERSONALITY_PRAGMATIC_STATESMAN
+position	= HeadOfGovernment
+value		= 0
+command		= { type = dissent value = -0.1000 }
+command		= { type = production which = consumer value = -0.1000 }
+}
+
+minister =  {
+	trait		= "Ramsay" #Richard Sorge
+	id			= 13308046
+	name		= NPERSONALITY_RAMSAY
+	desc		= DPERSONALITY_RAMSAY
+	position	= MinisterOfIntelligence
+	value		= 0
+	command 	= { type = intelligence_cost value = -0.0500 }
+	command		= { type = intelligence_network when = non_national value = 4 }
+	command 	= { type = intelligence_report value = 3 }
+}
+
+minister =  {
+trait		= "Red Netaji" #Bose
+id			= 13308047
+name		= NPERSONALITY_NETAJI
+desc		= DPERSONALITY_NETAJI
+position	= headofstate
+value		= 0
+command		= { type = unit when = morale value = 0.0500 }
+command		= { type = unit when = speed value = 0.1000 }
+command		= { type = unit which = land value = -0.0500 }
+command		= { type = production which = supplies value = 0.1000 }
+command 	= { type = diplomacy_chances which = alliance when = close_government_type value = 10 }
+command 	= { type = diplomacy_chances which = offer_non_aggression when = close_government_type value = 15 }
+command		= { type = diplomacy_chances which = alliance when = democracies value = -10 }
+}
+
+minister =  {
+trait		= "Reformist SoldierHoG" #Generic trait by Straczynski
+id			= 13308048
+name		= NPERSONALITY_REFORMIST_SOLDIERHOG
+desc		= DPERSONALITY_REFORMIST_SOLDIERHOG
+position	= HeadOfGovernment
+value		= 0
+command		= { type = dissent value = -0.0500 }
+command 	= { type = resource which = money value = -0.1000 }
+command 	= { type = unit when = morale value = 0.0500 }
+command		= { type = unit which = all value = -0.0500 }
+}
+
+minister =  {
+trait		= "Reformist Soldierhos" #Generic trait by Straczynski
+id			= 13308050
+name		= NPERSONALITY_REFORMIST_SOLDIERHOS
+desc		= DPERSONALITY_REFORMIST_SOLDIERHOS
+position	= HeadOfState
+value		= 0
+command 	= { type = resource which = money value = -0.1000 }
+command 	= { type = diplomacy_chances which = alliance when = close_government_type value = 50 }
+command 	= { type = unit when = morale value = 0.0500 }
+command		= { type = unit which = infantry value = -0.1000 }
+command		= { type = unit which = militia value = -0.1000 }
+}
+
+minister =  {
+trait		= "Respected War Hero"
+id			= 13308051
+name		= NPERSONALITY_RESPECTED_WAR_HERO
+desc		= DPERSONALITY_RESPECTED_WAR_HERO
+position	= headofgovernment
+value		= 0
+command		= { type = dissent value = 0.1000 }
+command		= { type = resource which = money value = -0.1000 }
+command		= { type = unit value = -0.0300 }
+command 	= { type = production which = supplies value = 0.0800 }
+command 	= { type = production which = upgrading value = -0.0600 }
+command		= { type = unit which = land when = morale value = 0.0600 }
+command		= { type = research which = land_doctrines value = 0.0300 }
+}
+
+minister =  {
+trait		= "Restored Autocrat" #Kyril Romanov (autocrat)
+id			= 13308052
+name		= NPERSONALITY_RESTORED_AUTOCRAT
+desc		= DPERSONALITY_RESTORED_AUTOCRAT
+position	= HeadOfState
+value		= 0
+command		= { type = diplomacy_cost when = democracies value = 0.0500 }
+command 	= { type = diplomacy_chances which = influence_nation when = democracies value = -5 }
+command		= { type = dissent value = -0.1500 }
+command 	= { type = unit when = morale value = 0.0500 }
+}
+
+minister =  {
+trait		= "Revanchist Monarch" #Edward Windsor
+id			= 13308053
+name		= NPERSONALITY_REVANCHIST_MONARCH
+desc		= DPERSONALITY_REVANCHIST_MONARCH
+position	= HeadOfState
+value		= 0
+command 	= { type = diplomacy_chances which = influence_nation value = 10 }
+command 	= { type = diplomacy_chances which = alliance when = close_government_type value = 10 }
+command 	= { type = diplomacy_chances which = ask_for_military_access when = close_government_type value = 5 }
+command		= { type = belligerence which = peace value = 0.1000 }
+command		= { type = belligerence which = war value = 0.1000 }
+command 	= { type = unit when = morale value = 0.0200 }
+}
+
+minister =  {
+	trait		= "Riverine Warfare Doctrine"
+	id			= 13308054
+	name		= NPERSONALITY_RIVERINE_WARFARE_DOCTRINE
+	desc		= DPERSONALITY_RIVERINE_WARFARE_DOCTRINE
+	position	= ChiefOfNavy
+	value		= 0
+	command		= { type = unit which = d_01 when = attack value = 0.0200 } #pseudo-marine infantry
+	command		= { type = unit which = d_01 when = defence value = 0.0300 }
+	command		= { type = unit which = d_01 when = organisation value = 0.0500 }
+	command		= { type = extra which = engineer when = attack value = 0.0400 }
+	command		= { type = extra which = engineer when = defence value = 0.0600 }
+	command		= { type = extra which = engineer when = organisation value = 0.0500 }
+	command		= { type = unit which = navy value = 0.0500 }
+	command		= { type = unit which = navy when = organisation value = -0.0500 }
+}
+
+minister =  {
+trait		= "Russian Aristocrat" #Friedrich Wilhelm V von Romanov (GER), S.K.H Charles XI (U08), Gabriel Konstantinovich von Romanov (U21), Tatiana Konstantinovna von Romanov (U22), Vladimir Pavlovich von Romanov (U23)
+id			= 13308055
+name		= NPERSONALITY_RUSSIAN_ARISTOCRAT
+desc		= DPERSONALITY_RUSSIAN_ARISTOCRAT
+position	= headofstate
+value		= 0
+command		= { type = dissent value = 0.1000 }
+command		= { type = production which = consumer value = 0.0500 }
+command		= { type = production which = production value = -0.0300 }
+command		= { type = populationgrowth value = -0.0300 }
+command		= { type = unit which = infantry value = -0.0500 }
+command		= { type = intelligence_chances which = coup when = national value = 15 }
+}
+
+minister =  {
+trait		= "Ruthless Dictator" #Goring (Mittelafrika), Wrangel (RUS), Kolchak (Transamur), Sigismund (BLR)
+id			= 13308056
+name		= NPERSONALITY_RUTHLESS_DICTATOR
+desc		= DPERSONALITY_RUTHLESS_DICTATOR
+position	= headofstate
+value		= 0
+command		= { type = dissent value = 0.0500 }
+command		= { type = production which = consumer value = 0.0500 }
+command		= { type = production which = production value = 0.0300 }
+command		= { type = resource which = energy value = 0.0300 }
+command		= { type = resource which = metal value = 0.0300 }
+command		= { type = resource which = rare_materials value = 0.0300 }
+command		= { type = stockpile which = all when = all value = 0.0500 }
+command		= { type = belligerence which = war value = 0.3000 }
+command 	= { type = unit when = organisation value = 0.0300 }
+command 	= { type = unit when = morale value = -0.0300 }
+}
+
+minister =  {
+	trait		= "Scientific Management Proponent" #ie, Charles Bedaux, Lyndall Urwick, Clarence Willard Avery, Louis Renault
+	id			= 13308057
+	name		= NPERSONALITY_SCI_MANAGEMENT
+	desc		= DPERSONALITY_SCI_MANAGEMENT
+	position	= ArmamentMinister
+	value		= 0
+	command		= { type = production which = production value = 0.1000 }
+	command     = { type = unit which = all when = time value = -0.05 }
+	command 	= { type = dissent value = 0.1000 }
+}
+
+minister =  {
+trait		= "Sessho"
+id			= 13308058
+name        = NPERSONALITY_SESSHO
+desc        = DPERSONALITY_SESSHO
+position    = HeadOfState
+value        = 0
+command        = { type = dissent value = -0.0500 }
+command        = { type = production which = consumer value = -0.0100 }
+command        = { type = production which = supplies value = 0.0750 }
+command        = { type = production which = upgrading value = -0.0500 }
+command        = { type = unit which = land when = morale value = 0.0500 }
+command        = { type = research which = land_doctrines value = 0.0200 }
+}
+
+minister =  {
+trait		= "Son Of Heaven Pretender" #Zhu Rong Ji (CHC)
+id			= 13308059
+name		= NPERSONALITY_SONOFHEAVEN_PRETENDER
+desc		= DPERSONALITY_SONOFHEAVEN_PRETENDER
+position	= headofstate
+value		= 0
+command		= { type = dissent value = 0.1000 }
+command		= { type = production which = consumer value = -0.1000 }
+command		= { type = belligerence which = declare_war value = 0.1000 }
+command		= { type = resource which = money value = 0.0500 }
+}
+
+minister =  {
+trait		= "Southern Demagogue" #Huey Long (USA/AUS)
+id			= 13308060
+name		= NPERSONALITY_SOUTHERN_DEMAGOGUE
+desc		= DPERSONALITY_SOUTHERN_DEMAGOGUE
+position	= headofstate
+value		= 0
+command		= { type = dissent value = -0.0500 }
+command		= { type = production which = consumer value = 0.0500 }
+command		= { type = production which = production value = 0.0500 }
+command		= { type = resource which = energy value = 0.0500 }
+command		= { type = resource which = metal value = 0.0500 }
+command		= { type = resource which = rare_materials value = 0.0500 }
+command		= { type = populationgrowth value = 0.0500 }
+command 	= { type = unit when = organisation value = 0.0500 }
+}
+
+minister =  {
+trait		= "Spiritual Leader"
+id			= 13308061
+name		= NPERSONALITY_SPIRITUAL_LEADER
+desc		= DPERSONALITY_SPIRITUAL_LEADER
+position	= headofgovernment
+value		= 0
+command		= { type = diplomacy_cost value = 0.1500 }
+command		= { type = dissent value = 0.3500 }
+command		= { type = production which = consumer value = -0.2000 }
+command 	= { type = resource which = money value = -0.1500 }
+command 	= { type = production which = supplies value = -0.0500 }
+command 	= { type = research value = 0.0300 }
+command		= { type = unit when = morale value = 0.0400 }
+}
+
+minister =  {
+	trait		= "Strategic Missile Focus"
+	id			= 13308062
+	name		= NPERSONALITY_STRATEGIC_MISSILE_FOCUS
+	desc		= DPERSONALITY_STRATEGIC_MISSILE_FOCUS
+	position	= ChiefOfStaff
+	value		= 0
+	command		= { type = research which = secret_weapons value = -0.0750 }
+	command		= { type = unit which = flying_bomb value = -0.0750 }
+	command		= { type = unit which = flying_bomb when = morale value = 0.1500 }
+	command		= { type = unit which = flying_rocket value = -0.0750 }
+	command		= { type = unit which = flying_rocket when = morale value = 0.1500 }
+	command		= { type = unit which = submarine value = -0.1000 } #nuclear subs are last 3 models of submarine line
+	command		= { type = unit which = submarine when = morale value = 0.1000 }
+}
+
+minister =  {
+trait		= "Syndicalist Demagogue" #Jack Reed ((USA/CSA), Togliatti (RSI), Faure (FRA)
+id			= 13308063
+name		= NPERSONALITY_SYNDICALIST_DEMAGOGUE
+desc		= DPERSONALITY_SYNDICALIST_DEMAGOGUE
+position	= headofstate
+value		= 0
+command		= { type = dissent value = -0.0500 }
+command		= { type = production which = consumer value = 0.0500 }
+command		= { type = resource which = energy value = 0.0500 }
+command		= { type = resource which = metal value = 0.0500 }
+command		= { type = resource which = rare_materials value = 0.0500 }
+command 	= { type = unit when = morale value = -0.0500 }
+}
+
+minister =  {
+	trait		= "Tactical Aviation Doctrine" #aka Front Aviation - flexible fighter-bomber oriented airforce
+	id			= 13308064
+	name		= NPERSONALITY_TACTICAL_AVIATION_DOCTRINE
+	desc		= DPERSONALITY_TACTICAL_AVIATION_DOCTRINE
+	position	= chiefofair
+	value		= 0
+	command		= { type = unit which = multi_role when = organisation value = 0.0800 }
+	command		= { type = unit which = multi_role when = attack value = 0.0800 }
+	command		= { type = unit which = multi_role when = defence value = 0.0800 }
+	command		= { type = unit which = tactical_bomber when = organisation value = 0.0300 }
+	command		= { type = unit which = tactical_bomber when = attack value = 0.0300 }
+	command		= { type = unit which = tactical_bomber when = defence value = 0.0300 }
+	command		= { type = unit which = naval_bomber when = organisation value = 0.0300 }
+	command		= { type = unit which = naval_bomber when = attack value = 0.0300 }
+	command		= { type = unit which = naval_bomber when = defence value = 0.0300 }
+}
+
+minister =  {
+trait		= "The Black Baron" #Wrangel
+id			= 13308065
+name		= NPERSONALITY_BLACKBARON
+desc		= DPERSONALITY_BLACKBARON
+position	= HeadOfState
+value		= 0
+command		= { type = production which = consumer value = -0.0500 }
+command     = { type = unit which = all when = organisation value = 0.025 }
+command     = { type = unit which = all when = morale value = 0.10 }
+command		= { type = diplomacy_chances which = alliance when = dictatorships value = 10 }
+command		= { type = diplomacy_chances which = alliance when = democracies value = -10 }
+command		= { type = leader_skill value = 0.0500 }
+command		= { type = belligerence which = peace value = -0.2000 }
+command		= { type = belligerence which = war value = 0.2000 }
+command		= { type = stockpile value = 0.150 }
+}
+
+minister =  {
+trait		= "The Black Baron Hog" #Wrangel
+id			= 13308066
+name		= NPERSONALITY_BLACKBARON
+desc		= DPERSONALITY_BLACKBARON
+position	= headofgovernment
+value		= 0
+command 	= { type = dissent value = -0.1000 }
+command		= { type = production which = consumer value = -0.0500 }
+command		= { type = production which = upgrading value = -0.0700 }
+command     = { type = unit which = infantry when = time value = -0.05 }
+command     = { type = unit which = infantry when = cost value = -0.05 }
+command		= { type = province which = ic value = -0.0250 }
+command		= { type = leader_skill value = 0.0500 }
+command 	= { type = unit when = speed value = 0.1000 }
+command		= { type = intelligence_chances which = coup value = -1 }
+}
+
+minister =  {
+trait		= "The Black Tsar" #Pyotr IV Wrangel
+id			= 13308067
+name		= NPERSONALITY_BLACK_TSAR
+desc		= DPERSONALITY_BLACK_TSAR
+position	= HeadOfState
+value		= 0
+command		= { type = diplomacy_cost when = dictatorships value = -0.0500 }
+command		= { type = diplomacy_cost when = democracies value = 0.1000 }
+command 	= { type = diplomacy_chances which = influence_nation when = weak_target value = 25 }
+command 	= { type = diplomacy_chances which = ask_for_military_access when = weak_target value = 15 }
+command 	= { type = diplomacy_chances which = demand_territory when = weak_target value = 10 }
+command		= { type = belligerence which = war value = 0.1000 }
+command		= { type = belligerence which = peace value = 0.0500 }
+command		= { type = dissent value = 0.1500 }
+command		= { type = production which = supplies value = 0.1000 }
+command		= { type = unit which = land value = -0.1000 }
+command		= { type = unit which = air value = -0.0600 }
+command		= { type = unit which = navy value = -0.0300 }
+command		= { type = unit when = organisation value = 0.0300 }
+command 	= { type = unit when = morale value = 0.0600 }
+}
+
+    
+minister =  {
+	trait		= "The Gun-Salute Legislature" # Council of Princes
+	id			= 13308068
+	name    	= NPERSONALITY_CoP
+	desc    	= DPERSONALITY_CoP
+	position	= HeadOfGovernment
+	value   	= 0
+	command		= { type = dissent value = 0.1500 }
+	command		= { type = resource which = money value = 0.5000 }        
+	command		= { type = production which = consumer value = 0.1000 }
+	command		= { type = stockpile value = 0.150 }        
+	command		= { type = diplomacy_cost value = 0.1000 }         
+	command		= { type = diplomacy_chances which = alliance when = dictatorships value = 15 }
+	command		= { type = intelligence_chances which = coup value = -1 }        
+}
+
+minister =  {
+trait		= "The Hero Of Caucasus"
+id			= 13308069
+name        = NPERSONALITY_HERO_OF_CAUCASUS
+desc        = DPERSONALITY_HERO_OF_CAUCASUS
+position    = headofstate
+value		= 0
+command		= { type = diplomacy_cost value = -0.0500 }
+command		= { type = populationgrowth when = national value = 0.0200 }
+command		= { type = production which = supplies value = 0.0500 }
+command		= { type = unit which = land value = -0.0500 }
+command		= { type = unit which = land when = organisation value = 0.0200 }
+command		= { type = unit which = land when = morale value = 0.0500 }
+}
+
+minister =  {
+trait		= "The Lion Of Africa" #Lettow-Vorbeck
+id			= 13308070
+name		= NPERSONALITY_LION_OF_AFRICA
+desc		= DPERSONALITY_LION_OF_AFRICA
+position	= headofgovernment
+value		= 0
+command		= { type = leader_skill value = 0.0500 }
+command		= { type = unit when = morale value = 0.0500 }
+command		= { type = unit when = speed value = 0.1000 }
+command		= { type = supply_consumption value = -0.1000 }
+command		= { type = stockpile value = -0.100 }
+command		= { type = production which = consumer value = -0.0700 }
+command		= { type = production which = upgrading value = -0.0500 }
+command		= { type = production which = production value = -0.0100 }
+command		= { type = production which = supplies value = 0.1000 }
+command		= { type = resource which = money value = 0.0500 }
+command		= { type = detection which = land value = 10 }
+command		= { type = intelligence_report which = land value = 1 }
+command		= { type = intelligence_chances which = found_partisans value = 1 }
+
+}
+
+minister =  {
+	trait		= "The Master Of The Eastern Continent" #Tang Jiyao
+	id			= 13308071
+	name		= NPERSONALITY_TANG_JIYAO
+	desc		= DPERSONALITY_TANG_JIYAO
+	position	= HeadOfState
+	value		= 0
+	command		= { type = dissent value = 0.2000 }
+	command		= { type = diplomacy_cost value = -0.0200 }
+	command		= { type = unit when = organisation value = 0.0200 }
+	command		= { type = unit when = morale value = 0.0200 }
+	command		= { type = resource which = money value = -0.1500 }
+	command		= { type = production which = consumer value = -0.0500 }
+	command		= { type = production which = upgrading value = -0.0700 }
+	command		= { type = diplomacy_chances which = influence_nation value = 5 }
+	command		= { type = diplomacy_chances which = alliance when = close_government_type value = 15 }
+}
+
+minister =  {
+trait		= "The Minister For Everything" #C.D. Howe
+id			= 13308072
+name		= NPERSONALITY_HOWE
+desc		= DPERSONALITY_HOWE
+position	= ArmamentMinister
+value		= 0
+command		= { type = production which = production value = 0.1000 }
+command		= { type = province which = ic value = -0.0750 }
+command		= { type = province which = infra value = -0.1000 }
+command		= { type = resource which = metal value = 0.1000 }
+command		= { type = resource which = rare_materials value = 0.1000 }
+command		= { type = research which = industry value = -0.0750 }
+command 	= { type = stockpile which = industry value = 0.0500 }
+command 	= { type = dissent value = 0.0750 }
+
+}
+
+minister =  {
+trait		= "The Peasant Marshal" #Denikin
+id			= 13308073
+name		= NPERSONALITY_PEASANTMARSHAL
+desc		= DPERSONALITY_PEASANTMARSHAL
+position	= HeadOfState
+value		= 0
+command     = { type = dissent value = -0.05 }
+command     = { type = unit which = all when = organisation value = 0.025 }
+command     = { type = unit which = all when = morale value = 0.20 }
+command		= { type = production which = consumer value = -0.0500 }
+command     = { type = production which = production when = national value = 0.02 }
+command		= { type = production which = upgrading value = 0.0500 }
+command     = { type = research which = infantry when = time value = -0.05 }
+}
+
+minister =  {
+trait		= "The Red Baron"
+id			= 13308074
+name		= NPERSONALITY_RED_BARON
+desc		= DPERSONALITY_RED_BARON
+position	= chiefofair
+value		= 0
+command		= { type = unit which = air when = morale value = 0.0200 }
+command		= { type = unit which = multi_role when = organisation value = 0.0800 }
+command		= { type = unit which = multi_role when = attack value = 0.0600 }
+command		= { type = unit which = multi_role when = defence value = 0.0400 }
+command		= { type = unit which = interceptor when = organisation value = 0.0800 }
+command		= { type = unit which = interceptor when = attack value = 0.0600 }
+command		= { type = unit which = interceptor when = defence value = 0.0400 }
+command		= { type = research which = air_doctrines value = -0.0500 }
+}
+
+minister =  {
+	trait		= "The Vatican's Investment Banker" #Bernardino Nogara
+	id			= 13308075
+	name		= NPERSONALITY_VATICAN_BANKER
+	desc		= DPERSONALITY_VATICAN_BANKER
+	position	= ArmamentMinister
+	value		= 0
+	command		= { type = resource which = money value = 0.3500 }
+	command		= { type = province which = ic value = -0.0200 }
+	command		= { type = province which = infra value = -0.0300 }
+	command		= { type = resource which = energy value = 0.0200 }
+	command		= { type = resource which = metal value = 0.0200 }
+	command		= { type = resource which = rare_materials value = 0.0200 }
+}
+
+minister =  { 
+	trait		= "The Vozhd" # Savinkov HoS
+	id			= 13308076
+	name    	= NPERSONALITY_VOZHD
+	desc    	= DPERSONALITY_VOZHD
+	position	= headofstate
+	value   	= 0
+	command		= { type = production which = production when = non_national value = -0.1000 }
+	command		= { type = unit when = morale value = 0.1000 }
+	command		= { type = dissent value = -0.1500 }
+	command		= { type = diplomacy_chances which = alliance when = dictatorships value = 25 }
+	command		= { type = diplomacy_chances which = alliance when = democracies value = -25 }
+	command		= { type = diplomacy_chances which = influence_nation value = 10 }
+	command		= { type = leader_skill value = -0.0250 }
+	command		= { type = belligerence which = peace value = -0.4000 } 
+	command		= { type = belligerence which = war value = 0.2500 }
+	command		= { type = stockpile value = 0.1000 }
+}
+
+minister =  { 
+	trait		= "The Vozhd2" # Savinkov HoG
+	id			= 13308077
+	name    	= NPERSONALITY_VOZHD
+	desc    	= DPERSONALITY_VOZHD
+	position	= HeadOfGovernment
+	value   	= 0
+	command		= { type = resource which = money value = -0.1500 }
+	command		= { type = production which = consumer value = -0.0500 }
+	command		= { type = province which = ic value = -0.0500 }
+	command		= { type = production which = production value = -0.0300 }
+	command		= { type = unit which = infantry value = 0.0500 }
+        
+}
+
+minister =  {
+trait		= "Tiger Of Bengal" #A. K. Fazlul Huq
+id			= 13308078
+name		= NPERSONALITY_TIGER
+desc		= DPERSONALITY_TIGER
+position	= headofstate
+value		= 0
+command		= { type = dissent value = -0.1000 }
+command		= { type = production which = consumer value = -0.1000 }
+command		= { type = belligerence which = declare_war value = 0.1000 }
+}
+
+minister =  {
+trait		= "Totalist Chairman" #Beria (GEO), Bukharin (SOV), Foster (USA/CSA), Valois (FRA), Mosley (ENG)
+id			= 13308079
+name		= NPERSONALITY_TOTALIST_CHAIRMAN
+desc		= DPERSONALITY_TOTALIST_CHAIRMAN
+position	= headofgovernment
+value		= 0
+command		= { type = dissent value = 0.0500 }
+command		= { type = stockpile which = all when = peace value = 0.0500 }
+command		= { type = production which = production value = 0.0500 }
+command		= { type = resource which = energy value = 0.0500 }
+command		= { type = resource which = metal value = 0.0500 }
+command		= { type = resource which = rare_materials value = 0.0500 }
+command		= { type = production which = consumer value = 0.0500 }
+}
+
+minister =  {
+trait		= "Totalist President" #Mosley (ENG), Mussolini (RSI), Valois (FRA)
+id			= 13308080
+name		= NPERSONALITY_TOTALIST_PRESIDENT
+desc		= DPERSONALITY_TOTALIST_PRESIDENT
+position	= headofstate
+value		= 0
+command		= { type = dissent value = 0.0500 }
+command		= { type = populationgrowth value = 0.0300 }
+command 	= { type = unit when = organisation value = 0.0300 }
+command 	= { type = unit when = morale value = 0.0300 }
+command		= { type = supply_consumption value = 0.0500 }
+command		= { type = belligerence which = war value = 0.5000 }
+command		= { type = belligerence which = declare_war value = -0.2000 }
+command		= { type = stockpile which = all when = war value = 0.1500 }
+}
+
+minister =  {
+trait		= "Tsar Unifier"
+id			= 13308081
+name		= NPERSONALITY_TSAR_UNIFIER
+desc		= DPERSONALITY_TSAR_UNIFIER
+position	= headofstate
+value		= 0
+command 	= { type = belligerence which = peace value = -0.1000 }
+command		= { type = dissent value = -0.0600 }
+command		= { type = production which = consumer value = -0.0400 }
+command 	= { type = production which = supplies value = 0.0400 }
+command		= { type = unit when = morale value = 0.0400 }
+}
+
+minister =  {
+trait		= "Unpopular President" #Hoover (USA), Kerensky (RUS)
+id			= 13308082
+name		= NPERSONALITY_UNPOPULAR_PRESIDENT
+desc		= DPERSONALITY_UNPOPULAR_PRESIDENT
+position	= headofstate
+value		= 0
+command		= { type = dissent value = 0.0500 }
+command		= { type = populationgrowth value = -0.0300 }
+command		= { type = stockpile which = all when = peace value = 0.0500 }
+command		= { type = production which = production value = -0.0300 }
+command		= { type = production which = consumer value = 0.0500 }
+command		= { type = belligerence which = peace value = -0.5000 }
+command		= { type = belligerence which = declare_war value = 0.3000 }
+command 	= { type = unit when = morale value = -0.0500 }
+}
+
+minister =  {
+trait		= "Untamed Autocrat" #Kyril Romanov (constitutional)
+id			= 13308083
+name		= NPERSONALITY_UNTAMED_AUTOCRAT
+desc		= DPERSONALITY_UNTAMED_AUTOCRAT
+position	= HeadOfState
+value		= 0
+command		= { type = production which = consumer value = 0.0500 }
+command		= { type = dissent value = 0.0500 }
+command 	= { type = unit when = morale value = 0.0300 }
+}
+
+minister =  {
+	trait		= "Vernacular Industrialiser" #JRD. Tata
+	id			= 13308084
+	name		= NPERSONALITY_VERNACULAR_INDUSTRIALISER
+	desc		= DPERSONALITY_VERNACULAR_INDUSTRIALISER
+	position	= ArmamentMinister
+	value		= 0
+	command		= { type = production which = production value = 0.1000 }
+	command		= { type = province which = ic value = -0.0500 }
+	command		= { type = province which = infra value = -0.1000 }
+	command		= { type = resource which = metal value = 0.1000 }
+	command		= { type = resource which = rare_materials value = 0.1000 }
+	command		= { type = research which = industry value = -0.0750 }
+	command 	= { type = stockpile which = industry value = 0.0500 }
+	command		= { type = research which = aircraft value = -0.1000 }
+	command 	= { type = dissent value = -0.0250 }
+}
+
+minister =  {
+trait		= "Weltkrieg Emperor" #Wilhelm II (GER)
+id			= 13308085
+name		= NPERSONALITY_WELTKRIEG_EMPEROR
+desc		= DPERSONALITY_WELTKRIEG_EMPEROR
+position	= headofstate
+value		= 0
+command		= { type = dissent value = -0.1000 }
+command		= { type = production which = consumer value = -0.0300 }
+command		= { type = stockpile which = industry when = peace value = 0.0300 }
+command 	= { type = unit when = morale value = 0.0300 }
+}
+
+minister =  {
+trait		= "Weltkrieg Maharaja" #Ganga Singh head of state
+id			= 13308086
+name		= NPERSONALITY_WELTKRIEGMAHARAJA
+desc		= DPERSONALITY_WELTKRIEGMAHARAJA
+position	= headofstate
+value		= 0
+command		= { type = dissent value = -0.07500 }
+command		= { type = province which = ic value = -0.0250 }
+command		= { type = province which = infra value = -0.1000 }
+command     = { type = unit which = cavalry when = cost value = -0.075 }
+command     = { type = unit which = motorized when = cost value = -0.075 }
+command     = { type = unit which = cavalry when = defence value = 0.05 }
+command     = { type = unit which = motorized when = defence value = 0.05 }
+command		= { type = unit which = cavalry when = attack value = 0.1000 }
+command		= { type = unit which = cavalry when = defence value = 0.0500 }
+command		= { type = production which = upgrading value = -0.0600 }
+command     = { type = intelligence_report which = land value = 2 }
+}
+
+minister =  {
+trait		= "Xuantong Emperor" #Pu Yi
+id			= 13308087
+name        = NPERSONALITY_XUANTONG_EMPEROR
+desc        = DPERSONALITY_XUANTONG_EMPEROR
+position    = HeadOfState
+value       = 0
+command     = { type = production which = consumer value = -0.0500 }
+command     = { type = dissent value = -0.1000 }
+command     = { type = unit when = morale value = 0.0600 }
+command     = { type = diplomacy_cost value = -0.0500 }
+command     = { type = resource which = money value = -0.0500 }
+command     = { type = production which = upgrading value = -0.0500 }
+}
+
+minister =  {
+trait		= "Young Kaiser" #Otto Habsburg
+id			= 13308088
+name		= NPERSONALITY_YOUNG_KAISER
+desc		= DPERSONALITY_YOUNG_KAISER
+position	= HeadOfState
+value		= 0
+command		= { type = diplomacy_cost value = 0.0500 }
+command		= { type = dissent value = -0.1000 }
+command 	= { type = unit when = morale value = 0.0300 }
+}
+
+minister =  {
+trait		= "Young Tsar" #Pavel Romanov
+id			= 13308089
+name		= NPERSONALITY_YOUNG_TSAR
+desc		= DPERSONALITY_YOUNG_TSAR
+position	= HeadOfState
+value		= 0
+command		= { type = diplomacy_cost value = -0.0200 }
+command		= { type = belligerence which = war value = -0.1000 }
+command		= { type = belligerence which = peace value = -0.3000 }
+command		= { type = dissent value = 0.0500 }
+command		= { type = production which = consumer value = 0.0500 }
+command		= { type = production which = supplies value = -0.0500 }
+command 	= { type = unit when = morale value = 0.0100 }
+}

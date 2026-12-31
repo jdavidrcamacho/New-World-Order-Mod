@@ -24,10 +24,10 @@ deathdate = { day = 29 month = december year = 1999 }
 		ai_chance = 80
 		command = { type = defensiveness which = infantry value = -1 }
 		command = { type = defensiveness which = militia value = -1 }
-		command = { type = trigger which = 8230010 } # CYN
-		command = { type = trigger which = 8230011 } # CXB
-		command = { type = trigger which = 8230012 } # CSX
-		command = { type = trigger which = 8230013 } # SIK
+		command = { type = trigger which = 8230011 } # CYN
+		command = { type = trigger which = 8230012 } # CXB
+		command = { type = trigger which = 8230013 } # CSX
+		command = { type = trigger which = 8230014 } # SIK
 		command = { type = dissent value = 3 }
 		command = { type = relation which = CYN value = -25 } # CYN
 		command = { type = relation which = CXB value = -25 } # CXB
@@ -42,10 +42,10 @@ deathdate = { day = 29 month = december year = 1999 }
 	action = {
 		name = EVT_8230001_B # Dismantle
 		ai_chance = 15
-		command = { type = trigger which = 8230020 } # CYN
-		command = { type = trigger which = 8230021 } # CXB
-		command = { type = trigger which = 8230022 } # CSX
-		command = { type = trigger which = 8230023 } # SIK
+		command = { type = trigger which = 8230021 } # CYN
+		command = { type = trigger which = 8230022 } # CXB
+		command = { type = trigger which = 8230023 } # CSX
+		command = { type = trigger which = 8230024 } # SIK
 		command = { type = dissent value = 5 }
 		command = { type = event which = 8230030 where = -1 when = 360 }
 		command = { type = relation which = CYN value = 25 } # CYN

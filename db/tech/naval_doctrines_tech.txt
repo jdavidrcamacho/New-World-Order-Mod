@@ -151,7 +151,7 @@ technology =
     name      = TECH_APP_ND_5_NAME
     position  = { x = 560 y = 75 }
     picture   = "8050"
-    year      = 1880
+    year      = 1890
     # Basic Convoy Escorting
     component = { id = 8051 name = TECH_CMP_ND_5_1_NAME type = naval_training difficulty = 4 }
     # Basic Ship-to-Ship Communication
@@ -252,7 +252,7 @@ technology =
     name      = TECH_APP_ND_10_NAME
     position  = { x = 1 y = 17 }
     picture   = "DH8100"
-    year      = 1900
+    year      = 1910
     # Naval Domination Focus
     component = { id = 8101 name = TECH_CMP_ND_10_1_NAME type = management difficulty = 4 }
     # Naval diplomacy
@@ -1099,7 +1099,7 @@ technology =
     name      = TECH_APP_ND_50_NAME
     position  = { x = 410 y = 16 }
     picture   = "8080"
-    year      = 1900
+    year      = 1910
     # Focus on Cutting Enemy Overseas Supplies
     component = { id = 8501 name = TECH_CMP_ND_50_1_NAME type = centralized_execution difficulty = 4 }
     # Enemy Harassment
@@ -2048,7 +2048,7 @@ technology =
     component = { id = 8905 name = TECH_CMP_ND_90_5_NAME type = naval_training difficulty = 5 }
     required  = { 8020 }
     effects =
-    { command = { type = deactivate which = 81300 }
+    {
       command = { type = task_efficiency which = naval_combat_patrol value = 0.1 }
       command = { type = task_efficiency which = naval_interdiction value = 0.05 }
       command = { type = max_positioning which = battleship value = 0.2 }
@@ -2648,7 +2648,7 @@ technology =
     component = { id = 81305 name = TECH_CMP_ND_130_5_NAME type = naval_training difficulty = 5 }
     required  = { 8020 }
     effects =
-    { command = { type = deactivate which = 8900 }
+    {
       command = { type = task_efficiency which = naval_combat_patrol value = 0.05 }
       command = { type = task_efficiency which = naval_interdiction value = 0.1 }
       command = { type = task_efficiency which = sneak_move value = 0.1 }
@@ -3525,7 +3525,7 @@ technology =
     # Carrier political lobbying
     component = { id = 82105 name = TECH_CMP_ND_210_5_NAME type = naval_training difficulty = 9 }
     required  = { }
-    or_required = { 81920 81760 }
+    or_required = { 81910 81760 }
     effects =
     { command = { type = max_organization which = carrier value = 10 }
       command = { type = max_organization which = light_carrier value = 10 }
@@ -4304,6 +4304,58 @@ technology =
     required  = { 7970 }
     effects =
     { command = { type = range which = naval value = 7000 }
+    }
+  }
+  # Networked Fleet Command
+  application =
+  { id        = 82600
+    name      = TECH_APP_ND_254_NAME
+    desc      = TECH_APP_ND_254_DESC
+    position  = { x = 569 y = 420 }
+    picture   = "DH82510"
+    year      = 1985
+    # Satellite Fleet Communications
+    component = { id = 82601 name = TECH_CMP_ND_254_1_NAME type = naval_training difficulty = 12 }
+    # Cooperative Engagement Planning
+    component = { id = 82602 name = TECH_CMP_ND_254_2_NAME type = large_taskforce_tactics difficulty = 12 }
+    # Over-the-Horizon Targeting
+    component = { id = 82603 name = TECH_CMP_ND_254_3_NAME type = electronics difficulty = 12 }
+    # Joint Maritime Operations Centers
+    component = { id = 82604 name = TECH_CMP_ND_254_4_NAME type = centralized_execution difficulty = 12 }
+    # Blue-Water Exercise Cycles
+    component = { id = 82605 name = TECH_CMP_ND_254_5_NAME type = seamanship difficulty = 12 double_time = yes }
+    required  = { 7980 31000 }
+    effects =
+    { command = { type = max_organization which = naval value = 5 }
+      command = { type = morale which = naval value = 5 }
+      command = { type = surprise which = naval value = 4 }
+      command = { type = range which = naval value = 1000 }
+    }
+  }
+  # Littoral Power Projection
+  application =
+  { id        = 82610
+    name      = TECH_APP_ND_255_NAME
+    desc      = TECH_APP_ND_255_DESC
+    position  = { x = 569 y = 435 }
+    picture   = "DH82510"
+    year      = 1997
+    # Joint Amphibious Targeting
+    component = { id = 82611 name = TECH_CMP_ND_255_1_NAME type = marine_training difficulty = 13 }
+    # Naval Fire Support Coordination
+    component = { id = 82612 name = TECH_CMP_ND_255_2_NAME type = naval_artillery difficulty = 13 }
+    # Expeditionary Supply Sea Bases
+    component = { id = 82613 name = TECH_CMP_ND_255_3_NAME type = management difficulty = 13 }
+    # Mine and Submarine Screen Planning
+    component = { id = 82614 name = TECH_CMP_ND_255_4_NAME type = small_taskforce_tactics difficulty = 13 }
+    # Rapid Shore Command Teams
+    component = { id = 82615 name = TECH_CMP_ND_255_5_NAME type = naval_training difficulty = 13 double_time = yes }
+    required  = { 82600 14390 }
+    effects =
+    { command = { type = max_amphib_mod which = land value = 5 }
+      command = { type = task_efficiency which = shore_bombardment value = 0.25 }
+      command = { type = task_efficiency which = amphibious_assault value = 0.25 }
+      command = { type = supply_dist_mod value = 3 }
     }
   }
 }

@@ -560,8 +560,8 @@ deathdate = { day = 29 month = december year = 1999 }
 	action = {
 		name = OK
 		ai_chance = 90
-		command = { type = trigger which = 8702917 }
-		command = { type = trigger which = 8702918 }
+		command = { type = trigger which = 8003817 }
+		command = { type = trigger which = 8003818 }
 	}
 	
 	# Success
@@ -569,8 +569,8 @@ deathdate = { day = 29 month = december year = 1999 }
 		name = OK
 		trigger = { NOT = { event = 8003836 } }
 		ai_chance = 10
-		command = { type = trigger which = 8702919 }
-		command = { type = trigger which = 8702920 }
+		command = { type = trigger which = 8003819 }
+		command = { type = trigger which = 8003820 }
 	}
 	
 	# Success
@@ -578,8 +578,8 @@ deathdate = { day = 29 month = december year = 1999 }
 		name = OK
 		trigger = { event = 8003836 }
 		ai_chance = 180
-		command = { type = trigger which = 8702919 }
-		command = { type = trigger which = 8702920 }
+		command = { type = trigger which = 8003819 }
+		command = { type = trigger which = 8003820 }
 	}
 }
 

@@ -5,3 +5,13 @@ BOS;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 570004;University of Sarajevo;T9903;3;1900;2000;management;chemistry;mechanics;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 570005;Draza Mihailovic;T9905;3;1940;1946;large_unit_tactics;centralized_execution;infantry_focus;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 570006;Ministry of Defence;T9910;3;1900;2000;small_taskforce_tactics;infantry_focus;centralized_execution;piloting;fighter_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000290;VZ ORAO;T_BOS_ORAO;4;1944;2000;aeronautics;electronics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000291;BNT-TMiH;T_BOS_BNT;4;1949;2000;artillery;mechanics;munitions;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000292;Brod Oil Refinery;T_BOS_Rafinerija_Bosanski_Brod;4;1892;2000;chemistry;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000293;Gojkomir von Glogovac;T_BOS_Gojkomir_Glogovac;4;1930;1941;small_unit_tactics;individual_courage;infantry_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000294;Rudi Cajavec;T_BOS_Rudi_Cajavec;2;1942;2000;bomber_tactics;piloting;individual_courage;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000295;UNIS Pretis;T_BOS_Pretis;4;1948;2000;artillery;general_equipment;munitions;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000296;Muhamed Hadziefendic;T_BOS_Muhamed_Hadziefendic;3;1941;1950;small_unit_tactics;decentralized_execution;individual_courage;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000297;Ministarstvo Obrane;T_BOS_Ministarstvo_Obrane;3;1930;2000;large_unit_tactics;centralized_execution;infantry_focus;fighter_tactics;piloting;management;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000298;Zeljezara Zenica;T_BOS_Zeljezara_Zenica;5;1892;2000;mechanics;industrial_engineering;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000299;Rade Hamovic;T_BOS_Ratomir_Rade_Hamovic;5;1950;2000;small_unit_tactics;large_unit_tactics;decentralized_execution;individual_courage;infantry_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;x

@@ -14,3 +14,11 @@ GRE;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 90013;Crown Prince Constantinos;100405;5;1890;1913;centralized_execution;infantry_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 90014;Paulos Kountouriotis;100156;5;1912;1929;centralized_execution;small_taskforce_tactics;naval_training;seamanship;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 900000;National Intelligence Service;T900000;7;1953;2013;rt_user_2;individual_courage;training;small_unit_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000559;KEA;T_GRE_KEA;3;1930;2000;aeronautics;fighter_design;mechanics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000560;Basileiades;T_GRE_Basileiades;4;1930;2000;naval_engineering;naval_artillery;mechanics;technical_efficiency;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000561;Chropei;T_GRE_Chropei;3;1930;2000;chemistry;general_equipment;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000562;Greek Powder and Cartridge Company;T1508;2;1874;2000;artillery;mechanics;chemistry;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000563;Georgios Papanikolaou;T_GRE_Georgios_Papanikolaou;5;1910;1960;medicine;chemistry;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000564;Nikolaos Plastiras;T1516;4;1912;1953;large_unit_tactics;centralized_execution;individual_courage;infantry_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000565;University of Athens;T_GRE_University_Athens;3;1837;2000;mathematics;chemistry;nuclear_physics;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000566;Ioannis Argyris;T1517;4;1930;2000;aeronautics;electronics;chemistry;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

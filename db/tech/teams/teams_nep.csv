@@ -5,3 +5,7 @@ NEP;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 395004;Baber Shamsher Jang Bahadur Rana;TT395004;3;1903;1960;centralized_execution;large_unit_focus;large_unit_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 395005;Chabahil Arsenal;TT395005;2;1890;2000;artillery;general_equipment;training;rt_user_3;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 3950050;Nepal Guptachar Bhibhag;T3950050;1;1960;2000;rt_user_2;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000789;Kathmandu Arsenal;Ishaporetech;1;1930;2000;artillery;mechanics;general_equipment;munitions;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000790;Bir Hospital;Birtech;2;1891;2000;medicine;management;chemistry;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000791;Maniraj Gurung Sirdar;Manirajtech;3;1930;2000;mountain_training;small_unit_tactics;centralized_execution;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000792;Tri Chandra College;T_NEP_TriChandraCollege;1;1930;2000;mathematics;mechanics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

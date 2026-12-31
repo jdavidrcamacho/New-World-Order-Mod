@@ -76,3 +76,11 @@ U32;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 975274;Departament I MSW;TPRL975274;4;1956;2012;mathematics;electronics;mechanics;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 975275;Ministerstwo Bezpieczenstwa Publicznego;TPRL975275;3;1930;1955;rt_user_2;training;individual_courage;small_unit_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 975276;Ministerstwo Spraw Wewnetrznych;TPRL975276;4;1955;2012;rt_user_2;training;individual_courage;small_unit_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+975001;COP;T2700;4;1900;2000;mechanics;artillery;technical_efficiency;industrial_engineering;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+975002;Fab.Broni Radom;T2703;5;1900;2000;general_equipment;artillery;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+975003;Fab. Starachowice;T2704;5;1900;2000;artillery;general_equipment;mechanics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+975004;PWS;T2705;4;1900;2000;aeronautics;fighter_design;aircraft_testing;mechanics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+975005;PZInz;T2706;6;1900;2000;mechanics;artillery;vehicle_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+975008;Ministry of National Defence;T2713;4;1900;2000;large_unit_tactics;centralized_execution;small_taskforce_tactics;fighter_tactics;piloting;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+975009;Gdansk Shipyard;TT975009;5;1946;2000;naval_engineering;naval_artillery;technical_efficiency;submarine_design;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9750092;PZL-Swidnik;T9750092;6;1951;2000;rt_user_1;aeronautics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

@@ -39,7 +39,7 @@ deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/FRA_Poland.ai" }
-		command = { type = ai which = "Air_Strategic.ai" }
+		command = { type = ai which = "air_strategic.ai" }
 	}
 }
 ################
@@ -65,7 +65,7 @@ deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/FRA_Germany.ai" }
-		command = { type = ai which = "Air_Ground.ai" }
+		command = { type = ai which = "air_ground.ai" }
 		command = { type = sleepevent which = 3002005 }
 	}
 }
@@ -91,7 +91,7 @@ deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/FRA_Free.ai" }
-		command = { type = ai which = "Air_Supremecy.ai" }
+		command = { type = ai which = "air_supremecy.ai" }
 	}
 }
 ################
@@ -160,7 +160,7 @@ deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/FRA_Offensive.ai" }
-		command = { type = ai which = "Air_Ground.ai" }
+		command = { type = ai which = "air_ground.ai" }
 	}
 }
 ################
@@ -185,7 +185,7 @@ deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = ai which = "switch/EXP_ALIvsSOV.ai" }
-		command = { type = ai which = "Air_Ground.ai" }
+		command = { type = ai which = "air_ground.ai" }
 	}
 }
 ################
@@ -309,7 +309,7 @@ deathdate = { day = 29 month = december year = 1999 }
 	action_a = {
 		command = { type = local_setflag which = FRABuildStandard }
 		command = { type = local_clrflag which = FRABuildLand }
-		command = { type = ai which = "switch/FRA_Build_Standard.ai" }
+		command = { type = ai which = "switch/fra_build_standard.ai" }
 	}
 }
 ################
@@ -351,7 +351,7 @@ deathdate = { day = 29 month = december year = 1999 }
 	action_a = {
 		command = { type = local_clrflag which = FRABuildStandard }
 		command = { type = local_setflag which = FRABuildLand }
-		command = { type = ai which = "switch/FRA_Build_Land.ai" }
+		command = { type = ai which = "switch/fra_build_land.ai" }
 	}
 }
 ################

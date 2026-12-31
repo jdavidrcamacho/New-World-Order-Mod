@@ -10,3 +10,6 @@ ISR;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 675009;INF Operations Research College;T11608;4;1900;2000;naval_training;small_taskforce_tactics;centralized_execution;seamanship;submarine_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 675010;IAF Air Directorate;T11609;7;1930;2000;combined_arms_focus;piloting;training;bomber_tactics;decentralized_execution;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 6750000;Mossad;T6750000;8;1950;2013;rt_user_2;piloting;training;small_unit_tactics;decentralized_execution;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000663;Haim Laskov;T6750000;7;1930;2000;combined_arms_focus;piloting;aircraft_testing;bomber_tactics;decentralized_execution;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000664;Moshe Krelitz;T6750000;4;1930;2000;naval_training;small_taskforce_tactics;centralized_execution;seamanship;submarine_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000665;Yigael Yadin;T6750000;5;1930;2000;centralized_execution;large_unit_tactics;combined_arms_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

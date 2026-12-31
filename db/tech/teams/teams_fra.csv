@@ -2,7 +2,7 @@ FRA;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 5008;Kuhlmann;T1407;4;1900;2000;chemistry;industrial_engineering;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 5011;Renault;T1410;7;1900;2000;mechanics;industrial_engineering;management;munitions;vehicle_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 5015;SOMUA;T1415;6;1914;2000;mechanics;industrial_engineering;vehicle_engineering;technical_efficiency;artillery;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
-5012;Rhône-Poulenc;T1411;4;1928;2000;chemistry;industrial_engineering;general_equipment;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+5012;Rhï¿½ne-Poulenc;T1411;4;1928;2000;chemistry;industrial_engineering;general_equipment;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 5006;F. & I. Joliot-Curie;T1405;7;1930;1958;nuclear_physics;nuclear_engineering;mathematics;chemistry;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 5007;Jean-Jacques Barre;T1406;3;1930;2000;rocketry;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 5013;Saint-Gobain;T1412;3;1890;2000;chemistry;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
@@ -13,7 +13,7 @@ FRA;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 5005;FAMH;T1404;4;1910;2000;mechanics;electronics;training;general_equipment;artillery;rt_user_3;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 5009;Manufacture d'Armes de St.Etienne;T1408;6;1890;2000;munitions;artillery;general_equipment;training;rt_user_3;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 5014;Schneider;100118;4;1890;2000;vehicle_engineering;mechanics;electronics;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
-5001;Chantiers de Penhoët;T1400;5;1890;2000;naval_engineering;naval_artillery;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+5001;Chantiers de Penhoï¿½t;T1400;5;1890;2000;naval_engineering;naval_artillery;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 5003;Arsenal de Brest;100117;7;1890;2000;naval_engineering;naval_artillery;general_equipment;technical_efficiency;submarine_design;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 5042;A C de la Loire;100387;5;1890;1940;naval_engineering;naval_artillery;general_equipment;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 5033;Nieuport;100119;7;1902;1932;aeronautics;electronics;mechanics;artillery;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
@@ -25,11 +25,11 @@ FRA;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 5032;Societe des Avions Marcel Bloch;100385;5;1928;1946;avionics;aeronautics;bomber_design;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 5026;Dassault Aviation;T1426;8;1947;2000;rocketry;aeronautics;electronics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 5041;Boue de Lapeyrere;100386;6;1909;1922;centralized_execution;naval_training;seamanship;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
-5018;François Darlan;T1418;4;1930;1952;large_taskforce_tactics;naval_training;centralized_execution;seamanship;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+5018;Franï¿½ois Darlan;T1418;4;1930;1952;large_taskforce_tactics;naval_training;centralized_execution;seamanship;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 5020;Marcel Gensoul;T1420;3;1930;2000;large_taskforce_tactics;naval_training;seamanship;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 5017;Etienne Schlumberger;T1417;4;1942;2000;large_taskforce_tactics;naval_training;centralized_execution;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 5024;Victor Denain;T1424;3;1920;1945;bomber_tactics;combined_arms_focus;training;decentralized_execution;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
-5019;François d'Astier de la Vigerie;T1419;3;1940;2000;fighter_tactics;piloting;training;centralized_execution;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+5019;Franï¿½ois d'Astier de la Vigerie;T1419;3;1940;2000;fighter_tactics;piloting;training;centralized_execution;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 5021;Martial Valin;T1421;6;1940;2000;fighter_tactics;piloting;training;bomber_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 5030;CEMAA;T1430;4;1950;2000;fighter_tactics;bomber_tactics;piloting;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 5043;Henri Bonnal;team_noimage;5;1897;1912;large_unit_tactics;individual_courage;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
@@ -44,10 +44,22 @@ FRA;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 5029;Alphonse Juin;T1429;6;1942;1962;centralized_execution;large_unit_tactics;infantry_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 5028;Raoul Salan;T1428;4;1948;1960;centralized_execution;combined_arms_focus;individual_courage;infantry_focus;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 5031;Ecole Militaire de Haute Montagne;100384;6;1890;2000;artillery;mountain_training;small_unit_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
-5100;Commissariat l'Énergie Atomique;T5100;7;1945;2000;nuclear_physics;nuclear_engineering;mathematics;chemistry;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+5100;Commissariat l'ï¿½nergie Atomique;T5100;7;1945;2000;nuclear_physics;nuclear_engineering;mathematics;chemistry;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 5101;French Foreign Legion;T5101;6;1831;2000;small_unit_tactics;Marine_Training;airborne_training;combined_arms_focus;mountain_training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 51002;Sud Aviation;T51002;6;1957;1971;rt_user_1;avionics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
-51003;Aérospatiale;T51003;7;1957;2000;rt_user_1;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
-510000;Deuxième Bureau;T510000;6;1871;1944;rt_user_2;training;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+51003;Aï¿½rospatiale;T51003;7;1957;2000;rt_user_1;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+510000;Deuxiï¿½me Bureau;T510000;6;1871;1944;rt_user_2;training;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 510001;SDECE;T510001;7;1944;1982;rt_user_2;training;mathematics;individual_courage;small_unit_tactics;centralized_execution;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 510002;DGSE;T510002;8;1982;2013;rt_user_2;training;mathematics;individual_courage;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000523;SNECMA;T_FRA_SNECMA;6;1930;1947;aeronautics;artillery;mechanics;technical_efficiency;avionics;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000524;Chantiers de la Mï¿½diterranï¿½e;T_FRA_Chantiers_Mediterranee;5;1930;2000;naval_engineering;naval_artillery;electronics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000525;Manufacture d'Armes St. Etienne;T1408;7;1930;2000;artillery;general_equipment;munitions;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000526;Manufacture d'Armes Chï¿½tellerault;T_FRA_Armes_Chatellerault;7;1930;2000;artillery;mechanics;general_equipment;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000527;Usines Chimique des Lille;100123;6;1930;2000;chemistry;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000528;Charles Delestraint;T_FRA_Charles_Delestraint;6;1936;1946;decentralized_execution;combined_arms_focus;maneuver_tactics;blitzkrieg_tactics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000529;Robert Esnault-Pelterie;T_FRA_Robert_Esnault-Pelterie;6;1930;1957;rocketry;aeronautics;chemistry;avionics;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000530;SNCAO;T_FRA_LN_401;6;1930;2000;aeronautics;fighter_design;general_equipment;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900002;ï¿½cole Normale Supï¿½rieure (ENS);NWO3_TT_UNIVERSITY;7;1800;2000;mathematics;management;chemistry;medicine;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900006;CERN;NWO3_TT_LAB;8;1954;2000;nuclear_physics;technical_efficiency;management;mathematics;electronics;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900008;CEA;NWO3_TT_LAB;7;1945;2000;nuclear_physics;nuclear_engineering;technical_efficiency;management;artillery;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900010;Airbus Industrie;NWO3_FRA_airbus_industrie;8;1970;2000;technical_efficiency;industrial_engineering;mechanics;aeronautics;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;x

@@ -1057,16 +1057,160 @@ event = {
 	style = 2
 	picture = "Reichstag"
 	action = {
-		ai_chance = 100
+		ai_chance = 34
 		name = "2003130a"
 		command = { type = dissent value = -10 }
 		command = { type = domestic which = political_left value = -1 }
 	}
 	action = {
-		ai_chance = 0
+		ai_chance = 33
+		name = NWO3_STR_00001
+		command = { type = leave_alliance when = 1 }
+		command = { type = country which = DFR }
+		command = { type = local_setflag which = democratic_weimar_germany }
+		command = { type = capital which = 163 } # Berlin
+		command = { type = domestic which = democratic value = 2 }
+		command = { type = domestic which = political_left value = 1 }
+		command = { type = domestic which = freedom value = 2 }
+		command = { type = headofstate which = 630001 } # Theodor Heuss
+		command = { type = headofgovernment which = 630002 } # Konrad Adenauer
+		command = { type = foreignminister which = 630003 } # Konrad Adenauer
+		command = { type = armamentminister which = 630004 } # Franz Etzel
+		command = { type = ministerofsecurity which = 630005 } # Robert Lehr
+		command = { type = ministerofintelligence which = 630006 } # Theodor Blank
+		command = { type = chiefofstaff which = 630007 } # Oskar Hansen
+		command = { type = chiefofarmy which = 630008 } # Hans Speidel
+		command = { type = chiefofnavy which = 630009 } # Herrmann Mootz
+		command = { type = chiefofair which = 630010 } # Alfred Bulowius
+		command = { type = dissent value = -5 }
+		# Only provinces controlled by Germany at the 1933 start should be national provinces for DFR.
+		command = { type = addcore which = 126 where = DFR }
+		command = { type = addcore which = 145 where = DFR }
+		command = { type = addcore which = 131 where = DFR }
+		command = { type = addcore which = 142 where = DFR }
+		command = { type = addcore which = 147 where = DFR }
+		command = { type = addcore which = 141 where = DFR }
+		command = { type = addcore which = 137 where = DFR }
+		command = { type = addcore which = 174 where = DFR }
+		command = { type = addcore which = 171 where = DFR }
+		command = { type = addcore which = 176 where = DFR }
+		command = { type = addcore which = 146 where = DFR }
+		command = { type = addcore which = 148 where = DFR }
+		command = { type = addcore which = 154 where = DFR }
+		command = { type = addcore which = 151 where = DFR }
+		command = { type = addcore which = 152 where = DFR }
+		command = { type = addcore which = 153 where = DFR }
+		command = { type = addcore which = 156 where = DFR }
+		command = { type = addcore which = 169 where = DFR }
+		command = { type = addcore which = 157 where = DFR }
+		command = { type = addcore which = 163 where = DFR }
+		command = { type = addcore which = 162 where = DFR }
+		command = { type = addcore which = 158 where = DFR }
+		command = { type = addcore which = 183 where = DFR }
+		command = { type = addcore which = 159 where = DFR }
+		command = { type = addcore which = 172 where = DFR }
+		command = { type = addcore which = 170 where = DFR }
+		command = { type = addcore which = 173 where = DFR }
+		command = { type = addcore which = 177 where = DFR }
+		command = { type = addcore which = 138 where = DFR }
+		command = { type = addcore which = 134 where = DFR }
+		command = { type = addcore which = 132 where = DFR }
+		command = { type = addcore which = 178 where = DFR }
+		command = { type = addcore which = 175 where = DFR }
+		command = { type = addcore which = 179 where = DFR }
+		command = { type = addcore which = 167 where = DFR }
+		command = { type = addcore which = 164 where = DFR }
+		command = { type = addcore which = 184 where = DFR }
+		command = { type = addcore which = 133 where = DFR }
+		command = { type = addcore which = 128 where = DFR }
+		command = { type = addcore which = 130 where = DFR }
+		command = { type = addcore which = 182 where = DFR }
+		command = { type = addcore which = 155 where = DFR }
+		command = { type = addcore which = 161 where = DFR }
+		command = { type = addcore which = 185 where = DFR }
+		command = { type = addcore which = 165 where = DFR }
+		command = { type = addcore which = 166 where = DFR }
+		command = { type = addcore which = 168 where = DFR }
+		command = { type = addcore which = 150 where = DFR }
+		command = { type = addcore which = 143 where = DFR }
+		command = { type = addcore which = 144 where = DFR }
+		command = { type = addcore which = 160 where = DFR }
+		command = { type = addcore which = 180 where = DFR }
+		command = { type = addcore which = 136 where = DFR }
+		command = { type = addcore which = 139 where = DFR }
+		command = { type = addcore which = 135 where = DFR }
+		command = { type = addcore which = 129 where = DFR }
+		command = { type = addcore which = 149 where = DFR }
+		command = { type = addcore which = 140 where = DFR }
+		command = { type = removecore which = 104 where = DFR }
+		command = { type = removecore which = 105 where = DFR }
+		command = { type = removecore which = 107 where = DFR }
+		command = { type = removecore which = 109 where = DFR }
+		command = { type = removecore which = 110 where = DFR }
+		command = { type = removecore which = 127 where = DFR }
+		command = { type = removecore which = 181 where = DFR }
+		command = { type = removecore which = 216 where = DFR }
+		command = { type = removecore which = 221 where = DFR }
+		command = { type = removecore which = 224 where = DFR }
+		command = { type = removecore which = 225 where = DFR }
+		command = { type = removecore which = 261 where = DFR }
+		command = { type = removecore which = 389 where = DFR }
+		command = { type = removecore which = 392 where = DFR }
+		command = { type = removecore which = 186 where = DFR }
+		command = { type = removecore which = 187 where = DFR }
+		command = { type = removecore which = 188 where = DFR }
+		command = { type = removecore which = 189 where = DFR }
+		command = { type = removecore which = 190 where = DFR }
+		command = { type = removecore which = 191 where = DFR }
+		command = { type = removecore which = 192 where = DFR }
+		command = { type = removecore which = 193 where = DFR }
+		command = { type = removecore which = 194 where = DFR }
+		command = { type = removecore which = 195 where = DFR }
+		command = { type = removecore which = 226 where = DFR }
+		command = { type = removecore which = 230 where = DFR }
+		command = { type = removecore which = 222 where = DFR }
+		command = { type = removecore which = 401 where = DFR }
+		command = { type = removecore which = 402 where = DFR }
+		command = { trigger = { NOT = { exists = U64 } NOT = { exists = GER } } type = independence which = U64 value = 0 when = 0 }
+			command = { trigger = { exists = U64 } type = secedeprovince which = U64 value = 176 when = 1 } # Landshut
+			command = { trigger = { exists = U64 } type = secedeprovince which = U64 value = 177 when = 1 } # Nuremberg
+			command = { trigger = { exists = U64 } type = secedeprovince which = U64 value = 179 when = 1 } # Munich
+			command = { trigger = { exists = U64 } type = secedeprovince which = U64 value = 174 when = 1 } # Bayreuth
+			command = { trigger = { exists = U64 } type = secedeprovince which = U64 value = 175 when = 1 } # Regensburg
+			command = { trigger = { exists = U64 } type = secedeprovince which = U64 value = 180 when = 1 } # Wurzburg
+			command = { trigger = { exists = U64 } type = secedeprovince which = U64 value = 132 when = 1 } # Freiburg
+			command = { trigger = { exists = U64 } type = secedeprovince which = U64 value = 133 when = 1 } # Konstanz
+			command = { trigger = { exists = U64 } type = secedeprovince which = U64 value = 134 when = 1 } # Stuttgart
+			command = { trigger = { exists = U64 } type = secedeprovince which = U64 value = 135 when = 1 } # Ulm
+			command = { trigger = { exists = U64 } type = secedeprovince which = U64 value = 136 when = 1 } # Karlsruhe
+			command = { trigger = { exists = U64 } type = secedeprovince which = U64 value = 178 when = 1 } # Augsburg
+			command = { trigger = { exists = U64 } type = trigger which = 2003211 }
+			command = { trigger = { NOT = { exists = DDR } NOT = { exists = U23 } } type = independence which = U23 value = 0 when = 0 }
+			command = { trigger = { exists = U23 } type = secedeprovince which = U23 value = 126 when = 1 } # Aachen
+			command = { trigger = { exists = U23 } type = secedeprovince which = U23 value = 127 when = 1 } # Saarbrucken
+			command = { trigger = { exists = U23 } type = secedeprovince which = U23 value = 128 when = 1 } # Trier
+			command = { trigger = { exists = U23 } type = secedeprovince which = U23 value = 129 when = 1 } # Koblenz
+			command = { trigger = { exists = U23 } type = secedeprovince which = U23 value = 130 when = 1 } # Mainz
+			command = { trigger = { exists = U23 } type = secedeprovince which = U23 value = 131 when = 1 } # Cologne
+			command = { trigger = { exists = U23 } type = secedeprovince which = U23 value = 145 when = 1 } # Essen
+			command = { trigger = { exists = U23 } type = secedeprovince which = U23 value = 137 when = 1 } # Kassel
+			command = { trigger = { exists = U23 } type = secedeprovince which = U23 value = 138 when = 1 } # Frankfurt/Main
+			command = { trigger = { exists = U23 } type = secedeprovince which = U23 value = 139 when = 1 } # Darmstadt
+			command = { trigger = { exists = U23 } type = secedeprovince which = U23 value = 140 when = 1 } # Fulda
+			command = { trigger = { exists = U23 } type = secedeprovince which = U23 value = 141 when = 1 } # Muenster
+			command = { trigger = { exists = U23 } type = secedeprovince which = U23 value = 142 when = 1 } # Duesseldorf
+			command = { trigger = { exists = U23 } type = secedeprovince which = U23 value = 143 when = 1 } # Neuwied
+			command = { trigger = { exists = U23 } type = secedeprovince which = U23 value = 144 when = 1 } # Bielefeld
+			command = { trigger = { exists = U23 } type = secedeprovince which = U23 value = 146 when = 1 } # Hannover
+			command = { trigger = { exists = U23 } type = trigger which = 2003200 }
+			command = { type = event which = 2003221 where = DFR when = 1 }
+			}
+	action = {
+		ai_chance = 33
 		name = "2003130b"
 		command = { type = leave_alliance when = 1 }
 		command = { type = country which = DDR }
+		command = { type = flag_ext where = DDR which = _communist }
 		command = { type = domestic which = political_left value = 5 }
 		command = { type = domestic which = democratic value = -2 }
 		command = { type = headofstate which = 625041 } # Ernst Toller
@@ -1098,31 +1242,101 @@ event = {
 		command = { type = waketeam which = 625031 } #Adolf Galland
 		command = { type = waketeam which = 625032 } #Jäger Kampfschule
 		#Cores on eastern provinces of Germany
-		command = { type = addcore which = 158 where = DDR} #Stettin
-		command = { type = addcore which = 155 where = DDR} #Stolp
-		command = { type = addcore which = 161 where = DDR} #Deutsch Krone
-		command = { type = addcore which = 159 where = DDR} #Meseritz
-		command = { type = addcore which = 165 where = DDR} #Liegnitz
-		command = { type = addcore which = 167 where = DDR} #Breslau
-		command = { type = addcore which = 164 where = DDR} #Oppeln
-		command = { type = addcore which = 166 where = DDR} #Waldenburg
-		command = { type = addcore which = 168 where = DDR} #Gleiwitz
-		command = { type = addcore which = 183 where = DDR} #Elbing
-		command = { type = addcore which = 184 where = DDR} #Konigsberg
-		command = { type = addcore which = 182 where = DDR} #Tilsit
-		command = { type = addcore which = 185 where = DDR} #Allenstein
-		#cores on Poland and Lithuania
-		command = { type = addcore which = 221 where = DDR} #Katowice
-		command = { type = addcore which = 224 where = DDR} #Poznan
-		command = { type = addcore which = 225 where = DDR} #Bygoszcz
-		command = { type = addcore which = 181 where = DDR} #Danzig
-		command = { type = addcore which = 261 where = DDR} #Klaipeda
+		# Only provinces controlled by Germany at the 1933 start should be national provinces for DDR.
+		command = { type = addcore which = 126 where = DDR }
+		command = { type = addcore which = 145 where = DDR }
+		command = { type = addcore which = 131 where = DDR }
+		command = { type = addcore which = 142 where = DDR }
+		command = { type = addcore which = 147 where = DDR }
+		command = { type = addcore which = 141 where = DDR }
+		command = { type = addcore which = 137 where = DDR }
+		command = { type = addcore which = 174 where = DDR }
+		command = { type = addcore which = 171 where = DDR }
+		command = { type = addcore which = 176 where = DDR }
+		command = { type = addcore which = 146 where = DDR }
+		command = { type = addcore which = 148 where = DDR }
+		command = { type = addcore which = 154 where = DDR }
+		command = { type = addcore which = 151 where = DDR }
+		command = { type = addcore which = 152 where = DDR }
+		command = { type = addcore which = 153 where = DDR }
+		command = { type = addcore which = 156 where = DDR }
+		command = { type = addcore which = 169 where = DDR }
+		command = { type = addcore which = 157 where = DDR }
+		command = { type = addcore which = 163 where = DDR }
+		command = { type = addcore which = 162 where = DDR }
+		command = { type = addcore which = 158 where = DDR }
+		command = { type = addcore which = 183 where = DDR }
+		command = { type = addcore which = 159 where = DDR }
+		command = { type = addcore which = 172 where = DDR }
+		command = { type = addcore which = 170 where = DDR }
+		command = { type = addcore which = 173 where = DDR }
+		command = { type = addcore which = 177 where = DDR }
+		command = { type = addcore which = 138 where = DDR }
+		command = { type = addcore which = 134 where = DDR }
+		command = { type = addcore which = 132 where = DDR }
+		command = { type = addcore which = 178 where = DDR }
+		command = { type = addcore which = 175 where = DDR }
+		command = { type = addcore which = 179 where = DDR }
+		command = { type = addcore which = 167 where = DDR }
+		command = { type = addcore which = 164 where = DDR }
+		command = { type = addcore which = 184 where = DDR }
+		command = { type = addcore which = 133 where = DDR }
+		command = { type = addcore which = 128 where = DDR }
+		command = { type = addcore which = 130 where = DDR }
+		command = { type = addcore which = 182 where = DDR }
+		command = { type = addcore which = 155 where = DDR }
+		command = { type = addcore which = 161 where = DDR }
+		command = { type = addcore which = 185 where = DDR }
+		command = { type = addcore which = 165 where = DDR }
+		command = { type = addcore which = 166 where = DDR }
+		command = { type = addcore which = 168 where = DDR }
+		command = { type = addcore which = 150 where = DDR }
+		command = { type = addcore which = 143 where = DDR }
+		command = { type = addcore which = 144 where = DDR }
+		command = { type = addcore which = 160 where = DDR }
+		command = { type = addcore which = 180 where = DDR }
+		command = { type = addcore which = 136 where = DDR }
+		command = { type = addcore which = 139 where = DDR }
+		command = { type = addcore which = 135 where = DDR }
+		command = { type = addcore which = 129 where = DDR }
+		command = { type = addcore which = 149 where = DDR }
+		command = { type = addcore which = 140 where = DDR }
+		command = { type = removecore which = 104 where = DDR }
+		command = { type = removecore which = 105 where = DDR }
+		command = { type = removecore which = 107 where = DDR }
+		command = { type = removecore which = 109 where = DDR }
+		command = { type = removecore which = 110 where = DDR }
+		command = { type = removecore which = 127 where = DDR }
+		command = { type = removecore which = 181 where = DDR }
+		command = { type = removecore which = 216 where = DDR }
+		command = { type = removecore which = 221 where = DDR }
+		command = { type = removecore which = 224 where = DDR }
+		command = { type = removecore which = 225 where = DDR }
+		command = { type = removecore which = 261 where = DDR }
+		command = { type = removecore which = 389 where = DDR }
+		command = { type = removecore which = 392 where = DDR }
+		command = { type = removecore which = 186 where = DDR }
+		command = { type = removecore which = 187 where = DDR }
+		command = { type = removecore which = 188 where = DDR }
+		command = { type = removecore which = 189 where = DDR }
+		command = { type = removecore which = 190 where = DDR }
+		command = { type = removecore which = 191 where = DDR }
+		command = { type = removecore which = 192 where = DDR }
+		command = { type = removecore which = 193 where = DDR }
+		command = { type = removecore which = 194 where = DDR }
+		command = { type = removecore which = 195 where = DDR }
+		command = { type = removecore which = 226 where = DDR }
+		command = { type = removecore which = 230 where = DDR }
+		command = { type = removecore which = 222 where = DDR }
+		command = { type = removecore which = 401 where = DDR }
+		command = { type = removecore which = 402 where = DDR }
 		command = { type = revolt which = 179 } # Munich
 		command = { type = revolt which = 179 } # Munich
 		command = { type = revolt which = 176 } # Landshut
 		command = { type = revolt which = 177 } # Nuremberg
 	}
 }
+
 # Prohibit Weimar Republic Flag
 event = {
 	id = 2003131
@@ -1158,7 +1372,7 @@ deathdate = { day = 29 month = december year = 1999 }
 	Picture = "weimar_flag"
 	action = {
 		name = "2003131a"
-		command = { type = flag_ext where = GER }
+		command = { type = flag_ext where = GER which = _alt }
 		command = { type = dissent value = -1 }
 		command = { type = domestic which = freedom value = -1 }
 	}
@@ -1676,8 +1890,28 @@ event = {
 	picture = "news_paper"
 	action_a = {
 		name = "2003150a"
-		command = { type = leave_alliance when = 1 }
-		command = { type = alliance which = SOV when = 1 }
+		command = {
+			trigger = {
+				OR = {
+					NOT = { event = 2003221 }
+					event = 2003230
+					event = 2003232
+					event = 2003233
+				}
+			}
+			type = leave_alliance when = 1
+		}
+		command = {
+			trigger = {
+				OR = {
+					NOT = { event = 2003221 }
+					event = 2003230
+					event = 2003232
+					event = 2003233
+				}
+			}
+			type = alliance which = SOV when = 1
+		}
 		
 	}
 }
@@ -2933,6 +3167,12 @@ event = {
 		NOT = { alliance = { country = SOV country = DDR } }
 		NOT = { ispuppet = SOV }
 		OR = {
+			NOT = { event = 2003221 }
+			event = 2003230
+			event = 2003232
+			event = 2003233
+		}
+		OR = {
 			NOT = { ispuppet = DDR }
 			puppet = { country = DDR country = SOV }
 		}
@@ -2946,6 +3186,12 @@ event = {
 		random = 50
 		NOT = { alliance = { country = SOV country = DDR } }
 		NOT = { ispuppet = SOV }
+		OR = {
+			NOT = { event = 2003221 }
+			event = 2003230
+			event = 2003232
+			event = 2003233
+		}
 		OR = {
 			NOT = { ispuppet = DDR }
 			puppet = { country = DDR country = SOV }

@@ -55,3 +55,19 @@ JAP;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 50023;Ground Self-Defence Force;T1922;5;1954;2000;small_unit_tactics;combined_arms_focus;individual_courage;centralized_execution;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 500000;Kempeitai;T500000;7;1881;1946;small_unit_tactics;rt_user_2;individual_courage;centralized_execution;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 500001;Fuji Heavy Industries;T500001;8;1953;2000;rt_user_1;aeronautics;mechanics;vehicle_engineering;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000674;Kawanishi Aircraft;TJAPKawanishi;5;1930;2000;aeronautics;fighter_design;mechanics;munitions;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000675;Nagasaki Ordnance Factory;T_JAP_MHI_Nagasaki_Torpedo;6;1917;2000;naval_engineering;naval_artillery;mechanics;chemistry;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000676;Sagami War College;100208;5;1930;2000;mountain_training;small_unit_tactics;centralized_execution;artillery;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000677;Kokura Army Arsenal;TJAPKokura;5;1930;2000;artillery;mechanics;general_equipment;munitions;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000678;Ube Industries;T_JAP_Ube_Industries;6;1942;2000;chemistry;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000679;Otozo Yamada;TJAPYamada;5;1936;1951;small_unit_tactics;centralized_execution;individual_courage;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000680;Kyushu Aircraft;TJAPKyushu;6;1943;2000;aeronautics;fighter_design;rocketry;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000681;Showa Aircraft;TJAPShowa;5;1938;2000;aeronautics;bomber_design;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900074;University of Tokyo (Institute of Industrial Science);NWO3_TT_UNIVERSITY;7;1949;2000;electronics;technical_efficiency;management;industrial_engineering;mechanics;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900075;Kyoto University (Faculty of Science);NWO3_TT_UNIVERSITY;7;1897;2000;nuclear_physics;technical_efficiency;management;chemistry;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900081;RIKEN (The Institute of Physical and Chemical Research);NWO3_TT_LAB;7;1917;2000;nuclear_physics;electronics;technical_efficiency;industrial_engineering;chemistry;general_equipment;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900082;Sony Corporation;NWO3_JAP_sony_corporation;8;1946;2000;electronics;industrial_engineering;technical_efficiency;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900085;Mitsubishi Heavy Industries;NWO3_JAP_mitsubishi_heavy_industries;7;1884;2000;technical_efficiency;industrial_engineering;mechanics;aeronautics;rocketry;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900086;Hideki Yukawa;NWO3_JAP_hideki_yukawa;7;1907;1981;mathematics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900091;Konosuke Matsushita;NWO3_JAP_konosuke_matsushita;7;1894;1989;electronics;industrial_engineering;technical_efficiency;mechanics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900093;Soichiro Honda;NWO3_JAP_soichiro_honda;6;1906;1991;mechanics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

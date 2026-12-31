@@ -53,3 +53,192 @@ U20;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 915051;Chief of Army;Mikhail Stepanovich Svechnikov;1914;1939;1939;LE;decisive battle doctrine;Very High;8590;X
 915052;Chief of Navy;Eero Haapalainen;1914;1938;1966;LE;decisive naval battle doctrine;Medium;8585;X
 915053;Chief of Air Force;Eero Haapalainen;1914;1938;1966;LE;air superiority doctrine;Very High;8585;X
+9518069;Head of State;Alberts Kviesis;1936;1964;1999;FA;Powerhungry Demagogue;High;unknownminister;X
+9518070;Head of Government;Karlis Ulmanis;1936;1964;1999;FA;Happy Amateur;High;unknownminister;X
+9518071;Foreign Minister;Karlis Ulmanis;1936;1964;1999;FA;Biased Intellectual;Undying;unknownminister;X
+9518072;Minister of Armament;Ludvigs Ekis;1936;1957;1999;PA;Military Entrepreneur;High;M27004;X
+9518073;Minister of Security;Vilis Gulbis;1936;1964;1999;FA;Crime Fighter;Medium;unknownminister;X
+9518074;Head of Military Intelligence;Hermanis Apsitis;1936;1964;1999;FA;Political Specialist;Medium;unknownminister;X
+9518075;Chief of Army;Janis Balodis;1920;1946;1999;PA;Elastic Defence Doctrine;High;L19001;X
+9518076;Chief of Army;Rudolfs Bangerskis;1919;1943;1999;FA;Doctrine of Autonomy;High;L518000;X
+9518077;Chief of Navy;Teodors Spade;1938;1956;1999;FA;Decisive Naval Battle Doctrine;High;LTeodors_Spade;X
+9518078;Chief of Air Force;Janis Indans;1936;1960;1999;PA;Army Aviation Doctrine;High;L19036;X
+9518079;Head of Government;Margers Skujenieks;1936;1961;1999;SD;Silent Workhorse;High;MMargers_Skujenieks;X
+9518080;Minister of Armament;Margers Skujenieks;1936;1961;1999;SD;Mixed Economy;High;MMargers_Skujenieks;X
+9518081;Head of Government;Hugo Celmins;1936;1953;1999;SC;Pragmatic Statesman;High;MHugo_Celmins;X
+9518082;Head of Government;Zigfrids Meierovics;1936;1962;1999;SC;Silent Workhorse;High;MZigfrids_Anna_Meierovics;X
+9518083;Foreign Minister;Zigfrids Meierovics;1936;1962;1999;SC;Great Compromiser;High;MZigfrids_Anna_Meierovics;X
+9518084;Foreign Minister;Ludvigs Seja;1936;1963;1999;SD;Apologetic Clerk;High;MLudvigs_Seja;X
+9518085;Foreign Minister;Roberts Liepins;1944;1970;1999;SC;Ideological Crusader;High;MRoberts_Liepins;X
+9518086;Foreign Minister;Ludvigs Ekis;1936;1957;1999;PA;Ideological Crusader;High;M27004;X
+9518087;Minister of Armament;Karlis Kalnins;1936;1948;1999;LWR;Infantry Proponent;High;LKarl_Ivanovich_Kalnin;X
+9518088;Minister of Armament;Voldemars Bastjanis;1936;1960;1999;SD;Administrative Genius;High;MErnests_Voldemars_Bastjanis;X
+9518089;Minister of Security;Voldemars Bastjanis;1936;1960;1999;SD;Man of the People;High;MErnests_Voldemars_Bastjanis;X
+9518090;Minister of Armament;Janis Annuss;1936;1958;1999;ML;Laissez-Faire Capitalist;High;MJanis_Annuss;X
+9518091;Minister of Armament;Karlis Vanags;1936;1958;1999;SC;Bank President;High;MKarlis_Vanags;X
+9518092;Minister of Armament;Julijs Auskaps;1936;1959;1999;SC;Oil Baron;High;MJulijs_Auskaps;X
+9518093;Minister of Armament;Karlis Purins;1936;1959;1999;SC;Administrative Genius;High;MKarlis_Purins;X
+9518094;Minister of Security;Karlis Purins;1936;1959;1999;SC;Crime Fighter;High;MKarlis_Purins;X
+9518095;Minister of Armament;Janis Blumbergs;1936;1961;1999;SC;Balanced Budget Economy;High;MJanis_Blumbergs;X
+9518096;Minister of Armament;Martins Primanis;1936;1951;1999;FA;Theoretical Scientist;High;M27050;X
+9518097;Minister of Security;Felikss Cielens;1936;1964;1999;SD;Silent Lawyer;High;M27091;X
+9518098;Minister of Security;Ansis Petrevics;1936;1957;1999;SL;Crime Fighter;High;MAnsis_Petrevics;X
+9518099;Head of State;Hans Heinrich Lohse;1941;1964;1999;NS;Stern Imperialist;High;unknownminister;X
+9518100;Head of State;Karlis Ulmanis;1936;1964;1999;FA;Barking Buffoon;High;unknownminister;X
+9518101;Head of State;Janis Andersons;1945;1964;1999;PA;Benevolent Gentleman;High;unknownminister;X
+9518102;Head of State;Pauls Kalniñs;1936;1964;1999;SC;Insignificant Layman;High;unknownminister;X
+9518103;Head of State;Jazeps Rancans;1945;1969;1999;SC;Autocratic Charmer;High;unknownminister;X
+9518104;Head of State;Augusts Kirchensteins;1936;1964;1999;LE;Weary Stiffneck;High;M27021;X
+9518105;Head of State;Ernests Kreismanis;1945;1964;1999;ST;Ruthless Powermonger;High;unknownminister;X
+9518106;Head of Government;Alfreds Valdmanis;1941;1970;1999;FA;Smiling Oilman;High;unknownminister;X
+9518107;Head of Government;Oskars Dankers;1941;1964;1999;FA;Happy Amateur;High;L19009;X
+9518108;Head of Government;Janis Kaminskis;1940;1964;1999;FA;Naive Optimist;High;unknownminister;X
+9518109;Head of Government;Rudolfs Bangerskis;1945;1958;1999;PA;Old General;High;L518000;X
+9518110;Head of Government;Pauls Kalniñs;1936;1964;1999;SC;Silent Workhorse;High;unknownminister;X
+9518111;Head of Government;Reinhold K. Zariñs;1940;1964;1999;SC;Political Protege;High;unknownminister;X
+9518112;Head of Government;Augusts Kirchensteins;1936;1964;1999;LE;Silent Workhorse;High;M27021;X
+9518113;Head of Government;Roberts Osis;1945;1970;1999;NS;Old General;High;unknownminister;X
+9518114;Head of Government;Vilis Lacis;1946;1966;1999;LE;Backroom Backstabber;High;kaiserreich_villisla;X
+9518115;Foreign Minister;Alfreds Valdmanis;1941;1970;1999;FA;Iron Fisted Brute;High;unknownminister;X
+9518116;Foreign Minister;Oskars Dankers;1941;1964;1999;FA;General Staffer;High;L19009;X
+9518117;Foreign Minister;Martins Primanis;1943;1951;1999;FA;Ideological Crusader;High;M27050;X
+9518118;Foreign Minister;Vilhelms Munters;1936;1968;1999;FA;Great Compromiser;High;M27051;X
+9518119;Foreign Minister;Janis Kaminskis;1945;1964;1999;PA;Iron Fisted Brute;Medium;unknownminister;X
+9518120;Foreign Minister;Reinhold K. Zariñs;1936;1964;1999;SC;Apologetic Clerk;Medium;unknownminister;X
+9518121;Foreign Minister;Alfreds Bilmanis;1936;1948;1999;SC;Biased Intellectual;Medium;M27054;X
+9518122;Foreign Minister;Julijcs Lacis;1936;1964;1999;LE;Great Compromiser;Medium;unknownminister;X
+9518123;Foreign Minister;Augusts Kirchensteins;1940;1964;1999;LE;Ideological Crusader;Undying;M27021;X
+9518124;Foreign Minister;Arnolds Skrebers;1945;1964;1999;ST;Great Compromiser;Medium;unknownminister;X
+9518125;Foreign Minister;Peteris Valeskalns;1946;1964;1999;ST;Ideological Crusader;Medium;unknownminister;X
+9518126;Foreign Minister;Ernests Kreismanis;1947;1964;1999;ST;The Cloak N Dagger Schemer;Very High;unknownminister;X
+9518127;Minister of Armament;Evalds Andersons;1941;1964;1999;NS;Military Entrepreneur;High;unknownminister;X
+9518128;Minister of Armament;Janis Skujevics;1941;1964;1999;NS;Resource Industrialist;Medium;unknownminister;X
+9518129;Minister of Armament;Janis Miezis;1944;1964;1999;NS;Infantry Proponent;Very High;unknownminister;X
+9518130;Minister of Armament;Vilis Gulbis;1936;1964;1999;FA;Air to Sea Proponent;Medium;unknownminister;X
+9518131;Minister of Armament;Kornelijs Veidnieks;1938;1964;1999;FA;Air Superiority Proponent;Medium;unknownminister;X
+9518132;Minister of Armament;Janis Kaminskis;1939;1964;1999;FA;Resource Industrialist;Medium;unknownminister;X
+9518133;Minister of Armament;Alfreds Valdmanis;1940;1970;1999;FA;Corrupt Kleptocrat;High;unknownminister;X
+9518134;Minister of Armament;Martins Jeske;1930;1948;1999;SC;Infantry Proponent;High;L19014;X
+9518135;Minister of Armament;Edgars Andersons;1945;1964;1999;SC;Military Entrepreneur;Medium;unknownminister;X
+9518136;Minister of Armament;Roberts Dambitis;1920;1946;1999;LWR;Resource Industrialist;High;LRoberts_Dambitis;X
+9518137;Minister of Armament;Karlis Karlsons;1940;1962;1999;LE;Resource Industrialist;High;unknownminister;X
+9518138;Minister of Armament;Aleksandrs Bulle;1945;1964;1999;ST;Laissez-Faire Capitalist;Medium;unknownminister;X
+9518139;Minister of Armament;Arnolds Tabaks;1946;1964;1999;ST;Resource Industrialist;Medium;unknownminister;X
+9518140;Minister of Security;Alfreds Valdmanis;1941;1970;1999;FA;Crooked Kleptocrat;High;unknownminister;X
+9518141;Minister of Security;Teodors Zvejnieks;1941;1955;1999;NS;Efficient Sociopath;Low;unknownminister;X
+9518142;Minister of Security;Alberts Kviesis;1943;1964;1999;NS;Man of the People;Low;unknownminister;X
+9518143;Minister of Security;Hermanis Apsitis;1936;1964;1999;FA;Prince of Terror;Medium;unknownminister;X
+9518144;Minister of Security;Janis Balodis;1940;1964;1999;FA;Man of the People;Medium;unknownminister;X
+9518145;Minister of Security;Janis Andersons;1945;1964;1999;PA;Crooked Kleptocrat;Low;unknownminister;X
+9518146;Minister of Security;Pauls Kalniñs;1936;1964;1999;SC;Efficient Sociopath;High;unknownminister;X
+9518147;Minister of Security;Jazeps Rancans;1945;1964;1999;SC;Man of the People;Very High;unknownminister;X
+9518148;Minister of Security;Jurijs Rabersz;1936;1964;1999;LE;Compassionate Gentleman;Medium;unknownminister;X
+9518149;Minister of Security;Vilis Lacis;1940;1966;1999;LE;Efficient Sociopath;High;kaiserreich_villisla;X
+9518150;Minister of Security;Rodolfs Rocin;1945;1970;1999;ST;Silent Lawyer;Medium;unknownminister;X
+9518151;Minister of Security;Andrejs Jablonskis;1946;1964;1999;ST;Prince of Terror;Medium;unknownminister;X
+9518152;Head of Military Intelligence;Voldemars Ozolins;1936;1956;1999;SC;Counterintelligence Specialist;High;MVoldemars_Ozolins;X
+9518153;Head of Military Intelligence;Janis Fridrihsons-Skrauja;1939;1957;1999;PA;Counterintelligence Specialist;High;MJanis_Fridrihsons-Skrauja;X
+9518154;Head of Military Intelligence;Karlis Ulmanis;1938;1964;1999;FA;Dismal Enigma;Undying;unknownminister;X
+9518155;Head of Military Intelligence;Felikss Cielens;1936;1964;1999;SD;Political Specialist;High;M27091;X
+9518156;Head of Military Intelligence;Fricis Celmins;1939;1961;1999;SC;Logistics Specialist;High;L19007;X
+9518157;Head of Military Intelligence;Reinhold K. Zariñs;1945;1964;1999;SC;Technical Specialist;Medium;unknownminister;X
+9518158;Head of Military Intelligence;Jurijs Rabersz;1936;1964;1999;LE;Technical Specialist;Medium;unknownminister;X
+9518159;Head of Military Intelligence;Teodors Zvejnieks;1944;1955;1999;ST;Naval Intelligence Specialist;Low;unknownminister;X
+9518160;Head of Military Intelligence;Vilis Lacis;1940;1966;1999;LE;Political Specialist;Medium;kaiserreich_villisla;X
+9518161;Chief of Staff;Hugo Rozensteins;1939;1964;1999;SL;School of Manoeuvre;Medium;LHugo_Rozensteins;X
+9518162;Chief of Staff;Janis Ceplitis;1936;1946;1999;FA;School of Manoeuvre;High;LJanis_Ceplitis;X
+9518163;Chief of Staff;Krisjanis Berkis;1920;1949;1999;FA;School of Mass Combat;High;LKrisjanis_Berkis;X
+9518164;Chief of Staff;Bruno Kalnins;1940;1970;1999;LWR;School of Defence;High;MBruno_Kalnins;X
+9518165;Chief of Staff;Hermanis Buks;1939;1961;1999;SC;School of Manoeuvre;High;LHermanis_Buks;X
+9518166;Head of Military Intelligence;Janis Alksnis;1936;1960;1999;LWR;Logistics Specialist;High;LJan_Yanovich_Alksnis;X
+9518167;Head of Military Intelligence;Roberts Dambitis;1919;1946;1999;LWR;Industrial Specialist;High;LRoberts_Dambitis;X
+9518168;Chief of Staff;Juris Aploks;1938;1958;1999;ST;School of Psychology;High;LYuri_Yurievich_Aplok;X
+9518169;Chief of Staff;Arturs Sprogis;1945;1969;1999;LE;School of Psychology;High;L19026;X
+9518170;Chief of Army;Krisjanis Berkis;1936;1949;1999;FA;Decisive Battle Doctrine;High;LKrisjanis_Berkis;X
+9518171;Chief of Army;Fricis Celmins;1937;1964;1999;FA;Elastic Defence Doctrine;Medium;unknownminister;X
+9518172;Chief of Army;Bruno Kalnins;1940;1970;1999;LWR;Static Defence Doctrine;High;MBruno_Kalnins;X
+9518173;Chief of Army;Arturs Dalbergs;1940;1961;1999;SL;Guns and Butter Doctrine;High;LArturs_Dalbergs;X
+9518174;Chief of Army;Roberts Dambitis;1935;1946;1999;LWR;Guns and Butter Doctrine;High;LRoberts_Dambitis;X
+9518175;Chief of Army;Arturs Sprogis;1945;1969;1999;LE;Doctrine of Autonomy;High;L19026;X
+9518176;Minister of Security;Roberts Osis;1943;1970;1999;NS;Prince of Terror;Medium;unknownminister;X
+9518177;Chief of Navy;Arhibalds Keizerlings;1936;1947;1999;SC;Open Seas Doctrine;High;archibald kayserling;X
+9518178;Head of Military Intelligence;Arturs Dalbergs;1936;1961;1999;SL;Logistics Specialist;High;LArturs_Dalbergs;X
+9518179;Minister of Armament;Arturs Dalbergs;1936;1961;1999;SL;Resource Industrialist;High;LArturs_Dalbergs;X
+9518180;Chief of Navy;Antons Bruders;1940;1970;1999;SC;Base Control Doctrine;Low;LAntons_Bruders;X
+9518181;Chief of Navy;Hugo Legzdins;1944;1970;1999;SD;Indirect Approach Doctrine;Medium;LHugo_Legzdins;X
+9518182;Minister of Security;Julijcs Lacis;1940;1964;1999;LE;Health and Safety;Medium;unknownminister;X
+9518183;Chief of Navy;Teodors Zvejnieks;1944;1955;1999;ST;Merchant Navy Focus;High;unknownminister;X
+9518184;Minister of Armament;Konstantins Cakste;1941;1970;1999;SC;Mixed Economy;Medium;M27097;X
+9518185;Chief of Air Force;Rudolfs Kandis;1940;1966;1999;PA;Aviation Organizer;High;LRudolfs_Kandis;X
+9518186;Chief of Air Force;Jezup Basko;1936;1954;1999;ML;Carpet Bombing Doctrine;High;LJezups_Basko;X
+9518187;Chief of Air Force;Alfreds Valleika;1936;1954;1999;SC;Vertical Envelopment Doctrine;High;LAlfreds_Valleika;X
+9518188;Chief of Air Force;Arvids Skurbe;1929;1953;1999;SC;Aviation Organizer;High;LArvids_Skurbe;X
+9518189;Chief of Navy;Adolfs Bergs-Kalns;1936;1957;1999;PA;Indirect Approach Doctrine;High;LAdolfs_Bergs-Kalns;X
+9518190;Chief of Air Force;Eduards Tomsons;1936;1956;1999;SD;Air Superiority Doctrine;High;LEduards_Tomsons;X
+9518191;Chief of Air Force;Nikolajs Bulmanis;1939;1965;1999;FA;Air Superiority Doctrine;High;LNikolajs_Bulmanis;X
+9518192;Chief of Air Force;Voldemars Jakubovs;1936;1959;1999;ML;Naval Aviation Doctrine;High;LVoldemars_Jakubovs;X
+9518193;Chief of Air Force;Teodors-Verners Sviklins;1943;1966;1999;LE;Air Defence Doctrine;High;LTheodor-Werner_Andreevich_Sviklin;X
+9518194;Chief of Army;Roberts Klavins;1940;1950;1999;LWR;Elastic Defence Doctrine;High;L19015;X
+9518195;Chief of Staff;Arturs Dannebergs;1936;1956;1999;SC;School of Fire Support;High;LArturs_Dannebergs;X
+9518196;Chief of Staff;Voldemars Dambergs;1950;1965;1999;LE;School of Manoeuvre;High;LVoldemars_Dambergs;X
+9518197;Chief of Army;Pauls Tiltins;1952;1970;1999;LWR;Armoured Spearhead Doctrine;High;LPauls_Tiltins;X
+9518198;Chief of Army;Detlavs Brantkalns;1948;1963;1999;LE;Elastic Defence Doctrine;High;LDetlavs_Brantkalns;X
+9518199;Chief of Staff;Detlavs Brantkalns;1948;1963;1999;LE;School of Mass Combat;High;LDetlavs_Brantkalns;X
+9518200;Head of State;Janis Fabriciuss;1936;1953;1999;LE;Resigned Generalissimo;High;L9907;X
+9518201;Head of Government;Janis Fabriciuss;1936;1953;1999;LE;Old General;High;L9907;X
+9518202;Chief of Army;Janis Fabriciuss;1927;1942;1999;LE;Static Defence Doctrine;High;L9907;X
+9518203;Chief of Staff;Janis Strods;1936;1959;1999;LWR;School of Psychology;High;LIvan_Yakovlevich_Strod;X
+9518204;Chief of Army;Janis Strods;1936;1959;1999;LWR;Old Cavalry General;High;LIvan_Yakovlevich_Strod;X
+9518205;Chief of Staff;Vilhelms Kumelans;1944;1963;1999;LWR;School of Fire Support;High;LVilhelms_Kumelans;X
+9518206;Chief of Army;Vilhelms Kumelans;1944;1963;1999;LWR;Decisive Battle Doctrine;High;LVilhelms_Kumelans;X
+9518207;Chief of Navy;Karlis Grigaitis;1936;1949;1999;SL;Indirect Approach Doctrine;High;LKarl_Leopoldovich_Grigaitis;X
+9518208;Minister of Armament;Karlis Grigaitis;1936;1970;1999;SL;Submarine Proponent;High;LKarl_Leopoldovich_Grigaitis;X
+9518209;Chief of Air Force;Augusts Bergholcs;1936;1962;1999;SD;Army Aviation Doctrine;High;LAugusts_Bergholcs;X
+9518210;Minister of Armament;Augusts Bergholcs;1936;1970;1999;SD;Air to Ground Proponent;High;LAugusts_Bergholcs;X
+9518211;Head of State;Vilis Lacis;1946;1966;1999;LE;Insignificant Layman;High;kaiserreich_villisla;X
+9518212;Head of State;Bruno Kalnins;1949;1970;1999;LWR;Die-hard Reformer;High;MBruno_Kalnins;X
+9518213;Head of State;Arnolds Aizsilnieks;1944;1970;1999;ML;Weary Stiffneck;High;MArnolds_Aizsilnieks;X
+9518214;Head of State;Vilis Janums;1942;1970;1999;PA;Resigned Generalissimo;High;LVilis_Janums;X
+9518215;Head of State;Gustavs Celmins;1945;1968;1999;NS;Autocratic Charmer;High;MGustavs_Celmins;X
+9518216;Foreign Minister;Fridrihs Zommers;1936;1956;1999;ML;Apologetic Clerk;High;MFridrihs_Vasarietis;X
+9518217;Foreign Minister;Martins Jeske;1927;1948;1999;SC;General Staffer;High;L19014;X
+9518218;Foreign Minister;Osvalds Fogelmanis;1931;1958;1999;SC;The Cloak N Dagger Schemer;High;LOsvalds_Fogelmanis;X
+9518219;Minister of Armament;Janis Veikins;1943;1962;1999;LWR;Infantry Proponent;High;LJan_Yanovich_Veikin;X
+9518220;Minister of Armament;Konstantins Neimanis;1932;1962;1999;SD;Military Entrepreneur;High;LKonstantin_Avgustovich_Neiman;X
+9518221;Head of Military Intelligence;Arturs Sprogis;1942;1969;1999;LE;Dismal Enigma;High;L19026;X
+9518222;Head of Military Intelligence;Voldemars Ozols;1927;1949;1999;SC;Logistics Specialist;High;LVoldemars_Ozols;X
+9518223;Chief of Staff;Zanis Blumbergs;1937;1954;1999;LWR;School of Mass Combat;High;LZhan_Karlovich_Blumberg;X
+9518224;Chief of Staff;Ernests Sedulins;1943;1963;1999;LWR;School of Manoeuvre;High;LErnests_Sedulins;X
+9518225;Chief of Staff;Emils Larmanis;1945;1963;1999;LWR;School of Fire Support;High;LEmil_Karlovich_Larman;X
+9518226;Minister of Armament;Emils Larmanis;1943;1963;1999;LWR;Artillery Proponent;High;LEmil_Karlovich_Larman;X
+9518227;Chief of Staff;Alberts Lapins;1943;1964;1999;LWR;Deep Battle Proponent;High;LAlberts_Lapins;X
+9518228;Chief of Air Force;Alberts Lapins;1943;1964;1999;LWR;Tactical Aviation Doctrine;High;LAlberts_Lapins;X
+9518229;Minister of Armament;Alberts Lapins;1936;1964;1999;LWR;Reformer;High;LAlberts_Lapins;X
+9518230;Chief of Staff;Oto Udentins;1940;1957;1999;SL;School of Psychology;High;LOtto_Udentins;X
+9518231;Chief of Staff;Martins Hartmanis;1934;1947;1999;ML;School of Defence;High;LMartins_Hartmanis;X
+9518232;Chief of Staff;Hugo Rozensteins;1939;1957;1999;SC;School of Defence;High;LHugo_Rozensteins;X
+9518233;Chief of Army;Hugo Rozensteins;1942;1957;1999;SC;Elastic Defence Doctrine;High;LHugo_Rozensteins;X
+9518234;Chief of Staff;Edvins Mednis;1945;1962;1999;SC;School of Psychology;High;LEdvins_Mednis;X
+9518235;Minister of Armament;Edvins Mednis;1939;1962;1999;SC;Infantry Proponent;High;LEdvins_Mednis;X
+9518236;Chief of Staff;Voldemars Skaistlauks;1940;1957;1999;PA;School of Fire Support;High;LVoldemars_Skaistlauks;X
+9518237;Chief of Army;Kirils Stucka;1935;1965;1999;LE;Armoured Spearhead Doctrine;High;LKirill_Andreevich_Stutska;X
+9518238;Minister of Armament;Kirils Stucka;1935;1965;1999;LE;Tank Proponent;High;LKirill_Andreevich_Stutska;X
+9518239;Chief of Army;Janis Lacis;1936;1962;1999;LWR;Guns and Butter Doctrine;High;LJan_Yanovich_Latsis;X
+9518240;Chief of Army;Oto Grosbarts;1940;1960;1999;ML;Armoured Spearhead Doctrine;High;L19013;X
+9518241;Minister of Armament;Oto Grosbarts;1925;1960;1999;ML;Tank Proponent;High;L19013;X
+9518242;Chief of Army;Jekabs Ruskevics;1933;1948;1999;SC;Guns and Butter Doctrine;High;LJekabs_Ruskevics;X
+9518243;Chief of Army;Arturs Dannebergs;1941;1956;1999;SC;Decisive Battle Doctrine;High;LArturs_Dannebergs;X
+9518244;Chief of Army;Hermanis Buks;1940;1961;1999;SC;Old Cavalry General;High;LHermanis_Buks;X
+9518245;Chief of Army;Janis Kurelis;1925;1947;1999;PA;Combat Engineering Doctrine;High;L19018;X
+9518246;Minister of Armament;Janis Kurelis;1922;1947;1999;PA;Reformer;High;L19018;X
+9518247;Chief of Army;Karlis Prauls;1940;1960;1999;PA;Static Defence Doctrine;High;L19022;X
+9518248;Chief of Navy;Ernests Liepins;1938;1963;1999;LWR;Base Control Doctrine;High;LErnest_Mikhailovich_Lepin;X
+9518249;Chief of Navy;Mikelis Grotins;1936;1948;1999;LWR;Hydrographic Service Proponent;High;LMikelis_Grotins;X
+9518250;Chief of Navy;Fridrihs Zommers;1936;1956;1999;ML;Merchant Navy Focus;High;MFridrihs_Vasarietis;X
+9518251;Chief of Navy;Andrejs Lonfelds;1920;1949;1999;PA;Merchant Navy Focus;High;MAndrejs_Lonfelds;X
+9518252;Chief of Navy;Nikolajs Fogelmanis;1935;1950;1999;PA;Coastal Defence Doctrine;High;LNikolajs_Fogelmanis;X
+9518253;Chief of Air Force;Nikolajs Fogelmanis;1935;1950;1999;PA;Air Defence Doctrine;High;LNikolajs_Fogelmanis;X
+9518254;Chief of Air Force;Peteris Mezeraups;1936;1960;1999;LWR;Aviation Organizer;High;LPyotr_Khristoforovich_Mezheraup;X
+9518255;Chief of Air Force;Eduards Liepins;1940;1962;1999;LWR;Army Aviation Doctrine;High;LEduards_Jura_dels_Liepins;X
+9518256;Chief of Air Force;Peteris Pumpurs;1940;1965;1999;LWR;Air Superiority Doctrine;High;LPyotr_Ivanovich_Pumpur;X
+9518257;Chief of Air Force;Janis Rucels;1945;1966;1999;PA;Air Superiority Doctrine;High;L19039;X

@@ -33,3 +33,13 @@ HOL;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 150222;Bureau Nationale Veiligheid;T150220;5;1945;1946;rt_user_2;training;individual_courage;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 150223;Centrale Veiligheidsdienst;T150220;5;1946;1949;rt_user_2;training;individual_courage;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 150224;Binnenlandse Veiligheidsdienst;T150220;7;1949;2002;rt_user_2;training;individual_courage;small_unit_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000601;Aviolanda;100157;4;1926;1947;aeronautics;fighter_design;bomber_design;mechanics;munitions;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000602;Rotterdamsche Droogdok Maatschappij;T_HOL_RDM;5;1902;2000;naval_engineering;submarine_design;chemistry;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000603;Pieter Scharroo;T_HOL_Pieter_Wilhelmus_Scharroo;5;1934;1948;chemistry;general_equipment;training;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000604;Ateliers de Familleureux;T7;4;1919;2000;artillery;mechanics;munitions;vehicle_engineering;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000605;Bayer Nederland;Bayerlog_KR;7;1930;2000;medicine;chemistry;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000606;Godfried van Voorst tot Voorst;T_HOL_Godfried_Voorst_tot_Voorst;4;1934;1944;small_unit_tactics;centralized_execution;infantry_focus;combined_arms_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000607;Petrus Debije;T_HOL_Peter_Debye;6;1934;1966;mathematics;chemistry;nuclear_physics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000608;SABCA;T_BEL_SABCA;5;1920;2000;aeronautics;fighter_design;bomber_design;munitions;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900014;Philips Research (NatLab);NWO3_TT_COMPANY;7;1914;2000;electronics;technical_efficiency;industrial_engineering;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900015;Edsger W. Dijkstra;NWO3_HOL_edsger_w_dijkstra;7;1930;1999;mathematics;electronics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

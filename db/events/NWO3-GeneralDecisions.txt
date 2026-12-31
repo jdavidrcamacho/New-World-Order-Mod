@@ -1,0 +1,3290 @@
+##### NWO3 general gameplay decisions
+# Broad, country-agnostic decisions adapted from info/Decisions.xlsx.
+# Target-specific concepts from the workbook are intentionally abstracted here so every country can use them safely.
+
+event = {
+	id = 9310000
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_foreign_loans }
+		OR = { atwar = yes dissent = 5 NOT = { money = 500 } }
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_foreign_loans }
+		OR = { atwar = yes dissent = 5 NOT = { money = 500 } }
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_foreign_loans }
+		OR = { atwar = yes dissent = 5 NOT = { money = 500 } }
+	}
+
+	name = NWO3_STR_00926
+	desc = NWO3_STR_00927
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_00928
+		command = { type = money value = 2500 }
+		command = { type = industrial_modifier which = total value = -4 }
+		command = { type = local_setflag which = nwo3_foreign_loans }
+		command = { type = event which = 9310100 where = -1 when = 1095 }
+	}
+}
+
+event = {
+	id = 9310100
+	random = no
+	persistent = yes
+	name = NWO3_STR_00929
+	desc = NWO3_STR_00930
+	style = 2
+	picture = "public_jobs"
+	action = {
+		name = NWO3_STR_00931
+		command = { type = industrial_modifier which = total value = 4 }
+		command = { type = local_clrflag which = nwo3_foreign_loans }
+	}
+}
+
+event = {
+	id = 9310002
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_scrap_drive }
+		money = 100
+		OR = { atwar = yes domestic = { type = defense_lobby value = 7 } }
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_scrap_drive }
+		money = 100
+		OR = { atwar = yes domestic = { type = defense_lobby value = 7 } }
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_scrap_drive }
+		money = 100
+		OR = { atwar = yes domestic = { type = defense_lobby value = 7 } }
+	}
+
+	name = NWO3_STR_00932
+	desc = NWO3_STR_00933
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_00934
+		command = { type = money value = -100 }
+		command = { type = metalpool value = 1500 }
+		command = { type = dissent value = 1 }
+		command = { type = local_setflag which = nwo3_scrap_drive }
+		command = { type = event which = 9310102 where = -1 when = 365 }
+	}
+}
+
+event = {
+	id = 9310102
+	random = no
+	persistent = yes
+	name = NWO3_STR_00935
+	desc = NWO3_STR_00936
+	style = 2
+	picture = "public_jobs"
+	action = {
+		name = NWO3_STR_00937
+		command = { type = local_clrflag which = nwo3_scrap_drive }
+	}
+}
+
+event = {
+	id = 9310004
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_emergency_tax }
+		OR = { atwar = yes dissent = 5 NOT = { money = 500 } }
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_emergency_tax }
+		OR = { atwar = yes dissent = 5 NOT = { money = 500 } }
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_emergency_tax }
+		OR = { atwar = yes dissent = 5 NOT = { money = 500 } }
+	}
+
+	name = NWO3_STR_00938
+	desc = NWO3_STR_00939
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_00940
+		command = { type = money value = 800 }
+		command = { type = dissent value = 2 }
+		command = { type = industrial_modifier which = total value = -1 }
+		command = { type = local_setflag which = nwo3_emergency_tax }
+		command = { type = event which = 9310104 where = -1 when = 180 }
+	}
+}
+
+event = {
+	id = 9310104
+	random = no
+	persistent = yes
+	name = NWO3_STR_00941
+	desc = NWO3_STR_00942
+	style = 2
+	picture = "public_jobs"
+	action = {
+		name = NWO3_STR_00943
+		command = { type = industrial_modifier which = total value = 1 }
+		command = { type = local_clrflag which = nwo3_emergency_tax }
+	}
+}
+
+event = {
+	id = 9310006
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_spending_cuts }
+		atwar = no
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_spending_cuts }
+		atwar = no
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_spending_cuts }
+		atwar = no
+	}
+
+	name = NWO3_STR_00944
+	desc = NWO3_STR_00945
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_00946
+		command = { type = money value = 600 }
+		command = { type = dissent value = 1 }
+		command = { type = research_mod value = -1 }
+		command = { type = local_setflag which = nwo3_spending_cuts }
+		command = { type = event which = 9310106 where = -1 when = 365 }
+	}
+}
+
+event = {
+	id = 9310106
+	random = no
+	persistent = yes
+	name = NWO3_STR_00947
+	desc = NWO3_STR_00948
+	style = 2
+	picture = "public_jobs"
+	action = {
+		name = NWO3_STR_00949
+		command = { type = research_mod value = 1 }
+		command = { type = local_clrflag which = nwo3_spending_cuts }
+	}
+}
+
+event = {
+	id = 9310008
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_industrial_subsidies }
+		money = 800
+		supplies = 500
+		NOT = { domestic = { type = free_market value = 8 } }
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_industrial_subsidies }
+		money = 800
+		supplies = 500
+		NOT = { domestic = { type = free_market value = 8 } }
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_industrial_subsidies }
+		money = 800
+		supplies = 500
+	}
+
+	name = NWO3_STR_00950
+	desc = NWO3_STR_00951
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_00952
+		command = { type = money value = -800 }
+		command = { type = supplies value = -500 }
+		command = { type = industrial_modifier which = total value = 3 }
+		command = { type = local_setflag which = nwo3_industrial_subsidies }
+		command = { type = event which = 9310108 where = -1 when = 365 }
+	}
+}
+
+event = {
+	id = 9310108
+	random = no
+	persistent = yes
+	name = NWO3_STR_00953
+	desc = NWO3_STR_00954
+	style = 2
+	picture = "public_jobs"
+	action = {
+		name = NWO3_STR_00955
+		command = { type = industrial_modifier which = total value = -3 }
+		command = { type = local_clrflag which = nwo3_industrial_subsidies }
+	}
+}
+
+event = {
+	id = 9310010
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_nationalized_industries }
+		OR = { atwar = yes government = communist government = fascist NOT = { domestic = { type = democratic value = 4 } } domestic = { type = political_left value = 7 } }
+		money = 200
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_nationalized_industries }
+		OR = { atwar = yes government = communist government = fascist NOT = { domestic = { type = democratic value = 4 } } domestic = { type = political_left value = 7 } }
+		money = 200
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_nationalized_industries }
+		money = 200
+	}
+
+	name = NWO3_STR_00956
+	desc = NWO3_STR_00957
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_00958
+		command = { type = money value = -200 }
+		command = { type = construct which = ic where = -4 value = 1 }
+		command = { type = dissent value = -2 }
+		command = { type = domestic which = free_market value = -1 }
+		command = { type = belligerence value = 2 }
+		command = { type = local_setflag which = nwo3_nationalized_industries }
+	}
+}
+
+event = {
+	id = 9310011
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_privatization_program }
+		domestic = { type = free_market value = 5 }
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_privatization_program }
+		domestic = { type = free_market value = 5 }
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_privatization_program }
+		domestic = { type = free_market value = 5 }
+	}
+
+	name = NWO3_STR_00959
+	desc = NWO3_STR_00960
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_00961
+		command = { type = money value = 1200 }
+		command = { type = dissent value = 1 }
+		command = { type = domestic which = free_market value = 1 }
+		command = { type = tc_mod value = -1 }
+		command = { type = local_setflag which = nwo3_privatization_program }
+	}
+}
+
+event = {
+	id = 9310012
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_civilian_rationing }
+		atwar = yes
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_civilian_rationing }
+		atwar = yes
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_civilian_rationing }
+		atwar = yes
+	}
+
+	name = NWO3_STR_00962
+	desc = NWO3_STR_00963
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_00964
+		command = { type = supplies value = 1500 }
+		command = { type = oilpool value = 500 }
+		command = { type = rarematerialspool value = 250 }
+		command = { type = dissent value = 2 }
+		command = { type = industrial_modifier which = supplies value = 5 }
+		command = { type = local_setflag which = nwo3_civilian_rationing }
+		command = { type = event which = 9310112 where = -1 when = 180 }
+	}
+}
+
+event = {
+	id = 9310112
+	random = no
+	persistent = yes
+	name = NWO3_STR_00965
+	desc = NWO3_STR_00966
+	style = 2
+	picture = "public_jobs"
+	action = {
+		name = NWO3_STR_00967
+		command = { type = industrial_modifier which = supplies value = -5 }
+		command = { type = local_clrflag which = nwo3_civilian_rationing }
+	}
+}
+
+event = {
+	id = 9310014
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_convert_civilian_industry }
+		atwar = yes
+		money = 300
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_convert_civilian_industry }
+		atwar = yes
+		money = 300
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_convert_civilian_industry }
+		atwar = yes
+		money = 300
+	}
+
+	name = NWO3_STR_00968
+	desc = NWO3_STR_00969
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_00970
+		command = { type = money value = -300 }
+		command = { type = dissent value = 3 }
+		command = { type = industrial_modifier which = total value = 5 }
+		command = { type = local_setflag which = nwo3_convert_civilian_industry }
+		command = { type = event which = 9310114 where = -1 when = 180 }
+	}
+}
+
+event = {
+	id = 9310114
+	random = no
+	persistent = yes
+	name = NWO3_STR_00971
+	desc = NWO3_STR_00972
+	style = 2
+	picture = "public_jobs"
+	action = {
+		name = NWO3_STR_00973
+		command = { type = industrial_modifier which = total value = -5 }
+		command = { type = local_clrflag which = nwo3_convert_civilian_industry }
+	}
+}
+
+event = {
+	id = 9310016
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_anti_corruption }
+		money = 300
+		OR = { dissent = 3 NOT = { money = 500 } atwar = yes }
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_anti_corruption }
+		money = 300
+		OR = { dissent = 3 NOT = { money = 500 } atwar = yes }
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_anti_corruption }
+		money = 300
+		OR = { dissent = 3 NOT = { money = 500 } atwar = yes }
+	}
+
+	name = NWO3_STR_00974
+	desc = NWO3_STR_00975
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_00976
+		command = { type = money value = -300 }
+		command = { type = dissent value = -2 }
+		command = { type = industrial_modifier which = total value = 1 }
+		command = { type = local_setflag which = nwo3_anti_corruption }
+		command = { type = event which = 9310116 where = -1 when = 730 }
+	}
+}
+
+event = {
+	id = 9310116
+	random = no
+	persistent = yes
+	name = NWO3_STR_00977
+	desc = NWO3_STR_00978
+	style = 2
+	picture = "public_jobs"
+	action = {
+		name = NWO3_STR_00979
+		command = { type = local_clrflag which = nwo3_anti_corruption }
+	}
+}
+
+event = {
+	id = 9310018
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_rural_electrification }
+		atwar = no
+		money = 700
+		supplies = 500
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_rural_electrification }
+		atwar = no
+		money = 700
+		supplies = 500
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_rural_electrification }
+		atwar = no
+		money = 700
+		supplies = 500
+	}
+
+	name = NWO3_STR_00980
+	desc = NWO3_STR_00981
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_00982
+		command = { type = money value = -700 }
+		command = { type = supplies value = -500 }
+		command = { type = construct which = infrastructure where = -4 value = 10 }
+		command = { type = construct which = infrastructure where = -4 value = 10 }
+		command = { type = dissent value = -1 }
+		command = { type = local_setflag which = nwo3_rural_electrification }
+	}
+}
+
+event = {
+	id = 9310019
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_railway_expansion }
+		money = 1000
+		supplies = 1000
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_railway_expansion }
+		money = 1000
+		supplies = 1000
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_railway_expansion }
+		money = 1000
+		supplies = 1000
+	}
+
+	name = NWO3_STR_00983
+	desc = NWO3_STR_00984
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_00985
+		command = { type = money value = -1000 }
+		command = { type = supplies value = -1000 }
+		command = { type = tc_mod value = 1 }
+		command = { type = construct which = infrastructure where = -4 value = 10 }
+		command = { type = construct which = infrastructure where = -4 value = 10 }
+		command = { type = construct which = infrastructure where = -4 value = 10 }
+		command = { type = local_setflag which = nwo3_railway_expansion }
+	}
+}
+
+event = {
+	id = 9310020
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_resource_survey }
+		atwar = no
+		money = 500
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_resource_survey }
+		atwar = no
+		money = 500
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_resource_survey }
+		atwar = no
+		money = 500
+	}
+
+	name = NWO3_STR_00986
+	desc = NWO3_STR_00987
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_00988
+		command = { type = money value = -500 }
+		command = { type = add_prov_resource which = -1 value = 4 where = energy }
+		command = { type = add_prov_resource which = -1 value = 2 where = metal }
+		command = { type = local_setflag which = nwo3_resource_survey }
+		command = { type = event which = 9310120 where = -1 when = 730 }
+	}
+}
+
+event = {
+	id = 9310120
+	random = no
+	persistent = yes
+	name = NWO3_STR_00989
+	desc = NWO3_STR_00990
+	style = 2
+	picture = "public_jobs"
+	action = {
+		name = NWO3_STR_00991
+		command = { type = local_clrflag which = nwo3_resource_survey }
+	}
+}
+
+
+
+event = {
+	id = 9310088
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_energy_investment }
+		atwar = no
+		money = 900
+		supplies = 900
+		technology = 5800
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_energy_investment }
+		atwar = no
+		money = 900
+		supplies = 900
+		technology = 5800
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_energy_investment }
+		atwar = no
+		money = 900
+		supplies = 900
+		technology = 5800
+	}
+
+	name = NWO3_STR_01187
+	desc = NWO3_STR_01188
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01189
+		command = { type = money value = -900 }
+		command = { type = supplies value = -900 }
+		command = { type = local_setflag which = nwo3_energy_investment }
+		command = { type = event which = 9310089 where = -1 when = 120 }
+	}
+}
+
+event = {
+	id = 9310089
+	random = no
+	persistent = yes
+
+	name = NWO3_STR_01190
+	desc = NWO3_STR_01191
+	style = 2
+	picture = "public_jobs"
+
+	action = {
+		name = NWO3_STR_01192
+		command = { type = add_prov_resource which = -1 value = 5 where = energy }
+		command = { type = local_clrflag which = nwo3_energy_investment }
+	}
+}
+
+
+event = {
+	id = 9310090
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_metal_investment }
+		atwar = no
+		money = 900
+		supplies = 900
+		technology = 5800
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_metal_investment }
+		atwar = no
+		money = 900
+		supplies = 900
+		technology = 5800
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_metal_investment }
+		atwar = no
+		money = 900
+		supplies = 900
+		technology = 5800
+	}
+
+	name = NWO3_STR_01193
+	desc = NWO3_STR_01194
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01195
+		command = { type = money value = -900 }
+		command = { type = supplies value = -900 }
+		command = { type = local_setflag which = nwo3_metal_investment }
+		command = { type = event which = 9310091 where = -1 when = 120 }
+	}
+}
+
+event = {
+	id = 9310091
+	random = no
+	persistent = yes
+
+	name = NWO3_STR_01196
+	desc = NWO3_STR_01197
+	style = 2
+	picture = "public_jobs"
+
+	action = {
+		name = NWO3_STR_01198
+		command = { type = add_prov_resource which = -1 value = 3 where = metal }
+		command = { type = local_clrflag which = nwo3_metal_investment }
+	}
+}
+
+
+event = {
+	id = 9310092
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_rare_investment }
+		atwar = no
+		money = 1200
+		supplies = 1000
+		technology = 5800
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_rare_investment }
+		atwar = no
+		money = 1200
+		supplies = 1000
+		technology = 5800
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_rare_investment }
+		atwar = no
+		money = 1200
+		supplies = 1000
+		technology = 5800
+	}
+
+	name = NWO3_STR_01199
+	desc = NWO3_STR_01200
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01201
+		command = { type = money value = -1200 }
+		command = { type = supplies value = -1000 }
+		command = { type = local_setflag which = nwo3_rare_investment }
+		command = { type = event which = 9310093 where = -1 when = 120 }
+	}
+}
+
+event = {
+	id = 9310093
+	random = no
+	persistent = yes
+
+	name = NWO3_STR_01202
+	desc = NWO3_STR_01203
+	style = 2
+	picture = "public_jobs"
+
+	action = {
+		name = NWO3_STR_01204
+		command = { type = add_prov_resource which = -1 value = 1 where = rare_materials }
+		command = { type = local_clrflag which = nwo3_rare_investment }
+	}
+}
+
+
+event = {
+	id = 9310094
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_oil_investment }
+		atwar = no
+		money = 1400
+		supplies = 1200
+		technology = 5800
+		technology = 5220
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_oil_investment }
+		atwar = no
+		money = 1400
+		supplies = 1200
+		technology = 5800
+		technology = 5220
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_oil_investment }
+		atwar = no
+		money = 1400
+		supplies = 1200
+		technology = 5800
+		technology = 5220
+	}
+
+	name = NWO3_STR_01205
+	desc = NWO3_STR_01206
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01207
+		command = { type = money value = -1400 }
+		command = { type = supplies value = -1200 }
+		command = { type = local_setflag which = nwo3_oil_investment }
+		command = { type = event which = 9310095 where = -1 when = 180 }
+	}
+}
+
+event = {
+	id = 9310095
+	random = no
+	persistent = yes
+
+	name = NWO3_STR_01208
+	desc = NWO3_STR_01209
+	style = 2
+	picture = "public_jobs"
+
+	action = {
+		name = NWO3_STR_01210
+		command = { type = add_prov_resource which = -1 value = 1 where = oil }
+		command = { type = local_clrflag which = nwo3_oil_investment }
+	}
+}
+
+event = {
+	id = 9310022
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_synthetic_fuel }
+		money = 1000
+		energy = 3000
+		technology = 5220
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_synthetic_fuel }
+		money = 1000
+		energy = 3000
+		technology = 5220
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_synthetic_fuel }
+		money = 1000
+		energy = 3000
+	}
+
+	name = NWO3_STR_00992
+	desc = NWO3_STR_00993
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_00994
+		command = { type = money value = -1000 }
+		command = { type = energypool value = -3000 }
+		command = { type = oilpool value = 1200 }
+		command = { type = industrial_modifier which = total value = 1 }
+		command = { type = local_setflag which = nwo3_synthetic_fuel }
+		command = { type = event which = 9310122 where = -1 when = 730 }
+	}
+}
+
+event = {
+	id = 9310122
+	random = no
+	persistent = yes
+	name = NWO3_STR_00995
+	desc = NWO3_STR_00996
+	style = 2
+	picture = "public_jobs"
+	action = {
+		name = NWO3_STR_00997
+		command = { type = local_clrflag which = nwo3_synthetic_fuel }
+	}
+}
+
+event = {
+	id = 9310024
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_emergency_imports }
+		money = 1200
+		OR = { atwar = yes NOT = { oil = 500 } NOT = { rare_materials = 500 } NOT = { metal = 1000 } }
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_emergency_imports }
+		money = 1200
+		OR = { atwar = yes NOT = { oil = 500 } NOT = { rare_materials = 500 } NOT = { metal = 1000 } }
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_emergency_imports }
+		money = 1200
+		OR = { atwar = yes NOT = { oil = 500 } NOT = { rare_materials = 500 } NOT = { metal = 1000 } }
+	}
+
+	name = NWO3_STR_00998
+	desc = NWO3_STR_00999
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01000
+		command = { type = money value = -1200 }
+		command = { type = energypool value = 2000 }
+		command = { type = metalpool value = 1000 }
+		command = { type = rarematerialspool value = 400 }
+		command = { type = oilpool value = 500 }
+		command = { type = local_setflag which = nwo3_emergency_imports }
+		command = { type = event which = 9310124 where = -1 when = 180 }
+	}
+}
+
+event = {
+	id = 9310124
+	random = no
+	persistent = yes
+	name = NWO3_STR_01001
+	desc = NWO3_STR_01002
+	style = 2
+	picture = "public_jobs"
+	action = {
+		name = NWO3_STR_01003
+		command = { type = local_clrflag which = nwo3_emergency_imports }
+	}
+}
+
+event = {
+	id = 9310026
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_merchant_marine }
+		atwar = no
+		money = 800
+		supplies = 800
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_merchant_marine }
+		atwar = no
+		money = 800
+		supplies = 800
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_merchant_marine }
+		atwar = no
+		money = 800
+		supplies = 800
+	}
+
+	name = NWO3_STR_01004
+	desc = NWO3_STR_01005
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01006
+		command = { type = money value = -800 }
+		command = { type = supplies value = -800 }
+		command = { type = transport_pool which = -1 value = 40 }
+		command = { type = escort_pool which = -1 value = 10 }
+		command = { type = local_setflag which = nwo3_merchant_marine }
+		command = { type = event which = 9310126 where = -1 when = 730 }
+	}
+}
+
+event = {
+	id = 9310126
+	random = no
+	persistent = yes
+	name = NWO3_STR_01007
+	desc = NWO3_STR_01008
+	style = 2
+	picture = "public_jobs"
+	action = {
+		name = NWO3_STR_01009
+		command = { type = local_clrflag which = nwo3_merchant_marine }
+	}
+}
+
+event = {
+	id = 9310028
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_arms_exports }
+		atwar = no
+		supplies = 2000
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_arms_exports }
+		atwar = no
+		supplies = 2000
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_arms_exports }
+		atwar = no
+		supplies = 2000
+	}
+
+	name = NWO3_STR_01010
+	desc = NWO3_STR_01011
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01012
+		command = { type = supplies value = -2000 }
+		command = { type = money value = 900 }
+		command = { type = belligerence value = 1 }
+		command = { type = local_setflag which = nwo3_arms_exports }
+		command = { type = event which = 9310128 where = -1 when = 365 }
+	}
+}
+
+event = {
+	id = 9310128
+	random = no
+	persistent = yes
+	name = NWO3_STR_01013
+	desc = NWO3_STR_01014
+	style = 2
+	picture = "public_jobs"
+	action = {
+		name = NWO3_STR_01015
+		command = { type = local_clrflag which = nwo3_arms_exports }
+	}
+}
+
+event = {
+	id = 9310030
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_women_workforce }
+		money = 600
+		OR = { atwar = yes domestic = { type = political_left value = 6 } }
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_women_workforce }
+		money = 600
+		OR = { atwar = yes domestic = { type = political_left value = 6 } }
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_women_workforce }
+		money = 600
+		OR = { atwar = yes domestic = { type = political_left value = 6 } }
+	}
+
+	name = NWO3_STR_01016
+	desc = NWO3_STR_01017
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01018
+		command = { type = money value = -600 }
+		command = { type = manpowerpool value = 20 }
+		command = { type = industrial_modifier which = total value = 1 }
+		command = { type = domestic which = freedom value = 1 }
+		command = { type = domestic which = political_left value = 1 }
+		command = { type = local_setflag which = nwo3_women_workforce }
+	}
+}
+
+event = {
+	id = 9310031
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_vaccination_program }
+		money = 700
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_vaccination_program }
+		money = 700
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_vaccination_program }
+		money = 700
+	}
+
+	name = NWO3_STR_01019
+	desc = NWO3_STR_01020
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01021
+		command = { type = money value = -700 }
+		command = { type = manpowerpool value = 10 }
+		command = { type = dissent value = -1 }
+		command = { type = local_setflag which = nwo3_vaccination_program }
+	}
+}
+
+event = {
+	id = 9310032
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_anti_extremists }
+		dissent = 5
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_anti_extremists }
+		dissent = 5
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_anti_extremists }
+		dissent = 5
+	}
+
+	name = NWO3_STR_01022
+	desc = NWO3_STR_01023
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01024
+		command = { type = dissent value = -3 }
+		command = { type = domestic which = democratic value = -1 }
+		command = { type = domestic which = freedom value = -1 }
+		command = { type = local_setflag which = nwo3_anti_extremists }
+		command = { type = event which = 9310132 where = -1 when = 365 }
+	}
+}
+
+event = {
+	id = 9310132
+	random = no
+	persistent = yes
+	name = NWO3_STR_01025
+	desc = NWO3_STR_01026
+	style = 2
+	picture = "public_jobs"
+	action = {
+		name = NWO3_STR_01027
+		command = { type = local_clrflag which = nwo3_anti_extremists }
+	}
+}
+
+event = {
+	id = 9310034
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_legalize_opposition }
+		NOT = { domestic = { type = democratic value = 7 } }
+		money = 200
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_legalize_opposition }
+		NOT = { domestic = { type = democratic value = 7 } }
+		money = 200
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_legalize_opposition }
+		money = 200
+	}
+
+	name = NWO3_STR_01028
+	desc = NWO3_STR_01029
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01030
+		command = { type = money value = -200 }
+		command = { type = dissent value = 2 }
+		command = { type = domestic which = democratic value = 1 }
+		command = { type = domestic which = freedom value = 1 }
+		command = { type = local_setflag which = nwo3_legalize_opposition }
+		command = { type = event which = 9310134 where = -1 when = 730 }
+	}
+}
+
+event = {
+	id = 9310134
+	random = no
+	persistent = yes
+	name = NWO3_STR_01031
+	desc = NWO3_STR_01032
+	style = 2
+	picture = "public_jobs"
+	action = {
+		name = NWO3_STR_01033
+		command = { type = local_clrflag which = nwo3_legalize_opposition }
+	}
+}
+
+event = {
+	id = 9310036
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_suspend_elections }
+		domestic = { type = democratic value = 6 }
+		OR = { atwar = yes dissent = 10 }
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_suspend_elections }
+		domestic = { type = democratic value = 6 }
+		OR = { atwar = yes dissent = 10 }
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_suspend_elections }
+		OR = { atwar = yes dissent = 10 }
+	}
+
+	name = NWO3_STR_01034
+	desc = NWO3_STR_01035
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01036
+		command = { type = dissent value = -2 }
+		command = { type = domestic which = democratic value = -1 }
+		command = { type = domestic which = freedom value = -1 }
+		command = { type = local_setflag which = nwo3_suspend_elections }
+		command = { type = event which = 9310136 where = -1 when = 730 }
+	}
+}
+
+event = {
+	id = 9310136
+	random = no
+	persistent = yes
+	name = NWO3_STR_01037
+	desc = NWO3_STR_01038
+	style = 2
+	picture = "public_jobs"
+	action = {
+		name = NWO3_STR_01039
+		command = { type = local_clrflag which = nwo3_suspend_elections }
+	}
+}
+
+event = {
+	id = 9310038
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_unity_campaign }
+		money = 400
+		OR = { atwar = yes dissent = 3 }
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_unity_campaign }
+		money = 400
+		OR = { atwar = yes dissent = 3 }
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_unity_campaign }
+		money = 400
+		OR = { atwar = yes dissent = 3 }
+	}
+
+	name = NWO3_STR_01040
+	desc = NWO3_STR_01041
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01042
+		command = { type = money value = -400 }
+		command = { type = dissent value = -2 }
+		command = { type = manpowerpool value = 5 }
+		command = { type = local_setflag which = nwo3_unity_campaign }
+		command = { type = event which = 9310138 where = -1 when = 365 }
+	}
+}
+
+event = {
+	id = 9310138
+	random = no
+	persistent = yes
+	name = NWO3_STR_01043
+	desc = NWO3_STR_01044
+	style = 2
+	picture = "public_jobs"
+	action = {
+		name = NWO3_STR_01045
+		command = { type = local_clrflag which = nwo3_unity_campaign }
+	}
+}
+
+event = {
+	id = 9310040
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_secret_police }
+		OR = { government = fascist government = communist NOT = { domestic = { type = democratic value = 5 } } }
+		money = 500
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_secret_police }
+		OR = { government = fascist government = communist NOT = { domestic = { type = democratic value = 5 } } }
+		money = 500
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_secret_police }
+		money = 500
+	}
+
+	name = NWO3_STR_01046
+	desc = NWO3_STR_01047
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01048
+		command = { type = money value = -500 }
+		command = { type = dissent value = -2 }
+		command = { type = domestic which = freedom value = -1 }
+		command = { type = intelligence which = us value = 5 }
+		command = { type = local_setflag which = nwo3_secret_police }
+	}
+}
+
+event = {
+	id = 9310041
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_prisoner_amnesty }
+		dissent = 3
+		OR = { NOT = { domestic = { type = democratic value = 6 } } NOT = { domestic = { type = freedom value = 6 } } }
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_prisoner_amnesty }
+		dissent = 3
+		OR = { NOT = { domestic = { type = democratic value = 6 } } NOT = { domestic = { type = freedom value = 6 } } }
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_prisoner_amnesty }
+		dissent = 3
+		OR = { NOT = { domestic = { type = democratic value = 6 } } NOT = { domestic = { type = freedom value = 6 } } }
+	}
+
+	name = NWO3_STR_01049
+	desc = NWO3_STR_01050
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01051
+		command = { type = dissent value = -2 }
+		command = { type = domestic which = freedom value = 1 }
+		command = { type = local_setflag which = nwo3_prisoner_amnesty }
+		command = { type = event which = 9310141 where = -1 when = 730 }
+	}
+}
+
+event = {
+	id = 9310141
+	random = no
+	persistent = yes
+	name = NWO3_STR_01052
+	desc = NWO3_STR_01053
+	style = 2
+	picture = "public_jobs"
+	action = {
+		name = NWO3_STR_01054
+		command = { type = local_clrflag which = nwo3_prisoner_amnesty }
+	}
+}
+
+event = {
+	id = 9310043
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_union_negotiations }
+		money = 500
+		dissent = 3
+		OR = { government = democratic domestic = { type = political_left value = 6 } }
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_union_negotiations }
+		money = 500
+		dissent = 3
+		OR = { government = democratic domestic = { type = political_left value = 6 } }
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_union_negotiations }
+		money = 500
+		dissent = 3
+		OR = { government = democratic domestic = { type = political_left value = 6 } }
+	}
+
+	name = NWO3_STR_01055
+	desc = NWO3_STR_01056
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01057
+		command = { type = money value = -500 }
+		command = { type = dissent value = -3 }
+		command = { type = industrial_modifier which = total value = -1 }
+		command = { type = local_setflag which = nwo3_union_negotiations }
+		command = { type = event which = 9310143 where = -1 when = 365 }
+	}
+}
+
+event = {
+	id = 9310143
+	random = no
+	persistent = yes
+	name = NWO3_STR_01058
+	desc = NWO3_STR_01059
+	style = 2
+	picture = "public_jobs"
+	action = {
+		name = NWO3_STR_01060
+		command = { type = local_clrflag which = nwo3_union_negotiations }
+	}
+}
+
+event = {
+	id = 9310045
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_university_expansion }
+		atwar = no
+		money = 1200
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_university_expansion }
+		atwar = no
+		money = 1200
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_university_expansion }
+		atwar = no
+		money = 1200
+	}
+
+	name = NWO3_STR_01061
+	desc = NWO3_STR_01062
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01063
+		command = { type = money value = -1200 }
+		command = { type = research_mod value = 1 }
+		command = { type = dissent value = -1 }
+		command = { type = local_setflag which = nwo3_university_expansion }
+	}
+}
+
+event = {
+	id = 9310046
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_research_board }
+		money = 900
+		supplies = 500
+		OR = { atwar = yes IC = 30 }
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_research_board }
+		money = 900
+		supplies = 500
+		OR = { atwar = yes IC = 30 }
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_research_board }
+		money = 900
+		supplies = 500
+		OR = { atwar = yes IC = 30 }
+	}
+
+	name = NWO3_STR_01064
+	desc = NWO3_STR_01065
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01066
+		command = { type = money value = -900 }
+		command = { type = supplies value = -500 }
+		command = { type = research_mod value = 1 }
+		command = { type = gain_tech which = -2 }
+		command = { type = local_setflag which = nwo3_research_board }
+	}
+}
+
+event = {
+	id = 9310047
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_codebreaking_bureau }
+		money = 700
+		OR = { atwar = yes domestic = { type = interventionism value = 5 } }
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_codebreaking_bureau }
+		money = 700
+		OR = { atwar = yes domestic = { type = interventionism value = 5 } }
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_codebreaking_bureau }
+		money = 700
+		OR = { atwar = yes domestic = { type = interventionism value = 5 } }
+	}
+
+	name = NWO3_STR_01067
+	desc = NWO3_STR_01068
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01069
+		command = { type = money value = -700 }
+		command = { type = intelligence which = us value = 10 }
+		command = { type = gain_tech which = -2 }
+		command = { type = local_setflag which = nwo3_codebreaking_bureau }
+	}
+}
+
+event = {
+	id = 9310048
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_recognition_campaign }
+		money = 500
+		OR = { dissent = 5 government = communist government = fascist NOT = { domestic = { type = democratic value = 5 } } }
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_recognition_campaign }
+		money = 500
+		OR = { dissent = 5 government = communist government = fascist NOT = { domestic = { type = democratic value = 5 } } }
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_recognition_campaign }
+		money = 500
+		OR = { dissent = 5 government = communist government = fascist NOT = { domestic = { type = democratic value = 5 } } }
+	}
+
+	name = NWO3_STR_01070
+	desc = NWO3_STR_01071
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01072
+		command = { type = money value = -500 }
+		command = { type = belligerence value = -3 }
+		command = { type = dissent value = -1 }
+		command = { type = local_setflag which = nwo3_recognition_campaign }
+		command = { type = event which = 9310148 where = -1 when = 365 }
+	}
+}
+
+event = {
+	id = 9310148
+	random = no
+	persistent = yes
+	name = NWO3_STR_01073
+	desc = NWO3_STR_01074
+	style = 2
+	picture = "public_jobs"
+	action = {
+		name = NWO3_STR_01075
+		command = { type = local_clrflag which = nwo3_recognition_campaign }
+	}
+}
+
+event = {
+	id = 9310050
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_expand_intelligence }
+		money = 600
+		OR = { atwar = yes domestic = { type = interventionism value = 5 } NOT = { domestic = { type = freedom value = 5 } } }
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_expand_intelligence }
+		money = 600
+		OR = { atwar = yes domestic = { type = interventionism value = 5 } NOT = { domestic = { type = freedom value = 5 } } }
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_expand_intelligence }
+		money = 600
+		OR = { atwar = yes domestic = { type = interventionism value = 5 } NOT = { domestic = { type = freedom value = 5 } } }
+	}
+
+	name = NWO3_STR_01076
+	desc = NWO3_STR_01077
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01078
+		command = { type = money value = -600 }
+		command = { type = intelligence which = us value = 8 }
+		command = { type = intelligence which = them value = -5 }
+		command = { type = local_setflag which = nwo3_expand_intelligence }
+	}
+}
+
+event = {
+	id = 9310051
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_civilian_transport }
+		money = 400
+		supplies = 400
+		OR = { atwar = yes domestic = { type = defense_lobby value = 6 } }
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_civilian_transport }
+		money = 400
+		supplies = 400
+		OR = { atwar = yes domestic = { type = defense_lobby value = 6 } }
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_civilian_transport }
+		money = 400
+		supplies = 400
+		OR = { atwar = yes domestic = { type = defense_lobby value = 6 } }
+	}
+
+	name = NWO3_STR_01079
+	desc = NWO3_STR_01080
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01081
+		command = { type = money value = -400 }
+		command = { type = supplies value = -400 }
+		command = { type = tc_mod value = 3 }
+		command = { type = industrial_modifier which = total value = -1 }
+		command = { type = local_setflag which = nwo3_civilian_transport }
+	}
+}
+
+event = {
+	id = 9310052
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_partial_mobilization }
+		OR = { atwar = yes domestic = { type = interventionism value = 5 } }
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_partial_mobilization }
+		OR = { atwar = yes domestic = { type = interventionism value = 5 } }
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_partial_mobilization }
+		OR = { atwar = yes domestic = { type = interventionism value = 5 } }
+	}
+
+	name = NWO3_STR_01082
+	desc = NWO3_STR_01083
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01084
+		command = { type = manpowerpool value = 10 }
+		command = { type = supplies value = -1000 }
+		command = { type = add_division which = "Reserve Infantry" value = infantry when = 0 }
+		command = { type = add_division which = "Reserve Infantry" value = infantry when = 0 }
+		command = { type = add_division which = "Reserve Militia" value = militia when = 0 }
+		command = { type = add_division which = "Reserve Militia" value = militia when = 0 }
+		command = { type = dissent value = 2 }
+		command = { type = domestic which = defense_lobby value = 1 }
+		command = { type = local_setflag which = nwo3_partial_mobilization }
+		command = { type = event which = 9310152 where = -1 when = 730 }
+	}
+}
+
+event = {
+	id = 9310152
+	random = no
+	persistent = yes
+	name = NWO3_STR_01085
+	desc = NWO3_STR_01086
+	style = 2
+	picture = "public_jobs"
+	action = {
+		name = NWO3_STR_01087
+		command = { type = local_clrflag which = nwo3_partial_mobilization }
+	}
+}
+
+event = {
+	id = 9310054
+	random = no
+	persistent = yes
+
+	decision = {
+		ai = no
+		NOT = { local_flag = nwo3_demobilization_decision }
+		local_flag = nwo3_major_demobilization_available
+		atwar = no
+	}
+
+	decision_trigger = {
+		ai = no
+		NOT = { local_flag = nwo3_demobilization_decision }
+		local_flag = nwo3_major_demobilization_available
+		atwar = no
+	}
+
+	trigger = {
+		ai = no
+		NOT = { local_flag = nwo3_demobilization_decision }
+		local_flag = nwo3_major_demobilization_available
+		atwar = no
+	}
+
+	name = NWO3_STR_01088
+	desc = NWO3_STR_01089
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01090
+		command = { type = manpowerpool value = -20 }
+		command = { type = dissent value = -2 }
+		command = { type = domestic which = defense_lobby value = -1 }
+		command = { type = industrial_modifier which = total value = 1 }
+		command = { type = strength which = militia when = 0 where = 0 org = 0 value = 0 }
+		command = { type = strength which = militia when = 1 where = 0 org = 0 value = 0 }
+		command = { type = strength which = militia when = 2 where = 0 org = 0 value = 0 }
+		command = { type = strength which = garrison when = 0 where = 0 org = 0 value = 0 }
+		command = { type = strength which = garrison when = 1 where = 0 org = 0 value = 0 }
+		command = { type = local_clrflag which = nwo3_major_demobilization_available }
+		command = { type = local_setflag which = nwo3_recent_demobilization }
+		command = { type = local_setflag which = nwo3_demobilization_decision }
+		command = { type = event which = 9310154 where = -1 when = 365 }
+	}
+}
+
+event = {
+	id = 9310154
+	random = no
+	persistent = yes
+	name = NWO3_STR_01091
+	desc = NWO3_STR_01092
+	style = 2
+	picture = "public_jobs"
+	action = {
+		name = NWO3_STR_01093
+		command = { type = local_clrflag which = nwo3_demobilization_decision }
+	}
+}
+
+
+event = {
+	id = 9310099
+	random = no
+	persistent = yes
+	name = NWO3_STR_01088
+	desc = NWO3_STR_01089
+	style = 2
+	picture = "public_jobs"
+	action = {
+		name = ACTION_NAME_OK
+		command = { trigger = { ai = no } type = local_setflag which = nwo3_major_demobilization_available }
+		command = { trigger = { ai = yes } type = manpowerpool value = -20 }
+		command = { trigger = { ai = yes } type = dissent value = -2 }
+		command = { trigger = { ai = yes } type = domestic which = defense_lobby value = -1 }
+		command = { trigger = { ai = yes } type = industrial_modifier which = total value = 1 }
+		command = { trigger = { ai = yes } type = strength which = militia when = 0 where = 0 org = 0 value = 0 }
+		command = { trigger = { ai = yes } type = strength which = militia when = 1 where = 0 org = 0 value = 0 }
+		command = { trigger = { ai = yes } type = strength which = militia when = 2 where = 0 org = 0 value = 0 }
+		command = { trigger = { ai = yes } type = strength which = garrison when = 0 where = 0 org = 0 value = 0 }
+		command = { trigger = { ai = yes } type = strength which = garrison when = 1 where = 0 org = 0 value = 0 }
+	}
+}
+
+event = {
+	id = 9310096
+	random = no
+	persistent = yes
+
+	decision = {
+		ai = no
+		local_flag = nwo3_recent_demobilization
+		atwar = yes
+		manpower = 20
+		supplies = 1500
+	}
+
+	decision_trigger = {
+		ai = no
+		local_flag = nwo3_recent_demobilization
+		atwar = yes
+		manpower = 20
+		supplies = 1500
+	}
+
+	trigger = {
+		ai = no
+		local_flag = nwo3_recent_demobilization
+		atwar = yes
+		manpower = 20
+		supplies = 1500
+	}
+
+	name = NWO3_STR_01211
+	desc = NWO3_STR_01212
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 10
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01213
+		command = { type = manpowerpool value = -20 }
+		command = { type = supplies value = -1500 }
+		command = { type = dissent value = 1 }
+		command = { type = add_division which = "Emergency Reserve Infantry" value = infantry when = 0 }
+		command = { type = add_division which = "Emergency Reserve Infantry" value = infantry when = 0 }
+		command = { type = add_division which = "Emergency Reserve Militia" value = militia when = 0 }
+		command = { type = add_division which = "Emergency Reserve Militia" value = militia when = 0 }
+		command = { type = add_division which = "Emergency Home Guard" value = garrison when = 0 }
+		command = { type = local_clrflag which = nwo3_recent_demobilization }
+	}
+}
+
+event = {
+	id = 9310097
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_obsolete_ship_scrap }
+		OR = {
+			destroyer = { country = -1 value = 1 }
+			submarine = { country = -1 value = 1 }
+			light_cruiser = { country = -1 value = 1 }
+			heavy_cruiser = { country = -1 value = 1 }
+			battlecruiser = { country = -1 value = 1 }
+			battleship = { country = -1 value = 1 }
+		}
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_obsolete_ship_scrap }
+		OR = {
+			destroyer = { country = -1 value = 1 }
+			submarine = { country = -1 value = 1 }
+			light_cruiser = { country = -1 value = 1 }
+			heavy_cruiser = { country = -1 value = 1 }
+			battlecruiser = { country = -1 value = 1 }
+			battleship = { country = -1 value = 1 }
+		}
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_obsolete_ship_scrap }
+		OR = {
+			destroyer = { country = -1 value = 1 }
+			submarine = { country = -1 value = 1 }
+			light_cruiser = { country = -1 value = 1 }
+			heavy_cruiser = { country = -1 value = 1 }
+			battlecruiser = { country = -1 value = 1 }
+			battleship = { country = -1 value = 1 }
+		}
+	}
+
+	name = NWO3_STR_01214
+	desc = NWO3_STR_01215
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01216
+		command = { type = strength which = destroyer when = 0 where = 0 org = 0 value = 0 }
+		command = { type = strength which = destroyer when = 1 where = 0 org = 0 value = 0 }
+		command = { type = strength which = submarine when = 0 where = 0 org = 0 value = 0 }
+		command = { type = strength which = submarine when = 1 where = 0 org = 0 value = 0 }
+		command = { type = strength which = light_cruiser when = 0 where = 0 org = 0 value = 0 }
+		command = { type = strength which = heavy_cruiser when = 0 where = 0 org = 0 value = 0 }
+		command = { type = strength which = battlecruiser when = 0 where = 0 org = 0 value = 0 }
+		command = { type = strength which = battleship when = 0 where = 0 org = 0 value = 0 }
+		command = { type = metalpool value = 1500 }
+		command = { type = supplies value = 500 }
+		command = { type = manpowerpool value = 2 }
+		command = { type = local_setflag which = nwo3_obsolete_ship_scrap }
+		command = { type = event which = 9310098 where = -1 when = 365 }
+	}
+}
+
+event = {
+	id = 9310098
+	random = no
+	persistent = yes
+	name = NWO3_STR_01217
+	desc = NWO3_STR_01218
+	style = 2
+	picture = "public_jobs"
+	action = {
+		name = NWO3_STR_01219
+		command = { type = local_clrflag which = nwo3_obsolete_ship_scrap }
+	}
+}
+
+event = {
+	id = 9310056
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_extend_conscription }
+		OR = { atwar = yes NOT = { domestic = { type = democratic value = 5 } } domestic = { type = interventionism value = 6 } }
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_extend_conscription }
+		OR = { atwar = yes NOT = { domestic = { type = democratic value = 5 } } domestic = { type = interventionism value = 6 } }
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_extend_conscription }
+		money = 0
+	}
+
+	name = NWO3_STR_01094
+	desc = NWO3_STR_01095
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01096
+		command = { type = manpowerpool value = 40 }
+		command = { type = dissent value = 3 }
+		command = { type = domestic which = defense_lobby value = 1 }
+		command = { type = local_setflag which = nwo3_extend_conscription }
+		command = { type = event which = 9310156 where = -1 when = 730 }
+	}
+}
+
+event = {
+	id = 9310156
+	random = no
+	persistent = yes
+	name = NWO3_STR_01097
+	desc = NWO3_STR_01098
+	style = 2
+	picture = "public_jobs"
+	action = {
+		name = NWO3_STR_01099
+		command = { type = local_clrflag which = nwo3_extend_conscription }
+	}
+}
+
+event = {
+	id = 9310058
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_officer_reform }
+		money = 700
+		supplies = 500
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_officer_reform }
+		money = 700
+		supplies = 500
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_officer_reform }
+		money = 700
+		supplies = 500
+	}
+
+	name = NWO3_STR_01100
+	desc = NWO3_STR_01101
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01102
+		command = { type = money value = -700 }
+		command = { type = supplies value = -500 }
+		command = { type = max_organization which = land value = -3 }
+		command = { type = morale which = land value = -3 }
+		command = { type = research_mod value = 1 }
+		command = { type = local_setflag which = nwo3_officer_reform }
+		command = { type = event which = 9310158 where = -1 when = 90 }
+	}
+}
+
+event = {
+	id = 9310158
+	random = no
+	persistent = yes
+	name = NWO3_STR_01103
+	desc = NWO3_STR_01104
+	style = 2
+	picture = "public_jobs"
+	action = {
+		name = NWO3_STR_01105
+		command = { type = max_organization which = land value = 4 }
+		command = { type = morale which = land value = 4 }
+		command = { type = local_clrflag which = nwo3_officer_reform }
+	}
+}
+
+event = {
+	id = 9310060
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_nco_corps }
+		money = 500
+		supplies = 800
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_nco_corps }
+		money = 500
+		supplies = 800
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_nco_corps }
+		money = 500
+		supplies = 800
+	}
+
+	name = NWO3_STR_01106
+	desc = NWO3_STR_01107
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01108
+		command = { type = money value = -500 }
+		command = { type = supplies value = -800 }
+		command = { type = morale which = land value = 2 }
+		command = { type = max_organization which = land value = 1 }
+		command = { type = local_setflag which = nwo3_nco_corps }
+	}
+}
+
+event = {
+	id = 9310061
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_motorization_program }
+		money = 800
+		oil = 500
+		supplies = 800
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_motorization_program }
+		money = 800
+		oil = 500
+		supplies = 800
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_motorization_program }
+		money = 800
+		oil = 500
+		supplies = 800
+	}
+
+	name = NWO3_STR_01109
+	desc = NWO3_STR_01110
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01111
+		command = { type = money value = -800 }
+		command = { type = oilpool value = -500 }
+		command = { type = supplies value = -800 }
+		command = { type = tc_mod value = 2 }
+		command = { type = build_time which = motorized when = on_upgrade value = -5 }
+		command = { type = local_setflag which = nwo3_motorization_program }
+	}
+}
+
+event = {
+	id = 9310062
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_emergency_militia }
+		atwar = yes
+		manpower = 10
+		supplies = 500
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_emergency_militia }
+		atwar = yes
+		manpower = 10
+		supplies = 500
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_emergency_militia }
+		atwar = yes
+		manpower = 10
+		supplies = 500
+	}
+
+	name = NWO3_STR_01112
+	desc = NWO3_STR_01113
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01114
+		command = { type = manpowerpool value = -10 }
+		command = { type = supplies value = -500 }
+		command = { type = dissent value = 1 }
+		command = { type = add_division which = "Emergency Militia" value = militia when = 0 }
+		command = { type = add_division which = "Emergency Militia" value = militia when = 0 }
+		command = { type = local_setflag which = nwo3_emergency_militia }
+		command = { type = event which = 9310162 where = -1 when = 180 }
+	}
+}
+
+event = {
+	id = 9310162
+	random = no
+	persistent = yes
+	name = NWO3_STR_01115
+	desc = NWO3_STR_01116
+	style = 2
+	picture = "public_jobs"
+	action = {
+		name = NWO3_STR_01117
+		command = { type = local_clrflag which = nwo3_emergency_militia }
+	}
+}
+
+event = {
+	id = 9310064
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_home_guard }
+		atwar = yes
+		manpower = 15
+		supplies = 700
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_home_guard }
+		atwar = yes
+		manpower = 15
+		supplies = 700
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_home_guard }
+		atwar = yes
+		manpower = 15
+		supplies = 700
+	}
+
+	name = NWO3_STR_01118
+	desc = NWO3_STR_01119
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01120
+		command = { type = manpowerpool value = -15 }
+		command = { type = supplies value = -700 }
+		command = { type = add_division which = "Home Guard" value = garrison when = 0 }
+		command = { type = add_division which = "Home Guard" value = garrison when = 0 }
+		command = { type = dissent value = -1 }
+		command = { type = local_setflag which = nwo3_home_guard }
+		command = { type = event which = 9310164 where = -1 when = 365 }
+	}
+}
+
+event = {
+	id = 9310164
+	random = no
+	persistent = yes
+	name = NWO3_STR_01121
+	desc = NWO3_STR_01122
+	style = 2
+	picture = "public_jobs"
+	action = {
+		name = NWO3_STR_01123
+		command = { type = local_clrflag which = nwo3_home_guard }
+	}
+}
+
+event = {
+	id = 9310066
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_fortress_doctrine }
+		money = 500
+		supplies = 1000
+		OR = { atwar = yes domestic = { type = interventionism value = 5 } domestic = { type = defense_lobby value = 6 } }
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_fortress_doctrine }
+		money = 500
+		supplies = 1000
+		OR = { atwar = yes domestic = { type = interventionism value = 5 } domestic = { type = defense_lobby value = 6 } }
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_fortress_doctrine }
+		money = 500
+		supplies = 1000
+		OR = { atwar = yes domestic = { type = interventionism value = 5 } domestic = { type = defense_lobby value = 6 } }
+	}
+
+	name = NWO3_STR_01124
+	desc = NWO3_STR_01125
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01126
+		command = { type = money value = -500 }
+		command = { type = supplies value = -1000 }
+		command = { type = max_organization which = land value = 3 }
+		command = { type = speed which = land value = -1 }
+		command = { type = construct which = land_fort where = -4 value = 1 }
+		command = { type = local_setflag which = nwo3_fortress_doctrine }
+		command = { type = event which = 9310166 where = -1 when = 365 }
+	}
+}
+
+event = {
+	id = 9310166
+	random = no
+	persistent = yes
+	name = NWO3_STR_01127
+	desc = NWO3_STR_01128
+	style = 2
+	picture = "public_jobs"
+	action = {
+		name = NWO3_STR_01129
+		command = { type = max_organization which = land value = -3 }
+		command = { type = speed which = land value = 1 }
+		command = { type = local_clrflag which = nwo3_fortress_doctrine }
+	}
+}
+
+event = {
+	id = 9310068
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_offensive_spirit }
+		atwar = yes
+		supplies = 1500
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_offensive_spirit }
+		atwar = yes
+		supplies = 1500
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_offensive_spirit }
+		atwar = yes
+		supplies = 1500
+	}
+
+	name = NWO3_STR_01130
+	desc = NWO3_STR_01131
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01132
+		command = { type = supplies value = -1500 }
+		command = { type = morale which = land value = 5 }
+		command = { type = max_organization which = land value = 2 }
+		command = { type = trickleback_mod value = -3 }
+		command = { type = local_setflag which = nwo3_offensive_spirit }
+		command = { type = event which = 9310168 where = -1 when = 120 }
+	}
+}
+
+event = {
+	id = 9310168
+	random = no
+	persistent = yes
+	name = NWO3_STR_01133
+	desc = NWO3_STR_01134
+	style = 2
+	picture = "public_jobs"
+	action = {
+		name = NWO3_STR_01135
+		command = { type = morale which = land value = -5 }
+		command = { type = max_organization which = land value = -2 }
+		command = { type = trickleback_mod value = 3 }
+		command = { type = local_clrflag which = nwo3_offensive_spirit }
+	}
+}
+
+event = {
+	id = 9310070
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_military_police }
+		manpower = 5
+		supplies = 700
+		OR = { atwar = yes NOT = { domestic = { type = democratic value = 5 } } }
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_military_police }
+		manpower = 5
+		supplies = 700
+		OR = { atwar = yes NOT = { domestic = { type = democratic value = 5 } } }
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_military_police }
+		manpower = 5
+		supplies = 700
+		OR = { atwar = yes NOT = { domestic = { type = democratic value = 5 } } }
+	}
+
+	name = NWO3_STR_01136
+	desc = NWO3_STR_01137
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01138
+		command = { type = manpowerpool value = -5 }
+		command = { type = supplies value = -700 }
+		command = { type = tc_mod value = 1 }
+		command = { type = add_division which = "Military Police Command" value = garrison when = 0 }
+		command = { type = local_setflag which = nwo3_military_police }
+		command = { type = event which = 9310170 where = -1 when = 365 }
+	}
+}
+
+event = {
+	id = 9310170
+	random = no
+	persistent = yes
+	name = NWO3_STR_01139
+	desc = NWO3_STR_01140
+	style = 2
+	picture = "public_jobs"
+	action = {
+		name = NWO3_STR_01141
+		command = { type = local_clrflag which = nwo3_military_police }
+	}
+}
+
+event = {
+	id = 9310072
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_standardization }
+		money = 700
+		supplies = 1000
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_standardization }
+		money = 700
+		supplies = 1000
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_standardization }
+		money = 700
+		supplies = 1000
+	}
+
+	name = NWO3_STR_01142
+	desc = NWO3_STR_01143
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01144
+		command = { type = money value = -700 }
+		command = { type = supplies value = -1000 }
+		command = { type = tc_mod value = 1 }
+		command = { type = build_cost which = land when = on_upgrade value = -2 }
+		command = { type = local_setflag which = nwo3_standardization }
+	}
+}
+
+event = {
+	id = 9310073
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_experimental_weapons }
+		money = 1200
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_experimental_weapons }
+		money = 1200
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_experimental_weapons }
+		money = 1200
+	}
+
+	name = NWO3_STR_01145
+	desc = NWO3_STR_01146
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01147
+		command = { type = money value = -1200 }
+		command = { type = gain_tech which = -2 }
+		command = { type = research_mod value = 1 }
+		command = { type = local_setflag which = nwo3_experimental_weapons }
+		command = { type = event which = 9310173 where = -1 when = 730 }
+	}
+}
+
+event = {
+	id = 9310173
+	random = no
+	persistent = yes
+	name = NWO3_STR_01148
+	desc = NWO3_STR_01149
+	style = 2
+	picture = "public_jobs"
+	action = {
+		name = NWO3_STR_01150
+		command = { type = local_clrflag which = nwo3_experimental_weapons }
+	}
+}
+
+event = {
+	id = 9310075
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_convoy_protection }
+		money = 600
+		supplies = 600
+		OR = { atwar = yes domestic = { type = interventionism value = 5 } }
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_convoy_protection }
+		money = 600
+		supplies = 600
+		OR = { atwar = yes domestic = { type = interventionism value = 5 } }
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_convoy_protection }
+		money = 600
+		supplies = 600
+		OR = { atwar = yes domestic = { type = interventionism value = 5 } }
+	}
+
+	name = NWO3_STR_01151
+	desc = NWO3_STR_01152
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01153
+		command = { type = money value = -600 }
+		command = { type = supplies value = -600 }
+		command = { type = escort_pool which = -1 value = 25 }
+		command = { type = transport_pool which = -1 value = 20 }
+		command = { type = local_setflag which = nwo3_convoy_protection }
+		command = { type = event which = 9310175 where = -1 when = 730 }
+	}
+}
+
+event = {
+	id = 9310175
+	random = no
+	persistent = yes
+	name = NWO3_STR_01154
+	desc = NWO3_STR_01155
+	style = 2
+	picture = "public_jobs"
+	action = {
+		name = NWO3_STR_01156
+		command = { type = local_clrflag which = nwo3_convoy_protection }
+	}
+}
+
+event = {
+	id = 9310077
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_coastal_defense }
+		money = 800
+		supplies = 1000
+		OR = { atwar = yes domestic = { type = interventionism value = 4 } }
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_coastal_defense }
+		money = 800
+		supplies = 1000
+		OR = { atwar = yes domestic = { type = interventionism value = 4 } }
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_coastal_defense }
+		money = 800
+		supplies = 1000
+		OR = { atwar = yes domestic = { type = interventionism value = 4 } }
+	}
+
+	name = NWO3_STR_01157
+	desc = NWO3_STR_01158
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01159
+		command = { type = money value = -800 }
+		command = { type = supplies value = -1000 }
+		command = { type = construct which = coastal_fort where = -4 value = 1 }
+		command = { type = construct which = coastal_fort where = -4 value = 1 }
+		command = { type = local_setflag which = nwo3_coastal_defense }
+	}
+}
+
+event = {
+	id = 9310078
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_air_defense_command }
+		money = 700
+		supplies = 800
+		OR = { atwar = yes domestic = { type = interventionism value = 4 } }
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_air_defense_command }
+		money = 700
+		supplies = 800
+		OR = { atwar = yes domestic = { type = interventionism value = 4 } }
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_air_defense_command }
+		money = 700
+		supplies = 800
+		OR = { atwar = yes domestic = { type = interventionism value = 4 } }
+	}
+
+	name = NWO3_STR_01160
+	desc = NWO3_STR_01161
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01162
+		command = { type = money value = -700 }
+		command = { type = supplies value = -800 }
+		command = { type = construct which = flak where = -4 value = 1 }
+		command = { type = construct which = flak where = -4 value = 1 }
+		command = { type = construct which = radar_station where = -4 value = 1 }
+		command = { type = local_setflag which = nwo3_air_defense_command }
+	}
+}
+
+event = {
+	id = 9310079
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_pilot_training }
+		money = 600
+		oil = 600
+		supplies = 600
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_pilot_training }
+		money = 600
+		oil = 600
+		supplies = 600
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_pilot_training }
+		money = 600
+		oil = 600
+		supplies = 600
+	}
+
+	name = NWO3_STR_01163
+	desc = NWO3_STR_01164
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01165
+		command = { type = money value = -600 }
+		command = { type = oilpool value = -600 }
+		command = { type = supplies value = -600 }
+		command = { type = morale which = air value = 3 }
+		command = { type = max_organization which = air value = 2 }
+		command = { type = local_setflag which = nwo3_pilot_training }
+	}
+}
+
+event = {
+	id = 9310080
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_border_forts }
+		money = 1000
+		supplies = 1200
+		OR = { atwar = yes domestic = { type = interventionism value = 5 } }
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_border_forts }
+		money = 1000
+		supplies = 1200
+		OR = { atwar = yes domestic = { type = interventionism value = 5 } }
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_border_forts }
+		money = 1000
+		supplies = 1200
+	}
+
+	name = NWO3_STR_01166
+	desc = NWO3_STR_01167
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01168
+		command = { type = money value = -1000 }
+		command = { type = supplies value = -1200 }
+		command = { type = construct which = land_fort where = -4 value = 1 }
+		command = { type = construct which = land_fort where = -4 value = 1 }
+		command = { type = construct which = infrastructure where = -4 value = 10 }
+		command = { type = local_setflag which = nwo3_border_forts }
+		command = { type = event which = 9310180 where = -1 when = 730 }
+	}
+}
+
+event = {
+	id = 9310180
+	random = no
+	persistent = yes
+	name = NWO3_STR_01169
+	desc = NWO3_STR_01170
+	style = 2
+	picture = "public_jobs"
+	action = {
+		name = NWO3_STR_01171
+		command = { type = local_clrflag which = nwo3_border_forts }
+	}
+}
+
+event = {
+	id = 9310082
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_airfield_expansion }
+		money = 700
+		supplies = 700
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_airfield_expansion }
+		money = 700
+		supplies = 700
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_airfield_expansion }
+		money = 700
+		supplies = 700
+	}
+
+	name = NWO3_STR_01172
+	desc = NWO3_STR_01173
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01174
+		command = { type = money value = -700 }
+		command = { type = supplies value = -700 }
+		command = { type = construct which = air_base where = -4 value = 1 }
+		command = { type = construct which = air_base where = -4 value = 1 }
+		command = { type = local_setflag which = nwo3_airfield_expansion }
+		command = { type = event which = 9310182 where = -1 when = 730 }
+	}
+}
+
+event = {
+	id = 9310182
+	random = no
+	persistent = yes
+	name = NWO3_STR_01175
+	desc = NWO3_STR_01176
+	style = 2
+	picture = "public_jobs"
+	action = {
+		name = NWO3_STR_01177
+		command = { type = local_clrflag which = nwo3_airfield_expansion }
+	}
+}
+
+event = {
+	id = 9310084
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_civil_defense }
+		money = 500
+		supplies = 300
+		OR = { atwar = yes dissent = 5 domestic = { type = interventionism value = 5 } }
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_civil_defense }
+		money = 500
+		supplies = 300
+		OR = { atwar = yes dissent = 5 domestic = { type = interventionism value = 5 } }
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_civil_defense }
+		money = 500
+		supplies = 300
+		OR = { atwar = yes dissent = 5 domestic = { type = interventionism value = 5 } }
+	}
+
+	name = NWO3_STR_01178
+	desc = NWO3_STR_01179
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01180
+		command = { type = money value = -500 }
+		command = { type = supplies value = -300 }
+		command = { type = dissent value = -1 }
+		command = { type = construct which = flak where = -4 value = 1 }
+		command = { type = local_setflag which = nwo3_civil_defense }
+		command = { type = event which = 9310184 where = -1 when = 365 }
+	}
+}
+
+event = {
+	id = 9310184
+	random = no
+	persistent = yes
+	name = NWO3_STR_01181
+	desc = NWO3_STR_01182
+	style = 2
+	picture = "public_jobs"
+	action = {
+		name = NWO3_STR_01183
+		command = { type = local_clrflag which = nwo3_civil_defense }
+	}
+}
+
+event = {
+	id = 9310086
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_national_redoubt }
+		money = 1200
+		supplies = 1800
+		OR = { atwar = yes dissent = 10 }
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_national_redoubt }
+		money = 1200
+		supplies = 1800
+		OR = { atwar = yes dissent = 10 }
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_national_redoubt }
+		money = 1200
+		supplies = 1800
+	}
+
+	name = NWO3_STR_01184
+	desc = NWO3_STR_01185
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01186
+		command = { type = money value = -1200 }
+		command = { type = supplies value = -1800 }
+		command = { type = dissent value = 1 }
+		command = { type = construct which = land_fort where = -4 value = 2 }
+		command = { type = construct which = infrastructure where = -4 value = 20 }
+		command = { type = construct which = flak where = -4 value = 1 }
+		command = { type = local_setflag which = nwo3_national_redoubt }
+	}
+}
+
+event = {
+	id = 9310087
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_nuclear_program_investment }
+		money = 3000
+		supplies = 5000
+		energy = 12000
+		metal = 6000
+		rare_materials = 3000
+		technology = 5540
+		technology = 7170
+		technology = 7180
+		technology = 7190
+		technology = 16010
+		technology = 16020
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_nuclear_program_investment }
+		money = 3000
+		supplies = 5000
+		energy = 12000
+		metal = 6000
+		rare_materials = 3000
+		technology = 5540
+		technology = 7170
+		technology = 7180
+		technology = 7190
+		technology = 16010
+		technology = 16020
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_nuclear_program_investment }
+		money = 3000
+		supplies = 5000
+		energy = 12000
+		metal = 6000
+		rare_materials = 3000
+		technology = 5540
+		technology = 7170
+		technology = 7180
+		technology = 7190
+		technology = 16010
+		technology = 16020
+	}
+
+	name = NWO3_STR_01459
+	desc = NWO3_STR_01460
+	style = 2
+	picture = "nuke"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01461
+		command = { type = money value = -3000 }
+		command = { type = supplies value = -5000 }
+		command = { type = energypool value = -12000 }
+		command = { type = metalpool value = -6000 }
+		command = { type = rarematerialspool value = -3000 }
+		command = { type = local_setflag which = nwo3_nuclear_program_investment }
+		command = { type = event which = 9310186 where = -1 when = 360 }
+	}
+}
+
+event = {
+	id = 9310186
+	random = no
+	persistent = yes
+
+	name = NWO3_STR_01462
+	desc = NWO3_STR_01463
+	style = 2
+	picture = "nuke"
+
+	action = {
+		name = NWO3_STR_01464
+		command = { type = construct which = nuclear_reactor where = -4 value = 1 }
+		command = { type = add_prov_resource which = -1 value = 25 where = energy }
+		command = { type = local_clrflag which = nwo3_nuclear_program_investment }
+	}
+}

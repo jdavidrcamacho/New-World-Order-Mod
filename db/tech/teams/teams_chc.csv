@@ -65,3 +65,35 @@ CHC;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 2600004;Harbin Aircraft Manufacturing Corporation;T2600004;8;1952;2000;rt_user_1;aeronautics;avionics;bomber_design;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 2600005;Hongdu Machinery-building Factory;T2600005;1;1951;1960;vehicle_engineering;mechanics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 2600006;Nanchang Aircraft Manufacturing Corporation;T2600006;7;1960;2000;rt_user_1;aeronautics;avionics;rocketry;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000350;Dornier Ostasien;T_GER_Dornier;3;1936;2000;aeronautics;fighter_design;bomber_design;munitions;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000351;Qingdao Shipyard;100751;3;1900;1949;naval_engineering;naval_artillery;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000352;Yu Daowen;T_CHC_Yu_Daowen;6;1945;2000;artillery;general_equipment;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000353;Jinan Xincheng Arsenal;T_CHI_Jiangnan_Arsenal;3;1875;2000;artillery;mechanics;general_equipment;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000354;Shandong Electric Power Bureau;T_CHC_Qingdao_Electric_Factory;4;1914;2000;electronics;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000355;Shandong Army School;100808;3;1902;2000;centralized_execution;infantry_focus;cavalry_tactics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000356;Beijing University of Aeronautics;T_CSX_Beihang_University;5;1952;2000;rocketry;aeronautics;chemistry;technical_efficiency;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000357;Nanchang Aircraft Works;T_UPR_Nanchang_Aircraft_Works;5;1970;2000;aeronautics;fighter_design;mechanics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+260002;NORINCO;unknown;6;1998;2000;industrial_engineering;technical_efficiency;chemistry;general_equipment;munitions;artillery;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+260011;Fudan University;unknown;5;1946;1952;mathematics;chemistry;management;industrial_engineering;medicine;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+260033;Zhejiang University;100824;3;1952;1998;mathematics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+260133;China Aerospace Science and Technology Corporation;100822;9;1990;2000;rocketry;aeronautics;technical_efficiency;electronics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+260134;674 Factory;100017;2;1958;1963;mechanics;artillery;vehicle_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+260135;674 Factory;100017;3;1963;1999;mechanics;artillery;vehicle_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+260136;Harbin First Machinery Ltd;100017;4;1990;2000;mechanics;artillery;vehicle_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+260137;617 Factory;100816;3;1960;1979;mechanics;artillery;vehicle_engineering;electronics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+260138;617 Factory;100816;4;1979;1999;mechanics;artillery;vehicle_engineering;electronics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+260139;Inner-Mongolia First Machinery Ltd;100816;5;1998;2000;mechanics;artillery;vehicle_engineering;electronics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+260140;201 Institute;100817;2;1979;1999;mechanics;artillery;vehicle_engineering;electronics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+260141;China North Vehicle Research Institute;100817;4;1998;2000;mechanics;artillery;vehicle_engineering;electronics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+260142;601 Institute;100818;2;1961;1979;rocketry;aeronautics;fighter_design;avionics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+260143;Shenyang Aircraft Design Institute;100818;4;1979;1993;rocketry;aeronautics;fighter_design;avionics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+260144;Xi'an Aircraft Company;100819;2;1958;1970;aeronautics;bomber_design;avionics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+260145;Xi'an Aircraft Company;100819;3;1970;1993;rocketry;aeronautics;bomber_design;avionics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+260146;132 Factory;unknown;3;1964;1979;rocketry;aeronautics;fighter_design;avionics;vehicle_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+260147;Chengdu Aircraft Company;unknown;4;1979;1992;rocketry;aeronautics;fighter_design;avionics;vehicle_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+260148;Chengdu Aircraft Industry;unknown;6;1992;1998;rocketry;aeronautics;fighter_design;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+260149;Chengdu Aircraft Industry;unknown;7;1998;2999;rocketry;aeronautics;fighter_design;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+260150;Chengdu Aircraft Design Institute;unknown;5;1970;1992;rocketry;aeronautics;fighter_design;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+260151;Aviation Industry Corporation I;100823;5;1993;2000;rocketry;aeronautics;bomber_design;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+260152;Aviation Industry Corporation II;100823;5;1993;2000;rocketry;aeronautics;fighter_design;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+260153;Aviation Industry Corporation;100823;7;1990;1993;rocketry;aeronautics;fighter_design;bomber_design;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;x

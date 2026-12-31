@@ -123,3 +123,20 @@ FLA;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 650121;Chief of Navy;Georges Timmermans;1933;1964;1999;SC;Indirect Approach Doctrine;Very High;M15009;X
 650122;Chief of Air Force;L.F.E. Wouters;1933;1964;1999;SC;Vertical Envelopment Doctrine;Very High;M15010;X
 650123;Chief of Staff;Leon Gillis;1949;1964;1999;NS;School of Manoeuvre;medium;6069;x
+9506372;Chief of Air Force;Egert Reeder;1940;1964;1999;NS;Vertical Envelopment Doctrine;Very High;unknownminister;x
+9506373;Chief of Army;Egert Reeder;1940;1964;1999;NS;Elastic Defence Doctrine;Very High;unknownminister;x
+9506374;Chief of Navy;Egert Reeder;1940;1964;1999;NS;Base Control Doctrine;Very High;unknownminister;x
+9506375;Chief of Staff;Egert Reeder;1940;1964;1999;NS;School of Manoeuvre;Very High;unknownminister;x
+9506376;Head of State;S.K.M. Leopold III;1936;1964;1999;SC;Benevolent Gentleman;Very High;M15001;x
+9506377;Head of State;S.K.M. Leopold III;1936;1964;1999;PA;Benevolent Gentleman;Very High;M15001;x
+9506378;Head of State;Camille Huysmans;1936;1964;1999;LE;Benevolent Gentleman;Very High;M15038;x
+9506379;Head of Government;Camille Huysmans;1936;1964;1999;LE;Happy Amateur;Very High;M15038;x
+9506380;Chief of Navy;G. Timmermans;1936;1964;1999;SC;Indirect Approach Doctrine;Very High;unknownminister;x
+9506381;Head of State;S.K.M. Adalbert I von Preuﬂen;1936;1949;1950;PA;german aristocrat;Very High;kaiserreich adalbertvH;x
+9506382;Head of State;S.K.M. Adalbert I von Preuﬂen;1936;1949;1950;SC;german aristocrat;Very High;kaiserreich adalbertvH;x
+9506383;Head of State;Herman Vos;1939;1964;1999;SD;Benevolent Gentleman;Very High;unknownminister;x
+9506384;Head of Government;Henri de Man;1936;1964;1999;LE;Flamboyant Tough Guy;Very High;kai_henrdmn;x
+9506385;Foreign Minister;August Vermeylen;1936;1964;1999;LE;Ideological Crusader;Very High;kai_augstver;x
+9506386;Minister of Armament;Henri de Man;1936;1964;1999;LE;Resource Industrialist;Very High;kai_henrdmn;x
+9506387;Head of State;S.K.M. Wilhelm I von Preuﬂen;1940;1964;1999;PA;german aristocrat;Very High;;x
+9506388;Head of State;S.K.M. Wilhelm I von Preuﬂen;1940;1964;1999;SC;german aristocrat;Very High;;x

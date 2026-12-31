@@ -349,6 +349,12 @@ deathdate = { day = 29 month = december year = 1999 }
 
 	action = {
 		name = EVT_8332000_A
+		command = { type = event which = 9310099 where = SOV when = 7 }
+		command = { trigger = { exists = GER } type = event which = 9310099 where = GER when = 7 }
+		command = { trigger = { exists = JAP } type = event which = 9310099 where = JAP when = 7 }
+		command = { trigger = { exists = FIN } type = event which = 9310099 where = FIN when = 7 }
+		command = { trigger = { exists = TUR } type = event which = 9310099 where = TUR when = 7 }
+		command = { trigger = { exists = PER } type = event which = 9310099 where = PER when = 7 }
 		command = { type = leave_alliance }	
 		command = { type = peace which = GER value = 0 }			
 		command = { type = peace which = JAP value = 0 }

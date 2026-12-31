@@ -21,3 +21,11 @@ POR;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 200172;DGS;T200172;6;1969;1974;rt_user_2;training;individual_courage;small_unit_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 200173;SIRP;T200173;6;1974;1984;rt_user_2;training;individual_courage;small_unit_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 200174;SIS;T200174;7;1984;2000;rt_user_2;training;individual_courage;small_unit_tactics;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000864;Força Aérea Portuguesa;T_POR_Forca_Aerea_Portuguesa;4;1930;2000;aeronautics;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000865;António Esparteiro;T_POR_Antonio_Esparteiro;3;1950;2000;naval_artillery;small_taskforce_tactics;decentralized_execution;naval_training;seamanship;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000866;Fábrica Nacional de Munições de Armas Ligeira;T_POR_Fabrica_Santa_Clara;3;1947;2000;artillery;mechanics;general_equipment;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000867;Universidade Técnica de Lisboa;T_POR_Universidade_de_Tecnica;3;1930;2000;mathematics;electronics;chemistry;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000868;Tasso de Miranda Cabral;T_POR_Tasso_Cabral;3;1930;1945;large_unit_tactics;centralized_execution;infantry_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000869;Universidade de Coimbra;T_POR_Universidade_de_Coimbra;3;1930;2000;mathematics;chemistry;nuclear_physics;management;medicine;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000870;Manuel de Bettencourt;T_POR_Manuel_de_Bettencourt;3;1930;1955;bomber_tactics;decentralized_execution;piloting;naval_training;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000871;Américo Tomás;T_POR_Americo_Tomas;4;1930;1958;large_taskforce_tactics;centralized_execution;naval_training;seamanship;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

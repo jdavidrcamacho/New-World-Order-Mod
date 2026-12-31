@@ -12,3 +12,11 @@ LBY;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 495011;Libyan Naval Yards;T1;5;1999;2000;naval_engineering;naval_artillery;electronics;technical_efficiency;seamanship;naval_training;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 495012;Air Forces & Air Defence;T7110;4;1999;2000;centralized_execution;fighter_tactics;bomber_tactics;piloting;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 4950000;Mukhabarat el-Jamahiriya;T4950000;5;1969;2011;rt_user_2;training;individual_courage;small_unit_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000726;Libyan Airlines;T10401;2;1970;2000;fighter_design;aeronautics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000727;Port of Benghazi;T_EST_Russo-Baltic_Shipyard;3;1930;2000;naval_engineering;technical_efficiency;naval_artillery;naval_training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000728;Opel Ost;T11;4;1930;2000;mechanics;vehicle_engineering;management;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000729;Umma Bank;OTT_Tech_Zeytinburnu;2;1930;2000;training;management;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000730;Foreign Oil Concerns;T10401;2;1930;1956;chemistry;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000731;Waha Oil Company;T10401;3;1956;2000;chemistry;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000732;University of Libya;LBY_TT_UniversityofLibya;4;1970;2000;medicine;training;mathematics;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000733;University of Tripolitania;LBY_TT_UniversityofLibya;4;1970;2000;medicine;training;mathematics;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

@@ -65,3 +65,37 @@ U30;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 965145;Chief of Army;Stefan Gusa;1985;1994;1995;LE;Guns and Butter Doctrine;High;M965144;X
 965146;Chief of Navy;Stefan Gusa;1985;1994;1995;LE;Indirect Approach Doctrine;High;M965144;X
 965147;Chief of Air Force;Stefan Gusa;1985;1994;1995;LE;Army Aviation Doctrine;High;M965144;X
+9520144;Head of State;Bunka Kyokai;1936;1964;1999;SC;Popular Figurehead;Very High;MBunka;x
+9520145;Head of Government;Bunka Kyokai;1936;1964;1999;SC;Happy Amateur;Very High;MBunka;x
+9520146;Foreign Minister;Chiang Wei-shui;1936;1964;1999;SC;Biased Intellectual;Very High;MChiang;x
+9520147;Minister of Armament;Koo Hsien-jung;1936;1964;1999;SC;Resource Industrialist;Very High;M750005;x
+9520148;Minister of Security;Lai He;1936;1964;1999;SC;Man Of The People;Very High;M750007;x
+9520149;Head of Military Intelligence;Koo Chen-fu;1936;1964;1999;SC;Industrial Specialist;Very High;M750006;x
+9520150;Chief of Staff;Lin Shao-mao;1936;1964;1999;PA;School Of Psychology;Very High;MLin;x
+9520151;Chief of Army;Lin Shao-mao;1936;1964;1999;PA;Elastic Defence Doctrine;Very High;MLin;x
+9520152;Chief of Navy;Lee Teng-chin;1936;1964;1999;SC;Open Seas Doctrine;Very High;M750004;x
+9520153;Chief of Air Force;Chiu Chin-chuen;1936;1964;1999;SC;Air Superiority Doctrine;Very High;M750003;x
+9520154;Head of State;Aisin-Gioro Zaizhen;1936;1964;1999;FA;Weary Stiffneck;Medium;M750016;x
+9520155;Head of State;Lin Xiantang;1936;1964;1999;PA;Stern Imperialist;Very High;M750040;x
+9520156;Head of State;Lin Sen;1936;1964;1999;PA;Weary Stiffneck;Very High;M52001;x
+9520157;Head of Government;Peng Huaying;1936;1964;1999;FA;Flamboyant Tough Guy;Very High;M750001;x
+9520158;Head of Government;Chiang Wei-shui;1936;1964;1999;SC;Flamboyant Tough Guy;Very High;MChiang;x
+9520159;Foreign Minister;Peng Huaying;1936;1964;1999;FA;Ideological Crusader;Very High;M750001;x
+9520160;Foreign Minister;Lin Xiantang;1936;1964;1999;PA;Great Compromiser;Very High;M750040;x
+9520161;Minister of Armament;Koo Chen-fu;1936;1964;1999;PA;Administrative Genius;Very High;M750006;x
+9520162;Minister of Security;Tsai Peihuo;1936;1964;1999;PA;Silent Lawyer;Very High;M750042;x
+9520163;Head of Military Intelligence;Xie Chunmu;1936;1964;1999;PA;Dismal Enigma;Very High;M750041;x
+9520164;Head of State;Xie Xuehong;1936;1964;1999;LE;Popular Figurehead;Very High;M750008;x
+9520165;Head of Government;Sha Sekko;1936;1964;1999;LE;Silent Workhorse;Very High;M750000;x
+9520166;Foreign Minister;Sha Sekko;1936;1964;1999;LE;the cloak n dagger schemer;Very High;M750000;x
+9520167;Minister of Armament;Lien Wenqing;1936;1964;1999;LE;Military Entrepreneur;Very High;M750011;x
+9520168;Head of Military Intelligence;Xie Xuehong;1936;1964;1999;LE;Political Specialist;Very High;M750008;x
+9520169;Chief of Staff;Zhou Enlai;1936;1964;1999;LE;School of Mass Combat;High;Zhou Enlai;x
+9520170;Chief of Army;Zhou Enlai;1936;1964;1999;LE;Static Defence Doctrine;High;Zhou Enlai;x
+9520171;Chief of Navy;Zhou Enlai;1936;1964;1999;LE;Power Projection Doctrine;High;Zhou Enlai;x
+9520172;Chief of Air Force;Zhou Enlai;1936;1964;1999;LE;Air Superiority Doctrine;High;Zhou Enlai;x
+9520173;Minister of Armament;Lin Hsiung-cheng;1936;1964;1999;ML;Laissez-Faire Capitalist;High;M750043;x
+9520174;Minister of Armament;Tu Tsung-min;1936;1964;1999;ML;Theoretical Scientist;High;M750002;x
+9520175;Minister of Security;Lin Hsiung-cheng;1936;1964;1999;ML;Silent Lawyer;High;M750043;x
+9520176;Chief of Staff;Tong Li-she;1936;1964;1999;PA;School of Fire Support;Very High;L157306;x
+9520177;Chief of Army;Tong Li-she;1936;1964;1999;PA;Decisive Battle Doctrine;Very High;L157306;x

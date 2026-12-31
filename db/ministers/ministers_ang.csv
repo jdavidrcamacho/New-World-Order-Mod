@@ -60,3 +60,27 @@ ANG;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 555124;Head of Government;Lopo do Nascimento;1975;2020;2020;LWR;Old Admiral;Medium;M555124;X
 555125;Head of State;José Eduardo dos Santos;1979;2020;2020;LWR;Popular Figurehead;Medium;M555125;X
 555126;Head of Government;José Eduardo dos Santos;1979;2020;2020;LWR;Political Protege;Medium;M555125;X
+9500159;Head of State;Ilidio Machado;1936;1964;1999;LWR;Die-hard Reformer;High;ANG_ilidio_machado;x
+9500160;Head of State;Óscar Bento Ribas;1936;1964;1999;LWR;Benevolent Gentleman;High;ANG_oscar_bento_ribas;x
+9500161;Head of State;Simão Gonçalves Toko;1936;1964;1999;SD;Popular Figurehead;High;ANG_simao_toko;x
+9500162;Head of State;Lemba Diamakungo;1936;1964;1999;LE;Barking Buffoon;High;unknown;x
+9500163;Head of Government;Óscar Bento Ribas;1936;1964;1999;LWR;Naive Optimist;High;ANG_oscar_bento_ribas;x
+9500164;Head of Government;Ilidio Machado;1936;1964;1999;LWR;Silent Workhorse;High;ANG_ilidio_machado;x
+9500165;Foreign Minister;Agenor Miranda;1936;1964;1999;SD;Great Compromiser;High;ANG_agenor_miranda;x
+9500166;Foreign Minister;Simão Gonçalves Toko;1936;1964;1999;SD;Ideological Crusader;High;ANG_simao_toko;x
+9500167;Foreign Minister;Manuel Tuluma;1936;1964;1999;LWR;The Cloak N Dagger Schemer;High;unknownminister;x
+9500168;Foreign Minister;Ilidio Machado;1936;1964;1999;LWR;Great Compromiser;High;ANG_ilidio_machado;x
+9500169;Foreign Minister;Óscar Bento Ribas;1936;1964;1999;LWR;Biased Intellectual;High;ANG_oscar_bento_ribas;x
+9500170;Minister of Armament;Henrique Galvão;1936;1964;1999;LWR;Military Entrepreneur;Medium;ANG_henrique_galvao;x
+9500171;Minister of Armament;Bento de Jesus Caraça;1936;1964;1999;LE;Theoretical Scientist;Medium;ANG_bento_caraca;x
+9500172;Minister of Armament;António Aniceto Monteiro;1936;1964;1999;LWR;Administrative Genius;Medium;ANG_antonio_aniceto_monteiro;x
+9500173;Minister of Security;António Aniceto Monteiro;1936;1964;1999;LWR;Silent Lawyer;Medium;ANG_antonio_aniceto_monteiro;x
+9500174;Minister of Security;Henrique Galvão;1936;1964;1999;LWR;Man of the People;Medium;ANG_henrique_galvao;x
+9500175;Head of Military Intelligence;Bento de Jesus Caraça;1936;1964;1999;LE;Technical Specialist;Medium;ANG_bento_caraca;x
+9500176;Chief of Staff;Henrique Galvão;1936;1964;1999;LWR;school of defence;Medium;ANG_henrique_galvao;x
+9500177;Chief of Army;Henrique Galvão;1936;1964;1999;LWR;Static Defence Doctrine;Medium;ANG_henrique_galvao;x
+9500178;Chief of Air Force;Manuel Tuluma;1936;1964;1999;LWR;Carpet Bombing Doctrine;Medium;unknownminister;x
+9500179;Chief of Air Force;Óscar Monteiro Torres;1936;1964;1999;LWR;Air Superiority Doctrine;Medium;ANG_oscar_monteiro_torres;x
+9500180;Chief of Staff;Joaquim Placido Durate;1936;1964;1999;ML;School of Defence;Medium;unknownminister;x
+9500181;Head of State;Under German administration;1963;1964;1999;PA;Weary Stiffneck;High;kai_gercoladmi;x
+9500182;Head of State;Under German administration;1963;1964;1999;SC;Weary Stiffneck;High;kai_gercoladmi;x

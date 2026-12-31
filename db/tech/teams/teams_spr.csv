@@ -35,3 +35,11 @@ SPR;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 255034;Kindelán Duany;100466;3;1910;1935;bomber_tactics;piloting;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 255035;Felipe Díaz Sandino;100610;4;1940;1953;training;piloting;decentralized_execution;fighter_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 2550350;SIM;T2550350;4;1937;2000;training;rt_user_2;individual_courage;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001033;Asamblea General de la Hispano-Suiza;100106;5;1930;2000;aeronautics;fighter_design;artillery;technical_efficiency;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001034;Naval de Sestao;100106;4;1969;2000;naval_engineering;naval_artillery;electronics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001035;Fábrica de Armas de A Coruña;100106;4;1969;2000;artillery;mechanics;electronics;munitions;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001036;Antoni Esteve i Subirana;T_SPA_Antoni_Esteve-Subirana;4;1930;2000;medicine;chemistry;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001037;Kepa Ordoki;100106;5;1969;2000;small_unit_tactics;decentralized_execution;individual_courage;infantry_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001038;Virgilio Leret Ruiz;100106;3;1930;1942;rocketry;mathematics;piloting;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001039;Automóviles Elizalde;T_CAT_Elizalde;4;1930;2000;aeronautics;mechanics;technical_efficiency;vehicle_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001040;La Maquinista Terrestre y Marítima;T_SPA_Maquinista_T&M;4;1930;2000;naval_engineering;naval_artillery;mechanics;technical_efficiency;vehicle_engineering;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;x

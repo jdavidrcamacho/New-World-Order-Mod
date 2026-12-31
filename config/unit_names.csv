@@ -970,7 +970,8 @@ BRIG_MODEL_35_4;Super Heavy Artillery '44;Artillerie super-lourde '44;Artiglieri
 BRIG_MODEL_35_5;Super Heavy Artillery '53;Artillerie super-lourde '53;Artiglieria super pesante '53;Artillerнa Superpesada '53;Ьberschwere Artillerie '53;Superciкїka artyleria '53;;Сверхтяжелая артиллерия '53;;;X
 BRIG_MODEL_35_6;Self Propelled SH Artillery '63;Self Propelled SH Artillery '63;Self Propelled SH Artillery '63;Self Propelled SH Artillery '63;Self Propelled SH Artillery '63;Self Propelled SH Artillery '63;;Self Propelled SH Artillery '63;;;X
 BRIG_MODEL_35_7;Super Heavy Artillery '75;Artillerie Super lourde 53;Artiglieria super pesante '53;Artillerнa Superpesada '53;Ьberschwere Artillerie '53;Superciкїka artyleria '53;;Сверхтяжелая артиллерия '53;;;X
-######;;;;;;;;;;;XBRIG_MODEL_27_0;Cavalry Brig 1870;Cavalerie 1870;Cavalleria 1870;Caballerнa del 70;Kavallerie 1870;Kawaleria '70;;Кав.бригада 1870-го;;;X
+######;;;;;;;;;;;X
+BRIG_MODEL_27_0;Cavalry Brig 1870;Cavalerie 1870;Cavalleria 1870;Caballerнa del 70;Kavallerie 1870;Kawaleria '70;;Кав.бригада 1870-го;;;X
 BRIG_MODEL_27_1;Cavalry Brig 1897;Cavalerie 1897;Cavalleria 1897;Caballerнa del 97;Kavallerie 1897;Kawaleria '97;;Кав.бригада 1897-го;;;X
 BRIG_MODEL_27_2;Cavalry Brig 1907;Cavalerie 1907;Cavalleria '07;Caballerнa del 07;Kavallerie 1907;Kawaleria '07;;Кав.бригада 1907-го;;;X
 BRIG_MODEL_27_3;Cavalry Brig 1914;Cavalerie 1914;Cavalleria '14;Caballerнa del 14;Kavallerie 1914;Kawaleria '14;;Кав.бригада 1914-го;;;X
@@ -987,7 +988,8 @@ BRIG_MODEL_27_13;Armored Cavalry Brig 1946;Cavalerie blindйe 1946;Cavalleria Cor
 BRIG_MODEL_27_14;Air Cavalry Brig 1951;Cavalerie aйrienne 1951;Cavalleria dell'Aria '51;Caballerнa aйrea del 51;Luftkavallerie 1951;Kawaleria pow. '51;;Аэромобильная кав.бригада 51-го;;;X
 BRIG_MODEL_27_15;Armored Cavalry Brig 1961;Cavalerie blindйe '61;Cavalleria Corazzata '61;Caballerнa blindada del 61;Gepanzerte Kavallerie 1961;Kawaleria opanc. '61;;Бронекавалерийская бригада 61-го;;;X
 BRIG_MODEL_27_16;Armored Cavalry Brig 1978;Cavalerie blindйe '78;Cavalleria Corazzata '78;Caballerнa blindada del 78;Gepanzerte Kavallerie 1978;Kawaleria opanc. '78;;Бронекавалерийская бригада 78-го;;;X
-BRIG_MODEL_27_17;Armored Cavalry Brig 1981;Cavalerie blindйe '81;Cavalleria Corazzata '81;Caballerнa blindada del 81;Gepanzerte Kavallerie 1981;Kawaleria opanc. '81;;Бронекавалерийская бригада 81-го;;;XBRIG_MODEL_28_0;Early SP AA Artillery;Lance-roquettes AM expйrimental;Contraerea semovente rudimentale;Artillerнa LCo Apr Temprana;Frьhe SA-Raketenartillerie;Wczesna s-b art.. p-lot.;;Ранняя ЗСУ;;;X
+BRIG_MODEL_27_17;Armored Cavalry Brig 1981;Cavalerie blindйe '81;Cavalleria Corazzata '81;Caballerнa blindada del 81;Gepanzerte Kavallerie 1981;Kawaleria opanc. '81;;Бронекавалерийская бригада 81-го;;;X
+BRIG_MODEL_28_0;Early SP AA Artillery;Lance-roquettes AM expйrimental;Contraerea semovente rudimentale;Artillerнa LCo Apr Temprana;Frьhe SA-Raketenartillerie;Wczesna s-b art.. p-lot.;;Ранняя ЗСУ;;;X
 BRIG_MODEL_28_1;Basic SP AA Artillery;Lance-roquettes AM I;Contraerea semovente di base;Artillerнa LCo APr bбsica;Einfache SA-Raketenartillerie;Podst. s-b. art. p-lot.;;Базовая ЗСУ;;;X
 BRIG_MODEL_28_2;Improved SP AA Artillery;Lance-roquettes AM II;Contraerea semovente migliorata;Artillerнa LCo APr mejorada;Verbesserte SA-Raketenartillerie;Ulepszona s-b. art. p-lot.;;Улуч. ЗСУ;;;X
 BRIG_MODEL_28_3;Advanced SP AA Artillery;Lance-roquettes AM III;Contraerea semovente avanzata;Artillerнa LCo APr avanzada;Fortschrittliche SA-Raketenartillerie;Zaaw. s-b. art. p-lot.;;Усов. ЗСУ;;;X
@@ -1037,6 +1039,7 @@ BRIG_MODEL_41_1;Basic Naval Scout Helicopter;Basic Naval Scout Helicopter;Basic 
 BRIG_MODEL_41_2;Improved Naval ASW Helicopter;Improved Naval ASW Helicopter;Improved Naval ASW Helicopter;Improved Naval ASW Helicopter;Improved Naval ASW Helicopter;Improved Naval ASW Helicopter;;Improved Naval ASW Helicopter;;;X
 BRIG_MODEL_41_3;Advanced Naval ASW Helicopter;Advanced Naval ASW Helicopter;Advanced Naval ASW Helicopter;Advanced Naval ASW Helicopter;Advanced Naval ASW Helicopter;Advanced Naval ASW Helicopter;;Advanced Naval ASW Helicopter;;;X
 BRIG_MODEL_41_4;Modern Naval ASW Helicopter;Modern Naval ASW Helicopter;Modern Naval ASW Helicopter;Modern Naval ASW Helicopter;Modern Naval ASW Helicopter;Modern Naval ASW Helicopter;;Modern Naval ASW Helicopter;;;X
+BRIG_MODEL_41_5;Improved Modern Naval ASW Helicopter;Improved Modern Naval ASW Helicopter;Improved Modern Naval ASW Helicopter;Improved Modern Naval ASW Helicopter;Improved Modern Naval ASW Helicopter;Improved Modern Naval ASW Helicopter;Improved Modern Naval ASW Helicopter;Improved Modern Naval ASW Helicopter;Improved Modern Naval ASW Helicopter;Improved Modern Naval ASW Helicopter;X
 BRIG_MODEL_42_0;Converted Gunship;Converted Gunship;Converted Gunship;Converted Gunship;Converted Gunship;Converted Gunship;;Converted Gunship;;;X
 BRIG_MODEL_42_1;Basic Attack Helicopter;Basic Attack Helicopter;Basic Attack Helicopter;Basic Attack Helicopter;Basic Attack Helicopter;Basic Attack Helicopter;;Basic Attack Helicopter;;;X
 BRIG_MODEL_42_2;Improved Attack Helicopter;Improved Attack Helicopter;Improved Attack Helicopter;Improved Attack Helicopter;Improved Attack Helicopter;Improved Attack Helicopter;;Improved Attack Helicopter;;;X
@@ -1082,6 +1085,7 @@ BRIG_MODEL_54_0;Armoured Box Launcher & Anti Ship Missiles;Armoured Box Launcher
 BRIG_MODEL_55_0;Improved Naval ASW Helicopter CAG;Improved Naval ASW Helicopter;Improved Naval ASW Helicopter;Improved Naval ASW Helicopter;Improved Naval ASW Helicopter;Improved Naval ASW Helicopter;;Improved Naval ASW Helicopter;;;X
 BRIG_MODEL_55_1;Advanced Naval ASW Helicopter CAG;Advanced Naval ASW Helicopter;Advanced Naval ASW Helicopter;Advanced Naval ASW Helicopter;Advanced Naval ASW Helicopter;Advanced Naval ASW Helicopter;;Advanced Naval ASW Helicopter;;;X
 BRIG_MODEL_55_2;Modern Naval ASW Helicopter CAG;Modern Naval ASW Helicopter;Modern Naval ASW Helicopter;Modern Naval ASW Helicopter;Modern Naval ASW Helicopter;Modern Naval ASW Helicopter;;Modern Naval ASW Helicopter;;;X
+BRIG_MODEL_55_3;Improved Modern Naval ASW Helicopter CAG;Improved Modern Naval ASW Helicopter CAG;Improved Modern Naval ASW Helicopter CAG;Improved Modern Naval ASW Helicopter CAG;Improved Modern Naval ASW Helicopter CAG;Improved Modern Naval ASW Helicopter CAG;Improved Modern Naval ASW Helicopter CAG;Improved Modern Naval ASW Helicopter CAG;Improved Modern Naval ASW Helicopter CAG;Improved Modern Naval ASW Helicopter CAG;X
 BRIG_MODEL_56_0;MIRV;MIRV;MIRV;MIRV;MIRV;MIRV;;MIRV;;;X
 #EOF;;;;;;;;;;;X
 #EOF;;;;;;;;;;;X

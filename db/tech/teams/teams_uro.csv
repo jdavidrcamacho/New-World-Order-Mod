@@ -15,3 +15,27 @@ URO;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 1886;Central African Airways;unknown;5;1930;1970;fighter_tactics;aircraft_testing;piloting;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 1885;Electric Supply Commission;unknown;7;1930;1970;small_unit_tactics;decentralized_execution;combined_arms_focus;training;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 1884;University of Malawi;unknown;9;1930;1970;nuclear_physics;mathematics;mechanics;electronics;nuclear_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001099;Cantieri Aeronautici Bergamaschi;T_URO_Giovanni_Pegna;4;1920;2000;aeronautics;fighter_design;bomber_design;mechanics;munitions;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001100;Cantiere navale di Marghera;T_URO_Breda_Marghera_Shipyard;4;1919;2000;naval_engineering;naval_artillery;electronics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001101;Metallurgica Bresciana Tempini;T_URO_Societa_Metallurgica_Bresciana;5;1884;2000;artillery;general_equipment;munitions;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001102;Fabbrica d'Armi di Brescia;unknown;5;1859;2000;artillery;mechanics;general_equipment;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001103;Società Adriatica di Elettricità;T_URO_SADE;5;1906;2000;electronics;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001104;Giuseppe Alberto Bassi;T_URO_Giuseppe_Alberto_Bassi;6;1924;1949;centralized_execution;individual_courage;infantry_focus;maneuver_tactics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001105;Angelo Drigo;T_URO_Angelo_Drigo;4;1950;2000;nuclear_physics;electronics;training;medicine;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001106;Sergio Stefanutti;T_URO_Sergio_Stefanutti;5;1936;2000;aeronautics;fighter_design;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+13000064;Breda;T1802;3;1930;1970;aeronautics;general_equipment;artillery;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+13000065;Cantieri Navali Riuniti;T1805;7;1930;1970;naval_engineering;technical_efficiency;naval_artillery;electronics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+13000066;Lancia;T1812;6;1930;1970;mechanics;industrial_engineering;general_equipment;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+13000067;Arturo Riccardi;T1813;8;1930;1970;large_taskforce_tactics;naval_training;seamanship;centralized_execution;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+13000068;Italo Balbo;T1815;7;1930;1970;bomber_tactics;centralized_execution;piloting;fighter_tactics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+13000069;Pietro Badoglio;T1817;6;1930;1970;training;centralized_execution;infantry_focus;individual_courage;large_unit_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+13000070;Giulio Natta;T1821;4;1930;1970;chemistry;management;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+13000071;Daimler;T600;8;1930;1970;mechanics;industrial_engineering;general_equipment;management;chemistry;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+13000072;Hirtenberger;T601;6;1930;1970;aeronautics;technical_efficiency;artillery;general_equipment;electronics;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+13000073;Pintsch;T602;4;1930;1970;aeronautics;electronics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+13000074;Steyr;T603;7;1930;1970;mechanics;general_equipment;training;artillery;electronics;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+13000075;Alexander Löhr;T604;8;1930;1970;bomber_tactics;combined_arms_focus;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+13000076;Johann Kubena;T605;3;1930;1970;large_unit_tactics;centralized_execution;individual_courage;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+13000077;Julius Yllam;T606;5;1930;1970;fighter_tactics;aircraft_testing;piloting;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+13000078;Lothar Rendulic;T607;7;1930;1970;small_unit_tactics;decentralized_execution;combined_arms_focus;training;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+13000079;Erwin Schrödinger;T608;9;1930;1970;nuclear_physics;mathematics;mechanics;electronics;nuclear_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

@@ -26,3 +26,12 @@ MEX;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 1700250;Dirección Federal de Seguridad;T1700250;4;1947;1986;rt_user_2;training;small_unit_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 1700251;Dirección de Investigación y Seguridad Nacional;T1700250;5;1986;1989;rt_user_2;training;small_unit_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 1700252;Centro de Investigación y Seguridad Nacional;T1700252;6;1989;2000;rt_user_2;training;small_unit_tactics;individual_courage;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+9000070;ASTIMAR;100414;3;1947;2000;naval_engineering;naval_artillery;mechanics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000071;Productos Mendoza;100409;4;1911;2000;artillery;general_equipment;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000072;Diesel Nacional;100410;4;1951;2000;mechanics;general_equipment;technical_efficiency;vehicle_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000073;Comision Federal de Electricidad;100412;4;1937;2000;electronics;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000074;Compania Minera de Cananea;100412;4;1930;2000;mechanics;industrial_engineering;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000075;Compania Mexicana de Petroleo El Aguila;100412;4;1908;1938;chemistry;industrial_engineering;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000076;Altos Hornos de Mexico;100412;4;1942;2000;mechanics;management;industrial_engineering;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000077;Cementos Mexicanos;100412;5;1931;2000;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900034;Mario Molina;NWO3_MEX_mario_molina;7;1943;1999;chemistry;mathematics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

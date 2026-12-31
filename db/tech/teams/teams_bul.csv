@@ -18,3 +18,11 @@ BUL;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 95017;Nikolai Zhekov;100047;5;1912;1945;centralized_execution;infantry_focus;small_unit_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 95018;Nikola Ivanov;100048;4;1894;1913;centralized_execution;infantry_focus;small_unit_tactics;cavalry_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 95019;Arsenal AD;T95019;6;1878;2000;rt_user_3;artillery;rocketry;chemistry;mechanics;electronics;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000308;Darjavno Aeroplanno Predpriatie;krbul_1;4;1924;1940;aeronautics;fighter_design;general_equipment;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000309;Flotski Arsenal Varna;krbul_13;3;1930;2000;naval_engineering;naval_artillery;mechanics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000310;VMZ Sopot;krbul_2;5;1930;2000;artillery;general_equipment;chemistry;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000311;Darzhavna Voenna Fabrika;krbul_11;5;1924;2000;artillery;mechanics;general_equipment;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000312;SU St. Kliment Ohridski;krbul_18;3;1900;1991;mathematics;chemistry;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000313;Voenno Uchilishte Sofia;krbul_4;5;1930;2000;large_unit_tactics;centralized_execution;infantry_focus;individual_courage;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000314;LAZ;krbul_6;5;1939;1948;aeronautics;fighter_design;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000315;Flotski Arsenal Ruse;krbul_14;3;1890;2000;naval_engineering;submarine_design;general_equipment;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

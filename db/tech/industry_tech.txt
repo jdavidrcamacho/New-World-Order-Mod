@@ -3893,4 +3893,249 @@ technology =
       command = { type = build_time which = anti_air when = on_upgrade where = relative value = -15 }
     }
   }
+  # Advanced Mining
+  application =
+  { id        = 55000
+    name      = TECH_APP_INDUSTRY_55000_NAME
+    desc      = TECH_APP_INDUSTRY_55000_DESC
+    position  = { x = 116 y = 375 }
+    picture   = "DH55000"
+    year      = 1935
+    # Improved Conveyor Belts
+    component = { id = 55001 name = TECH_CMP_INDUSTRY_55000_1_NAME type = mechanics difficulty = 5 }
+    # Electric Cutters
+    component = { id = 55002 name = TECH_CMP_INDUSTRY_55000_2_NAME type = mechanics difficulty = 5 }
+    # Electric Drills
+    component = { id = 55003 name = TECH_CMP_INDUSTRY_55000_3_NAME type = mechanics difficulty = 5 }
+    # Advanced Mining Planning
+    component = { id = 55004 name = TECH_CMP_INDUSTRY_55000_4_NAME type = management difficulty = 5 }
+    # Advanced Mining Techniques
+    component = { id = 55005 name = TECH_CMP_INDUSTRY_55000_5_NAME type = industrial_engineering difficulty = 5 double_time = yes }
+    required  = { 5070 }
+    effects =
+    { command = { type = industrial_modifier which = total value = 1 }
+      command = { type = industrial_modifier which = supplies value = 1 }
+    }
+  }
+  # Advanced Oil Extraction
+  application =
+  { id        = 55010
+    name      = TECH_APP_INDUSTRY_55010_NAME
+    desc      = TECH_APP_INDUSTRY_55010_DESC
+    position  = { x = 226 y = 375 }
+    picture   = "DH55010"
+    year      = 1935
+    # Seismic Reflection Prospecting
+    component = { id = 55011 name = TECH_CMP_INDUSTRY_55010_1_NAME type = technical_efficiency difficulty = 5 }
+    # Directional Drilling
+    component = { id = 55012 name = TECH_CMP_INDUSTRY_55010_2_NAME type = technical_efficiency difficulty = 5 }
+    # Specialized Equipment
+    component = { id = 55013 name = TECH_CMP_INDUSTRY_55010_3_NAME type = mechanics difficulty = 5 }
+    # Oilfield Planning
+    component = { id = 55014 name = TECH_CMP_INDUSTRY_55010_4_NAME type = management difficulty = 5 }
+    # Advanced Extraction Techniques
+    component = { id = 55015 name = TECH_CMP_INDUSTRY_55010_5_NAME type = industrial_engineering difficulty = 5 double_time = yes }
+    required  = { 5070 }
+    effects =
+    { command = { type = industrial_modifier which = oil value = 3 }
+      command = { type = industrial_modifier which = energy value = 1 }
+    }
+  }
+  # Modern Mining
+  application =
+  { id        = 55020
+    name      = TECH_APP_INDUSTRY_55020_NAME
+    desc      = TECH_APP_INDUSTRY_55020_DESC
+    position  = { x = 116 y = 390 }
+    picture   = "DH55020"
+    year      = 1946
+    # Armored Conveyors
+    component = { id = 55021 name = TECH_CMP_INDUSTRY_55020_1_NAME type = mechanics difficulty = 7 }
+    # Modern Cutters
+    component = { id = 55022 name = TECH_CMP_INDUSTRY_55020_2_NAME type = mechanics difficulty = 7 }
+    # Modern Drills
+    component = { id = 55023 name = TECH_CMP_INDUSTRY_55020_3_NAME type = mechanics difficulty = 7 }
+    # Modern Mining Planning
+    component = { id = 55024 name = TECH_CMP_INDUSTRY_55020_4_NAME type = management difficulty = 7 }
+    # Modern Mining Techniques
+    component = { id = 55025 name = TECH_CMP_INDUSTRY_55020_5_NAME type = industrial_engineering difficulty = 7 double_time = yes }
+    required  = { 55000 5110 }
+    effects =
+    { command = { type = industrial_modifier which = metal value = 3 }
+      command = { type = industrial_modifier which = rare_materials value = 2 }
+      command = { type = industrial_modifier which = supplies value = 1 }
+    }
+  }
+  # Modern Oil Extraction
+  application =
+  { id        = 55030
+    name      = TECH_APP_INDUSTRY_55030_NAME
+    desc      = TECH_APP_INDUSTRY_55030_DESC
+    position  = { x = 226 y = 390 }
+    picture   = "DH55030"
+    year      = 1946
+    # Modern Prospecting
+    component = { id = 55031 name = TECH_CMP_INDUSTRY_55030_1_NAME type = technical_efficiency difficulty = 7 }
+    # Hydraulic Fracturing
+    component = { id = 55032 name = TECH_CMP_INDUSTRY_55030_2_NAME type = technical_efficiency difficulty = 7 }
+    # Chemical Proppants
+    component = { id = 55033 name = TECH_CMP_INDUSTRY_55030_3_NAME type = chemistry difficulty = 7 }
+    # Fluid Control
+    component = { id = 55034 name = TECH_CMP_INDUSTRY_55030_4_NAME type = technical_efficiency difficulty = 7 }
+    # Modern Extraction Techniques
+    component = { id = 55035 name = TECH_CMP_INDUSTRY_55030_5_NAME type = industrial_engineering difficulty = 7 double_time = yes }
+    required  = { 55010 5110 }
+    effects =
+    { command = { type = industrial_modifier which = oil value = 5 }
+      command = { type = industrial_modifier which = energy value = 2 }
+    }
+  }
+  # Improved Mining
+  application =
+  { id        = 55040
+    name      = TECH_APP_INDUSTRY_55040_NAME
+    desc      = TECH_APP_INDUSTRY_55040_DESC
+    position  = { x = 116 y = 405 }
+    picture   = "DH55040"
+    year      = 1972
+    # Bucket-wheel Excavator
+    component = { id = 55041 name = TECH_CMP_INDUSTRY_55040_1_NAME type = vehicle_engineering difficulty = 10 double_time = yes }
+    # In-situ Leaching
+    component = { id = 55042 name = TECH_CMP_INDUSTRY_55040_2_NAME type = technical_efficiency difficulty = 10 double_time = yes }
+    # Recycling
+    component = { id = 55043 name = TECH_CMP_INDUSTRY_55040_3_NAME type = industrial_engineering difficulty = 10 double_time = yes }
+    # Industrial Metal Detectors
+    component = { id = 55044 name = TECH_CMP_INDUSTRY_55040_4_NAME type = industrial_engineering difficulty = 10 double_time = yes }
+    # Peak Minerals Concept
+    component = { id = 55045 name = TECH_CMP_INDUSTRY_55040_5_NAME type = chemistry difficulty = 10 double_time = yes }
+    required  = { 5850 55020 }
+    effects =
+    { command = { type = industrial_modifier which = energy value = 35 }
+      command = { type = industrial_modifier which = metal value = 35 }
+      command = { type = industrial_modifier which = rare_materials value = 35 }
+    }
+  }
+  # Enhanced Oil Recovery
+  application =
+  { id        = 55050
+    name      = TECH_APP_INDUSTRY_55050_NAME
+    desc      = TECH_APP_INDUSTRY_55050_DESC
+    position  = { x = 226 y = 405 }
+    picture   = "DH55050"
+    year      = 1972
+    # Water and Gas Injection
+    component = { id = 55051 name = TECH_CMP_INDUSTRY_55050_1_NAME type = technical_efficiency difficulty = 10 double_time = yes }
+    # Thermal Recovery
+    component = { id = 55052 name = TECH_CMP_INDUSTRY_55050_2_NAME type = technical_efficiency difficulty = 10 double_time = yes }
+    # CO2 Injection
+    component = { id = 55053 name = TECH_CMP_INDUSTRY_55050_3_NAME type = chemistry difficulty = 10 double_time = yes }
+    # Chemical Flooding
+    component = { id = 55054 name = TECH_CMP_INDUSTRY_55050_4_NAME type = technical_efficiency difficulty = 10 double_time = yes }
+    # Steam Assisted Gravity Drainage
+    component = { id = 55055 name = TECH_CMP_INDUSTRY_55050_5_NAME type = industrial_engineering difficulty = 10 double_time = yes }
+    required  = { 5850 55030 }
+    effects =
+    { command = { type = industrial_modifier which = oil value = 30 }
+    }
+  }
+  # Late 20th Century Mining Industry
+  application =
+  { id        = 55060
+    name      = TECH_APP_INDUSTRY_55060_NAME
+    desc      = TECH_APP_INDUSTRY_55060_DESC
+    position  = { x = 116 y = 420 }
+    picture   = "DH55060"
+    year      = 1990
+    # Improved Bucket-wheel Excavator
+    component = { id = 55061 name = TECH_CMP_INDUSTRY_55060_1_NAME type = vehicle_engineering difficulty = 10 double_time = yes }
+    # Mining Feasibility Studies
+    component = { id = 55062 name = TECH_CMP_INDUSTRY_55060_2_NAME type = management difficulty = 10 double_time = yes }
+    # Clean Coal Concept
+    component = { id = 55063 name = TECH_CMP_INDUSTRY_55060_3_NAME type = technical_efficiency difficulty = 10 double_time = yes }
+    # Bioprospecting
+    component = { id = 55064 name = TECH_CMP_INDUSTRY_55060_4_NAME type = chemistry difficulty = 10 double_time = yes }
+    # Modern Geochemical Prospecting
+    component = { id = 55065 name = TECH_CMP_INDUSTRY_55060_5_NAME type = chemistry difficulty = 10 double_time = yes }
+    required  = { 5750 55040 }
+    effects =
+    { command = { type = industrial_modifier which = energy value = 50 }
+      command = { type = industrial_modifier which = metal value = 50 }
+      command = { type = industrial_modifier which = rare_materials value = 50 }
+    }
+  }
+  # Late 20th Century Petroleum Industry
+  application =
+  { id        = 55070
+    name      = TECH_APP_INDUSTRY_55070_NAME
+    desc      = TECH_APP_INDUSTRY_55070_DESC
+    position  = { x = 226 y = 420 }
+    picture   = "DH55070"
+    year      = 1990
+    # Modern Offshore Drilling Rig
+    component = { id = 55071 name = TECH_CMP_INDUSTRY_55070_1_NAME type = industrial_engineering difficulty = 10 double_time = yes }
+    # Modern Petroleum Geology
+    component = { id = 55072 name = TECH_CMP_INDUSTRY_55070_2_NAME type = technical_efficiency difficulty = 10 double_time = yes }
+    # Modern Shale Oil Extraction
+    component = { id = 55073 name = TECH_CMP_INDUSTRY_55070_3_NAME type = chemistry difficulty = 10 double_time = yes }
+    # Modern Natural-Gas Processing Plants
+    component = { id = 55074 name = TECH_CMP_INDUSTRY_55070_4_NAME type = technical_efficiency difficulty = 10 double_time = yes }
+    # Early Carbon Capture and Storage
+    component = { id = 55075 name = TECH_CMP_INDUSTRY_55070_5_NAME type = industrial_engineering difficulty = 10 double_time = yes }
+    required  = { 5750 55050 }
+    effects =
+    { command = { type = industrial_modifier which = oil value = 50 }
+    }
+  }
+  # Sustainable Development
+  application =
+  { id        = 55080
+    name      = TECH_APP_INDUSTRY_55080_NAME
+    desc      = TECH_APP_INDUSTRY_55080_DESC
+    position  = { x = 336 y = 420 }
+    picture   = "DH55080"
+    year      = 1999
+    # Future Carbon Capture and Storage
+    component = { id = 55081 name = TECH_CMP_INDUSTRY_55080_1_NAME type = industrial_engineering difficulty = 12 double_time = yes }
+    # Sustainable Engineering
+    component = { id = 55082 name = TECH_CMP_INDUSTRY_55080_2_NAME type = industrial_engineering difficulty = 12 double_time = yes }
+    # Renewable Energy and Fuels
+    component = { id = 55083 name = TECH_CMP_INDUSTRY_55080_3_NAME type = chemistry difficulty = 12 double_time = yes }
+    # Thorium-based Nuclear Power
+    component = { id = 55084 name = TECH_CMP_INDUSTRY_55080_4_NAME type = nuclear_engineering difficulty = 12 double_time = yes }
+    # Green Mining
+    component = { id = 55085 name = TECH_CMP_INDUSTRY_55080_5_NAME type = technical_efficiency difficulty = 12 double_time = yes }
+    required  = { 55070 55060 }
+    effects =
+    { command = { type = industrial_modifier which = oil value = 50 }
+      command = { type = industrial_modifier which = energy value = 50 }
+      command = { type = industrial_modifier which = metal value = 50 }
+      command = { type = industrial_modifier which = rare_materials value = 50 }
+    }
+  }
+  # Automated Flexible Manufacturing
+  application =
+  { id        = 59930
+    name      = TECH_APP_INDUSTRY_59930_NAME
+    desc      = TECH_APP_INDUSTRY_59930_DESC
+    position  = { x = 446 y = 474 }
+    picture   = "5180"
+    year      = 1995
+    # Industrial Robotics Cells
+    component = { id = 59931 name = TECH_CMP_INDUSTRY_59930_1_NAME type = mechanics difficulty = 12 }
+    # Computerized Tooling
+    component = { id = 59932 name = TECH_CMP_INDUSTRY_59930_2_NAME type = electronics difficulty = 12 }
+    # Just-in-Time Logistics
+    component = { id = 59933 name = TECH_CMP_INDUSTRY_59930_3_NAME type = management difficulty = 12 }
+    # Precision Quality Control
+    component = { id = 59934 name = TECH_CMP_INDUSTRY_59930_4_NAME type = technical_efficiency difficulty = 12 }
+    # Flexible Assembly Management
+    component = { id = 59935 name = TECH_CMP_INDUSTRY_59930_5_NAME type = industrial_engineering difficulty = 12 double_time = yes }
+    required  = { 59920 1780 }
+    effects =
+    { command = { type = industrial_modifier which = total value = 3 }
+      command = { type = build_time which = land when = on_upgrade where = relative value = -5 }
+      command = { type = build_time which = air when = on_upgrade where = relative value = -5 }
+      command = { type = build_time which = naval when = on_upgrade where = relative value = -5 }
+    }
+  }
 }

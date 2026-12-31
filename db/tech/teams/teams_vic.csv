@@ -15,3 +15,11 @@ VIC;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 230014;Charles Nogues;T6623;2;1940;2000;centralized_execution;large_unit_tactics;combined_arms_focus;infantry_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 230015;Academie de Chasseurs Alpins;100384;6;1930;2000;artillery;mountain_training;small_unit_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 230016;Societe des Avions Marcel Bloch;100385;5;1930;1945;avionics;aeronautics;bomber_design;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001115;SIA Latécoère;Kaiserreich tech latacoeur;5;1917;1948;aeronautics;fighter_design;mechanics;munitions;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001116;FCM Algérie;T_FRA_Chantiers_Mediterranee;4;1936;2000;naval_engineering;naval_artillery;electronics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001117;Georges Journois;T_VIC_Georges_Journois;4;1936;1945;chemistry;general_equipment;training;management;small_unit_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001118;Manufacture d'Armes Algiers;T_VIC_Armes_Algiers;5;1930;2000;artillery;mechanics;general_equipment;munitions;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001119;Compagnie française des pétroles;T1408;5;1930;2000;chemistry;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001120;Alphonse Juin;T_VIC_Alphonse_Juin;6;1936;1953;large_unit_tactics;centralized_execution;individual_courage;infantry_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001121;Yves le Prieur;Kaiserreich tech lePrieur;4;1930;1963;rocketry;mechanics;electronics;chemistry;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001122;Breguet Aviation;Breguet_KR_TT;5;1911;1945;aeronautics;fighter_design;bomber_design;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

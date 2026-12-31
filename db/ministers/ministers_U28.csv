@@ -72,3 +72,52 @@ U28;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 955131;Chief of Army;Kico Mustaqi;1980;2020;2020;LE;Decisive Battle Doctrine;Very High;M955130;X
 955132;Chief of Navy;Kico Mustaqi;1980;2020;2020;LE;Indirect Approach Doctrine;Very High;M955130;X
 955133;Chief of Air Force;Kico Mustaqi;1980;2020;2020;LE;Army Aviation Doctrine;Very High;M955130;X
+9519876;Head of State;J. S. Woodsworth;1936;1964;1999;LWR;Benevolent Gentleman;High;Kaiserreich_CAN_Woodsworth;x
+9519877;Head of State;Arthur 'Slim' Evans;1936;1964;1999;LE;Die-hard Reformer;High;Kaiserreich_CAN_Arthur_Evans;x
+9519878;Head of State;Stanley Knowles;1936;1964;1999;LWR;Insignificant Layman;High;Kaiserreich_CAN_Stanley_Knowles;x
+9519879;Head of State;Tim Buck;1936;1964;1999;ST;Insignificant Layman;High;unknownminister;x
+9519880;Head of Government;Albert 'Ginger' Goodwin;1936;1964;1999;LE;Ambitious Union Boss;High;unknownminister;x
+9519881;Head of Government;Abraham Heaps;1936;1964;1999;LWR;Political Protege;High;Kaiserreich_CAN_Abraham_Heaps;x
+9519882;Head of Government;Tim Buck;1936;1964;1999;ST;Ambitious Union Boss;High;unknownminister;x
+9519883;Foreign Minister;Robert B. Russell;1936;1964;1999;LE;Ideological Crusader;High;Kaiserreich_CAN_Robert_Russel;x
+9519884;Foreign Minister;Norman Bethune;1936;1964;1999;LWR;Great Compromiser;High;unknownminister;x
+9519885;Foreign Minister;F. R. Scott;1936;1964;1999;LWR;Biased Intellectual;High;unknownminister;x
+9519886;Foreign Minister;Tim Buck;1936;1964;1999;ST;The Cloak N Dagger Schemer;Very Low;unknownminister;x
+9519887;Foreign Minister;Armand Lavassieux;1942;1964;1999;LWR;Biased Intellectual;Medium;unknownminister;x
+9519888;Foreign Minister;John Lethbridge;1945;1964;1999;LE;Ideological Crusader;Medium;unknownminister;x
+9519889;Minister of Armament;Matthew Popovich;1936;1964;1999;LWR;Tank Proponent;Low;unknownminister;x
+9519890;Minister of Armament;Maurice Spector;1936;1964;1999;LE;Resource Industrialist;High;Kaiserreich_CAN_Maurice_Spector;x
+9519891;Minister of Armament;Clarence Fines;1936;1964;1999;LWR;Administrative Genius;High;unknownminister;x
+9519892;Minister of Armament;William Kashtan;1938;1964;1999;LE;Resource Industrialist;Low;unknownminister;x
+9519893;Minister of Armament;Robert M. Edwards;1941;1964;1999;LWR;Infantry Proponent;Medium;unknownminister;x
+9519894;Minister of Armament;Bob Mann;1943;1964;1999;LE;Air Superiority Proponent;Medium;unknownminister;x
+9519895;Minister of Security;Tom McEwan;1936;1964;1999;LE;Crime Fighter;Medium;unknownminister;x
+9519896;Minister of Security;William Kashtan;1936;1964;1999;LE;Efficient Sociopath;High;unknownminister;x
+9519897;Minister of Security;Robert Carlin;1936;1964;1999;LE;Back Stabber;High;;x
+9519898;Minister of Security;William Irvine;1936;1964;1999;LWR;Compassionate Gentleman;High;Kaiserreich_CAN_William_Irvine;x
+9519899;Minister of Security;Albert Edward Smith;1936;1964;1999;LWR;Man of the People;High;unknownminister;x
+9519900;Minister of Security;John George Diefenbaker;1936;1964;1999;LWR;Silent Lawyer;High;Kaiserreich_CAN_John_George_Diefenbaker;x
+9519901;Minister of Security;Robert Blackhawk;1940;1964;1999;LWR;Man of the People;Medium;unknownminister;x
+9519902;Minister of Security;Gino Verchiella;1941;1964;1999;LE;Efficient Sociopath;Medium;unknownminister;x
+9519903;Minister of Security;Quentin Piggott;1943;1964;1999;LE;Compassionate Gentleman;Medium;unknownminister;x
+9519904;Head of Military Intelligence;Leslie Tim Morris;1936;1964;1999;LE;Political Specialist;High;;x
+9519905;Head of Military Intelligence;Jacques Robert;1936;1964;1999;LE;Political Specialist;Medium;unknownminister;x
+9519906;Head of Military Intelligence;George Burt;1936;1964;1999;LE;Industrial Specialist;High;;x
+9519907;Head of Military Intelligence;Harold Edward Winch;1936;1964;1999;LWR;Political Specialist;High;Kaiserreich_CAN_Harold_Edward_Winch;x
+9519908;Head of Military Intelligence;John Lethbridge;1942;1964;1999;LE;Logistics Specialist;Medium;unknownminister;x
+9519909;Head of Military Intelligence;Jacques Richard;1943;1964;1999;LE;Naval Intelligence Specialist;Medium;unknownminister;x
+9519910;Head of Military Intelligence;William Dees;1945;1964;1999;LE;Technical Specialist;Medium;unknownminister;x
+9519911;Chief of Staff;Edward Cecil-Smith;1936;1964;1999;LE;School of Mass Combat;High;Kaiserreich_CAN_Edward_Cecil_Smith;x
+9519912;Chief of Staff;Robert M. Edwards;1936;1964;1999;LWR;School of Defence;Medium;unknownminister;x
+9519913;Chief of Staff;Percy Wright;1936;1964;1999;LWR;School of Fire Support;High;unknownminister;x
+9519914;Chief of Staff;Samuel Cino;1943;1964;1999;LE;School of Fire Support;Medium;unknownminister;x
+9519915;Chief of Army;William Kardash;1936;1964;1999;LE;Armoured Spearhead Doctrine;High;Kaiserreich_CAN_William_Kardash;x
+9519916;Chief of Army;Jacques Robert;1936;1964;1999;LE;Static Defence Doctrine;Medium;unknownminister;x
+9519917;Chief of Army;Clarence Gillis;1936;1964;1999;LWR;Decisive Battle Doctrine;High;unknownminister;x
+9519918;Chief of Army;John Lethbridge;1942;1964;1999;LE;Elastic Defence Doctrine;Medium;unknownminister;x
+9519919;Chief of Navy;William Guy Carr;1936;1964;1999;LWR;Indirect Approach Doctrine;High;unknownminister;x
+9519920;Chief of Navy;John F. King;1936;1964;1999;LWR;Indirect Approach Doctrine;Medium;unknownminister;x
+9519921;Chief of Navy;Jacques Richard;1939;1964;1999;LE;Power Projection Doctrine;Medium;unknownminister;x
+9519922;Chief of Air Force;Gino Verchiella;1936;1964;1999;LE;Air Superiority Doctrine;Medium;unknownminister;x
+9519923;Chief of Air Force;Frank Granger Quigley;1936;1964;1999;LWR;Air Superiority Doctrine;High;unknownminister;x
+9519924;Chief of Air Force;Bob Mann;1943;1964;1999;LE;Army Aviation Doctrine;Medium;unknownminister;x

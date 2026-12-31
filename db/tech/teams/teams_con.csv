@@ -5,3 +5,13 @@ CON;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 595004;Banana Docks;T3802;1;1900;2000;naval_engineering;naval_artillery;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 595005;Katanga Industrial Combine;T1004;3;1900;2000;industrial_engineering;general_equipment;management;nuclear_engineering;electronics;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 595006;Léopoldstad Arsenal;T9800;3;1900;2000;artillery;mechanics;general_equipment;munitions;rt_user_3;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000367;Rumpler-Werke Afrika;T10401;3;1930;2000;aeronautics;fighter_design;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000368;Kaiserliche Werft Dar-es-Salaam;T3802;2;1930;2000;naval_engineering;naval_artillery;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000369;Mauser Afrika;Persianmausertech;4;1930;2000;artillery;general_equipment;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000370;Dar-es-Salaam Arsenal;T9800;3;1930;2000;artillery;mechanics;general_equipment;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000371;Amani Institute;kaiserreichkoch;2;1902;2000;mathematics;chemistry;management;industrial_engineering;medicine;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000372;Felix Steiner;T_CON_Felix_Steiner;4;1940;1961;small_unit_tactics;combined_arms_focus;maneuver_tactics;blitzkrieg_tactics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000373;Union Minière;T10401;4;1906;2000;mechanics;chemistry;nuclear_engineering;management;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000374;Göring Flugzeugwerke;T3800;3;1930;2000;aeronautics;bomber_design;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000375;Deutsche Afrika-Linien;T_CON_Deutsche_Afrika-Linien;3;1890;2000;naval_engineering;general_equipment;management;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000376;Kommando der Schutztruppen;T_CON_Schutztruppen;4;1896;2000;mountain_training;small_unit_tactics;cavalry_tactics;artillery;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

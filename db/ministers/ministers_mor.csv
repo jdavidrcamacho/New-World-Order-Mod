@@ -83,3 +83,177 @@ MOR;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 505135;Chief of Army;Abderrahmane Youssoufi;1985;1992;1992;SD;Elastic Defence Doctrine;Medium;MOR4;X
 505136;Chief of Navy;Abderrahmane Youssoufi;1985;1992;1992;SD;Power Projection Doctrine;Medium;MOR4;X
 505137;Chief of Air Force;Abderrahmane Youssoufi;1985;1992;1992;SD;Army Aviation Doctrine;Medium;MOR4;X
+9511900;Head of State;H.R.M. Muhammed V;1936;1964;1999;PA;Powerhungry Demagogue;Very High;M531001;X
+9511901;Head of State;H.R.M. Mohammed Ben Arafa;1936;1964;1999;PA;Popular Figurehead;Very High;Arafa;X
+9511902;Head of State;Allal el-Fassi;1936;1964;1999;PA;Insignificant Layman;Very High;unknownminister;X
+9511903;Head of Government;Ahmed Belafrej;1936;1964;1999;PA;Ambitious Union Boss;Very High;M531003;X
+9511904;Head of Government;Thami El Glaoui;1936;1964;1999;PA;Flamboyant Tough Guy;Very High;Glaoui;X
+9511905;Head of Government;Allal el-Fassi;1936;1964;1999;PA;Happy Amateur;Very High;unknownminister;X
+9511906;Foreign Minister;Ahmed Bahnini;1936;1964;1999;PA;Apologetic Clerk;Very High;Bahnini;X
+9511907;Foreign Minister;Mbarek Bekkai;1936;1964;1999;PA;The Cloak N Dagger Schemer;Very High;KRBekkai;X
+9511908;Foreign Minister;Mohammed al-Makki al-Nasiri;1936;1964;1999;PA;Ideological Crusader;Very High;unknown;X
+9511909;Foreign Minister;Mohamed Hassan Ouazzani;1936;1964;1999;PA;Biased Intellectual;Very High;Ouazzani;X
+9511910;Foreign Minister;Mohammed Lyazidi;1936;1964;1999;PA;General Staffer;Very High;unknown;X
+9511911;Foreign Minister;Abu al-Fadl Abdullah bin Muhammad bin al-Siddiq al-Ghumari;1936;1964;1999;PA;Great Compromiser;Very High;unknown;X
+9511912;Foreign Minister;Muhammad Taqi-ud-Din al-Hilali;1936;1964;1999;PA;Iron Fisted Brute;Very High;unknown;X
+9511913;Minister of Armament;Abu al-Fadl Abdullah bin Muhammad bin al-Siddiq al-Ghumari;1936;1964;1999;PA;Administrative Genius;Very High;unknown;X
+9511914;Minister of Armament;Mohamed Hassan Ouazzani;1936;1964;1999;PA;Theoretical Scientist;Very High;Ouazzani;X
+9511915;Minister of Armament;Mohammed Lyazidi;1936;1964;1999;PA;Military Entrepreneur;Very High;unknown;X
+9511916;Minister of Armament;Moha ou Said l'Irraoui;1936;1964;1999;PA;Tank Proponent;Very High;unknown;X
+9511917;Minister of Armament;Mohammed Medbouh;1947;1964;1999;PA;Air Superiority Proponent;Very High;KRMedbouh;X
+9511918;Minister of Armament;Driss el Alami;1937;1964;1999;PA;Infantry Proponent;Very High;KRalami;X
+9511919;Minister of Armament;Ahmed Skirej;1936;1964;1999;PA;Strategic Air Proponent;Very High;Skirej;X
+9511920;Minister of Armament;Mbarek Bekkai;1936;1964;1999;PA;Resource Industrialist;Very High;KRBekkai;X
+9511921;Minister of Armament;Abdelkader el-Assimi;1936;1964;1999;PA;Battle Fleet Proponent;Very High;unknown;X
+9511922;Minister of Armament;Mohammed al-Makki al-Nasiri;1936;1964;1999;PA;Corrupt Kleptocrat;Very High;unknown;X
+9511923;Minister of Armament;Ahmed Belafrej;1936;1964;1999;PA;Laissez-Faire Capitalist;Very High;M531003;X
+9511924;Minister of Armament;Muhammad ibn al-Habib;1936;1964;1999;PA;Submarine Proponent;Very High;al-Habib;X
+9511925;Minister of Armament;Messaoud Chiguer;1936;1964;1999;PA;Air to Ground Proponent;Very High;unknown;X
+9511926;Minister of Armament;Driss N'michi;1944;1964;1999;PA;Air to Sea Proponent;Very High;unknownminister;X
+9511927;Minister of Security;Ahmed Belafrej;1936;1964;1999;PA;Crime Fighter;Very High;M531003;X
+9511928;Minister of Security;Mbarek Bekkai;1936;1964;1999;PA;Man of the People;Very High;KRBekkai;X
+9511929;Minister of Security;Mohammed Oufkir;1940;1964;1999;PA;Efficient Sociopath;Very High;unknownminister;X
+9511930;Minister of Security;Muhammad Taqi-ud-Din al-Hilali;1936;1964;1999;PA;Prince of Terror;Very High;unknown;X
+9511931;Minister of Security;Abu al-Fadl Abdullah bin Muhammad bin al-Siddiq al-Ghumari;1936;1964;1999;PA;Silent Lawyer;Very High;unknown;X
+9511932;Minister of Security;Mohammed al-Makki al-Nasiri;1936;1964;1999;PA;Crooked Kleptocrat;Very High;unknown;X
+9511933;Minister of Security;Messaoud Chiguer;1936;1964;1999;PA;Compassionate Gentleman;Very High;unknown;X
+9511934;Minister of Security;Ahmed Bahnini;1936;1964;1999;PA;Back Stabber;Very High;Bahnini;X
+9511935;Head of Military Intelligence;Allal el-Fassi;1936;1964;1999;PA;Political Specialist;Very High;unknownminister;X
+9511936;Head of Military Intelligence;Mohamed Hassan Ouazzani;1936;1964;1999;PA;Technical Specialist;Very High;Ouazzani;X
+9511937;Head of Military Intelligence;Mohammed Oufkir;1940;1964;1999;PA;Dismal Enigma;Very High;unknownminister;X
+9511938;Head of Military Intelligence;Mohammed Lyazidi;1936;1964;1999;PA;Logistics Specialist;Very High;unknown;X
+9511939;Head of Military Intelligence;Mbarek Bekkai;1936;1964;1999;PA;Industrial Specialist;Very High;KRBekkai;X
+9511940;Head of Military Intelligence;Mulai Ahmed er Raisuni;1936;1964;1999;PA;Naval Intelligence Specialist;Very High;Raisuni;X
+9511941;Chief of Staff;Driss el Alami;1937;1964;1999;PA;School of Mass Combat;Very High;KRalami;X
+9511942;Chief of Staff;Moha ou Said l'Irraoui;1936;1964;1999;PA;School of Fire Support;Very High;unknown;X
+9511943;Chief of Staff;Mohammed Oufkir;1940;1964;1999;PA;School of Defence;Very High;unknownminister;X
+9511944;Chief of Staff;Messaoud Chiguer;1936;1964;1999;PA;School of Manoeuvre;Very High;unknown;X
+9511945;Chief of Staff;Mohammed Lyazidi;1936;1964;1999;PA;School of Psychology;Very High;unknown;X
+9511946;Chief of Army;Driss el Alami;1937;1964;1999;PA;Decisive Battle Doctrine;Very High;KRalami;X
+9511947;Chief of Army;Moha ou Said l'Irraoui;1936;1964;1999;PA;Armoured Spearhead Doctrine;Very High;unknown;X
+9511948;Chief of Army;Mohammed Oufkir;1940;1964;1999;PA;Static Defence Doctrine;Very High;unknownminister;X
+9511949;Chief of Army;Messaoud Chiguer;1936;1964;1999;PA;Elastic Defence Doctrine;Very High;unknown;X
+9511950;Chief of Army;Mohammed Lyazidi;1936;1964;1999;PA;Guns and Butter Doctrine;Very High;unknown;X
+9511951;Chief of Navy;Muhammad ibn al-Habib;1936;1964;1999;PA;Indirect Approach Doctrine;Very High;al-Habib;X
+9511952;Chief of Navy;Abd al-Rahman ibn Zaydan;1936;1964;1999;PA;Base Control Doctrine;Very High;unknown;X
+9511953;Chief of Navy;Abdelkader el-Assimi;1936;1964;1999;PA;Decisive Naval Battle Doctrine;Very High;unknown;X
+9511954;Chief of Navy;Mulai Ahmed er Raisuni;1936;1964;1999;PA;Open Seas Doctrine;Very High;Raisuni;X
+9511955;Chief of Navy;Driss N'michi;1944;1964;1999;PA;Power Projection Doctrine;Very High;unknownminister;X
+9511956;Chief of Air Force;Driss N'michi;1944;1964;1999;PA;Naval Aviation Doctrine;Very High;unknownminister;X
+9511957;Chief of Air Force;Messaoud Chiguer;1936;1964;1999;PA;Army Aviation Doctrine;Very High;unknown;X
+9511958;Chief of Air Force;Mohammed Medbouh;1947;1964;1999;PA;Air Superiority Doctrine;Very High;KRMedbouh;X
+9511959;Chief of Air Force;Ahmed Skirej;1936;1964;1999;PA;Carpet Bombing Doctrine;Very High;Skirej;X
+9511960;Chief of Air Force;Abd al-Rahman ibn Zaydan;1936;1964;1999;PA;Vertical Envelopment Doctrine;Very High;unknown;X
+9511961;Head of State;Léon Soltane;1936;1964;1999;LE;Die-hard Reformer;Very High;unknown;X
+9511962;Head of State;Abdallah Ibrahim;1938;1964;1999;LWR;Weary Stiffneck;Very High;KRAibrahim;X
+9511963;Head of Government;Léon Soltane;1936;1964;1999;LE;Ambitious Union Boss;Very High;unknown;X
+9511964;Head of Government;Ali Yata;1940;1964;1999;LE;Naive Optimist;Very High;Yata;X
+9511965;Head of Government;Abdallah Ibrahim;1938;1964;1999;LWR;Flamboyant Tough Guy;Very High;KRAibrahim;X
+9511966;Foreign Minister;Ali Yata;1940;1964;1999;LE;Ideological Crusader;Very High;Yata;X
+9511967;Foreign Minister;Abdallah Ibrahim;1938;1964;1999;LWR;Biased Intellectual;Very High;KRAibrahim;X
+9511968;Foreign Minister;Mohamed Benhima;1944;1964;1999;LWR;General Staffer;Very High;Benhima;X
+9511969;Foreign Minister;Samy Elmaghribi;1942;1964;1999;LWR;Great Compromiser;Very High;Elmaghribi;X
+9511970;Foreign Minister;Islem Hadjira;1936;1964;1999;LWR;Iron Fisted Brute;Very High;unknownminister;X
+9511971;Minister of Armament;Ali Yata;1940;1964;1999;LE;Administrative Genius;Very High;Yata;X
+9511972;Minister of Armament;Abdallah Ibrahim;1938;1964;1999;LWR;Theoretical Scientist;Very High;KRAibrahim;X
+9511973;Minister of Armament;Mohamed Benhima;1944;1964;1999;LWR;Military Entrepreneur;Very High;Benhima;X
+9511974;Minister of Armament;Mohammed al-Habib al-Fourkani;1942;1964;1999;LWR;Tank Proponent;Very High;unknown;X
+9511975;Minister of Armament;Mehdi ben-Barka;1940;1964;1999;LWR;Air Superiority Proponent;Very High;unknownminister;X
+9511976;Minister of Armament;Islem Hadjira;1936;1964;1999;LWR;Infantry Proponent;Very High;unknownminister;X
+9511977;Minister of Armament;Ahmed Dlimi;1951;1964;1999;LWR;Strategic Air Proponent;Very High;unknownminister;X
+9511978;Minister of Armament;Abderrahmane Youssoufi;1944;1964;1999;LWR;Resource Industrialist;Very High;Youssoufi;X
+9511979;Minister of Armament;Mohamed Basri;1940;1964;1999;LWR;Battle Fleet Proponent;Very High;Basri;X
+9511980;Minister of Armament;Fawzi Joumana;1945;1964;1999;LWR;Corrupt Kleptocrat;Very High;unknownminister;X
+9511981;Minister of Armament;Samy Elmaghribi;1942;1964;1999;LWR;Laissez-Faire Capitalist;Very High;Elmaghribi;X
+9511982;Minister of Armament;Haim Zafrani;1942;1964;1999;LWR;Submarine Proponent;Very High;Zafrani;X
+9511983;Minister of Armament;Sana Madiha;1936;1964;1999;LWR;Air to Ground Proponent;Very High;unknownminister;X
+9511984;Minister of Armament;Djamel Abdelmounem;1945;1964;1999;LWR;Air to Sea Proponent;Very High;unknownminister;X
+9511985;Minister of Security;Ali Yata;1940;1964;1999;LE;Crime Fighter;Very High;Yata;X
+9511986;Minister of Security;Abderrahmane Youssoufi;1944;1964;1999;LWR;Man of the People;Very High;Youssoufi;X
+9511987;Minister of Security;Sana Madiha;1936;1964;1999;LWR;Efficient Sociopath;Very High;unknownminister;X
+9511988;Minister of Security;Islem Hadjira;1936;1964;1999;LWR;Prince of Terror;Very High;unknownminister;X
+9511989;Minister of Security;Abdallah Ibrahim;1938;1964;1999;LWR;Silent Lawyer;Very High;KRAibrahim;X
+9511990;Minister of Security;Fawzi Joumana;1945;1964;1999;LWR;Crooked Kleptocrat;Very High;unknownminister;X
+9511991;Minister of Security;Samy Elmaghribi;1942;1964;1999;LWR;Compassionate Gentleman;Very High;Elmaghribi;X
+9511992;Minister of Security;Mehdi ben-Barka;1940;1964;1999;LWR;Back Stabber;Very High;unknownminister;X
+9511993;Head of Military Intelligence;Mehdi ben-Barka;1940;1964;1999;LWR;Political Specialist;Very High;unknownminister;X
+9511994;Head of Military Intelligence;Abdallah Ibrahim;1938;1964;1999;LWR;Technical Specialist;Very High;KRAibrahim;X
+9511995;Head of Military Intelligence;Sana Madiha;1936;1964;1999;LWR;Dismal Enigma;Very High;unknownminister;X
+9511996;Head of Military Intelligence;Mahfoud Gharbaoui;1945;1964;1999;LWR;Logistics Specialist;Very High;unknownminister;X
+9511997;Head of Military Intelligence;Abderrahmane Youssoufi;1944;1964;1999;LWR;Industrial Specialist;Very High;Youssoufi;X
+9511998;Head of Military Intelligence;Mohamed Basri;1940;1964;1999;LWR;Naval Intelligence Specialist;Very High;Basri;X
+9511999;Chief of Staff;Mohammed al-Habib al-Fourkani;1942;1964;1999;LWR;School of Fire Support;Very High;unknown;X
+9512000;Chief of Staff;Sana Madiha;1936;1964;1999;LWR;School of Defence;Very High;unknownminister;X
+9512001;Chief of Staff;Mohamed Benhima;1944;1964;1999;LWR;School of Manoeuvre;Very High;Benhima;X
+9512002;Chief of Army;Mohammed al-Habib al-Fourkani;1942;1964;1999;LWR;Armoured Spearhead Doctrine;Very High;unknown;X
+9512003;Chief of Army;Sana Madiha;1936;1964;1999;LWR;Static Defence Doctrine;Very High;unknownminister;X
+9512004;Chief of Army;Mohamed Benhima;1944;1964;1999;LWR;Elastic Defence Doctrine;Very High;Benhima;X
+9512005;Chief of Army;Mahfoud Gharbaoui;1945;1964;1999;LWR;Guns and Butter Doctrine;Very High;unknownminister;X
+9512006;Chief of Navy;Haim Zafrani;1942;1964;1999;LWR;Indirect Approach Doctrine;Very High;Zafrani;X
+9512007;Chief of Navy;Fawzi Joumana;1945;1964;1999;LWR;Base Control Doctrine;Very High;unknownminister;X
+9512008;Chief of Navy;Mohamed Basri;1940;1964;1999;LWR;Decisive Naval Battle Doctrine;Very High;Basri;X
+9512009;Chief of Navy;Said Achtouk;1945;1964;1999;LWR;Open Seas Doctrine;Very High;Achtouk;X
+9512010;Chief of Air Force;Djamel Abdelmounem;1945;1964;1999;LWR;Naval Aviation Doctrine;Very High;unknownminister;X
+9512011;Chief of Air Force;Sana Madiha;1936;1964;1999;LWR;Army Aviation Doctrine;Very High;unknownminister;X
+9512012;Chief of Air Force;Mehdi ben-Barka;1940;1964;1999;LWR;Air Superiority Doctrine;Very High;unknownminister;X
+9512013;Head of State;Mohammed Daoud;1936;1964;1999;ML;Benevolent Gentleman;Very High;Daoud;X
+9512014;Head of Government;Mohammed al-Mokhtar Soussi;1936;1964;1999;ML;Flamboyant Tough Guy;Very High;Soussi;X
+9512015;Foreign Minister;Mohammed al-Mokhtar Soussi;1936;1964;1999;ML;Ideological Crusader;Very High;Soussi;X
+9512016;Foreign Minister;Abd Allah al-Muwaqqit al-Marrakushi;1936;1964;1999;ML;General Staffer;Very High;unknown;X
+9512017;Foreign Minister;Abdelwahab Benmansour;1940;1964;1999;ML;Apologetic Clerk;Very High;unknown;X
+9512018;Foreign Minister;Mohammed Daoud;1936;1964;1999;ML;Great Compromiser;Very High;Daoud;X
+9512019;Minister of Armament;Abdelmajid Benjelloun;1939;1964;1999;ML;Resource Industrialist;Very High;Benjelloun;X
+9512020;Minister of Armament;Abd Allah al-Muwaqqit al-Marrakushi;1936;1964;1999;ML;Military Entrepreneur;Very High;unknown;X
+9512021;Minister of Armament;Tuhami al-Wazzani;1936;1964;1999;ML;Infantry Proponent;Very High;unknown;X
+9512022;Minister of Armament;Mahjoubi Aherdane;1941;1964;1999;ML;Tank Proponent;Very High;Aherdane;X
+9512023;Minister of Armament;Abdelmalek Belghiti;1936;1964;1999;ML;Air to Sea Proponent;Very High;unknown;X
+9512024;Minister of Armament;Abdelkhalek Torres;1936;1964;1999;ML;Submarine Proponent;Very High;Torres;X
+9512025;Minister of Armament;Abdelkrim Ghallab;1937;1964;1999;ML;Strategic Air Proponent;Very High;Ghallab;X
+9512026;Minister of Armament;Mohammed al-Mokhtar Soussi;1936;1964;1999;ML;Corrupt Kleptocrat;Very High;Soussi;X
+9512027;Minister of Security;Abdelwahab Benmansour;1940;1964;1999;ML;Back Stabber;Very High;unknown;X
+9512028;Minister of Security;Mohammed Daoud;1936;1964;1999;ML;Man of the People;Very High;Daoud;X
+9512029;Minister of Security;Driss Debbagh;1941;1964;1999;ML;Crime Fighter;Very High;Debbagh;X
+9512030;Minister of Security;Mohammed al-Mokhtar Soussi;1936;1964;1999;ML;Crooked Kleptocrat;Very High;Soussi;X
+9512031;Head of Military Intelligence;Abdelmajid Benjelloun;1939;1964;1999;ML;Industrial Specialist;Very High;Benjelloun;X
+9512032;Head of Military Intelligence;Abd Allah al-Muwaqqit al-Marrakushi;1936;1964;1999;ML;Logistics Specialist;Very High;unknown;X
+9512033;Head of Military Intelligence;Larbi Benbarek;1936;1964;1999;ML;Naval Intelligence Specialist;Very High;Benbarek;X
+9512034;Chief of Staff;Abd Allah al-Muwaqqit al-Marrakushi;1936;1964;1999;ML;School of Psychology;Very High;unknown;X
+9512035;Chief of Staff;Tuhami al-Wazzani;1936;1964;1999;ML;School of Mass Combat;Very High;unknown;X
+9512036;Chief of Staff;Mahjoubi Aherdane;1941;1964;1999;ML;School of Fire Support;Very High;Aherdane;X
+9512037;Chief of Army;Abd Allah al-Muwaqqit al-Marrakushi;1936;1964;1999;ML;Guns and Butter Doctrine;Very High;unknown;X
+9512038;Chief of Army;Tuhami al-Wazzani;1936;1964;1999;ML;Decisive Battle Doctrine;Very High;unknown;X
+9512039;Chief of Army;Mahjoubi Aherdane;1941;1964;1999;ML;Armoured Spearhead Doctrine;Very High;Aherdane;X
+9512040;Chief of Navy;Abdelmalek Belghiti;1936;1964;1999;ML;Power Projection Doctrine;Very High;unknown;X
+9512041;Chief of Navy;Abdelkhalek Torres;1936;1964;1999;ML;Indirect Approach Doctrine;Very High;Torres;X
+9512042;Chief of Navy;Larbi Benbarek;1936;1964;1999;ML;Open Seas Doctrine;Very High;Benbarek;X
+9512043;Chief of Air Force;Abdelmalek Belghiti;1936;1964;1999;ML;Naval Aviation Doctrine;Very High;unknown;X
+9512044;Chief of Air Force;Abdelkrim Ghallab;1936;1964;1999;ML;Carpet Bombing Doctrine;Very High;Ghallab;X
+9512045;Head of State;Abdelkrim al-Khattabi;1936;1964;1999;SL;Popular Figurehead;Very High;al-Khattabi;X
+9512046;Head of Government;Mohammed Boujendar;1936;1964;1999;SL;Naive Optimist;Very High;unknown;X
+9512047;Foreign Minister;Mohammed Boujendar;1936;1964;1999;SL;Biased Intellectual;Very High;unknown;X
+9512048;Foreign Minister;Malika al-Fassi;1939;1964;1999;SL;Iron Fisted Brute;Very High;al-Fassi;X
+9512049;Foreign Minister;Abdelkrim al-Khattabi;1936;1964;1999;SL;The Cloak N Dagger Schemer;Very High;al-Khattabi;X
+9512050;Minister of Armament;Abdelhadi Tazi;1941;1964;1999;SL;Administrative Genius;Very High;Tazi;X
+9512051;Minister of Armament;Abdallah al-Jirari ;1936;1964;1999;SL;Air to Ground Proponent;Very High;unknown;X
+9512052;Minister of Armament;Houcine Ben Bouchaïb;1938;1964;1999;SL;Air Superiority Proponent;Very High;unknownminister;X
+9512053;Minister of Armament;Abdallah Guennoun;1936;1964;1999;SL;Battle Fleet Proponent;Very High;Guennoun;X
+9512054;Minister of Armament;Mohammed Boujendar;1936;1964;1999;SL;Theoretical Scientist;Very High;unknown;X
+9512055;Minister of Armament;Mohammed Aziz Lahbabi;1942;1964;1999;SL;Laissez-Faire Capitalist;Very High;unknown;X
+9512056;Minister of Security;Mohammed Aziz Lahbabi;1942;1964;1999;SL;Silent Lawyer;Very High;unknown;X
+9512057;Minister of Security;Abdelkrim al-Khattabi;1936;1964;1999;SL;Efficient Sociopath;Very High;al-Khattabi;X
+9512058;Minister of Security;Malika al-Fassi;1939;1964;1999;SL;Prince of Terror;Very High;al-Fassi;X
+9512059;Minister of Security;Abdelhadi Tazi;1941;1964;1999;SL;Compassionate Gentleman;Very High;Tazi;X
+9512060;Head of Military Intelligence;Malika al-Fassi;1939;1964;1999;SL;Political Specialist;Very High;al-Fassi;X
+9512061;Head of Military Intelligence;Mohammed Boujendar;1936;1964;1999;SL;Technical Specialist;Very High;unknown;X
+9512062;Head of Military Intelligence;Abdelkrim al-Khattabi;1936;1964;1999;SL;Dismal Enigma;Very High;al-Khattabi;X
+9512063;Chief of Staff;Mohammed Ben Brahim Assarraj;1936;1964;1999;SL;School of Defence;Very High;unknown;X
+9512064;Chief of Staff;Abdallah al-Jirari ;1936;1964;1999;SL;School of Manoeuvre;Very High;unknown;X
+9512065;Chief of Army;Mohammed Ben Brahim Assarraj;1936;1964;1999;SL;Static Defence Doctrine;Very High;unknown;X
+9512066;Chief of Army;Abdallah al-Jirari ;1936;1964;1999;SL;Elastic Defence Doctrine;Very High;unknown;X
+9512067;Chief of Navy;Abdallah Guennoun;1936;1964;1999;SL;Decisive Naval Battle Doctrine;Very High;Guennoun;X
+9512068;Chief of Navy;Said Hajji;1936;1964;1999;SL;Base Control Doctrine;Very High;Hajji;X
+9512069;Chief of Air Force;Abdallah al-Jirari ;1936;1964;1999;SL;Army Aviation Doctrine;Very High;unknown;X
+9512070;Chief of Air Force;Said Hajji;1936;1964;1999;SL;Vertical Envelopment Doctrine;Very High;Hajji;X
+9512071;Chief of Air Force;Houcine Ben Bouchaïb;1938;1964;1999;SL;Air Superiority Doctrine;Very High;unknownminister;X
+9512072;Head of State;Under German Administration;1963;1964;1999;PA;Weary Stiffneck;Very High;kai_gercoladmi;X
+9512073;Head of State;Under German Administration;1963;1964;1999;SC;Weary Stiffneck;Very High;kai_gercoladmi;X

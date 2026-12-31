@@ -14,3 +14,30 @@ U44;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 1035012;Minister of Armament;Theodor Bauder;1933;1945;1999;NS;Construction Magnate;Very High;unknownminister;X
 1035013;Minister of Armament;Walter Emmerich;1930;1970;1999;NS;Corrupt Kleptocrat;Very High;9924;X
 1035014;Head of Government;Ernst Boepple;1930;1950;1999;NS;Local Tyrant;Very High;9925;X
+9521001;Head of State;Chithira Thirunal Balarama Varma;1936;1964;1999;SC;Die-hard Reformer;High;INDChi;x
+9521002;Head of Government;Muhammad Habibullah;1936;1964;1999;SC;Corporate Suit;High;INDHabi;x
+9521003;Foreign Minister;V. S. Subramanya Iyer;1936;1964;1999;SC;Apologetic Clerk;High;INDIye;x
+9521004;Minister of Armament;Damodaran Asan A.S;1936;1964;1999;SC;Bank President;High;INDAsa;x
+9521005;Minister of Security;M.A. Chacko;1936;1964;1999;SC;Crime Fighter;Very High;INDChac;x
+9521006;Head of Military Intelligence;Chandrasekaran Nair;1936;1964;1999;SC;Logistics Specialist;High;INDChan;x
+9521007;Chief of Staff;N.R.Sreenivasan Iyer;1936;1964;1999;SC;School of Mass Combat;High;INDSree;x
+9521008;Chief of Army;M. Krishna Menon;1936;1964;1999;SC;Guns and Butter Doctrine;High;INDMeno;x
+9521009;Chief of Navy;Aikya Keralam Thampuran;1936;1964;1999;SC;Decisive Naval Battle Doctrine;High;INDKer;x
+9521010;Chief of Air Force;Ravi Varma;1936;1964;1999;SC;Army Aviation Doctrine;High;INDRav;x
+9521011;Head of State;Pattom A. Thanu Pillai;1936;1964;1999;LE;Die-hard Reformer;High;INDPatt;x
+9521012;Head of Government;R. Sugathan;1936;1964;1999;LE;Ambitious Union Boss;High;INDSug;x
+9521013;Head of Government;E. Ikkanda Warrier;1936;1964;1999;SD;Flamboyant Tough Guy;High;INDWar;x
+9521014;Head of Government;R. K. Shanmukham Chetty;1936;1964;1999;SC;Political Protege;High;INDSha;x
+9521015;Foreign Minister;Mohammed Abdul Rahiman;1936;1964;1999;ST;Biased Intellectual;High;INDMuha;x
+9521016;Minister of Security;Anaparambil Joseph John;1936;1964;1999;SD;Silent Lawyer;Very High;INDJos;x
+9521017;Minister of Security;Sannappa Parameshwar Gaonkar;1936;1964;1999;SD;Crime Fighter;Very High;INDSan;x
+9521018;Minister of Armament;R. K. Shanmukham Chetty;1936;1964;1999;SC;Administrative Genius;High;INDSha;x
+9521019;Minister of Armament;C. Kesavan;1936;1964;1999;SD;Corrupt Kleptocrat;High;INDKesa;x
+9521020;Chief of Staff;Chempakaraman Pillai;1936;1964;1999;LE;School of Mass Combat;High;INDChem;x
+9521021;Chief of Army;Chempakaraman Pillai;1936;1964;1999;LE;Decisive Battle Doctrine;High;unknownminister;x
+9521022;Chief of Navy;Sannappa Parameshwar Gaonkar;1936;1964;1999;LE;Decisive Naval Battle Doctrine;High;INDPara;x
+9521023;Chief of Air Force;P. Krishna Pillai;1936;1964;1999;LE;Carpet Bombing Doctrine;High;INDPPil;x
+9521024;Head of Military Intelligence;K. Kelappan;1936;1964;1999;SD;Political Specialist;High;INDKepa;x
+9521025;Head of Military Intelligence;P. G. N. Unnithan;1936;1964;1999;SC;Political Specialist;High;INDPGN;x
+9521026;Minister of Armament;Mallapalli Modayil Mani;1936;1964;1999;SC;Theoretical Scientist;High;INDMan;x
+9521027;Head of Government;Kavalam Madhava Panikkar;1936;1964;1999;SL;Naive Optimist;High;INDPanik;x

@@ -303,3 +303,242 @@ MEX;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 170435;Chief of Staff;Miguel Angel Gómez Ortega;1985;1992;1992;SC;School of Defence;Very High;MEX6;X
 170436;Chief of Army;Gerardo Vega Garcia;1985;1992;1992;SC;Static Defence Doctrine;Very High;MEX11;X
 170437;Chief of Air Force;Miguel Angel Gómez Ortega;1985;1992;1992;SC;Naval Aviation Doctrine;Very High;MEX6;X
+9511503;Head of State;Emiliano Zapata;1936;1964;1999;LE;Syndicalist Demagogue;High;Zapata;X
+9511504;Head of Government;Emiliano Zapata;1936;1964;1999;LE;Reformist Soldierhog;High;Zapata;X
+9511505;Foreign Minister;Francisco Castillo Najera;1936;1954;1999;LWR;Biased Intellectual;High;unknownminister;X
+9511506;Minister of Armament;Luis Cabrera;1936;1954;1999;LE;Industrialiser;High;MEX_CabreraLobato;X
+9511507;Minister of Security;Pancho Villa;1936;1964;1999;LWR;Man of the People;High;Arambula;X
+9511508;Head of Military Intelligence;Plutarco Elias Calles;1936;1964;1999;ST;Political Specialist;High;Calles;X
+9511509;Chief of Staff;Pedro Caloca Larios;1936;1970;1999;SD;School of Fire Support;High;MEX_Caloca;X
+9511510;Chief of Army;Plutarco Elias Calles;1936;1964;1999;ST;Static Defence Doctrine;High;Calles;X
+9511511;Chief of Navy;Heriberto Jara Corona;1936;1968;1999;LE;Coastal Defence Doctrine;High;Corona;X
+9511512;Chief of Air Force;Gustavo Salinas Camiña;1936;1964;1999;LWR;Air Superiority Doctrine;High;L4557;X
+9511513;Head of State;Jose Antonio Urquiza;1940;1964;1999;NS;Ruthless Dictator;Medium;MEX_Urquiza;X
+9511514;Head of State;Aquiles Elorduy García;1940;1964;1999;FA;Autocratic Charmer;High;MEX_Elorduy;X
+9511515;Head of State;Francisco R. Serrano;1936;1961;1999;PA;Resigned Generalissimo;Medium;L4529;X
+9511516;Head of State;Efrain Gonzalez Luna;1940;1964;1999;PA;Powerhungry Demagogue;Medium;MEX_Luna;X
+9511517;Head of State;Juan Andreu Almazán;1945;1965;1999;FA;Popular Figurehead;High;M36014;X
+9511518;Head of State;Pablo González Garza;1936;1950;1999;PA;Resigned Generalissimo;High;MEX_Pablo;X
+9511519;Head of State;Adolfo de la Huerta;1936;1955;1999;SC;Weary Stiffneck;High;MEX_Huerta;X
+9511520;Head of State;Manuel Gómez Morin;1939;1970;1999;SC;Weary Stiffneck;High;M36080;X
+9511521;Head of State;José Vasconcelos;1936;1959;1999;SL;Die-hard Reformer;High;MEX_Vasconcelos;X
+9511522;Head of State;Pancho Villa;1936;1964;1999;LWR;Die-hard Reformer;High;Arambula;X
+9511523;Head of State;Plutarco Elias Calles;1936;1964;1999;ST;Totalist President;High;Calles;X
+9511524;Head of State;Heriberto Jara Corona;1936;1968;1999;ST;Die-hard Reformer;High;Corona;X
+9511525;Head of Government;Jesus Guisa y Acevedo;1940;1964;1999;NS;Flamboyant Tough Guy;High;MEX_Guisa;X
+9511526;Head of Government;Enrique Goroztieta Velarde;1936;1964;1999;FA;Respected War Hero;High;MEX_Gorostiera;X
+9511527;Head of Government;Rene Capistrán Garza;1936;1964;1999;FA;Naive Optimist;High;MEX_Rene;X
+9511528;Head of Government;Juan Andreu Almazán;1945;1965;1999;FA;Happy Amateur;High;M36014;X
+9511529;Head of Government;Efrain Gonzalez Luna;1940;1964;1999;PA;Political Protege;Medium;MEX_Luna;X
+9511530;Head of Government;Luis Calderon Vega;1940;1970;1999;PA;Pragmatic Statesman;High;MEX_Vega;X
+9511531;Head of Government;Jacinto Blas Treviño González;1936;1970;1999;PA;Old General;High;MEX_Trevino;X
+9511532;Head of Government;Aarón Sáenz;1936;1970;1999;SC;Corporate Suit;High;MEX_Aaron;X
+9511533;Head of Government;Daniel Cosio Villegas;1936;1970;1999;SC;Corporate Suit;High;MEX_Villegas;X
+9511534;Head of Government;Antonio Díaz Soto y Gama;1936;1964;1999;SL;Silent Workhorse;High;MEX_Gama;X
+9511535;Head of Government;Ignacio Garcia Tellez;1936;1964;1999;SD;Smiling Oilman;High;MEX_Ignacio;X
+9511536;Head of Government;Pancho Villa;1936;1964;1999;LWR;Old General;High;Arambula;X
+9511537;Head of Government;Agustín Olachea Avilé;1936;1964;1999;LE;Old Airmarshal;High;Aviles;X
+9511538;Head of Government;Plutarco Elias Calles;1936;1964;1999;ST;Totalist Chairman;High;Calles;X
+9511539;Head of Government;Pascual Ortiz Rubio;1936;1964;1999;ST;Silent Workhorse;High;MEX_Rubio;X
+9511540;Head of Government;Abelardo L. Rodriguez;1936;1967;1999;ST;Pragmatic Statesman;High;MEX_Abelardo;X
+9511541;Foreign Minister;Jose Antonio Urquiza;1936;1964;1999;NS;Ideological Crusader;Medium;MEX_Urquiza;X
+9511542;Foreign Minister;Gustavo Molina Font;1941;1970;1999;NS;The Cloak N Dagger Schemer;High;MGustavo_Molina_Font;X
+9511543;Foreign Minister;Pazcual Díaz Barreto;1936;1954;1999;FA;Great Compromiser;Medium;MEX_DiazBarreto;X
+9511544;Foreign Minister;Luis María Martinez y Rodriguez;1936;1956;1999;FA;Apologetic Clerk;Medium;MEX_LuisMaria;X
+9511545;Foreign Minister;Pedro Lascurain;1936;1952;1999;SC;Biased Intellectual;High;MEX_Lascuarain;X
+9511546;Foreign Minister;Ezequiel Padilla Penaloza;1936;1964;1999;ML;Iron Fisted Brute;Medium;unknownminister;X
+9511547;Foreign Minister;Candido Aguilar Vargas;1936;1960;1999;ML;General Staffer;Medium;923;X
+9511548;Foreign Minister;Jaime Torres Bodet;1940;1964;1999;ML;Biased Intellectual;Medium;unknownminister;X
+9511549;Foreign Minister;Isidro Fabela;1936;1964;1999;SD;Apologetic Clerk;Medium;7225;X
+9511550;Foreign Minister;Amelio Robles Avila;1936;1964;1999;SD;Ideological Crusader;Medium;909;X
+9511551;Foreign Minister;Lázaro Cárdenas;1936;1964;1999;SD;Ideological Crusader;Medium;M36001;X
+9511552;Foreign Minister;Manuel Tello Baurraud;1940;1970;1999;LWR;Great Compromiser;High;MEX_Barraud;X
+9511553;Foreign Minister;Gildardo Magaña Cerda;1936;1940;1999;LE;Great Compromiser;Very High;MEX_Gildardo;X
+9511554;Foreign Minister;Alfredo Serratos Amador;1936;1955;1999;LE;Apologetic Clerk;High;MAlfredo_Serratos_Amador;X
+9511555;Minister of Armament;Pedro Zuloaga Irigoiti;1940;1954;1999;NS;Theoretical Scientist;High;MEX_Zuluaga;X
+9511556;Minister of Armament;Luis G. Quintana;1936;1964;1999;FA;Military Entrepreneur;Low;unknownminister;X
+9511557;Minister of Armament;Miguel Palomar y Vizcarra;1936;1968;1999;FA;Mixed Economy;High;MEX_Palomar;X
+9511558;Minister of Armament;Pastor Castro Tinoco;1936;1964;1999;FA;Industrialiser;Low;MEX_Pastor;X
+9511559;Minister of Armament;Manuel C. Michel;1936;1938;1999;FA;Administrative Genius;High;MEX_ManuelMichel;X
+9511560;Minister of Armament;Francisco R. Serrano;1940;1961;1999;PA;Resource Industrialist;Medium;L4529;X
+9511561;Minister of Armament;Juan Andreu Almazán;1940;1965;1999;FA;Corrupt Kleptocrat;High;M36014;X
+9511562;Minister of Armament;Ernesto Madero Farías;1936;1958;1999;SL;Laissez-Faire Capitalist;Low;MEX_MaderoFarias;X
+9511563;Minister of Armament;Efrain Buenrostro Ochoa;1936;1970;1999;SL;Industrialiser;High;MEX_Ochoa;X
+9511564;Minister of Armament;Manuel M. Marquez;1943;1964;1999;SC;Laissez-Faire Capitalist;High;unknownminister;X
+9511565;Minister of Armament;Daniel Cosio Villegas;1936;1970;1999;SC;Mixed Economy;High;MEX_Villegas;X
+9511566;Minister of Security;Emilio Portes Gil;1936;1970;1999;SD;Silent Lawyer;High;M36061;X
+9511567;Minister of Armament;Serafín M. Robles Morales;1936;1955;1999;SD;Military Entrepreneur;High;MEX_Serafin;X
+9511568;Minister of Armament;Alberto J. Pani;1936;1955;1999;SD;Bank President;Medium;903;X
+9511569;Minister of Armament;Roberto G. Maqueo;1940;1964;1999;LWR;Battle Fleet Proponent;Medium;unknownminister;X
+9511570;Minister of Armament;José Manuel Puig Casauranc;1936;1949;1999;LWR;Theoretical Scientist;High;M36063;X
+9511571;Minister of Armament;Antonio Castro Leal;1944;1964;1999;LWR;Tank Proponent;Medium;unknownminister;X
+9511572;Minister of Armament;Francisco J. Mujica;1936;1954;1999;LWR;Infantry Proponent;Medium;L4521;X
+9511573;Minister of Armament;Manuel Santillán;1936;1970;1999;SD;Resource Industrialist;High;MManuel_Santillan_Osorno;X
+9511574;Minister of Armament;Rafael Buelna;1936;1964;1999;LWR;Military Entrepreneur;Medium;8332;X
+9511575;Minister of Armament;Primo Villa Michel;1936;1970;1999;LWR;Resource Industrialist;Medium;MEX_Primo;X
+9511576;Minister of Security;Francisco L. Casian;1943;1950;1999;LE;Health and Safety;High;unknownminister;X
+9511577;Minister of Armament;Saturnino Cedillo;1936;1964;1999;ST;Military Entrepreneur;High;MEX_Saturnino;X
+9511578;Minister of Armament;Enrique Estrada Reynoso;1936;1942;1999;ST;Infantry Proponent;High;M36004;X
+9511579;Minister of Armament;Marte R. Gomez;1936;1970;1999;ST;Bank President;High;MEX_Marte;X
+9511580;Minister of Armament;Luis L. Leon;1936;1970;1999;ST;Military Entrepreneur;High;MEX_Leon;X
+9511581;Minister of Security;Anacleto Gonzalez Flores;1936;1964;1999;FA;Compassionate Gentleman;Medium;MEX_Anacleto;X
+9511582;Minister of Security;José Reyes Vega;1936;1964;1999;FA;Efficient Sociopath;Medium;MEX_ReyesVega;X
+9511583;Minister of Security;Salvador Abascal;1940;1964;1999;FA;Back Stabber;Medium;MEX_Salvador;X
+9511584;Minister of Security;Juan Andreu Almazán;1940;1965;1999;FA;Crooked Kleptocrat;High;M36014;X
+9511585;Minister of Security;Maximino Avila Camacho;1936;1955;1999;FA;Crooked Kleptocrat;High;MEX_Maximino;X
+9511586;Minister of Security;Efrain Gonzalez Luna;1936;1964;1999;PA;Man of the People;Medium;MEX_Luna;X
+9511587;Minister of Security;Manuel Gómez Morin;1936;1970;1999;SC;Man of the People;High;M36080;X
+9511588;Minister of Security;Alberto Vázquez del Mercado;1946;1964;1999;SC;Silent Lawyer;Medium;MEX_Mercado;X
+9511589;Minister of Security;Genaro Estrada;1936;1938;1999;SL;Compassionate Gentleman;High;unknownminister;X
+9511590;Minister of Security;Genaro G. Vazquez;1936;1964;1999;SL;Crime Fighter;High;MEX_Genaro;X
+9511591;Minister of Security;Alberto J. Pani;1936;1955;1999;SD;Crooked Kleptocrat;High;903;X
+9511592;Minister of Security;Roque Estrada Reynoso;1936;1964;1999;SD;Compassionate Gentleman;High;MEX_RoqueReynoso;X
+9511593;Minister of Armament;Francisco L. Urquizo;1936;1969;1999;ML;Reformer;High;MEX_Urquizo;X
+9511594;Minister of Security;Andrés Figueroa Figueroa;1936;1940;1999;LWR;Crime Fighter;High;unknownminister;X
+9511595;Minister of Security;Joaquín Amaro Domínguez;1936;1952;1999;ST;Back Stabber;Very High;L4502;X
+9511596;Minister of Security;Adolfo Ruiz Cortines;1936;1970;1999;LWR;Silent Lawyer;High;unknownminister;X
+9511597;Minister of Security;Manuel Tello Baurraud;1946;1970;1999;LWR;Compassionate Gentleman;High;MEX_Barraud;X
+9511598;Minister of Security;Manuel Palafox;1936;1959;1999;LE;Back Stabber;High;unknownminister;X
+9511599;Minister of Security;Francisco Gonzalez Vega;1945;1964;1999;LE;Silent Lawyer;Very High;MEX_GonzalesVega;X
+9511600;Minister of Security;Alfredo Serratos Amador;1936;1955;1999;LE;Crime Fighter;High;MAlfredo_Serratos_Amador;X
+9511601;Minister of Security;Tomas Garrido Canabal;1936;1947;1999;ST;Prince of Terror;Very Low;MEX_Canabal;X
+9511602;Head of Military Intelligence;Alfonso Junco;1940;1964;1999;NS;Industrial Specialist;Medium;MEX_Junco;X
+9511603;Head of Military Intelligence;Jerónimo Siller;1936;1962;1999;SC;Logistics Specialist;High;L4513;X
+9511604;Head of Military Intelligence;Alberto B. Gutierrez;1936;1964;1999;PA;Technical Specialist;Medium;MEX_Alberto;X
+9511605;Head of Military Intelligence;Manuel Herrera y Lasso;1940;1964;1999;PA;Technical Specialist;Medium;MEX_Lasso;X
+9511606;Head of Military Intelligence;Jacinto Blas Treviño González;1936;1970;1999;PA;Logistics Specialist;High;MEX_Trevino;X
+9511607;Head of Military Intelligence;Antonio Díaz Soto y Gama;1936;1964;1999;SL;Political Specialist;High;MEX_Gama;X
+9511608;Head of Military Intelligence;Gonzalo Vazquez Vela;1936;1963;1999;SD;Logistics Specialist;High;MEX_Vela;X
+9511609;Head of Military Intelligence;José Aguilar y Maya;1936;1964;1999;LWR;Political Specialist;Low;MEX_Maya;X
+9511610;Head of Military Intelligence;Miguel Collazzo;1946;1964;1999;LE;Political Specialist;Low;unknownminister;X
+9511611;Head of Military Intelligence;Enrique Estrada Reynoso;1936;1942;1999;ST;Dismal Enigma;High;M36004;X
+9511612;Head of Military Intelligence;David Alfaro Siqueiros;1936;1964;1999;ST;Dismal Enigma;High;MEX_Siqueiros;X
+9511613;Head of Military Intelligence;Narciso Bassols Garcia;1936;1960;1999;ST;Logistics Specialist;High;MEX_Bassols;X
+9511614;Chief of Staff;Enrique Goroztieta Velarde;1936;1960;1999;FA;School of Manoeuvre;High;MEX_Gorostiera;X
+9511615;Chief of Staff;Rene Capistrán Garza;1936;1964;1999;FA;School of Mass Combat;High;MEX_Rene;X
+9511616;Chief of Staff;Maximino Avila Camacho;1936;1955;1999;FA;School of Mass Combat;High;MEX_Maximino;X
+9511617;Chief of Staff;Nicolás Rodríguez Carrasco;1936;1950;1999;PA;School of Defence;High;LNicolas_Rodriguez_Carrasco;X
+9511618;Chief of Staff;Marcelino García Barragan;1942;1970;1999;ML;School of Psychology;High;MEX_Barragan;X
+9511619;Chief of Staff;Lázaro Cárdenas;1936;1964;1999;SD;School of Defence;High;M36001;X
+9511620;Chief of Staff;Gustavo Salinas Camiña;1946;1964;1999;LWR;Commando Doctrine Staff;High;L4557;X
+9511621;Chief of Staff;Augustin Mendoza Cais;1936;1964;1999;LWR;School of Defence;High;unknownminister;X
+9511622;Chief of Staff;Julian Medina Castillo;1936;1944;1999;LWR;School of Fire Support;High;7258;X
+9511623;Chief of Staff;Pancho Villa;1936;1964;1999;LWR;School of Psychology;High;Arambula;X
+9511624;Chief of Staff;Andrés Figueroa Figueroa;1936;1940;1999;LWR;School of Manoeuvre;High;unknownminister;X
+9511625;Chief of Staff;Ignacio L. Pesqueira;1936;1940;1999;LE;School of Manoeuvre;Low;MEX_Pesqueira;X
+9511626;Foreign Minister;Antonio I. Villareal;1936;1944;1999;SL;Ideological Crusader;High;MEX_Villareal;X
+9511627;Chief of Army;Victoriano Ramírez López;1936;1960;1999;NS;Guerilla Warfare Doctrine;High;MEX_Catorce;X
+9511628;Chief of Army;Jesús Degollado Guízar;1936;1964;1999;FA;Static Defence Doctrine;High;MEX_Guizar;X
+9511629;Chief of Army;José Gonzalo Escobar;1926;1969;1999;PA;Old Cavalry General;High;LJose_Gonzalo_Escobar_Beltran;X
+9511630;Chief of Army;Enrique Goroztieta Velarde;1936;1960;1999;FA;Elastic Defence Doctrine;High;MEX_Gorostiera;X
+9511631;Chief of Army;Jacinto Blas Treviño González;1936;1970;1999;PA;Static Defence Doctrine;High;MEX_Trevino;X
+9511632;Chief of Army;Plutarco Albarran López;1946;1970;1999;SD;Commando Doctrine Army;High;LPlutarco_Albarran_Lopez;X
+9511633;Chief of Army;Jesus Agustín Castro;1936;1954;1999;SL;Elastic Defence Doctrine;Medium;7231;X
+9511634;Chief of Army;Salvador Alvarado;1936;1945;1999;SD;Static Defence Doctrine;High;MEX_Alvarado;X
+9511635;Chief of Army;Aureo Lino Calles Pardo;1932;1957;1999;SD;Doctrine of Autonomy;High;LAureo_Lino_Calles_Pardo;X
+9511636;Chief of Army;Adrián Castrejón;1936;1954;1999;SD;Old Cavalry General;High;MEX_Castrejon;X
+9511637;Chief of Army;Pablo M. Valenzuela;1938;1964;1999;LWR;Elastic Defence Doctrine;Medium;unknownminister;X
+9511638;Chief of Staff;Gildardo Magaña Cerda;1921;1940;1999;LE;School of Psychology;High;MEX_Gildardo;X
+9511639;Chief of Army;Heliodoro Charis;1936;1964;1999;LWR;Armoured Spearhead Doctrine;High;MEX_Charis;X
+9511640;Chief of Army;Miguel Collazzo;1946;1964;1999;LE;Armoured Spearhead Doctrine;High;unknownminister;X
+9511641;Chief of Army;Gildardo Magaña Cerda;1936;1940;1999;LE;Guns and Butter Doctrine;Medium;MEX_Gildardo;X
+9511642;Chief of Army;Genovevo de la O;1936;1952;1999;LE;Static Defence Doctrine;High;6073;X
+9511643;Chief of Army;Matías Ramos Santos;1940;1962;1999;LE;Guns and Butter Doctrine;High;L4526;X
+9511644;Chief of Army;Joaquín Amaro Domínguez;1936;1952;1999;ST;Doctrine of Autonomy;High;L4502;X
+9511645;Chief of Navy;Juan Manuel Zermeño Araico;1946;1970;1999;SD;Power Projection Doctrine;High;L4544;X
+9511646;Chief of Navy;Luís Schaufelberger Alatorre;1936;1958;1999;LWR;Decisive Naval Battle Doctrine;High;L4541;X
+9511647;Chief of Navy;Alberto J. Pawling;1930;1955;1999;SD;Merchant Navy Focus;High;MAlberto_Jose_Pawling;X
+9511648;Chief of Navy;Serafín M. Robles Morales;1936;1955;1999;SD;Base Control Doctrine;High;MEX_Serafin;X
+9511649;Chief of Navy;Héctor Meixueiro Alexandres;1942;1970;1999;LWR;Hydrographic Service Proponent;High;L4538;X
+9511650;Chief of Navy;Miguel S. Gonzalez;1926;1945;1999;LWR;Riverine Warfare Doctrine;High;8308;X
+9511651;Chief of Air Force;Pedro Caloca Larios;1936;1970;1999;SD;Army Aviation Doctrine;High;MEX_Caloca;X
+9511652;Chief of Navy;David Coello Ochoa;1937;1959;1999;ML;Coastal Defence Doctrine;High;L4533;X
+9511653;Chief of Army;Alfredo Serratos Amador;1936;1955;1999;LE;Old Cavalry General;High;MAlfredo_Serratos_Amador;X
+9511654;Chief of Air Force;Roberto Fierro Villalobos;1936;1970;1999;SC;Army Aviation Doctrine;High;L4550;X
+9511655;Chief of Air Force;Eduardo Aldasoro Suárez;1936;1968;1999;SC;Aviation Organizer;High;MEX_Aldosoro;X
+9511656;Chief of Air Force;Francisco L. Urquizo;1936;1969;1999;ML;Air Defence Doctrine;High;MEX_Urquizo;X
+9511657;Chief of Air Force;Lester Pence Barlow;1936;1967;1999;SD;Carpet Bombing Doctrine;High;MEX_Barlow;X
+9511658;Chief of Air Force;Alberto Salinas Carranza;1920;1970;1999;LWR;Aviation Organizer;High;L4558;X
+9511659;Minister of Armament;Luis Napoleón Morones;1936;1964;1999;ST;Corrupt Kleptocrat;High;MEX_Morones;X
+9511660;Head of State;Doña María I de Habsburgo-Itúrbide;1936;1964;1999;PA;Insignificant Layman;Medium;MEX_MariaAnna;X
+9511661;Head of State;Don Fernando I de Moctezuma;1936;1964;1999;PA;Weary Stiffneck;Medium;MEX_Moctezuma;X
+9511662;Head of State;Luis Napoleón Morones;1936;1964;1999;ST;Ruthless Powermonger;High;MEX_Morones;X
+9511663;Head of Government;Luis Napoleón Morones;1936;1964;1999;ST;Ambitious Union Boss;High;MEX_Morones;X
+9511664;Head of State;Amalia González Caballero;1936;1964;1999;LE;Benevolent Gentleman;High;MEX_Amalia;X
+9511665;Head of Government;Amalia González Caballero;1936;1964;1999;LE;Naive Optimist;High;MEX_Amalia;X
+9511666;Head of State;Adolfo Ruiz Cortines;1940;1970;1999;LWR;Benevolent Gentleman;High;unknownminister;X
+9511667;Head of Government;Adolfo Ruiz Cortines;1940;1970;1999;LWR;Silent Workhorse;High;unknownminister;X
+9511668;Head of Government;Manuel Gómez Morin;1939;1970;1999;SC;Pragmatic Statesman;High;M36080;X
+9511669;Minister of Armament;Manuel Gómez Morin;1939;1970;1999;SC;Bank President;High;M36080;X
+9511670;Foreign Minister;Adalberto Tejeda Olivares;1935;1960;1999;ST;Ideological Crusader;High;MAdalberto_Tejeda_Olivares;X
+9511671;Minister of Security;Adalberto Tejeda Olivares;1920;1960;1999;ST;Compassionate Gentleman;High;MAdalberto_Tejeda_Olivares;X
+9511672;Foreign Minister;Roberto Cruz;1936;1970;1999;LWR;General Staffer;High;LRoberto_Cruz;X
+9511673;Minister of Security;Roberto Cruz;1936;1970;1999;LWR;Crime Fighter;High;LRoberto_Cruz;X
+9511674;Foreign Minister;Gilberto Bosques Saldívar;1939;1970;1999;LWR;The Cloak N Dagger Schemer;High;MGilberto_Bosques_Saldivar;X
+9511675;Foreign Minister;Vito Alessio Robles;1925;1957;1999;SD;Great Compromiser;High;MVito_Alessio_Robles;X
+9511676;Minister of Armament;Vito Alessio Robles;1925;1957;1999;SD;Construction Magnate;High;MVito_Alessio_Robles;X
+9511677;Foreign Minister;Eduardo Suarez Aránzolo;1935;1970;1999;SL;Apologetic Clerk;High;MEduardo_Suarez_Aranzolo;X
+9511678;Minister of Armament;Eduardo Suarez Aránzolo;1935;1970;1999;SL;Bank President;High;MEduardo_Suarez_Aranzolo;X
+9511679;Foreign Minister;Gustavo Martínez Cabañas;1950;1970;1999;ML;Great Compromiser;High;MGustavo_Martinez_Cabanas;X
+9511680;Minister of Armament;Gustavo Martínez Cabañas;1950;1970;1999;ML;Keynesian Economy;High;MGustavo_Martinez_Cabanas;X
+9511681;Minister of Security;Gustavo Martínez Cabañas;1950;1970;1999;ML;Compassionate Gentleman;High;MGustavo_Martinez_Cabanas;X
+9511682;Foreign Minister;Miguel Estrada Iturbide;1940;1970;1999;PA;Great Compromiser;High;MMiguel_Estrada_Iturbide;X
+9511683;Minister of Security;Miguel Estrada Iturbide;1940;1970;1999;PA;Silent Lawyer;High;MMiguel_Estrada_Iturbide;X
+9511684;Minister of Armament;Francisco Zamora Padilla;1936;1970;1999;LE;Planned Economy Proponent;High;MFrancisco_Zamora_Padilla;X
+9511685;Minister of Armament;Matías Ramos Santos;1940;1962;1999;LE;Motorisation Proponent;High;L4526;X
+9511686;Minister of Armament;Gustavo Salinas Camiña;1936;1964;1999;LWR;Air Superiority Proponent;High;L4557;X
+9511687;Minister of Armament;Jesús Silva Herzog;1937;1970;1999;LWR;Oil Baron;High;MJesus_Silva_Herzog;X
+9511688;Head of Military Intelligence;Jesús Silva Herzog;1937;1970;1999;LWR;Industrial Specialist;High;MJesus_Silva_Herzog;X
+9511689;Minister of Armament;Carlos Ramírez Ulloa;1937;1970;1999;LWR;Construction Magnate;High;MCarlos_Ramirez_Ulloa;X
+9511690;Minister of Armament;Juan Francisco Azcárate Pino;1928;1970;1999;SD;Air to Ground Proponent;High;LJuan_Francisco_Azcarate_Pino;X
+9511691;Head of Military Intelligence;Juan Francisco Azcárate Pino;1934;1970;1999;SD;Technical Specialist;High;LJuan_Francisco_Azcarate_Pino;X
+9511692;Minister of Armament;Manuel Sandoval Vallarta;1939;1970;1999;SD;Theoretical Scientist;High;MManuel_Sandoval_Vallarta;X
+9511693;Minister of Armament;Gilberto Loyo;1950;1970;1999;SD;Administrative Genius;High;MGilberto_Loyo_Gonzalez;X
+9511694;Head of Military Intelligence;Gilberto Loyo;1940;1970;1999;SD;Industrial Specialist;High;MGilberto_Loyo_Gonzalez;X
+9511695;Minister of Armament;Alfonso Poire Ruelas;1943;1970;1999;SL;Battle Fleet Proponent;High;MAlfonso_Poire_Ruelas;X
+9511696;Minister of Armament;Antonio Ortiz Mena;1952;1970;1999;SL;Keynesian Economy;High;MAntonio_Ortiz_Mena;X
+9511697;Minister of Security;Antonio Ortiz Mena;1952;1970;1999;SL;Man of the People;High;MAntonio_Ortiz_Mena;X
+9511698;Minister of Armament;Eduardo Villaseñor;1936;1970;1999;ML;Bank President;High;MEduardo_Villasenor_Angeles;X
+9511699;Minister of Armament;Ramón Fuentes Iturbe;1936;1970;1999;ML;Construction Magnate;High;LRamon_Fuentes_Iturbe;X
+9511700;Minister of Armament;Carlos Graef Fernández;1945;1970;1999;ML;Theoretical Scientist;High;MCarlos_Graef_Fernandez;X
+9511701;Minister of Armament;Rodrigo Gómez Gómez;1945;1970;1999;ML;Mixed Economy;High;MRodrigo_Gomez_Gomez;X
+9511702;Minister of Armament;Enrique Martínez Sobral;1911;1950;1999;SC;Balanced Budget Economy;High;MEnrique_Martinez_Sobral;X
+9511703;Minister of Armament;Luis Montes de Oca;1927;1958;1999;SC;Laissez-Faire Capitalist;High;MLuis_Montes_deOca;X
+9511704;Minister of Armament;Jerónimo Siller;1920;1962;1999;SC;Motorisation Proponent;High;L4513;X
+9511705;Minister of Security;Rodrigo Quevedo Moreno;1932;1967;1999;LWR;Prince of Terror;High;MRodrigo_Quevedo_Moreno;X
+9511706;Minister of Security;Gustavo Baz Prada;1935;1970;1999;LWR;Health and Safety;High;MGustavo_Baz_Prada;X
+9511707;Minister of Security;Enrique Hernández Álvarez;1936;1940;1999;SD;Health and Safety;High;MEnrique_Hernandez_Alvarez;X
+9511708;Minister of Security;José Siurob Ramírez;1936;1965;1999;SD;Health and Safety;High;MJose_Siurob_Ramirez;X
+9511709;Minister of Security;Rafael Miguel Pedrajo;1936;1970;1999;ML;Crime Fighter;High;MEX_L_Pedrajo;X
+9511710;Minister of Security;Raúl Madero González;1936;1970;1999;ML;Efficient Sociopath;High;MRaul_Madero_Gonzalez;X
+9511711;Minister of Security;Salvador Zubirán;1940;1970;1999;ML;Health and Safety;High;MSalvador_Zubiran_Anchondo;X
+9511712;Minister of Security;Anacleto Guerrero Guajardo;1936;1970;1999;SC;Compassionate Gentleman;High;LJose_Anacleto_Guerrero_Guajardo;X
+9511713;Minister of Security;Ignacio Morones Prieto;1943;1970;1999;SC;Health and Safety;High;MIgnacio_Morones_Prieto;X
+9511714;Minister of Security;Bonifacio Salinas Leal;1939;1970;1999;PA;Back Stabber;High;LBonifacio_Salinas_Leal;X
+9511715;Head of Military Intelligence;Juan Manuel Zermeño Araico;1943;1970;1999;SD;Naval Intelligence Specialist;High;L4544;X
+9511716;Chief of Staff;Juan Barragán Rodríguez;1936;1970;1999;LE;School of Psychology;High;LJuan_Barragan_Rodriguez;X
+9511717;Chief of Staff;Juan José Ríos;1927;1956;1999;SD;School of Mass Combat;High;LJuan_Jose_Rios;X
+9511718;Chief of Staff;Juan de Dios Bátiz Paredes;1940;1970;1999;SD;School of Fire Support;High;LJuan_de_Dios_Batiz_Paredes;X
+9511719;Chief of Army;Juan de Dios Bátiz Paredes;1940;1970;1999;SD;Combat Engineering Doctrine;High;LJuan_de_Dios_Batiz_Paredes;X
+9511720;Minister of Armament;Juan de Dios Bátiz Paredes;1936;1970;1999;SD;Resource Industrialist;High;LJuan_de_Dios_Batiz_Paredes;X
+9511721;Minister of Security;Juan de Dios Bátiz Paredes;1936;1970;1999;SD;Man of the People;High;LJuan_de_Dios_Batiz_Paredes;X
+9511722;Chief of Staff;Luis Alamillo Flores;1950;1970;1999;SD;School of Manoeuvre;High;LLuis_Alamillo_Flores;X
+9511723;Foreign Minister;Luis Alamillo Flores;1945;1970;1999;SD;General Staffer;High;LLuis_Alamillo_Flores;X
+9511724;Chief of Army;Agustín Olachea Avilés;1946;1970;1999;SD;Decisive Battle Doctrine;High;L4554;X
+9511725;Head of Military Intelligence;Agustín Olachea Avilés;1936;1970;1999;SD;Logistics Specialist;High;L4554;X
+9511726;Chief of Army;Rubén García;1936;1970;1999;SL;Old Cavalry General;High;LRuben_Garcia;X
+9511727;Chief of Army;Anacleto Guerrero Guajardo;1934;1970;1999;SC;Old Cavalry General;High;LJose_Anacleto_Guerrero_Guajardo;X
+9511728;Chief of Navy;Carlos Castillo Bretón Barrero;1935;1970;1999;SD;Open Seas Doctrine;High;LCarlos_Castillo_Breton_Barrero;X
+9511729;Chief of Navy;Mariano Francisco Saynez Martínez;1952;1970;1999;SD;Base Control Doctrine;High;LMariano_Francisco_Saynez_Martinez;X
+9511730;Chief of Navy;Álvaro Sandoval Paullada;1949;1970;1999;SL;Decisive Naval Battle Doctrine;High;LAlvaro_Sandoval_Paullada;X
+9511731;Chief of Navy;Antonio Vázquez del Mercado;1946;1970;1999;ML;Open Seas Doctrine;High;L4535;X
+9511732;Head of Military Intelligence;Antonio Vázquez del Mercado Ramos;1945;1970;1999;ML;Naval Intelligence Specialist;High;L4535;X
+9511733;Chief of Navy;Pedro Xavier Cacho Rendón;1948;1970;1999;ML;Base Control Doctrine;High;LPedro_Xavier_Cacho_Rendon;X
+9511734;Chief of Navy;José Dozal Guzmán;1935;1957;1999;SC;Base Control Doctrine;High;LJose_Dozal_Guzman;X
+9511735;Chief of Air Force;Carlos Castillo Bretón Barrero;1935;1970;1999;SD;Naval Aviation Doctrine;High;LCarlos_Castillo_Breton_Barrero;X
+9511736;Chief of Air Force;Luis Farell Cubillas;1950;1970;1999;SL;Army Aviation Doctrine;High;LLuis_Farell_Cubillas;X
+9511737;Chief of Air Force;Roberto Salido Beltrán;1952;1970;1999;SL;Tactical Aviation Doctrine;High;LRoberto_Salido_Beltran;X
+9511738;Chief of Air Force;Alfonso Cruz Rivera;1950;1970;1999;SL;Aviation Organizer;High;MEX_L_Cruz;X
+9511739;Chief of Air Force;Ralph O'Neill;1925;1970;1999;ML;Air Superiority Doctrine;High;LRalph_Ambrose_ONeill;X
+9511740;Minister of Armament;Ralph O'Neill;1925;1970;1999;ML;Air Superiority Proponent;High;LRalph_Ambrose_ONeill;X
+9511741;Chief of Air Force;Alfonso Virgen Meza;1936;1970;1999;SC;Carpet Bombing Doctrine;High;LAlfonso_Virgen_Meza;X

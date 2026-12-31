@@ -77,3 +77,49 @@ KAZ;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 485135;Chief of Army;Sagadat Nurmagambetov;1985;1992;1992;LE;Guns and Butter Doctrine;Very High;KAZ4;X
 485136;Chief of Navy;Sagadat Nurmagambetov;1985;1992;1992;LE;Indirect Approach Doctrine;Very High;KAZ4;X
 485137;Chief of Air Force;Sagadat Nurmagambetov;1985;1992;1992;LE;Army Aviation Doctrine;Very High;KAZ4;X
+9510006;Chief of Air Force;Nikolay A. Kuznetsov;1950;1970;1999;LWR;Vertical Envelopment Doctrine;High;LNikolai_Alekseevich_Kuznetsov;X
+9510007;Head of State;Alikhan Bukeikhanov;1936;1945;1999;PA;Die-hard Reformer;High;M520012;X
+9510008;Foreign Minister;Akhmet Baitursynov;1920;1948;1999;PA;Biased Intellectual;High;M520013;X
+9510009;Minister of Security;Akhmet Baitursynov;1920;1948;1999;PA;Media Magnate;High;M520013;X
+9510010;Head of Military Intelligence;Gabiden Mustafin;1936;1964;1999;PA;Industrial Specialist;Medium;unknownminister;X
+9510011;Head of Military Intelligence;Aizat Temirbek;1936;1964;1999;PA;Dismal Enigma;Medium;unknownminister;X
+9510012;Head of Military Intelligence;Raushan Baglanova;1936;1964;1999;LE;Political Specialist;Medium;unknownminister;X
+9510013;Minister of Security;Alikhan Bukeikhanov;1936;1945;1999;PA;Man of the People;Medium;M520012;X
+9510014;Chief of Navy;Dimitriy Samarski;1936;1964;1999;LWR;Power Projection Doctrine;Medium;unknownminister;X
+9510015;Chief of Air Force;Abduvali Kurbanaliev;1938;1964;1999;SC;Aviation Organizer;High;LAbduvali_Sultangalievich_Kurbanaliev;X
+9510016;Chief of Air Force;Ilya Chuprov;1943;1970;1999;LWR;Army Aviation Doctrine;High;LIlya_Mikhailovich_Chuprov;X
+9510017;Head of State;The Tsar Of All The Russias;1936;1964;1999;PA;Popular Figurehead;High;unknownminister;X
+9510018;Head of Government;Vasily Balabanov;1936;1947;1999;SC;Smiling Oilman;High;kaiserreich VasilyBalabanov;X
+9510019;Minister of Armament;Vasily Balabanov;1936;1947;1999;SC;Resource Industrialist;High;kaiserreich VasilyBalabanov;X
+9510020;Minister of Armament;Kusein Kölbaev;1939;1970;1999;SL;Construction Magnate;Very High;MKusain_Kolbaev;X
+9510021;Head of Military Intelligence;Kusein Kölbaev;1939;1970;1999;SL;Industrial Specialist;Very High;MKusain_Kolbaev;X
+9510022;Head of State;Turar Ryskulov;1936;1964;1999;LWR;Die-hard Reformer;Very High;MTurar_Ryskululy_Ryskulov;X
+9510023;Head of Government;Turar Ryskulov;1936;1964;1999;LWR;Silent Workhorse;Very High;MTurar_Ryskululy_Ryskulov;X
+9510024;Foreign Minister;Turar Ryskulov;1936;1964;1999;LWR;Ideological Crusader;Very High;MTurar_Ryskululy_Ryskulov;X
+9510025;Minister of Armament;Turar Ryskulov;1936;1964;1999;LWR;Industrialiser;Very High;MTurar_Ryskululy_Ryskulov;X
+9510026;Minister of Security;Turar Ryskulov;1936;1964;1999;LWR;Health and Safety;Very High;MTurar_Ryskululy_Ryskulov;X
+9510027;Minister of Armament;Kanysh Satpayev;1936;1964;1999;LE;Resource Industrialist;Very High;MKanysh_Satpayev;X
+9510028;Chief of Air Force;Talgat Begeldinov;1942;1970;1999;SC;Army Aviation Doctrine;Very High;unknownminister;X
+9510029;Chief of Navy;Georgiy Rybin;1936;1970;1999;PA;Hydrographic Service Proponent;Very High;LGeorgy_Nikolaevich_Rybin;X
+9510030;Head of Military Intelligence;Georgiy Rybin;1936;1970;1999;PA;Naval Intelligence Specialist;Very High;LGeorgy_Nikolaevich_Rybin;X
+9510031;Chief of Army;Aleksandr Dutov;1936;1950;1999;PA;Old Cavalry General;Medium;M520014;X
+9510032;Chief of Staff;Bauyrzhan Momyshuly;1948;1970;1999;SC;School of Fire Support;High;LBauyrzhan_Momyshuly;X
+9510033;Chief of Army;Bauyrzhan Momyshuly;1948;1970;1999;SC;Doctrine of Autonomy;High;LBauyrzhan_Momyshuly;X
+9510034;Head of Military Intelligence;Bauyrzhan Momyshuly;1948;1970;1999;SC;Logistics Specialist;High;LBauyrzhan_Momyshuly;X
+9510035;Chief of Staff;Shakir Zheksenbayev;1943;1970;1999;PA;School of Defence;High;LShakir_Dzheksenbaev;X
+9510036;Chief of Army;Shakir Zheksenbayev;1943;1970;1999;PA;Combat Engineering Doctrine;High;LShakir_Dzheksenbaev;X
+9510037;Head of State;Zhusupbek Aymautov;1940;1964;1999;SC;Popular Figurehead;High;MZhusupbek_Aimautov;X
+9510038;Minister of Security;Zhusupbek Aymautov;1936;1964;1999;SC;Media Magnate;High;MZhusupbek_Aimautov;X
+9510039;Head of Government;Mukhamedzhan Tynyshpayev;1920;1949;1999;PA;Silent Workhorse;High;MMukhamedzhan_Tynyshpaev;X
+9510040;Minister of Armament;Mukhamedzhan Tynyshpayev;1920;1949;1999;PA;Construction Magnate;High;MMukhamedzhan_Tynyshpaev;X
+9510041;Head of Government;Smagul Sadvakasov;1945;1970;1999;PA;Political Protege;High;MSmagul_Sadvakasov;X
+9510042;Minister of Armament;Smagul Sadvakasov;1940;1970;1999;PA;Planned Economy Proponent;High;MSmagul_Sadvakasov;X
+9510043;Foreign Minister;Khalel Dosmukhamedov;1920;1953;1999;SC;Ideological Crusader;High;MHalel_Dosmukhamedov;X
+9510044;Minister of Security;Khalel Dosmukhamedov;1920;1953;1999;SC;Health and Safety;High;MHalel_Dosmukhamedov;X
+9510045;Foreign Minister;Validkhan Tanachev;1920;1968;1999;SC;Great Compromiser;High;MValidkhan_Sherapeddinovich_Tanachev;X
+9510046;Minister of Security;Validkhan Tanachev;1920;1968;1999;SC;Silent Lawyer;High;MValidkhan_Sherapeddinovich_Tanachev;X
+9510047;Minister of Armament;Alimkhan Abeuovich Yermekov;1920;1970;1999;SC;Resource Industrialist;High;MAlimkhan_Abeuovich_Ermekov;X
+9510048;Head of Military Intelligence;Alimkhan Abeuovich Yermekov;1920;1970;1999;SC;Industrial Specialist;High;MAlimkhan_Abeuovich_Ermekov;X
+9510049;Chief of Army;Aleksandr N. Vagin;1920;1953;1999;PA;Guns and Butter Doctrine;High;MAlexander_Nikolaevich_Vagin;X
+9510050;Head of Military Intelligence;Aleksandr N. Vagin;1920;1953;1999;PA;Logistics Specialist;High;MAlexander_Nikolaevich_Vagin;X
+9510051;Chief of Air Force;Viktor G. Fodorov;1920;1938;1999;SC;Air Superiority Doctrine;High;LViktor_Georgievich_Fedorov;X

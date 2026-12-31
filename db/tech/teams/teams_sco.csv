@@ -9,3 +9,9 @@ SCO;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 760008;Fort George;T13013;5;1900;2000;centralized_execution;small_unit_tactics;combined_arms_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 760009;Scottish Navy;T13014;4;1900;2000;naval_training;small_taskforce_tactics;centralized_execution;seamanship;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 760010;Banff Air Base;T13015;5;1943;2000;bomber_tactics;fighter_tactics;training;piloting;centralized_execution;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000966;Perry Keene;1;5;1930;2000;bomber_tactics;aircraft_testing;centralized_execution;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000967;Geoffrey Layton;1;4;1942;2000;naval_training;large_taskforce_tactics;centralized_execution;seamanship;carrier_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000968;Richard McCreery;1;7;1941;2000;centralized_execution;small_unit_tactics;combined_arms_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000969;William Sholto Douglas;1;7;1930;2000;fighter_tactics;aircraft_testing;piloting;centralized_execution;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000970;T.L. Bruce-Fraser;1;4;1930;2000;large_taskforce_tactics;seamanship;naval_training;centralized_execution;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000971;W.M. St.George Kirke;1;4;1930;2000;combined_arms_focus;large_unit_tactics;centralized_execution;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

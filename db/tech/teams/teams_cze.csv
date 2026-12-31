@@ -17,3 +17,11 @@ CZE;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 120009;Sergej Vojcechovský;T1108;4;1930;1951;training;small_unit_tactics;combined_arms_focus;decentralized_execution;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 120016;Jan Syrovy;100076;6;1920;2000;centralized_execution;large_unit_tactics;individual_courage;infantry_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 120018;Ludvik Svoboda;T4101;5;1945;2000;small_unit_tactics;decentralized_execution;combined_arms_focus;individual_courage;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000425;Praga továrna létadel;T_CZE_Praga_E51;5;1930;1945;aeronautics;fighter_design;mechanics;technical_efficiency;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000426;Ceske lodenice;T_CZE_Ceske_lodenice;4;1922;2000;naval_engineering;naval_artillery;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000427;Vaclav Holek;T_CZE_Vaclav_Holek;7;1921;1955;artillery;general_equipment;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000428;Ceska Zbrojovka Strakonice;100075;6;1919;2000;artillery;mechanics;general_equipment;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000429;SPOLCHEMIE;T_CZE_SPOLCHEMIE;5;1856;2000;chemistry;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000430;Karel Kutlvasr;T_CZE_Karel_Kutlvasr;5;1932;1950;small_unit_tactics;large_unit_tactics;centralized_execution;individual_courage;infantry_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000431;Ludvik Ocenasek;T_CZE_Ludvik_Ocenasek;3;1929;1945;rocketry;aeronautics;mechanics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000432;Aero Vodochody;T_CZE_Aero;6;1919;1945;aeronautics;fighter_design;bomber_design;munitions;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

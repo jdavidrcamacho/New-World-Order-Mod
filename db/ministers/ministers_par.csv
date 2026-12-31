@@ -102,3 +102,31 @@ PAR;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 200203;Head of State;Alfredo Stroessner Matiauda;1954;1990;2007;FA;Autocratic Charmer;Medium;M42114;X
 200204;Head of State;Andrés Rodriguez;1989;1998;1998;SC;Insignificant Layman;Medium;M200204;X
 200205;Head of Government;Andrés Rodriguez;1989;1998;1998;SC;Naive Optimist;Medium;M200204;X
+9513019;Head of Military Intelligence;Juan Manuel Frutos;1936;1964;1999;SC;Logistics Specialist;Medium;unknownminister;X
+9513020;Head of State;Felix Paiva;1937;1964;1999;SD;Insignificant Layman;High;unknownminister;X
+9513021;Head of Government;Felix Paiva;1937;1964;1999;SD;Smiling Oilman;High;unknownminister;X
+9513022;Foreign Minister;Juan Stefanich;1936;1964;1999;SD;Ideological Crusader;Medium;unknownminister;X
+9513023;Chief of Army;Juan Manuel Frutos;1936;1964;1999;SC;Elastic Defence Doctrine;Medium;unknownminister;X
+9513024;Head of State;Juan Manuel Frutos;1936;1964;1999;SC;Resigned Generalissimo;High;unknownminister;X
+9513025;Head of State;Felipe Molas Lopez;1949;1964;1999;SC;Benevolent Gentleman;High;unknownminister;X
+9513026;Head of Military Intelligence;Felipe Molas Lopez;1946;1964;1999;SC;Technical Specialist;Medium;unknownminister;X
+9513027;Minister of Security;Tomas Romero Pereira;1950;1964;1999;SC;Prince of Terror;Medium;unknownminister;X
+9513028;Head of Government;Juan Manuel Frutos;1936;1964;1999;SC;Old General;High;unknownminister;X
+9513029;Head of State;José Patricio Guggiari;1940;1964;1999;ML;Barking Buffoon;Low;PAR_jose_patricio_guggiari;X
+9513030;Head of Government;José Patricio Guggiari;1940;1964;1999;ML;Flamboyant Tough Guy;Low;PAR_jose_patricio_guggiari;X
+9513031;Head of Government;Rafael Franco;1936;1964;1999;SD;Silent Workhorse;High;unknownminister;X
+9513032;Head of State;Luís Alberto Riart;1936;1964;1999;ML;Die-hard Reformer;Medium;unknownminister;X
+9513033;Head of Government;Luís Alberto Riart;1936;1964;1999;ML;Corporate Suit;Medium;unknownminister;X
+9513034;Head of State;Juan Stefanich;1936;1964;1999;SD;Pig-headed Isolationist;Medium;unknownminister;X
+9513035;Head of Government;Juan Stefanich;1936;1964;1999;SD;Happy Amateur;Medium;unknownminister;X
+9513036;Head of State;Anselmo Jover Peralta;1936;1964;1999;SD;Die-hard Reformer;Low;PAR_anselmo_jover_peralta;X
+9513037;Head of Government;Anselmo Jover Peralta;1936;1964;1999;SD;Ambitious Union Boss;Low;PAR_anselmo_jover_peralta;X
+9513038;Head of State;Tomas Romero Pereira;1950;1964;1999;SC;Stern Imperialist;Medium;unknownminister;X
+9513039;Head of Government;Tomas Romero Pereira;1950;1964;1999;SC;Old Airmarshal;Medium;unknownminister;X
+9513040;Head of State;Carlos Pastore;1936;1964;1999;ML;Die-hard Reformer;Medium;PAR_carlos_pastore;X
+9513041;Head of Government;Carlos Pastore;1936;1964;1999;ML;Silent Workhorse;Medium;PAR_carlos_pastore;X
+9513042;Head of State;Arnaldo Valdovinos;1936;1964;1999;LWR;Insignificant Layman;Medium;PAR_arnaldo_valdovinos;X
+9513043;Head of Government;Arnaldo Valdovinos;1936;1964;1999;LWR;Naive Optimist;Medium;PAR_arnaldo_valdovinos;X
+9513044;Minister of Armament;José Alfredo Bozzano;1936;1964;1999;SL;Administrative Genius;High;PAR_Jose_Bozzano;X
+9513045;Chief of Army;José Alfredo Bozzano;1936;1964;1999;SL;Guns and Butter Doctrine;High;PAR_Jose_Bozzano;X
+9513046;Chief of Navy;José Alfredo Bozzano;1936;1964;1999;SL;Base Control Doctrine;High;PAR_Jose_Bozzano;X

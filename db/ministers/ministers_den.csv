@@ -196,3 +196,110 @@ DEN;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 76226;Head of Military Intelligence;Jens-Peter Bonde;1980;2013;2013;LE;Political Specialist;Very High;unknown;X
 76227;Head of State;H.M. Margrethe II;1972;2013;2013;PA;Popular Figurehead;Very High;DEN1;X
 76228;Head of Government;Otto Katharus Lind;1980;2000;2001;PA;Old General;Very High;DEN10;X
+9505149;Head of State;H.K.M. Christian X;1936;1948;1999;SC;Weary Stiffneck;High;M16001;X
+9505150;Head of Military Intelligence;Ebbe Gørtz;1933;1938;1999;ML;Logistics Specialist;High;L9505;X
+9505151;Chief of Staff;Wilhelm W. Prior;1936;1941;1999;ML;School of Defence;High;L9512;X
+9505152;Chief of Army;Erik With;1931;1939;1999;SC;Decisive Battle Doctrine;High;L9517;X
+9505153;Chief of Navy;Hjalmar Rechnitzer;1932;1940;1999;SL;Indirect Approach Doctrine;High;M16009;X
+9505154;Chief of Air Force;Christian Førslev;1932;1956;1999;SL;Army Aviation Doctrine;High;LChristian_Forslev;X
+9505155;Head of Military Intelligence;Harald Petersen;1936;1964;1999;SC;Political Specialist;Very High;unknownminister;X
+9505156;Foreign Minister;Henrik Kauffmann;1936;1951;1999;SC;The Cloak N Dagger Schemer;High;unknownminister;X
+9505157;Head of Government;Christmas Moller;1936;1964;1999;SC;Flamboyant Tough Guy;High;kai_christmol;X
+9505158;Head of Government;Thomas Madsen-Mygdal;1936;1964;1999;ML;Silent Workhorse;High;kia_thomad;X
+9505159;Head of Government;Peter Munch;1936;1964;1999;SL;Silent Workhorse;High;kai_petrmunc;X
+9505160;Head of Government;Vilhelm Fibiger;1944;1964;1999;SC;Naive Optimist;High;kai_vilhfib;X
+9505161;Head of Government;Jorgen Jorgensen;1944;1964;1999;SL;Happy Amateur;High;kai_jorgjorg;X
+9505162;Head of State;H.K.M. Vilhelm Frederik II;1936;1965;1999;FA;German Aristocrat;High;MFrederik_Schleswig-Holstein-Sonderburg-Glucksburg;X
+9505163;Head of Government;Ole Bjorn Kraft;1942;1964;1999;SC;Smiling Oilman;High;unknownminister;X
+9505164;Foreign Minister;Ole Bjorn Kraft;1936;1964;1999;SC;Great Compromiser;Medium;unknownminister;X
+9505165;Foreign Minister;Otto Carl Mohr;1936;1964;1999;SL;Ideological Crusader;High;unknownminister;X
+9505166;Foreign Minister;Ib Norlund;1945;1964;1999;ST;Iron Fisted Brute;High;unknownminister;X
+9505167;Minister of Armament;Hans Peter Hansen;1936;1937;1999;SL;Administrative Genius;High;M16061;X
+9505168;Minister of Armament;Soren Brorsen;1936;1964;1999;SC;Theoretical Scientist;High;unknownminister;X
+9505169;Minister of Armament;Ole Bjorn Kraft;1945;1964;1999;SC;Resource Industrialist;Medium;unknownminister;X
+9505170;Minister of Armament;Jorgen Sehested;1938;1964;1999;NS;Infantry Proponent;High;unknownminister;X
+9505171;Minister of Armament;C.V. Bramsnæs;1924;1954;1999;SD;Balanced Budget Economy;High;M16069;X
+9505172;Minister of Security;J.C. Jorgensen;1945;1964;1999;SL;Man of the People;High;unknownminister;X
+9505173;Minister of Security;Borge Houmann;1938;1964;1999;LWR;Efficient Sociopath;High;unknownminister;X
+9505174;Head of Military Intelligence;Ejnar Warum;1942;1964;1999;SD;Dismal Enigma;Very High;unknownminister;X
+9505175;Head of Military Intelligence;Hans M. Lunding;1950;1964;1999;ML;Logistics Specialist;High;M16090;X
+9505176;Head of Military Intelligence;Einar Nordentoft;1938;1961;1999;SL;Logistics Specialist;High;LEinar_Mygdal_Nordentoft;X
+9505177;Chief of Staff;Hans A. Rolsted;1938;1949;1999;SL;School of Fire Support;High;L9513;X
+9505178;Chief of Staff;Christian P. Kryssing;1939;1956;1999;FA;School of Fire Support;High;L9509;X
+9505179;Chief of Army;Wilhelm W. Prior;1939;1941;1999;ML;Elastic Defence Doctrine;High;L9512;X
+9505180;Chief of Army;F. von Schalburg;1938;1964;1999;NS;Guns and Butter Doctrine;Low;unknownminister;X
+9505181;Chief of Army;Borge Thing;1938;1964;1999;LWR;Elastic Defence Doctrine;High;unknownminister;X
+9505182;Chief of Navy;Emmanuel Briand de Crèvecoeur;1932;1947;1999;SC;Coastal Defence Doctrine;High;L9518;X
+9505183;Minister of Armament;Hjalmar Rechnitzer;1932;1940;1999;SL;Submarine Proponent;High;M16009;X
+9505184;Chief of Navy;Victor Lorck;1925;1938;1999;SC;Decisive Naval Battle Doctrine;High;LVictor_Lorentz_Lorck;X
+9505185;Chief of Air Force;Kurt Ramberg;1955;1970;1999;SL;Tactical Aviation Doctrine;High;LKurt_Rudolph_Ramberg;X
+9505186;Chief of Air Force;Kaj Birksted;1948;1970;1999;SL;Air Superiority Doctrine;High;L9525;X
+9505187;Chief of Air Force;Torben P.A. Ørum;1940;1965;1999;ML;Aviation Organizer;High;L9530;X
+9505188;Chief of Air Force;Tage Andersen;1948;1964;1999;ML;Tactical Aviation Doctrine;High;L9524;X
+9505189;Head of State;H.K.M. Christian X;1936;1948;1999;PA;Weary Stiffneck;High;M16001;X
+9505190;Head of State;H.K.M. Frederik IX;1947;1970;1999;SD;Popular Figurehead;High;M16138;X
+9505191;Head of State;H.K.M. Frederik IX;1947;1970;1999;ML;Popular Figurehead;High;M16138;X
+9505192;Minister of Security;Aksel Moller;1950;1964;1999;SC;Silent Lawyer;High;unknownminister;X
+9505193;Minister of Security;Johannes Kjerboll;1953;1964;1999;SD;Crime Fighter;High;unknownminister;X
+9505194;Head of State;Christian Eli Christensen;1936;1964;1999;LE;Powerhungry Demagogue;High;KREli;X
+9505195;Head of Government;Halfdan Rasmussen;1936;1964;1999;LE;Happy Amateur;High;KRHalfdan;X
+9505196;Foreign Minister;Martin Andersen Nexø;1936;1964;1999;LE;Ideological Crusader;High;KRNexo;X
+9505197;Minister of Security;Hans Scherfig;1936;1964;1999;LE;Man of the People;High;KRScherfig;X
+9505198;Chief of Staff;Christian Eli Christensen;1936;1964;1999;LE;School of Mass Combat;High;KREli;X
+9505199;Minister of Armament;Poul Gissemann;1936;1964;1999;LE;Industrialiser;High;KRGissemand;X
+9505200;Head of Military Intelligence;Asger Jorn;1936;1964;1999;LE;Dismal Enigma;High;KRJorn;X
+9505201;Chief of Air Force;Andreas Fritzner;1936;1964;1999;LE;Vertical Envelopment Doctrine;High;KRFritzner;X
+9505202;Chief of Army;Thøger Thøgersen;1936;1964;1999;LE;Elastic Defence Doctrine;High;KRThøger;X
+9505203;Chief of Navy;Richard Jensen;1936;1970;1999;LE;Base Control Doctrine;Very High;KRJensen;X
+9505204;Foreign Minister;Kristian Knudtzon;1939;1958;1999;SL;General Staffer;High;L9508;X
+9505205;Foreign Minister;Otto Blixenkrone-Møller;1956;1970;1999;ML;General Staffer;High;LOtto_Blixenkrone-Moller;X
+9505206;Minister of Armament;Charles Henry Rye;1930;1941;1999;SL;Artillery Proponent;High;MCharles_Henry_Rye;X
+9505207;Minister of Armament;Tage Hansen;1949;1966;1999;SL;Motorisation Proponent;High;MTage_Hansen;X
+9505208;Minister of Armament;Johan Daniel Stemann;1932;1957;1999;ML;Military Entrepreneur;High;MJohan_Daniel_Stemann;X
+9505209;Head of Military Intelligence;Poul Adam Mørch;1935;1963;1999;SL;Naval Intelligence Specialist;High;LPoul_Adam_Morch;X
+9505210;Head of Military Intelligence;Holger Johan Bahnsen;1951;1966;1999;SL;Technical Specialist;High;LHolger_Johan_Bahnsen;X
+9505211;Head of Military Intelligence;Ole Brinck-Lund;1960;1970;1999;SL;Naval Intelligence Specialist;High;LOle_Brinck-Lund;X
+9505212;Head of Military Intelligence;Christian Vegger;1961;1970;1999;SL;Logistics Specialist;High;LAnders_Christian_Bugge_Vegger;X
+9505213;Chief of Staff;Carl Jacobsen;1934;1943;1999;SL;School of Mass Combat;High;LCarl_Jacobsen;X
+9505214;Chief of Army;Carl Jacobsen;1934;1943;1999;SL;Elastic Defence Doctrine;High;LCarl_Jacobsen;X
+9505215;Chief of Staff;Erik C.V. Møller;1946;1961;1999;SL;School of Fire Support;High;LErik_CV_Moller;X
+9505216;Chief of Army;Erik C.V. Møller;1951;1961;1999;SL;Static Defence Doctrine;High;LErik_CV_Moller;X
+9505217;Chief of Staff;Einar Nordentoft;1950;1961;1999;SL;School of Psychology;High;LEinar_Mygdal_Nordentoft;X
+9505218;Chief of Staff;Erik Leschly;1936;1945;1999;ML;School of Manoeuvre;High;LErik_Leschly;X
+9505219;Chief of Army;Erik Leschly;1936;1945;1999;ML;Old Cavalry General;High;LErik_Leschly;X
+9505220;Chief of Staff;Erik baron Bille-Brahe;1936;1944;1999;SC;School of Fire Support;High;LErik_baron_Bille-Brahe;X
+9505221;Chief of Staff;Paul Louis Ramm;1936;1947;1999;SC;School of Defence;High;LPaul_Louis_Ramm;X
+9505222;Chief of Army;Paul Louis Ramm;1936;1947;1999;SC;Static Defence Doctrine;High;LPaul_Louis_Ramm;X
+9505223;Minister of Armament;Paul Louis Ramm;1936;1947;1999;SC;Air to Ground Proponent;High;LPaul_Louis_Ramm;X
+9505224;Chief of Staff;Svend Erik Johnstad-Møller;1948;1959;1999;SC;School of Mass Combat;High;LSvend_Erik_Johnstad-Moller;X
+9505225;Chief of Army;Svend Erik Johnstad-Møller;1951;1959;1999;SC;Elastic Defence Doctrine;High;LSvend_Erik_Johnstad-Moller;X
+9505226;Chief of Staff;Erik Kragh;1951;1966;1999;SC;School of Psychology;High;LErik_Kragh;X
+9505227;Chief of Staff;Svend Schjødt-Eriksen;1951;1970;1999;SC;School of Fire Support;High;unknownminister;X
+9505228;Chief of Air Force;Svend Schjødt-Eriksen;1951;1970;1999;SC;Air Defence Doctrine;High;unknownminister;X
+9505229;Chief of Army;Aage Falking;1936;1951;1999;SL;Guns and Butter Doctrine;High;MAage_Falking;X
+9505230;Chief of Army;Dietrich Anselmo Wieth-Knudsen;1956;1970;1999;SL;Combat Engineering Doctrine;High;LDietrich_Anselmo_Wieth-Knudsen;X
+9505231;Chief of Army;Vagn Bennike;1943;1953;1999;ML;Combat Engineering Doctrine;High;L9502;X
+9505232;Chief of Army;Niels Erik Leschly;1955;1970;1999;ML;Armoured Spearhead Doctrine;High;LNiels_Erik_Leschly;X
+9505233;Chief of Army;Carl Viggo Hjalf;1957;1965;1999;SC;Decisive Battle Doctrine;High;unknownminister;X
+9505234;Chief of Army;Christian P. Kryssing;1943;1956;1999;FA;Innovative Artillery Officer;High;L9509;X
+9505235;Chief of Navy;Carl Henrik Axel Madsen;1952;1963;1999;SD;Coastal Defence Doctrine;High;MCarl_Henrik_Axel_Madsen;X
+9505236;Chief of Navy;Aage Linde;1958;1969;1999;SD;Indirect Approach Doctrine;High;LAage_Linde;X
+9505237;Chief of Navy;Paul Ipsen;1937;1949;1999;SL;Coastal Defence Doctrine;High;LPaul_Ipsen;X
+9505238;Chief of Navy;Peder Carl Sophus Jensen;1933;1956;1999;SL;Hydrographic Service Proponent;High;MPeder_Carl_Sophus_Jensen;X
+9505239;Chief of Navy;Kai Hammerich;1939;1958;1999;SL;Merchant Navy Focus;High;LKai_Hammerich;X
+9505240;Chief of Navy;Hans Alfred Nyholm;1948;1963;1999;SL;Indirect Approach Doctrine;High;LHans_Alfred_Nyholm;X
+9505241;Chief of Navy;Kaj Lundsteen;1949;1963;1999;SL;Coastal Defence Doctrine;High;LKaj_Lundsteen;X
+9505242;Chief of Navy;Sven Støckel Thostrup;1962;1970;1999;SL;Decisive Naval Battle Doctrine;High;LSven_Stockel_Thostrup;X
+9505243;Chief of Navy;Knud Krieger von Lowzow;1940;1948;1999;ML;Indirect Approach Doctrine;High;LKnud_Krieger_vonLowzow;X
+9505244;Chief of Navy;J.A. Kørbing;1939;1964;1999;ML;Merchant Navy Focus;High;MJohannes_Alfred_Korbing;X
+9505245;Chief of Navy;Erhard Qvistgaard;1950;1963;1999;ML;Power Projection Doctrine;High;LEJC_Qvistgaard;X
+9505246;Foreign Minister;Erhard Qvistgaard;1950;1963;1999;ML;Great Compromiser;High;LEJC_Qvistgaard;X
+9505247;Chief of Navy;Svend Pontoppidan;1951;1965;1999;ML;Indirect Approach Doctrine;High;L9520;X
+9505248;Chief of Navy;Svend Koefoed Wodschow;1941;1959;1999;FA;Decisive Naval Battle Doctrine;High;LSvend_Koefoed_Wodschow;X
+9505249;Chief of Air Force;Aage Højland Christensen;1952;1967;1999;SD;Air Defence Doctrine;High;LAage_Hojland_Christensen;X
+9505250;Chief of Air Force;Poul Zigler;1957;1970;1999;SD;Naval Aviation Doctrine;High;LPoul_Zigler;X
+9505251;Chief of Air Force;Asger Grandjean;1925;1948;1999;SL;Naval Aviation Doctrine;High;LAsger_Emil_Valdemar_Grandjean;X
+9505252;Minister of Armament;Asger Grandjean;1925;1948;1999;SL;Air to Sea Proponent;High;LAsger_Emil_Valdemar_Grandjean;X
+9505253;Chief of Air Force;Povl Scheibel;1941;1958;1999;ML;Naval Aviation Doctrine;High;LPovl_Scheibel;X
+9505254;Chief of Air Force;Erik Rasmussen;1950;1968;1999;ML;Naval Aviation Doctrine;High;LErik_Rasmussen;X
+9505255;Minister of Armament;Erik With;1931;1939;1999;SC;Reformer;High;L9517;X

@@ -6,3 +6,15 @@ AFG;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 155005;Opium Growing and Trade;100003;1;1890;1930;industrial_engineering;chemistry;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 155006;Amanullah Khan;100071;3;1901;1919;individual_courage;training;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 1550000;KHAD;T1550007;2;1978;2005;rt_user_2;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000200;Afghan Air Force;T12510;2;1924;1947;piloting;aeronautics;aircraft_testing;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000201;Kurt Wagner;T_AFG_Kurt_Albert_Wagner;2;1920;1950;small_taskforce_tactics;naval_training;seamanship;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000202;Quetta Cadet College;Quettatech;2;1930;2000;mountain_training;small_unit_tactics;decentralized_execution;artillery;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000203;Kabul Arsenal;T_AFG_Mashin_Khana;2;1879;2000;artillery;mechanics;general_equipment;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000204;Siemens Afghanistan;100000;3;1937;2000;electronics;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000205;Shah Wali Khan;T_AFG_Shah_Wali_Khan;2;1929;1950;small_unit_tactics;large_unit_tactics;centralized_execution;maneuver_tactics;cavalry_tactics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000206;German-Afghan Industrial Co.;100000;3;1930;2000;mechanics;chemistry;management;industrial_engineering;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000207;Kabul University;T_AFG_Kabul_University;2;1932;2000;medicine;training;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000208;Oskar von Niedermayer;T_AFG_Oskar_von_Niedermayer;3;1920;1950;small_unit_tactics;decentralized_execution;individual_courage;infantry_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000209;Habibia High School;Habibia_High_SchoolT;2;1903;2000;mathematics;mechanics;chemistry;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1550001;Oskar Niedermayer;afg_niedermayer;5;1914;1950;artillery;training;general_equipment;combined_arms_focus;centralized_execution;individual_courage;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1550002;German Advisors;afg_german_advisors;4;1914;2000;management;technical_efficiency;industrial_engineering;mechanics;chemistry;medicine;;;;;;;;;;;;;;;;;;;;;;;;;;;x

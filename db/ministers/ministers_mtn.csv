@@ -101,3 +101,45 @@ MTN;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 390127;Head of Government;Milo Djukanovic;1991;2020;2020;SD;Naive Optimist;Medium;MTN1;X
 390128;Head of State;Milo Djukanovic;1985;2020;2020;SD;Autocratic Charmer;Very High;MTN1;X
 390129;Head of Government;Filip Vujanovic;1985;2020;2020;SD;Political Protege;Very High;MTN2;X
+9512103;Head of Government;Sekula Drljevic;1936;1964;1999;PA;Naive Optimist;High;MTN-KR_Sekula_Drljevic;X
+9512104;Foreign Minister;Sekula Drljevic;1936;1964;1999;PA;Ideological Crusader;High;MTN-KR_Sekula_Drljevic;X
+9512105;Minister of Security;Mihailo Ivanovic;1936;1964;1999;PA;Silent Lawyer;High;MTN-KR_Mihajlo_Ivanovic;X
+9512106;Head of Military Intelligence;Savo Raspopovic;1936;1964;1999;PA;Logistics Specialist;High;MTN-KR_Savo_raspopovic;X
+9512107;Chief of Staff;Krsto Popovic;1936;1964;1999;PA;School of Defence;High;MTN-KR_Krsto_Zrnov_Popovic;X
+9512108;Chief of Army;Mitar Martinovic;1936;1964;1999;PA;Static Defence Doctrine;High;M544009;X
+9512109;Chief of Navy;Mitar Martinovic;1936;1964;1999;PA;Base Control Doctrine;High;M544009;X
+9512110;Chief of Air Force;Mirko Lalatovic;1936;1964;1999;PA;Air Superiority Doctrine;High;MTN-KR_Mirko_Lalatovic;X
+9512111;Head of State;Nj.K.V. Danilo I Petrovic-Njegos;1936;1964;1999;SC;Popular Figurehead;High;M544011;X
+9512112;Head of State;Ivan Milutinovic;1936;1964;1999;LE;Die-hard Reformer;High;MTN-KR_Ivan_Milutinovic;X
+9512113;Head of Government;Jovan Plamenac;1936;1964;1999;PA;Backroom Backstabber;High;MTN-KR_jovan_plamenac;X
+9512114;Head of Government;Blazo Jovanovic;1936;1964;1999;LE;Ambitious Union Boss;High;MTN-KR_Jovanovic_Blazo;X
+9512115;Head of Government;Andrija Radovic;1936;1964;1999;SC;Silent Workhorse;High;MTN-KR_Andrija_Radovic;X
+9512116;Foreign Minister;Andrija Radovic;1936;1964;1999;SC;Apologetic Clerk;High;MTN-KR_Andrija_Radovic;X
+9512117;Foreign Minister;Milovan Djilas;1936;1964;1999;LE;Ideological Crusader;High;MTN_KR-Milovan_Djilas;X
+9512118;Minister of Armament;Lazar Mijuskovic;1936;1964;1999;PA;Resource Industrialist;High;MTN-KR_Lazar_Mijuskovic;X
+9512119;Minister of Armament;Mirko Mijuskovic;1936;1964;1999;SC;Resource Industrialist;High;MTN-KR_Mirko_Mijuskovic;X
+9512120;Minister of Armament;Jefto Scepanovic;1936;1964;1999;LE;Resource Industrialist;High;MTN-KR_Jefto_Scepanovic_Cajo;X
+9512121;Minister of Security;Krsto Popovic;1936;1964;1999;PA;Crime Fighter;High;MTN-KR_Krsto_Zrnov_Popovic;X
+9512122;Minister of Security;Savo Vuletic;1936;1964;1999;SC;Silent Lawyer;High;MTN-KR_Savo_Vuletic;X
+9512123;Minister of Security;Jovo Kapicic;1945;1964;1999;LE;Efficient Sociopath;High;MTN-KR_Kapicic_Jovo;X
+9512124;Head of Military Intelligence;Mirko Lalatovic;1936;1964;1999;PA;Technical Specialist;High;MTN-KR_Mirko_Lalatovic;X
+9512125;Head of Military Intelligence;Svetozar Vukmanovic;1936;1964;1999;LE;Political Specialist;High;MTN-KR_Svetozar_Vukmanovic;X
+9512126;Chief of Staff;Pavle Djurisic;1936;1964;1999;PA;School of Mass Combat;High;MTN-KR_Pavle_Djurisic;X
+9512127;Chief of Staff;Peko Dapcevic;1936;1964;1999;LE;School of Mass Combat;High;MTN-KR_peko_dapcevic;X
+9512128;Chief of Army;Milo Matanovic;1936;1964;1999;PA;Guns and Butter Doctrine;High;MTN-KR_Milo_Matanovic;X
+9512129;Chief of Army;Sava Kovacevic;1936;1964;1999;LE;Decisive Battle Doctrine;High;MTN-KR_Sava_Kovacevic;X
+9512130;Chief of Navy;Milo Matanovic;1936;1964;1999;PA;Indirect Approach Doctrine;High;MTN-KR_Milo_Matanovic;X
+9512131;Chief of Navy;Pero Popivoda;1936;1964;1999;LE;Indirect Approach Doctrine;High;MTN-KR_Pero_Popivoda;X
+9512132;Chief of Air Force;Zaharije Ostojic;1936;1964;1999;PA;Army Aviation Doctrine;High;MTN-KR_Zaharije_Ostojic;X
+9512133;Chief of Air Force;Bozo Lazarevic;1936;1964;1999;LE;Army Aviation Doctrine;High;MTN-KR_Lazarevic_Bozo;X
+9512134;Head of State;Nj.K.V. Mihailo I Petrovic-Njegos;1936;1964;1999;SC;Popular Figurehead;High;michaelpetronje kai;X
+9512135;Head of State;Nj.K.V. Danilo I Petrovic-Njegos;1936;1964;1999;PA;Autocratic Charmer;High;M544011;X
+9512136;Head of State;Nj.K.V. Mihailo I Petrovic-Njegos;1936;1964;1999;PA;Autocratic Charmer;High;michaelpetronje kai;X
+9512137;Foreign Minister;Jovan Plamenac;1936;1964;1999;PA;Iron Fisted Brute;High;MTN-KR_jovan_plamenac;X
+9512138;Minister of Armament;Andrija Radovic;1936;1964;1999;SC;Infantry Proponent;High;MTN-KR_Andrija_Radovic;X
+9512139;Minister of Armament;Sekula Drljevic;1936;1964;1999;PA;Military Entrepreneur;High;MTN-KR_Sekula_Drljevic;X
+9512140;Minister of Armament;Svetozar Vukmanovic;1936;1964;1999;LE;Infantry Proponent;High;MTN-KR_Svetozar_Vukmanovic;X
+9512141;Minister of Security;Blazo Jovanovic;1936;1964;1999;LE;Silent Lawyer;High;MTN-KR_Jovanovic_Blazo;X
+9512142;Chief of Staff;Bajo Stanisic;1936;1964;1999;PA;School of Defence;High;MTN-KR_bajo_stanisic;X
+9512143;Chief of Navy;Radomir Vesovic;1936;1964;1999;PA;Indirect Approach Doctrine;High;MTN-KR_Radomir_Vesovic;X
+9512144;Minister of Security;Risto Popovic;1936;1964;1999;PA;Crime Fighter;High;MTN-KR_Risto_Popovic;X

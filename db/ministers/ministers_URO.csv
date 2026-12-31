@@ -1,4 +1,11 @@
-UTO;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Personality;Loyalty;Picturename;X
-9200001;Head of State;Sir Glyn Jones;1963;1993;1993;SC;Barking Buffoon;Low;M9200001;X
-9200002;Head of Government;Hastings Kamuzu Banda;1963;1998;1998;PA;Old Airmarshal;High;M9200002;X
-9200003;Head of State;Hastings Kamuzu Banda;1966;1998;1998;PA;Die-Hard Reformer;Medium;M9200002;X
+URO;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Personality;Loyalty;Picturename;X
+1591201;Head of State;Hastings Banda;1933;1999;1999;SC;benevolent gentleman;High;L552000;X
+1591202;Head of Government;Orton Chirwa;1933;1999;1999;SC;silent workhorse;High;L1004;X
+1591203;Foreign Minister;Kanyama Chiume;1933;1999;1999;SC;great compromiser;High;M552021;X
+1591204;Minister of Armament;Aleke Banda;1933;1999;1999;SC;administrative genius;High;L552003;X
+1591205;Minister of Security;Rose Chibambo;1933;1999;1999;SC;man of the people;High;L1021;X
+1591206;Head of Military Intelligence;Henry Chipembere;1933;1999;1999;SC;technical specialist;High;L1046;X
+1591207;Chief of Staff;Dunduzu Chisiza;1933;1999;1999;SC;school of defence;High;L1097;X
+1591208;Chief of Army;Yatuta Chisiza;1933;1999;1999;SC;decisive battle doctrine;High;L1104;X
+1591209;Chief of Navy;Gwanda Chakuamba;1933;1999;1999;SC;open seas doctrine;High;L552008;X
+1591210;Chief of Air Force;Bakili Muluzi;1933;1999;1999;SC;air superiority doctrine;High;M552023;X

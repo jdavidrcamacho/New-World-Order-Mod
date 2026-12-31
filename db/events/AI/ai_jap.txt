@@ -58,7 +58,7 @@ event = {
 deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
-		command = { type = ai which = "switch/JAP_China.ai" }
+		command = { type = ai which = "switch/jap_china.ai" }
 	}
 }
 ################
@@ -88,7 +88,7 @@ event = {
 deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
-		command = { type = ai which = "switch/JAP_Backoff.ai" }
+		command = { type = ai which = "switch/jap_backoff.ai" }
 	}
 }
 ################
@@ -117,7 +117,7 @@ event = {
 deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
-		command = { type = ai which = "switch/JAP_Backoff.ai" }
+		command = { type = ai which = "switch/jap_backoff.ai" }
 	}
 }
 ################
@@ -226,7 +226,7 @@ deathdate = { day = 29 month = december year = 1999 }
 	action_a = {
 		command = { type = local_setflag which = ChinaBackoff }
 		command = { type = local_clrflag which = ChinaBackoffSiam }
-		command = { type = ai which = "switch/JAP_Backoff2.ai" }
+		command = { type = ai which = "switch/jap_backoff2.ai" }
 	}
 }
 ################
@@ -311,7 +311,7 @@ deathdate = { day = 29 month = december year = 1999 }
 	action_a = {
 		command = { type = local_clrflag which = ChinaBackoff }
 		command = { type = local_clrflag which = ChinaBackoffSiam }
-		command = { type = ai which = "switch/JAP_Backoff_Remove.ai" }
+		command = { type = ai which = "switch/jap_backoff_remove.ai" }
 	}
 }
 ################
@@ -688,7 +688,7 @@ deathdate = { day = 29 month = december year = 1999 }
 		command = { type = local_clrflag which = ChinaCenter }
 		command = { type = local_setflag which = ChinaSouth }
 		command = { type = local_clrflag which = ChinaNorth }
-		command = { type = ai which = "switch/JAP_China_South.ai" }
+		command = { type = ai which = "switch/jap_china_south.ai" }
 	}
 }
 ################
@@ -1131,7 +1131,7 @@ deathdate = { day = 29 month = december year = 1999 }
 		command = { type = local_clrflag which = JAPInvadeNEPacific }
 		command = { type = local_clrflag which = JAPInvadeNewGuinea }
 		command = { type = local_clrflag which = JAPStandardPacific }
-		command = { type = ai which = "switch/JAP_Naval_NEI.ai" }
+		command = { type = ai which = "switch/jap_naval_nei.ai" }
 	}
 }
 ################
@@ -1251,7 +1251,7 @@ deathdate = { day = 29 month = december year = 1999 }
 		command = { type = local_setflag which = JAPInvadeNEPacific }
 		command = { type = local_clrflag which = JAPInvadeNewGuinea }
 		command = { type = local_clrflag which = JAPStandardPacific }
-		command = { type = ai which = "switch/JAP_Naval_NEPacific.ai" }
+		command = { type = ai which = "switch/jap_naval_nepacific.ai" }
 	}
 }
 ################
@@ -1395,7 +1395,7 @@ deathdate = { day = 29 month = december year = 1999 }
 		command = { type = local_clrflag which = JAPInvadeNEPacific }
 		command = { type = local_setflag which = JAPInvadeNewGuinea }
 		command = { type = local_clrflag which = JAPStandardPacific }
-		command = { type = ai which = "switch/JAP_Naval_NewGuinea.ai" }
+		command = { type = ai which = "switch/jap_naval_newguinea.ai" }
 	}
 }
 ################
@@ -1599,7 +1599,7 @@ deathdate = { day = 29 month = december year = 1999 }
 	action_a = {
 		command = { type = local_setflag which = JAPBuildStandard }
 		command = { type = local_clrflag which = JAPBuildLand }
-		command = { type = ai which = "switch/JAP_Build_Standard.ai" }
+		command = { type = ai which = "switch/jap_build_standard.ai" }
 	}
 }
 ################
@@ -1652,7 +1652,7 @@ deathdate = { day = 29 month = december year = 1999 }
 	action_a = {
 		command = { type = local_clrflag which = JAPBuildStandard }
 		command = { type = local_setflag which = JAPBuildLand }
-		command = { type = ai which = "switch/JAP_Build_Land.ai" }
+		command = { type = ai which = "switch/jap_build_land.ai" }
 	}
 }
 ################
@@ -1839,7 +1839,7 @@ deathdate = { day = 29 month = december year = 1999 }
 
 	action_a = {
 		command = { type = local_setflag which = ChinaBackoffSiam }
-		command = { type = ai which = "switch/JAP_Backoff2_Siam.ai" }
+		command = { type = ai which = "switch/jap_backoff2_siam.ai" }
 	}
 }
 ################

@@ -36,3 +36,43 @@ BRU;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 335102;Head of State;H.M. Omar Ali Saifuddien III;1950;1987;1987;PA;Benevolent Gentleman;Medium;M335101;X
 335103;Head of Government;H.M. Hassanal Bolkiah;1950;2020;2020;PA;Political Protege;Medium;M335103;X
 335104;Head of State;H.M. Hassanal Bolkiah;1967;2020;2020;PA;Benevolent Gentleman;Medium;M335103;X
+9501569;Head of State;Ho Chi Minh;1936;1964;1999;LE;Ruthless Powermonger;High;Ho_Chi_Minh;x
+9501570;Head of Government;Truong Tchin;1936;1964;1999;LE;Backroom Backstabber;High;M542019;x
+9501571;Foreign Minister;Pham Van Dong;1936;1964;1999;LE;Ideological Crusader;High;unknownminister;x
+9501572;Minister of Armament;Le Duan;1936;1964;1999;LE;Military Entrepreneur;Medium;unknownminister;x
+9501573;Minister of Security;The Lu;1936;1964;1999;LE;Silent Lawyer;Medium;unknownminister;x
+9501574;Head of Military Intelligence;Phan Huy Quat;1936;1964;1999;LE;Political Specialist;Medium;unknownminister;x
+9501575;Chief of Staff;Vo Nguyen Giap;1936;1964;1999;LE;School of Psychology;Medium;unknownminister;x
+9501576;Chief of Army;Ho Chi Minh;1936;1964;1999;LE;Guns and Butter Doctrine;Medium;Ho_Chi_Minh;x
+9501577;Chief of Navy;Thrang Tun Doc;1936;1964;1999;LE;Power Projection Doctrine;Medium;unknownminister;x
+9501578;Chief of Air Force;Nguyen Huu Tho;1936;1964;1999;LE;Air Superiority Doctrine;Medium;unknownminister;x
+9501579;Head of State;Pol Pot;1950;1964;1999;ST;Powerhungry Demagogue;High;unknownminister;x
+9501580;Head of State;Souphanou Vong;1936;1964;1999;LWR;Die-hard Reformer;High;unknownminister;x
+9501581;Head of State;H.M. Sisowath Monivong;1936;1964;1999;SD;Benevolent Gentleman;High;unknownminister;x
+9501582;Head of Government;Khieu Samphan;1936;1964;1999;ST;Smiling Oilman;High;unknownminister;x
+9501583;Head of Government;Khambulatom Oomau;1936;1964;1999;LWR;Happy Amateur;High;unknownminister;x
+9501584;Head of Government;H.R.H. Norodom Sihanouk;1936;1964;1999;SD;Old Admiral;High;unknownminister;x
+9501585;Foreign Minister;Leng Sary;1936;1964;1999;ST;The Cloak N Dagger Schemer;High;unknownminister;x
+9501586;Foreign Minister;Phomvihanh Kaysone;1936;1964;1999;LWR;Iron Fisted Brute;High;unknownminister;x
+9501587;Foreign Minister;Sisowath Monipong;1936;1964;1999;SD;Great Compromiser;High;unknownminister;x
+9501588;Minister of Armament;Nuon Chea;1936;1964;1999;ST;Corrupt Kleptocrat;Medium;unknownminister;x
+9501589;Minister of Armament;Boun Oum;1936;1964;1999;LWR;Infantry Proponent;High;unknownminister;x
+9501590;Minister of Armament;Sisowath Monireth;1936;1964;1999;SD;Tank Proponent;Medium;unknownminister;x
+9501591;Minister of Security;Pol Pot;1950;1964;1999;ST;Efficient Sociopath;Medium;unknownminister;x
+9501592;Minister of Security;Phomvihanh Kaysone;1936;1964;1999;LWR;Prince of Terror;Medium;unknownminister;x
+9501593;Minister of Security;Sisowath Youtevong;1936;1964;1999;SD;Compassionate Gentleman;Medium;unknownminister;x
+9501594;Head of Military Intelligence;Khambulatom Oomau;1936;1964;1999;LWR;Technical Specialist;Medium;unknownminister;x
+9501595;Head of Military Intelligence;Son Ngoc Thanh;1936;1964;1999;SD;Industrial Specialist;Medium;unknownminister;x
+9501596;Chief of Staff;Phichith Douangchai;1936;1964;1999;LWR;School of Defence;Medium;unknownminister;x
+9501597;Chief of Staff;Norodom Sihanouk;1936;1964;1999;SD;School of Manoeuvre;Medium;unknownminister;x
+9501598;Chief of Army;Son Sen;1936;1964;1999;ST;Guns and Butter Doctrine;Medium;unknownminister;x
+9501599;Chief of Army;Vang Pao;1936;1964;1999;LWR;Static Defence Doctrine;Medium;unknownminister;x
+9501600;Chief of Army;Sisowath Monireth;1936;1964;1999;SD;Decisive Battle Doctrine;High;unknownminister;x
+9501601;Chief of Navy;You Hok Kry;1936;1964;1999;ST;Base Control Doctrine;Medium;unknownminister;x
+9501602;Chief of Navy;H.R.H. Souphanou Vong;1936;1964;1999;LWR;Open Seas Doctrine;Medium;unknownminister;x
+9501603;Chief of Navy;Lon Nol;1936;1964;1999;SD;Decisive Naval Battle Doctrine;Medium;unknownminister;x
+9501604;Chief of Air Force;Vang Pao;1936;1964;1999;LWR;Army Aviation Doctrine;Medium;unknownminister;x
+9501605;Chief of Air Force;Chai Saing Yun;1936;1964;1999;SD;Naval Aviation Doctrine;Medium;unknownminister;x
+9501606;Head of Military Intelligence;Le Thanh;1941;1964;1999;LE;Industrial Specialist;Medium;unknownminister;x
+9501607;Chief of Army;Vo Nguyen Giap;1942;1964;1999;LE;Elastic Defence Doctrine;Medium;unknownminister;x
+9501608;Chief of Staff;Van Tien Dung;1942;1964;1999;LE;School of Fire Support;Medium;unknownminister;x

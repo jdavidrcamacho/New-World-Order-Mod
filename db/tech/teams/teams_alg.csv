@@ -8,3 +8,7 @@ ALG;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 450007;Algerian Air Force;T9208;3;1900;2000;fighter_tactics;piloting;centralized_execution;bomber_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 450008;Compagnie française des pétroles;T9209;5;1957;2000;industrial_engineering;chemistry;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 4500001;DRS;T4500001;4;1954;2013;rt_user_2;training;individual_courage;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000216;Trans Sahara Railways;T4500001;2;1930;2000;mechanics;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000217;Akhemuk ag Ihemma;Kaiserreich Tuaregtech2;2;1930;1950;large_unit_tactics;centralized_execution;individual_courage;infantry_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000218;Sankore Madrasah University;T4500001;1;1930;2000;mathematics;mechanics;chemistry;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000219;Rabnala Oult Lekal;Kaiserreich Tuaregtech1;3;1930;2000;small_unit_tactics;decentralized_execution;individual_courage;combined_arms_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

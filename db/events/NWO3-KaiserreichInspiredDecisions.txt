@@ -1,0 +1,584 @@
+##### Kaiserreich-inspired portable decisions
+# These decisions adapt broadly useful KR-style modernization ideas for NWO.
+# They avoid KR-only tags, flags, alliances, and event chains.
+
+event = {
+	id = 2004200
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = krinsp_industrial_board }
+		atwar = no
+		money = 1200
+		supplies = 1000
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = krinsp_industrial_board }
+		atwar = no
+		money = 1800
+		supplies = 1500
+	}
+
+	trigger = {
+		NOT = { local_flag = krinsp_industrial_board }
+		atwar = no
+		money = 1800
+		supplies = 1500
+	}
+
+	name = NWO3_STR_00881
+	desc = NWO3_STR_00882
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_00883
+		command = { type = money value = -1800 }
+		command = { type = supplies value = -1500 }
+		command = { type = construct which = ic where = -4 value = 1 }
+		command = { type = dissent value = -1 }
+		command = { type = local_setflag which = krinsp_industrial_board }
+	}
+}
+
+event = {
+	id = 2004201
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = krinsp_infrastructure_program }
+		atwar = no
+		money = 800
+		supplies = 800
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = krinsp_infrastructure_program }
+		atwar = no
+		money = 1200
+		supplies = 1200
+	}
+
+	trigger = {
+		NOT = { local_flag = krinsp_infrastructure_program }
+		atwar = no
+		money = 1200
+		supplies = 1200
+	}
+
+	name = NWO3_STR_00884
+	desc = NWO3_STR_00885
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_00886
+		command = { type = money value = -1200 }
+		command = { type = supplies value = -1200 }
+		command = { type = construct which = infrastructure where = -4 value = 10 }
+		command = { type = construct which = infrastructure where = -4 value = 10 }
+		command = { type = local_setflag which = krinsp_infrastructure_program }
+	}
+}
+
+event = {
+	id = 2004202
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = krinsp_foreign_mission }
+		money = 700
+		supplies = 1200
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = krinsp_foreign_mission }
+		money = 1000
+		supplies = 1800
+	}
+
+	trigger = {
+		NOT = { local_flag = krinsp_foreign_mission }
+		money = 1000
+		supplies = 1800
+	}
+
+	name = NWO3_STR_00887
+	desc = NWO3_STR_00888
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_00889
+		command = { type = money value = -1000 }
+		command = { type = supplies value = -1800 }
+		command = { type = add_division which = "Foreign-trained Infantry" value = infantry when = 6 }
+		command = { type = add_division which = "Foreign-trained Infantry" value = infantry when = 6 }
+		command = { type = dissent value = 1 }
+		command = { type = local_setflag which = krinsp_foreign_mission }
+	}
+}
+
+event = {
+	id = 2004203
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = krinsp_air_arm }
+		money = 1000
+		supplies = 1500
+		oil = 500
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = krinsp_air_arm }
+		money = 1500
+		supplies = 2200
+		oil = 800
+	}
+
+	trigger = {
+		NOT = { local_flag = krinsp_air_arm }
+		money = 1500
+		supplies = 2200
+		oil = 800
+	}
+
+	name = NWO3_STR_00890
+	desc = NWO3_STR_00891
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_00892
+		command = { type = money value = -1500 }
+		command = { type = supplies value = -2200 }
+		command = { type = oilpool value = -800 }
+		command = { type = add_division which = "New Fighter Wing" value = interceptor when = 4 }
+		command = { type = add_division which = "New Bomber Squadron" value = tactical_bomber when = 3 }
+		command = { type = local_setflag which = krinsp_air_arm }
+	}
+}
+
+event = {
+	id = 2004204
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = krinsp_naval_program }
+		money = 1000
+		supplies = 1800
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = krinsp_naval_program }
+		money = 1500
+		supplies = 2500
+	}
+
+	trigger = {
+		NOT = { local_flag = krinsp_naval_program }
+		money = 1500
+		supplies = 2500
+	}
+
+	name = NWO3_STR_00893
+	desc = NWO3_STR_00894
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_00895
+		command = { type = money value = -1500 }
+		command = { type = supplies value = -2500 }
+		command = { type = add_division which = "Modern Destroyer Flotilla" value = destroyer when = 3 }
+		command = { type = add_division which = "Modern Submarine Flotilla" value = submarine when = 2 }
+		command = { type = local_setflag which = krinsp_naval_program }
+	}
+}
+
+event = {
+	id = 2004205
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = krinsp_security_bureau }
+		money = 700
+		manpower = 3
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = krinsp_security_bureau }
+		money = 1000
+		manpower = 5
+	}
+
+	trigger = {
+		NOT = { local_flag = krinsp_security_bureau }
+		money = 1000
+		manpower = 5
+	}
+
+	name = NWO3_STR_00896
+	desc = NWO3_STR_00897
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_00898
+		command = { type = money value = -1000 }
+		command = { type = manpowerpool value = -5 }
+		command = { type = dissent value = -2 }
+		command = { type = local_setflag which = krinsp_security_bureau }
+	}
+}
+
+event = {
+	id = 2004206
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = krinsp_army_reserve }
+		money = 800
+		supplies = 1800
+		manpower = 10
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = krinsp_army_reserve }
+		money = 1200
+		supplies = 2500
+		manpower = 15
+	}
+
+	trigger = {
+		NOT = { local_flag = krinsp_army_reserve }
+		money = 1200
+		supplies = 2500
+		manpower = 15
+	}
+
+	name = NWO3_STR_00899
+	desc = NWO3_STR_00900
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_00901
+		command = { type = money value = -1200 }
+		command = { type = supplies value = -2500 }
+		command = { type = manpowerpool value = -15 }
+		command = { type = add_division which = "Reserve Infantry" value = infantry when = 5 }
+		command = { type = add_division which = "Reserve Infantry" value = infantry when = 5 }
+		command = { type = add_division which = "Reserve Cavalry" value = cavalry when = 4 }
+		command = { type = local_setflag which = krinsp_army_reserve }
+	}
+}
+
+event = {
+	id = 2004207
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = krinsp_border_works }
+		atwar = no
+		money = 1000
+		supplies = 2000
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = krinsp_border_works }
+		atwar = no
+		money = 1500
+		supplies = 3000
+	}
+
+	trigger = {
+		NOT = { local_flag = krinsp_border_works }
+		atwar = no
+		money = 1500
+		supplies = 3000
+	}
+
+	name = NWO3_STR_00902
+	desc = NWO3_STR_00903
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_00904
+		command = { type = money value = -1500 }
+		command = { type = supplies value = -3000 }
+		command = { type = construct which = land_fort where = -4 value = 1 }
+		command = { type = construct which = land_fort where = -4 value = 1 }
+		command = { type = local_setflag which = krinsp_border_works }
+	}
+}
+
+event = {
+	id = 2004208
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = krinsp_research_council }
+		atwar = no
+		money = 900
+		supplies = 900
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = krinsp_research_council }
+		atwar = no
+		money = 1400
+		supplies = 1400
+	}
+
+	trigger = {
+		NOT = { local_flag = krinsp_research_council }
+		atwar = no
+		money = 1400
+		supplies = 1400
+	}
+
+	name = NWO3_STR_00905
+	desc = NWO3_STR_00906
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_00907
+		command = { type = money value = -1400 }
+		command = { type = supplies value = -1400 }
+		command = { type = gain_tech which = -1 }
+		command = { type = gain_tech which = -2 }
+		command = { type = research_mod value = 2 }
+		command = { type = local_setflag which = krinsp_research_council }
+	}
+}
+
+event = {
+	id = 2004209
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = krinsp_public_welfare }
+		atwar = no
+		money = 800
+		supplies = 1200
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = krinsp_public_welfare }
+		atwar = no
+		money = 1200
+		supplies = 1800
+	}
+
+	trigger = {
+		NOT = { local_flag = krinsp_public_welfare }
+		atwar = no
+		money = 1200
+		supplies = 1800
+	}
+
+	name = NWO3_STR_00908
+	desc = NWO3_STR_00909
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_00910
+		command = { type = money value = -1200 }
+		command = { type = supplies value = -1800 }
+		command = { type = dissent value = -3 }
+		command = { type = manpowerpool value = 3 }
+		command = { type = local_setflag which = krinsp_public_welfare }
+	}
+}
+
+event = {
+	id = 2004210
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = krinsp_veteran_integration }
+		atwar = no
+		manpower = 5
+		money = 700
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = krinsp_veteran_integration }
+		atwar = no
+		manpower = 8
+		money = 1000
+	}
+
+	trigger = {
+		NOT = { local_flag = krinsp_veteran_integration }
+		atwar = no
+		manpower = 8
+		money = 1000
+	}
+
+	name = NWO3_STR_00911
+	desc = NWO3_STR_00912
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_00913
+		command = { type = money value = -1000 }
+		command = { type = manpowerpool value = -8 }
+		command = { type = dissent value = -1 }
+		command = { type = add_division which = "Veteran Security Brigade" value = militia when = 5 }
+		command = { type = add_division which = "Veteran Reserve Brigade" value = infantry when = 4 }
+		command = { type = local_setflag which = krinsp_veteran_integration }
+	}
+}
+
+event = {
+	id = 2004211
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = krinsp_cultural_diplomacy }
+		atwar = no
+		money = 500
+		supplies = 500
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = krinsp_cultural_diplomacy }
+		atwar = no
+		money = 900
+		supplies = 900
+	}
+
+	trigger = {
+		NOT = { local_flag = krinsp_cultural_diplomacy }
+		atwar = no
+		money = 900
+		supplies = 900
+	}
+
+	name = NWO3_STR_00914
+	desc = NWO3_STR_00915
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_00916
+		command = { type = money value = -900 }
+		command = { type = supplies value = -900 }
+		command = { type = dissent value = -1 }
+		command = { type = belligerence value = -2 }
+		command = { type = local_setflag which = krinsp_cultural_diplomacy }
+	}
+}
+
+event = {
+	id = 2004212
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = krinsp_colonial_review }
+		atwar = no
+		money = 700
+		supplies = 700
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = krinsp_colonial_review }
+		atwar = no
+		money = 1000
+		supplies = 1000
+	}
+
+	trigger = {
+		NOT = { local_flag = krinsp_colonial_review }
+		atwar = no
+		money = 1000
+		supplies = 1000
+	}
+
+	name = NWO3_STR_00917
+	desc = NWO3_STR_00918
+	style = 2
+	picture = "public_jobs"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_00919
+		command = { type = money value = -1000 }
+		command = { type = supplies value = -1000 }
+		command = { type = dissent value = -1 }
+		command = { type = construct which = infrastructure where = -4 value = 10 }
+		command = { type = local_setflag which = krinsp_colonial_review }
+	}
+}

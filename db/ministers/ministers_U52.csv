@@ -24,3 +24,44 @@ U52;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 1075024;Head of Military Intelligence;Mohammad bin Talal;1921;1935;1999;PA;Logistics Specialist;Medium;unknownminister;X
 1075025;Chief of Staff;Mohammad bin Talal;1921;1935;1999;PA;School of Defence;Medium;unknownminister;X
 1075026;Chief of Army;Mohammad bin Talal;1921;1935;1999;PA;elastic defence doctrine;Medium;unknownminister;X
+9521451;Chief of Air Force;John Lankester Parker;1933;1964;1999;SL;Army Aviation Doctrine;high;U52_JLP;X
+9521452;Chief of Air Force;George Currie;1934;1964;1999;SC;Air Superiority Doctrine;high;8645;X
+9521453;Chief of Army;William John English;1934;1964;1999;ML;Static Defence Doctrine;high;8639;X
+9521454;Chief of Army;Herbert Dixon;1934;1964;1999;SC;Decisive Battle Doctrine;high;U52_dixonherbert;X
+9521455;Chief of Army;Norman Stronge;1933;1964;1999;SC;Static Defence Doctrine;high;8636;X
+9521456;Chief of Army;Robert Blair Mayne;1942;1964;1999;SC;elastic defence doctrine;High;8591;X
+9521457;Chief of Navy;Edward Bingham;1934;1964;1999;SC;Power Projection Doctrine;high;8644;X
+9521458;Chief of Navy;Edward Archdale;1934;1964;1999;ML;Decisive Naval Battle Doctrine;high;U52_edarchdale;X
+9521459;Chief of Navy;William Grant;1933;1964;1999;SC;Base Control Doctrine;high;8638;X
+9521460;Chief of Staff;Basil Brooke;1933;1964;1999;SC;School of Psychology;high;8640;X
+9521461;Chief of Staff;Robert Blair Mayne;1939;1964;1999;SC;School of Fire Support;High;8591;X
+9521462;Foreign Minister;James Craig;1933;1964;1999;SC;Ideological Crusader;high;8642;X
+9521463;Foreign Minister;Harry Midgley;1934;1964;1999;SL;Ideological Crusader;high;unknownminister;X
+9521464;Foreign Minister;William Joyce;1935;1964;1999;NS;Ideological Crusader;Very High;M1013;X
+9521465;Head of Government;James Craig;1933;1964;1999;SC;Flamboyant Tough Guy;high;8642;X
+9521466;Head of Government;Richard Byrne;1933;1964;1999;PA;Political Protege;high;8635;X
+9521467;Head of Government;Jack Beattie;1934;1964;1999;SD;Silent Workhorse;high;8631;X
+9521468;Head of Military Intelligence;Robert Blair Mayne;1943;1964;1999;SC;Dismal Enigma;high;8591;X
+9521469;Head of Military Intelligence;Robert James McMordie;1934;1964;1999;ML;Logistics Specialist;high;U52_RJM;X
+9521470;Head of Military Intelligence;Basil Brooke;1933;1964;1999;SC;Logistics Specialist;high;8640;X
+9521471;Head of Military Intelligence;Herbert Dixon;1934;1964;1999;SC;Logistics Specialist;high;U52_dixonherbert;X
+9521472;Head of Military Intelligence;John William Nixon;1934;1964;1999;PA;Political Specialist;high;U52_JWN;X
+9521473;Head of State;James Hamilton;1933;1964;1999;SC;Popular Figurehead;high;8641;X
+9521474;Head of State;Thomas Dixon;1934;1964;1999;SC;Insignificant Layman;high;8637;X
+9521475;Head of State;Thomas J. Campbell;1933;1964;1999;PA;Die-hard Reformer;high;8633;X
+9521476;Head of State;Jack Beattie;1934;1964;1999;SD;Insignificant Layman;high;8631;X
+9521477;Head of State;William Joyce;1934;1964;1999;NS;barking buffoon;Very High;M1013;X
+9521478;Minister of Armament;John Miller Andrews;1933;1964;1999;SC;laissez-faire capitalist;high;8643;X
+9521479;Minister of Armament;Edward Archdale;1934;1964;1999;SC;Resource Industrialist;high;U52_edarchdale;X
+9521480;Minister of Armament;Harry Midgley;1933;1964;1999;SL;Administrative Genius;high;8647;X
+9521481;Minister of Armament;Basil Brooke;1934;1964;1999;SC;Administrative Genius;high;8640;X
+9521482;Minister of Armament;Joseph Larmor;1934;1964;1999;SL;Theoretical Scientist;high;8634;X
+9521483;Minister of Armament;William Grant;1934;1964;1999;SC;Battle Fleet Proponent;high;8638;X
+9521484;Minister of Security;Dawson Bates;1933;1964;1999;SC;Man of the People;high;8646;X
+9521485;Minister of Security;Joseph Davison;1934;1964;1999;SC;Efficient Sociopath;high;8630;X
+9521486;Minister of Security;Basil Brooke;1934;1964;1999;SC;Crime Fighter;high;8640;X
+9521487;Minister of Security;William Moore;1934;1964;1999;ML;Silent Lawyer;high;8632;X
+9521488;Minister of Security;James Andrews;1934;1964;1999;SC;Silent Lawyer;high;unknownminister;X
+9521489;Minister of Security;Alexander Robinson;1934;1964;1999;SC;Prince of Terror;high;8629;X
+9521490;Minister of Security;John William Nixon;1933;1964;1999;PA;Prince of Terror;high;U52_JWN;X
+9521491;Minister of Security;Charles Wickham;1933;1964;1999;SC;Crime Fighter;high;U52_charles_wickham;X

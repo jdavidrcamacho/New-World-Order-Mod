@@ -7,3 +7,6 @@ COS;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 310006;Guardia Civil;T5905;2;1900;2000;small_unit_tactics;decentralized_execution;individual_courage;piloting;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 310007;Mercado Común Centroamericano;T5906;2;1961;2000;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 3100000;Direccion de Inteligencia y Seguridad Nacional;T3100000;3;1955;2013;rt_user_2;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000377;Costa Rican Oil;T3100000;2;1930;2000;industrial_engineering;mechanics;chemistry;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000378;Minas d'Oro de CDC;T3100000;3;1930;2000;industrial_engineering;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000379;Figueras Ferrer;T3100000;4;1930;2000;small_unit_tactics;centralized_execution;combined_arms_focus;individual_courage;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

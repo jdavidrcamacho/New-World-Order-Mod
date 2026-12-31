@@ -95,3 +95,294 @@ KOR;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 265133;Chief of Navy;Lee Gee-Baek;1985;1992;1992;ML;Power Projection Doctrine;Very High;unknown;X
 265134;Chief of Air Force;Lee Gee-Baek;1985;1992;1992;ML;Air Superiority Doctrine;Very High;unknown;X
 265135;Head of State;H.M. Yi Chung;1970;2020;2020;SC;Benevolent Gentleman;High;KOR3;X
+9510052;Head of State;Yeo Un-hyeong;1936;1956;1956;SD;Die-Hard Reformer;High;MKORYeounhyeong;X #Korean Uprising starting cabinet - The CPKI, 17 Aug 1945 + Yun Gong-heum
+9510053;Head of Government;Ahn Jae-hong;1936;1961;1961;SL;Silent Workhorse;High;MKORAhnjaehong;X
+9510054;Foreign Minister;Choi Geun-u;1936;1961;1961;SD;The Cloak N Dagger Schemer;High;MKORChoigeunu;X
+9510055;Minister of Armament;Lee Gyu-gap;1936;1964;1964;SL;Resource Industrialist;High;MKORLeegyugap;X
+9510056;Minister of Security;Kwon Tae-seok;1936;1948;1948;SD;Compassionate Gentleman;High;MKORKwontaeseok;X
+9510057;Head of Military Intelligence;Jung Baek;1936;1964;1964;LWR;Industrial Specialist;High;MKORJungbaek;X
+9510058;Chief of Staff;Jang Gwon;1936;1953;1953;SD;School of Defence;High;MKORJanggwon;X
+9510059;Chief of Army;Kwon Tae-seok;1936;1948;1948;SD;Static Defence Doctrine;High;MKORKwontaeseok;X
+9510060;Chief of Navy;Sohn Won-il;1936;1964;1964;SL;Base Control Doctrine;High;MKORSohnwonil;X
+9510061;Chief of Air Force;Yun Gong-heum;1936;1964;1964;LE;Air Superiority Doctrine;High;MKORYungongheum;X
+9510062;Head of State;Kim Gyu-sik;1936;1951;1951;SL;Pig-headed Isolationist;High;MKORKimgyusik;X #Social Liberal - Moderate nationalists
+9510063;Head of Government;Cho Man-sik;1936;1953;1953;SL;Naive Optimist;High;MKORChomansik;X
+9510064;Foreign Minister;Ahn Jae-hong;1936;1961;1961;SL;Apologetic Clerk;High;MKORAhnjaehong;X
+9510065;Minister of Armament;Won Se-hun;1936;1959;1959;SL;Laissez-Faire Capitalist;High;MKORWonsehun;X
+9510066;Minister of Security;Kim Byeong-ro;1936;1964;1964;SL;Man of the People;High;MKORKimbyeongro;X
+9510067;Head of Military Intelligence;Kim Yak-su;1936;1964;1964;SL;Political Specialist;High;MKORKimyaksu;X
+9510068;Chief of Staff;Yu Dong-yeol;1936;1949;1949;SL;School of Defence;High;MKORYudongyeol;X
+9510069;Chief of Army;Yu Dong-yeol;1936;1949;1949;SL;Doctrine of Autonomy;High;MKORYudongyeol;X
+9510070;Chief of Air Force;Lee Yeong-mu;1936;1964;1964;SL;Army Aviation Doctrine;High;MKORLeeyeongmu;X
+9510071;Head of State;Ahn Jae-hong;1936;1961;1961;SL;Weary Stiffneck;High;MKORAhnjaehong;X
+9510072;Head of Government;Cho So-ang;1936;1958;1958;SL;Silent Workhorse;High;MKORChosoang;X
+9510073;Head of Government;Kim Byeong-ro;1936;1964;1964;SL;Corporate Suit;High;MKORKimbyeongro;X
+9510074;Foreign Minister;Lee Yun-yeong;1936;1964;1964;SL;Iron Fisted Brute;High;MKORLeeyunyeong;X
+9510075;Foreign Minister;Kim Bung-jun;1936;1958;1958;SL;Biased Intellectual;High;MKORKimbungjun;X
+9510076;Foreign Minister;Choi Dong-o;1936;1950;1950;SL;Great Compromiser;High;MKORChoidongo;X
+9510077;Minister of Armament;Cho Man-sik;1936;1953;1953;SL;Industrialiser;High;MKORChomansik;X
+9510078;Minister of Armament;Jeon Jin-han;1936;1964;1964;SL;Theoretical Scientist;High;MKORJeonjinhan;X
+9510079;Minister of Armament;Lee Yu-pil;1936;1945;1945;SL;Military Entrepreneur;High;MKORLeeyupil;X
+9510080;Minister of Security;Lee Gap-seong;1936;1964;1964;SL;Back Stabber;High;MKORLeegapseong;X
+9510081;Minister of Security;Han Geun-jo;1936;1964;1964;SL;Silent Lawyer;High;MKORHangeunjo;X
+9510082;Minister of Security;Kim Sang-deok;1936;1956;1956;SL;Efficient Sociopath;High;MKORKimsangdeok;X
+9510083;Head of Military Intelligence;Cho Si-won;1936;1964;1964;SL;Dismal Enigma;High;MKORChosiwon;X
+9510084;Head of Military Intelligence;Yun Gi-seop;1936;1959;1959;SL;Logistics Specialist;High;MKORYungiseop;X
+9510085;Chief of Staff;Song Ho-seong;1936;1959;1959;SL;School of Psychology;High;MKORSonghoseong;X
+9510086;Chief of Staff;Chae Byeong-deok;1945;1964;1964;SL;School of Fire Support;High;MKORChaebyeongdeok;X
+9510087;Chief of Army;Song Ho-seong;1936;1959;1959;SL;Guns and Butter Doctrine;High;MKORSonghoseong;X
+9510088;Chief of Army;Chae Byeong-deok;1945;1964;1964;SL;Armoured Spearhead Doctrine;High;MKORChaebyeongdeok;X
+9510089;Head of State;Hong Myeong-hui;1936;1964;1964;SD;Popular Figurehead;High;MKORHongmyeonghui;X #Social Democrat - Moderate socialists
+9510090;Head of Government;Yeo Un-hyeong;1936;1956;1956;SD;Ambitious Union Boss;High;MKORYeounhyeong;X
+9510091;Foreign Minister;Yeo Un-hong;1936;1964;1964;SD;Ideological Crusader;High;MKORYeounhong;X
+9510092;Minister of Armament;Lee Jong-man;1936;1964;1964;SD;Resource Industrialist;High;MKORLeejongman;X
+9510093;Minister of Security;Cho Dong-ho;1936;1954;1954;SD;Compassionate Gentleman;High;MKORChodongho;X
+9510094;Head of Military Intelligence;Jang Geon-sang;1936;1964;1964;SD;Technical Specialist;High;MKORJanggeonsang;X
+9510095;Chief of Staff;Yi Yong;1936;1954;1954;SD;School of Mass Combat;High;MKORYiyong;X
+9510096;Chief of Army;Yi Yong;1936;1954;1954;SD;Decisive Battle Doctrine;High;MKORYiyong;X
+9510097;Head of Government;Baek Nam-un;1936;1964;1964;SD;Naive Optimist;High;MKORBaeknamun;X
+9510098;Head of Government;Yeo Un-hong;1936;1964;1964;SD;Happy Amateur;High;MKORYeounhong;X
+9510099;Foreign Minister;Jang Geon-sang;1936;1964;1964;SD;The Cloak N Dagger Schemer;High;MKORJanggeonsang;X
+9510100;Foreign Minister;Cho Dong-ho;1936;1954;1954;SD;Apologetic Clerk;High;MKORChodongho;X
+9510101;Foreign Minister;Hyun Jeong-gyeong;1936;1941;1941;SD;General Staffer;High;MKORHyunjeonggyeong;X
+9510102;Minister of Armament;Kim Jin-u;1936;1950;1950;SD;Military Entrepreneur;High;MKORKimjinu;X
+9510103;Minister of Armament;Kang Gi-deok;1936;1956;1956;SD;Laissez-Faire Capitalist;High;MKORKanggideok;X
+9510104;Minister of Armament;Choi Ik-hwan;1936;1959;1959;SD;Infantry Proponent;High;MKORChoiikhwan;X
+9510105;Minister of Security;Hyun Jeong-gyeong;1936;1941;1941;SD;Back Stabber;High;MKORHyunjeonggyeong;X
+9510106;Minister of Security;Seo Sang-il;1936;1962;1962;SD;Crime Fighter;High;MKORSeosangil;X
+9510107;Minister of Security;Park Gi-chul;1936;1964;1964;SD;Health and Safety;High;MKORParkgichul;X
+9510108;Head of Military Intelligence;Kim Seong-suk;1936;1964;1964;SD;Political Specialist;High;MKORKimseongsuk;X
+9510109;Head of Military Intelligence;Kim San;1936;1964;1964;SD;Dismal Enigma;High;MKORKimsan;X
+9510110;Chief of Staff;Jeong I-hyeong;1940;1956;1956;SD;School of Manoeuvre;High;MKORJungihyeong;X
+9510111;Chief of Staff;Mun Yong-chae;1945;1964;1964;SD;School of Psychology;High;MKORMunyongchae;X
+9510112;Chief of Army;Jeong I-hyeong;1940;1956;1956;SD;Guns and Butter Doctrine;High;MKORJungihyeong;X
+9510113;Chief of Army;Mun Yong-chae;1945;1964;1964;SD;Decisive Battle Doctrine;High;MKORMunyongchae;X
+9510114;Head of State;Kim Jwa-jin;1936;1964;1964;LWR;Resigned Generalissimo;High;MKORKimjwajin;X #Radical Socialist - Anarchists, the Seoul-Shanghai faction
+9510115;Head of Government;Lee Hoe-yeong;1936;1942;1942;LWR;Flamboyant Tough Guy;High;MKORLeehoeyeong;X
+9510116;Foreign Minister;Jang Deok-su;1936;1964;1964;LWR;Biased Intellectual;High;MKORJangdeoksu;X
+9510117;Minister of Armament;Park Jin-sun;1936;1964;1964;LWR;Administrative Genius;High;MKORParkjinsun;X
+9510118;Minister of Security;Lee Eul-gyu;1936;1964;1964;LWR;Man of the People;High;MKORLeeeulgyu;X
+9510119;Head of Military Intelligence;Kim Won-bong;1936;1964;1964;LWR;Dismal Enigma;High;MKORKimwonbong;X
+9510120;Chief of Staff;Kim Won-bong;1936;1964;1964;LWR;Commando Doctrine Staff;High;MKORKimwonbong;X
+9510121;Chief of Army;Kim Gyeong-cheon;1936;1958;1958;LWR;Guns and Butter Doctrine;High;MKORKimgyeongcheon;X
+9510122;Head of State;Kim Cheol-su;1936;1964;1964;LWR;Benevolent Gentleman;High;MKORKimcheolsu;X
+9510123;Head of Government;Jang Deok-su;1936;1964;1964;LWR;Political Protege;High;MKORJangdeoksu;X
+9510124;Head of Government;Kim Won-bong;1936;1964;1964;LWR;Reformist SoldierHoG;High;MKORKimwonbong;X
+9510125;Foreign Minister;Kim Rip;1936;1950;1950;LWR;Iron Fisted Brute;High;MKORKimrip;X
+9510126;Foreign Minister;Yu Rim;1936;1961;1961;LWR;The Cloak N Dagger Schemer;High;MKORYurim;X
+9510127;Minister of Armament;Jeong Baek;1936;1964;1964;LWR;Resource Industrialist;High;MKORJungbaek;X
+9510128;Minister of Armament;Yu Ja-myeong;1936;1964;1964;LWR;Theoretical Scientist;High;MKORYujamyeong;X
+9510129;Minister of Armament;Kim Jong-jin;1936;1964;1964;LWR;Infantry Proponent;High;MKORKimjongjin;X
+9510130;Minister of Security;Lee Yeong;1936;1964;1964;LWR;Prince of Terror;High;MKORLeeyeong;X
+9510131;Minister of Security;Yu U-seok;1936;1964;1964;LWR;Silent Lawyer;High;MKORYuuseok;X
+9510132;Minister of Security;Jeong Hyeon-seop;1936;1964;1964;LWR;Man of the People;High;MKORJunghyeonseop;X
+9510133;Head of Military Intelligence;Hwang Tae-seong;1936;1964;1964;LWR;Technical Specialist;High;MKORHwangtaeseong;X
+9510134;Head of Military Intelligence;Park Yeol;1936;1964;1964;LWR;Political Specialist;High;MKORParkyeol;X
+9510135;Chief of Staff;Kim Gyeong-cheon;1936;1958;1958;LWR;School of Psychology;High;MKORKimgyeongcheon;X
+9510136;Chief of Army;Han Chang-geol;1936;1962;1962;LWR;Decisive Battle Doctrine;High;MKORHanchanggeol;X
+9510137;Chief of Army;Kim Won-bong;1936;1964;1964;LWR;Commando Doctrine Army;High;MKORKimwonbong;X
+9510138;Head of State;Kim Du-bong;1936;1958;1958;LE;Weary Stiffneck;High;MKORKimdubong;X #Syndicalist - The Korean Independence League, the Marxist-Leninist faction
+9510139;Head of Government;Kim Jun-yeon;1936;1964;1964;LE;Backroom Backstabber;High;MKORKimjunyeon;X
+9510140;Foreign Minister;Lee Hyeon-sang;1936;1964;1964;LE;Ideological Crusader;High;MKORLeehyeonsang;X
+9510141;Minister of Armament;Lee Gwan-sul;1936;1964;1964;LE;Resource Industrialist;High;MKORLeegwansul;X
+9510142;Minister of Security;Lee Jae-yu;1936;1964;1964;LE;Crime Fighter;High;MKORLeejaeyu;X
+9510143;Head of Military Intelligence;Kim Sam-ryong;1936;1964;1964;LE;Technical Specialist;High;MKORKimsamryong;X
+9510144;Chief of Staff;Kim Mu-jeong;1936;1964;1964;LE;School of Fire Support;High;MKORKimmujeong;X
+9510145;Chief of Army;Kim Mu-jeong;1936;1964;1964;LE;Elastic Defence Doctrine;High;MKORKimmujeong;X
+9510146;Chief of Navy;Choi Seong-hak;1936;1964;1964;LE;Decisive Naval Battle Doctrine;High;MKORChoiseonghak;X
+9510147;Head of Government;Choi Chang-ik;1936;1964;1964;LE;Naive Optimist;High;MKORChoichangik;X
+9510148;Foreign Minister;Kim Chang-man;1936;1964;1964;LE;Apologetic Clerk;High;MKORKimchangman;X
+9510149;Foreign Minister;Lee Sang-jo;1940;1964;1964;LE;General Staffer;High;MKORLeesangjo;X
+9510150;Minister of Armament;Choi Chang-ik;1936;1964;1964;LE;Corrupt Kleptocrat;High;MKORChoichangik;X
+9510151;Minister of Armament;Ha Pil-won;1936;1964;1964;LE;Construction Magnate;High;MKORHapilwon;X
+9510152;Minister of Armament;Jeong Jun-taek;1945;1964;1964;LE;Planned Economy Proponent;High;MKORJungjuntaek;X
+9510153;Minister of Security;Kim Chang-man;1936;1964;1964;LE;Back Stabber;High;MKORKimchangman;X
+9510154;Minister of Security;Heo Jeong-suk;1940;1964;1964;LE;Health and Safety;High;unknownminister;X
+9510155;Minister of Security;Park Il-u;1945;1964;1964;LE;Silent Lawyer;High;MKORParkilu;X
+9510156;Head of Military Intelligence;Lee In-seop;1936;1964;1964;LE;Logistics Specialist;High;MKORLeeinseop;X
+9510157;Head of Military Intelligence;Lee Hyeon-sang;1936;1964;1964;LE;Political Specialist;High;MKORLeehyeonsang;X
+9510158;Chief of Staff;Bang Ho-san;1940;1964;1964;LE;School of Manoeuvre;High;MKORBanghosan;X
+9510159;Chief of Staff;Kim Ung;1945;1964;1964;LE;School of Psychology;High;MKORKimung;X
+9510160;Chief of Army;Bang Ho-san;1940;1964;1964;LE;Armoured Spearhead Doctrine;High;MKORBanghosan;X
+9510161;Chief of Army;Kim Ung;1945;1964;1964;LE;Decisive Battle Doctrine;High;MKORKimung;X
+9510162;Chief of Air Force;Wang Ryeon;1945;1964;1964;LE;Army Aviation Doctrine;High;MKORWangryeon;X
+9510163;Head of State;Heo Heon;1936;1955;1955;ST;Insignificant Layman;High;MKORHeoheon;X #Totalist - The Manchurian partisan faction, the Wednesday faction, the Wonsan group
+9510164;Head of Government;Park Heon-yeong;1936;1964;1964;ST;Totalist Chairman;High;MKORParkheonyeong;X
+9510165;Foreign Minister;Lee Gang-guk;1936;1964;1964;ST;Biased Intellectual;High;MKORLeegangguk;X
+9510166;Minister of Armament;Kim Dan-ya;1936;1964;1964;ST;Administrative Genius;High;MKORKimdanya;X
+9510167;Minister of Security;Cho Bong-am;1936;1964;1964;ST;Back Stabber;High;MKORChobongam;X
+9510168;Head of Military Intelligence;Lee Ju-ha;1936;1964;1964;ST;Political Specialist;High;MKORLeejuha;X
+9510169;Chief of Staff;Kim Chaek;1936;1964;1964;ST;School of Manoeuvre;High;MKORKimchaek;X
+9510170;Chief of Army;Choi Yong-geon;1936;1964;1964;ST;Static Defence Doctrine;High;MKORChoiyonggeon;X
+9510171;Head of State;Park Heon-yeong;1936;1964;1964;ST;Totalist President;High;MKORParkheonyeong;X
+9510172;Head of State;Choi Yong-geon;1936;1964;1964;ST;Resigned Generalissimo;High;MKORChoiyonggeon;X
+9510173;Head of Government;Heo Heon;1936;1955;1955;ST;Backroom Backstabber;High;MKORHeoheon;X
+9510174;Head of Government;Cho Bong-am;1936;1964;1964;ST;Ambitious Union Boss;High;MKORChobongam;X
+9510175;Foreign Minister;Park Heon-yeong;1936;1964;1964;ST;Iron Fisted Brute;High;MKORParkheonyeong;X
+9510176;Foreign Minister;Ju Yeong-ha;1936;1964;1964;ST;The Cloak N Dagger Schemer;High;MKORJuyeongha;X
+9510177;Minister of Armament;Kang Yeong-chang;1936;1964;1964;ST;Theoretical Scientist;High;MKORKangyeongchang;X
+9510178;Minister of Armament;Jang Si-u;1936;1964;1964;ST;Laissez-Faire Capitalist;High;MKORJangsiu;X
+9510179;Minister of Armament;Kim Chaek;1936;1964;1964;ST;Military Entrepreneur;High;MKORKimchaek;X
+9510180;Minister of Security;Hyun Jun-hyeok;1936;1964;1964;ST;Compassionate Gentleman;High;MKORHyunjunhyeok;X
+9510181;Minister of Security;Lee Seung-yeop;1936;1964;1964;ST;Efficient Sociopath;High;MKORLeeseungyeop;X
+9510182;Minister of Security;Choi Yong-dal;1936;1964;1964;ST;Silent Lawyer;High;MKORChoiyongdal;X
+9510183;Head of Military Intelligence;Lee Gang-guk;1936;1964;1964;ST;Political Specialist;High;MKORLeegangguk;X
+9510184;Head of Military Intelligence;Lee Jae-bok;1945;1964;1964;ST;Dismal Enigma;High;MKORLeejaebok;X
+9510185;Chief of Staff;Nam Il;1945;1964;1964;ST;School of Psychology;High;MKORNamil;X
+9510186;Chief of Army;Nam Il;1945;1964;1964;ST;Elastic Defence Doctrine;High;MKORNamil;X
+9510187;Head of State;Ahn Chang-ho;1936;1938;1938;ML;Benevolent Gentleman;High;MKORAhnchangho;X #Market Liberal - The Heungsadan, the 'Young Democrats'
+9510188;Head of Government;Lee Gwang-su;1936;1962;1962;ML;Political Protege;High;MKORLeegwangsu;X
+9510189;Foreign Minister;Jang Myeon;1936;1964;1964;ML;Ideological Crusader;High;MKORJangmyeon;X
+9510190;Minister of Armament;Ju Yo-han;1936;1964;1964;ML;Laissez-Faire Capitalist;High;MKORJuyohan;X
+9510191;Minister of Security;Cho Byeong-ok;1936;1964;1964;ML;Prince of Terror;High;MKORChobyeongok;X
+9510192;Head of Military Intelligence;Choi Neung-jin;1936;1964;1964;ML;Industrial Specialist;High;MKORChoineungjin;X
+9510193;Head of State;Lee Gwang-su;1936;1962;1962;ML;Barking Buffoon;High;MKORLeegwangsu;X
+9510194;Head of State;Cho Byeong-ok;1945;1964;1964;ML;Autocratic Charmer;High;MKORChobyeongok;X
+9510195;Head of Government;Jang Myeon;1936;1964;1964;ML;Corporate Suit;High;MKORJangmyeon;X
+9510196;Head of Government;Kwak Sang-hun;1936;1964;1964;ML;Happy Amateur;High;MKORKwaksanghun;X
+9510197;Foreign Minister;Jeong Il-hyeong;1936;1964;1964;ML;Apologetic Clerk;High;MKORJungilhyeong;X
+9510198;Foreign Minister;Jang I-uk;1940;1964;1964;ML;Biased Intellectual;High;MKORJangiuk;X
+9510199;Foreign Minister;Kim Yeong-seon;1945;1964;1964;ML;Great Compromiser;High;MKORKimyeongseon;X
+9510200;Minister of Armament;Oh Wi-yeong;1936;1964;1964;ML;Bank President;High;MKOROhwiyeong;X
+9510201;Minister of Armament;Lee Tae-yong;1940;1964;1964;ML;Resource Industrialist;High;MKORLeetaeyong;X
+9510202;Minister of Armament;Kim Yeong-seon;1945;1964;1964;ML;Laissez-Faire Capitalist;High;MKORKimyeongseon;X
+9510203;Minister of Security;Hyun Seok-ho;1936;1964;1964;ML;Man of the People;High;MKORHyunseokho;X
+9510204;Minister of Security;Cho Jae-cheon;1940;1964;1964;ML;Silent Lawyer;High;MKORChojaecheon;X
+9510205;Minister of Security;Hong Ik-pyo;1940;1964;1964;ML;Crime Fighter;High;MKORHongikpyo;X
+9510206;Head of Military Intelligence;Hyun Seok-ho;1936;1964;1964;ML;Naval Intelligence Specialist;High;MKORHyunseokho;X
+9510207;Head of Military Intelligence;Choi Gyeong-rok;1945;1964;1964;ML;Logistics Specialist;High;unknownminister;X
+9510208;Chief of Staff;Lee Jong-chan;1940;1964;1964;ML;School of Defence;High;MKORLeejongchan;X
+9510209;Chief of Army;Lee Jong-chan;1940;1964;1964;ML;Elastic Defence Doctrine;High;MKORLeejongchan;X
+9510210;Head of State;Song Jin-u;1936;1960;1960;SC;Benevolent Gentleman;High;MKORSongjinu;X #Social Conservative - Conservatives, the 'Old Democrats'
+9510211;Head of Government;Kim Seong-su;1936;1955;1955;SC;Silent Workhorse;High;MKORKimseongsu;X
+9510212;Foreign Minister;Heo Jeong;1936;1964;1964;SC;The Cloak N Dagger Schemer;High;MKORHeojeong;X
+9510213;Minister of Armament;Kim Do-yeon;1936;1964;1964;SC;Theoretical Scientist;High;MKORKimdoyeon;X
+9510214;Minister of Security;Baek Gwan-su;1936;1964;1964;SC;Media Magnate;High;MKORBaekgwansu;X
+9510215;Head of Military Intelligence;Shin Heung-u;1936;1959;1959;SC;Dismal Enigma;High;MKORShinheungu;X
+9510216;Chief of Staff;Lee Eung-jun;1936;1961;1961;SC;School of Psychology;High;MKORLeeeungjun;X
+9510217;Chief of Army;Lee Eung-jun;1936;1961;1961;SC;Decisive Battle Doctrine;High;MKORLeeeungjun;X
+9510218;Chief of Air Force;Jang Deok-chang;1936;1964;1964;SC;Naval Aviation Doctrine;High;MKORJangdeokchang;X
+9510219;Chief of Navy;Park Ok-gyu;1936;1964;1964;SC;Decisive Naval Battle Doctrine;High;MKORParkokgyu;X
+9510220;Head of State;Kim Seong-su;1936;1955;1955;SC;Die-Hard Reformer;High;MKORKimseongsu;X
+9510221;Head of State;Yun Bo-seon;1936;1964;1964;SC;Weary Stiffneck;High;MKORYunboseon;X
+9510222;Head of Government;Song Jin-u;1936;1964;1964;SC;Flamboyant Tough Guy;High;MKORSongjinu;X
+9510223;Head of Government;Heo Jeong;1936;1964;1964;SC;Corporate Suit;High;MKORHeojeong;X
+9510224;Foreign Minister;Byeon Yeong-tae;1936;1964;1964;SC;Ideological Crusader;High;MKORByeonyeongtae;X
+9510225;Foreign Minister;Shin Heung-u;1936;1959;1959;SC;Apologetic Clerk;High;MKORShinheungu;X
+9510226;Foreign Minister;Yun Bo-seon;1936;1964;1964;SC;Iron Fisted Brute;High;MKORYunboseon;X
+9510227;Minister of Armament;Yun Bo-seon;1936;1964;1964;SC;Resource Industrialist;High;MKORYunboseon;X
+9510228;Minister of Armament;Lee Gyo-seon;1936;1964;1964;SC;Theoretical Scientist;High;MKORLeegyoseon;X
+9510229;Minister of Armament;Kwon Jung-don;1940;1964;1964;SC;Military Entrepreneur;High;MKORKwonjungdon;X
+9510230;Minister of Security;Kim Yong-mu;1936;1961;1961;SC;Silent Lawyer;High;MKORKimyongmu;X
+9510231;Minister of Security;Kim Hyo-seok;1936;1964;1964;SC;Back Stabber;High;MKORKimhyoseok;X
+9510232;Minister of Security;Yu Jin-o;1940;1964;1964;SC;Man of the People;High;MKORYujino;X
+9510233;Head of Military Intelligence;Yu Jin-san;1936;1964;1964;SC;Dismal Enigma;High;MKORYujinsan;X
+9510234;Head of Military Intelligence;Seo Beom-seok;1936;1964;1964;SC;Political Specialist;High;MKORSeobeomseok;X
+9510235;Head of State;Lee Dong-nyeong;1936;1939;1939;PA;Popular Figurehead;High;MKORLeedongnyeong;X #Authoritarian Democrat - Kim and Co.
+9510236;Head of Government;Kim Gu;1936;1949;1949;PA;Flamboyant Tough Guy;High;MKORKimgu;X
+9510237;Foreign Minister;Cha I-seok;1936;1945;1945;PA;Great Compromiser;High;MKORChaiseok;X
+9510238;Minister of Armament;Cho Seong-hwan;1936;1948;1948;PA;Military Entrepreneur;High;MKORChoseonghwan;X
+9510239;Minister of Security;Song Byeong-jo;1936;1942;1942;PA;Back Stabber;High;MKORSongbyeongjo;X
+9510240;Head of Military Intelligence;Shin Ik-hui;1936;1956;1956;PA;Dismal Enigma;High;MKORShinikhui;X
+9510241;Chief of Staff;Kim  Gyu-sik;1936;1952;1952;PA;School of Psychology;High;MKORKimgyusik2;X
+9510242;Chief of Army;Yang Se-bong;1936;1964;1964;PA;Decisive Battle Doctrine;High;MKORYangsebong;X
+9510243;Chief of Navy;Yang Se-bong;1936;1964;1964;PA;Decisive Naval Battle Doctrine;High;MKORYangsebong;X
+9510244;Chief of Air Force;Choi Yong-deok;1936;1964;1964;PA;Army Aviation Doctrine;High;MKORChoiyongdeok;X
+9510245;Head of State;Kim Gu;1936;1949;1949;PA;Autocratic Charmer;High;MKORKimgu;X
+9510246;Head of State;Shin Ik-hui;1940;1956;1956;PA;Die-Hard Reformer;High;MKORShinikhui;X
+9510247;Head of State;Kim Hong-il;1945;1964;1964;PA;Resigned Generalissimo;High;MKORKimhongil;X
+9510248;Head of Government;Lee Si-yeong;1936;1953;1953;PA;Political Protege;High;MKORLeesiyeong;X
+9510249;Head of Government;Shin Ik-hui;1940;1956;1956;PA;Backroom Backstabber;High;MKORShinikhui;X
+9510250;Head of Government;Jang Jun-ha;1945;1964;1964;PA;Reformist SoldierHoG;High;MKORJangjunha;X
+9510251;Foreign Minister;Shin Ik-hui;1936;1956;1956;PA;The Cloak N Dagger Schemer;High;MKORShinikhui;X
+9510252;Foreign Minister;Park Chan-ik;1936;1949;1949;PA;Ideological Crusader;High;MKORParkchanik;X
+9510253;Foreign Minister;Kim Hong-il;1936;1964;1964;PA;General Staffer;High;MKORKimhongil;X
+9510254;Minister of Armament;Cho Wan-gu;1936;1954;1954;PA;Infantry Proponent;High;MKORChowangu;X
+9510255;Minister of Armament;Eom Hang-seop;1936;1962;1962;PA;Theoretical Scientist;High;MKOREomhangseop;X
+9510256;Minister of Armament;Hyun Ik-cheol;1936;1960;1960;PA;Laissez-Faire Capitalist;High;MKORYHyunikcheol;X
+9510257;Minister of Security;Cho Wan-gu;1936;1954;1954;PA;Man of the People;High;MKORChowangu;X
+9510258;Minister of Security;Shin Ik-hui;1936;1956;1956;PA;Efficient Sociopath;High;MKORShinikhui;X
+9510259;Minister of Security;Ahn Gong-geun;1936;1964;1964;PA;Crime Fighter;High;MKORAhngonggeun;X
+9510260;Head of Military Intelligence;Yeom Dong-jin;1936;1964;1964;PA;Political Specialist;High;MKORYeomdongjin;X
+9510261;Head of Military Intelligence;Kim Hak-gyu;1936;1964;1964;PA;Logistics Specialist;High;MKORKimhakgyu;X
+9510262;Chief of Staff;Kim Hak-gyu;1936;1964;1964;PA;School of Defence;High;MKORKimhakgyu;X
+9510263;Chief of Staff;Ji Cheong-cheon;1936;1957;1957;PA;School of Mass Combat;High;MKORJicheongcheon;X
+9510264;Chief of Army;Ji Cheong-cheon;1936;1957;1957;PA;Decisive Battle Doctrine;High;MKORJicheongcheon;X
+9510265;Chief of Army;Kim Hong-il;1936;1964;1964;PA;Static Defence Doctrine;High;MKORKimhongil;X
+9510266;Chief of Air Force;Kim Sin;1945;1964;1964;PA;Air Superiority Doctrine;High;MKORKimsin;X
+9510267;Head of State;Yi Seung-man;1936;1964;1964;FA;Stern Imperialist;High;MKORYiseungman;X #Paternal Autocrat - Rhee and Co.
+9510268;Head of Government;Ham Tae-yeong;1936;1964;1964;FA;Political Protege;High;MKORHamtaeyeong;X
+9510269;Foreign Minister;Yun Chi-yeong;1936;1964;1964;FA;Ideological Crusader;High;MKORYunchiyeong;X
+9510270;Minister of Armament;Im Yeong-sin;1936;1964;1964;FA;Theoretical Scientist;High;MKORImyeongsin;X
+9510271;Minister of Security;Jang Taek-sang;1936;1964;1964;FA;Crime Fighter;High;MKORJangtaeksang;X
+9510272;Head of Military Intelligence;Jang Seok-yun;1936;1964;1964;FA;Political Specialist;High;MKORJangseokyun;X
+9510273;Chief of Staff;Shin Tae-yeong;1936;1959;1959;FA;School of Fire Support;High;MKORShintaeyeong;X
+9510274;Chief of Army;Shin Tae-yeong;1936;1959;1959;FA;Elastic Defence Doctrine;High;MKORShintaeyeong;X
+9510275;Chief of Navy;Shin Seong-mo;1936;1960;1960;FA;Open Seas Doctrine;High;MKORShinseongmo;X
+9510276;Head of State;Jang Taek-sang;1936;1964;1964;FA;Pig-headed Isolationist;High;MKORJangtaeksang;X
+9510277;Head of Government;Jang Taek-sang;1936;1964;1964;FA;Happy Amateur;High;MKORJangtaeksang;X
+9510278;Head of Government;Shin Seong-mo;1936;1960;1960;FA;Political Protege;High;MKORShinseongmo;X
+9510279;Head of Government;Yi Gi-bung;1945;1964;1964;FA;Corporate Suit;High;MKORYigibung;X
+9510280;Foreign Minister;Rim Byeong-jik;1936;1964;1964;FA;General Staffer;High;MKORRimbyeongjik;X
+9510281;Foreign Minister;Cho Jeong-hwan;1936;1964;1964;FA;Biased Intellectual;High;MKORChojeonghwan;X
+9510282;Foreign Minister;Gal Hong-gi;1936;1964;1964;FA;Iron Fisted Brute;High;MKORGalhonggi;X
+9510283;Minister of Armament;Choi Sun-ju;1936;1956;1956;FA;Bank President;High;MKORChoisunju;X
+9510284;Minister of Armament;Kim Hyeon-cheol;1936;1964;1964;FA;Resource Industrialist;High;MKORKimhyeoncheol;X
+9510285;Minister of Armament;Song In-sang;1936;1964;1964;FA;Laissez-Faire Capitalist;High;MKORSonginsang;X
+9510286;Minister of Security;Lee In;1936;1964;1964;FA;Silent Lawyer;High;MKORLeein;X
+9510287;Minister of Security;Lee Ik-heung;1936;1964;1964;FA;Crooked Kleptocrat;High;MKORLeeikheung;X
+9510288;Minister of Security;Jang Gyeong-geun;1940;1964;1964;FA;Back Stabber;High;MKORJanggyeonggeun;X
+9510289;Head of Military Intelligence;Kim Chang-ryong;1944;1964;1964;FA;Dismal Enigma;High;MKORKimchangryong;X
+9510290;Head of Military Intelligence;Hwang Seong-su;1945;1964;1964;FA;Political Specialist;High;MKORHwangseongsu;X
+9510291;Chief of Staff;Jeong Il-gwon;1945;1964;1964;FA;School of Defence;High;MKORJungilgwon;X
+9510292;Chief of Army;Jeong Il-gwon;1945;1964;1964;FA;Static Defence Doctrine;High;MKORJungilgwon;X
+9510293;Chief of Air Force;Kim Jeong-ryeol;1945;1964;1964;FA;Air Superiority Doctrine;High;MKORKimjeongryeol;X
+9510294;Chief of Navy;Shin Hyeon-jun;1945;1964;1964;FA;Base Control Doctrine;High;MKORShinhyeonjun;X
+9510295;Head of State;Yi Beom-seok;1936;1964;1964;NS;Powerhungry Demagogue;High;MKORYibeomseok;X #National Populist - The Korean National Youth Corps
+9510296;Head of Government;Baek Du-jin;1936;1964;1964;NS;Silent Workhorse;High;MKORBaekdujin;X
+9510297;Foreign Minister;Baek Nak-jun;1936;1964;1964;NS;Ideological Crusader;High;MKORBaeknakjun;X
+9510298;Minister of Armament;Shin Jung-mok;1936;1964;1964;NS;Resource Industrialist;High;MKORShinjungmok;X
+9510299;Minister of Security;Lee Sun-yong;1936;1964;1964;NS;Back Stabber;High;MKORLeesunyong;X
+9510300;Head of Military Intelligence;Won Yong-deok;1936;1964;1964;NS;Dismal Enigma;High;MKORWonyongdeok;X
+9510301;Chief of Staff;Lee Jun-sik;1936;1964;1964;NS;School of Manoeuvre;High;MKORLeejunsik;X
+9510302;Chief of Army;Yi Beom-seok;1936;1964;1964;NS;Armoured Spearhead Doctrine;High;MKORYibeomseok;X
+9510303;Chief of Navy;Yi Beom-seok;1936;1964;1964;NS;Power Projection Doctrine;High;MKORYibeomseok;X
+9510304;Chief of Air Force;Roh Tae-jun;1936;1964;1964;NS;Vertical Envelopment Doctrine;High;MKORRohtaejun;X
+9510305;Head of State;Baek Du-jin;1936;1964;1964;NS;Stern Imperialist;High;MKORBaekdujin;X
+9510306;Foreign Minister;Yi Beom-seok;1936;1964;1964;NS;General Staffer;High;MKORYibeomseok;X
+9510307;Minister of Armament;Yang U-jeong;1936;1964;1964;NS;Planned economy proponent;High;MKORYangujeong;X
+9510308;Minister of Armament;Baek Du-jin;1936;1964;1964;NS;Bank President;High;MKORBaekdujin;X
+9510309;Minister of Armament;Lee Jae-hyeong;1945;1964;1964;NS;Laissez-Faire Capitalist;High;MKORLeejaehyeong;X
+9510310;Minister of Security;Shin Tae-ak;1936;1964;1964;NS;Silent Lawyer;High;MKORShintaeak;X
+9510311;Minister of Security;Ahn Ho-sang;1936;1964;1964;NS;Man of the People;High;MKORAhnhosang;X
+9510312;Minister of Security;Jin Heon-sik;1936;1964;1964;NS;Compassionate Gentleman;High;MKORJinheonsik;X
+9510313;Head of Military Intelligence;Park Byeong-gwon;1936;1964;1964;NS;Political Specialist;High;MKORParkbyeonggwon;X
+9510314;Chief of Army;Ahn Chun-saeng;1940;1964;1964;NS;Armoured Spearhead Doctrine;High;MKORAhnchunsaeng;X
+9510315;Head of State;H.R.M. Yi Eun;1936;1964;1964;FA;Weary Stiffneck;High;MKORYieun;X #Paternal Autocrat - The Yi Dynasty, Korean aristocrats, and their relatives
+9510316;Head of Government;Lee Hang-gu;1936;1945;1945;FA;Naive Optimist;High;MKORLeehanggu;X
+9510317;Foreign Minister;Yun Hong-seop;1936;1957;1957;FA;Ideological Crusader;High;MKORYunhongseop;X
+9510318;Minister of Armament;Yi Yun-yong;1936;1939;1939;FA;Bank President;High;MKORYiyunyong;X
+9510319;Minister of Security;Yun Won-seon;1936;1964;1964;FA;Man of the People;High;MKORYunwonseon;X
+9510320;Head of Military Intelligence;H.R.H. Yi U;1936;1964;1964;FA;Industrial Specialist;High;MKORYiu;X
+9510321;Chief of Staff;Eom Ju-myeong;1936;1964;1964;FA;School of Psychology;High;MKOREomjumyeong;X
+9510322;Chief of Army;Ahn Byeong-beom;1936;1964;1964;FA;Elastic Defence Doctrine;High;MKORAhnbyeongbeom;X
+9510323;Chief of Navy;H.R.H. Yi Eun;1936;1964;1964;FA;Decisive Naval Battle Doctrine;High;MKORYieun;X
+9510324;Chief of Air Force;H.R.H. Yi Eun;1936;1964;1964;FA;Army Aviation Doctrine;High;MKORYieun;X
+9510325;Head of Government;Lee Byeong-gil;1936;1964;1964;FA;Smiling Oilman;High;MKORLeebyeonggil;X
+9510326;Foreign Minister;Min Yeong-chan;1936;1948;1948;FA;Apologetic Clerk;High;MKORMinyeongchan;X
+9510327;Foreign Minister;Yun Yeong-seon;1936;1964;1964;FA;Biased Intellectual;High;MKORYunyeongseon;X
+9510328;Minister of Armament;Yi Hae-seung;1936;1958;1958;FA;Laissez-Faire Capitalist;High;MKORYihaeseung;X
+9510329;Minister of Armament;Song Jong-heon;1936;1949;1949;FA;Resource Industrialist;High;MKORSongjongheon;X
+9510330;Minister of Armament;H.R.H. Yi Geon;1945;1964;1964;FA;Infantry Proponent;High;MKORYigeon;X
+9510331;Minister of Security;Yun Deok-yeong;1936;1940;1940;FA;Crooked Kleptocrat;High;MKORYundeokyeong;X
+9510332;Minister of Security;Yi Gi-yong;1936;1964;1964;FA;Compassionate Gentleman;High;MKORYigiyong;X
+9510333;Head of State;Minami Jiro;1936;1964;1964;FA;Autocratic Charmer;High;LJAPMinamiJiro;X #Paternal Autocrat - The Japanese General-Government of Korea, 1937
+9510334;Head of Government;Ono Rokuichiro;1936;1964;1964;FA;Silent Workhorse;High;MKOROnorokuichiro;X
+9510335;Foreign Minister;Minami Jiro;1936;1964;1964;FA;General Staffer;High;LJAPMinamiJiro;X
+9510336;Minister of Armament;Hozumi Shinrokuro;1936;1964;1964;FA;Bank President;High;MKORHozumishinrokuro;X
+9510337;Minister of Security;Mitsuhashi Koichiro;1936;1964;1964;FA;Prince of Terror;High;MKORMitsuhashikoichiro;X
+9510338;Head of Military Intelligence;Mitsuhashi Koichiro;1936;1964;1964;FA;Political Specialist;High;MKORMitsuhashikoichiro;X
+9510339;Chief of Staff;Koiso Kuniaki;1936;1964;1964;FA;School of Defence;High;LJAPKoisoKuniaki;X
+9510340;Chief of Army;Koiso Kuniaki;1936;1964;1964;FA;Guns and Butter Doctrine;High;LJAPKoisoKuniaki;X
+9510341;Chief of Navy;Hara Keitaro;1936;1964;1964;FA;Power Projection Doctrine;High;MKORHarakeitaro;X
+9510342;Chief of Air Force;Hara Keitaro;1936;1964;1964;FA;Naval Aviation Doctrine;High;MKORHarakeitaro;X

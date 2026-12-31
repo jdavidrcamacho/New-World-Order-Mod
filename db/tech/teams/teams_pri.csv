@@ -7,3 +7,13 @@ PRI;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 730006;Primorsk State Railways;T12705;5;1900;2000;mechanics;industrial_engineering;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 730007;Vladivostok Military Academy;T10401;3;1900;2000;centralized_execution;decentralized_execution;large_unit_tactics;infantry_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 730008;Vladivostok Naval Cadet School;T10402;3;1900;2000;naval_artillery;small_taskforce_tactics;submarine_tactics;large_taskforce_tactics;naval_training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000872;Arsenyev Aviation Company;T_PRI_Arsenyev_Aviation;4;1936;2000;aeronautics;mechanics;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000873;Amur Shipyard;T_PRI_Amur_Shipyard;4;1936;2000;naval_engineering;naval_artillery;submarine_design;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000874;Pavel Petrov;T_PRI_Pavel_Petrovich_Petrov;4;1930;1947;small_unit_tactics;large_unit_tactics;general_equipment;training;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000875;Hino Automobile;T10401;3;1930;2000;artillery;mechanics;electronics;vehicle_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000876;Komsomolsk Refinery;T_PRI_Komsomolsk_Refinery;4;1936;2000;chemistry;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000877;Vladivostok Infantry School;T_PRI_Infantry_School;3;1930;1944;centralized_execution;decentralized_execution;individual_courage;infantry_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000878;Konstantin Zakharchenko;T_PRI_Konstantin_Zakharchenko;3;1947;2000;rocketry;aeronautics;management;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000879;Komsomolsk-on-Amur Aircraft Plant;T_PRI_KnAAZ;4;1938;2000;aeronautics;bomber_design;munitions;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000880;Far Eastern Shipping Company;T10401;4;1930;2000;naval_engineering;general_equipment;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000881;Mikhail Matkovsky;T_PRI_Mikhail_Matkovsky;4;1947;2000;small_unit_tactics;decentralized_execution;individual_courage;general_equipment;training;management;;;;;;;;;;;;;;;;;;;;;;;;;;;x

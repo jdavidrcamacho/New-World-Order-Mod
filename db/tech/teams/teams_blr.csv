@@ -9,3 +9,13 @@ BLR;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 470008;Pavel Osipovich Sukhoi;100611;4;1939;1961;training;technical_efficiency;aeronautics;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 470009;Semyon Kosberg;100612;5;1946;1965;aeronautics;technical_efficiency;electronics;rocketry;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 470010;Bronislav Kaminski;100613;3;1939;1955;decentralized_execution;small_unit_tactics;individual_courage;infantry_focus;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000280;Paviel Suchi;T_BLR_Pavel_Sukhoi;4;1936;2000;aeronautics;fighter_design;mechanics;general_equipment;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000281;Pyotr Papkovich;T_BLR_Pyotr_Fedorovich_Papkovich;4;1934;1952;naval_engineering;naval_artillery;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000282;Evgeniy Leoshenya;T_BLR_Evgeny_Varfolomeevich_Leoshenya;5;1943;1966;decentralized_execution;general_equipment;training;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000283;Rheinmetall-Mogilev Metallurgical Works;T13;4;1930;2000;artillery;mechanics;munitions;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000284;Bernard Lapuk;T_BLR_Bernard_Borisovich_Lapuk;4;1943;2000;chemistry;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000285;Markian Germanovich;T_BLR_Markian_Germanovich;5;1936;1952;large_unit_tactics;centralized_execution;individual_courage;combined_arms_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000286;Prochar Lasiukou;T_BLR_Prokhor_Alekseevich_Losyukov;4;1942;2000;aeronautics;bomber_design;technical_efficiency;aircraft_testing;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000287;Piotr Bronevitsky;T_BLR_Pyotr_Semenovich_Bronevitsky;3;1936;1950;naval_artillery;small_taskforce_tactics;naval_training;marine_training;small_unit_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000288;Nikolay Rogovskiy;T_BLR_Nikolai_Mikhailovich_Rogovsky;4;1936;1947;small_unit_tactics;centralized_execution;infantry_focus;artillery;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000289;Bielaruski Politechnicny Instytut;T_BLR_Polytechnic_Institute;2;1930;2000;mechanics;electronics;management;industrial_engineering;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

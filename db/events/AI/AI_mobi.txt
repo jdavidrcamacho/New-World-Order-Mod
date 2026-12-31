@@ -395,7 +395,7 @@ deathdate = { day = 29 month = december year = 1999 }
 #			command = { type = 	hard_attack which = militia value = 2 }
 #			command = { type = 	air_defense which = militia value = 1 }
 #			command = { type = 	max_organization which = militia value = 5 }
-#			command = { type = ai which = "switch/SOV_Build_Standard.ai" } #good enough as a rather balanced build. for most majors there own switshes should kick in soon after
+#			command = { type = ai which = "switch/sov_build_standard.ai" } #good enough as a rather balanced build. for most majors there own switshes should kick in soon after
 #			command = { type = local_setflag which = TOT }
 #	}	
 #}

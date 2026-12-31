@@ -48,3 +48,25 @@ ITA;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 2500003;SID;T250002;7;1965;1977;rt_user_2;training;small_unit_tactics;individual_courage;mathematics;management;;;;;;;;;;;;;;;;;;;;;;;;;;;
 2500004;SISMI;T250004;7;1977;2007;rt_user_2;training;small_unit_tactics;individual_courage;mathematics;management;;;;;;;;;;;;;;;;;;;;;;;;;;;
 2500005;Agusta;T2500005;8;1952;2000;rt_user_1;aeronautics;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+9000666;Piaggio Aero Industries;ITA_Piaggio;5;1930;1950;aeronautics;bomber_design;munitions;technical_efficiency;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000667;Cantieri Navali di Palermo;RSI_Palermo;4;1969;2000;naval_engineering;naval_artillery;mechanics;electronics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000668;Giuseppe Perotti;T_ITA_Giuseppe_Perotti;5;1930;2000;chemistry;general_equipment;training;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000669;Fabbriche Beretta;100196;4;1930;1948;artillery;mechanics;general_equipment;munitions;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000670;Agip;T_ITA_Agip;6;1969;2000;chemistry;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000671;Vittorio Ambrosio;T_ITA_Vittorio_Ambrosio;4;1930;1944;large_unit_tactics;centralized_execution;individual_courage;infantry_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000672;Corradino D'Ascanio;ITA_Corradino;3;1930;1952;rocketry;aeronautics;mechanics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000673;FIAT Aviazione;T_ITA_Aviazione;5;1919;1950;aeronautics;fighter_design;mechanics;general_equipment;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+13000006;Società Montecatini;T_ITA_montecatini;4;1900;1970;chemistry;industrial_engineering;management;medicine;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+13000007;Gaetano Arturo Crocco;T_ITA_crocco;4;1926;1968;rocketry;aeronautics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+13000008;Istituto Nazionale di Fisica Nucleare;100194;4;1950;1970;nuclear_physics;nuclear_engineering;chemistry;electronics;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+13000009;Scuola Militare di Sanità;T_ITA_sanita;4;1900;1950;medicine;mechanics;training;electronics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+13000010;Università La Sapienza;T_ITA_sapienza;4;1900;1970;mathematics;mechanics;chemistry;electronics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+13000011;F.I.A.T.;T_ITA_fiat;5;1900;1970;mechanics;management;technical_efficiency;vehicle_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+13000012;Aeronautica Macchi;T_ITA_macchi;7;1920;1950;aeronautics;fighter_design;aircraft_testing;avionics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+13000013;Aermacchi;T_ITA_aermacchi;7;1951;1970;aeronautics;rocketry;fighter_design;aircraft_testing;avionics;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+13000014;Rino Corso Fougier;T_ITA_fougier;4;1930;1963;bomber_tactics;centralized_execution;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+25052;Mario Calderara;T_ITA_calderara;4;1906;1925;aeronautics;naval_engineering;mechanics;piloting;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+25053;Francesco Baracca;T_ITA_baracca;5;1916;1925;aircraft_testing;fighter_tactics;piloting;individual_courage;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+25054;Guglielmo Marconi;T_ITA_marconi;5;1901;1938;electronics;mechanics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+25055;Guido Fubini;T_ITA_fubini;4;1901;1938;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900018;Federico Faggin;NWO3_TT_ENGINEER;6;1941;2000;electronics;technical_efficiency;mechanics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

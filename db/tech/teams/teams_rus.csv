@@ -40,3 +40,25 @@ RUS;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 515038;Petr Nesterov;100708;8;1909;1917;piloting;individual_courage;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 515039;Obukhov plant;100709;7;1863;2000;mechanics;artillery;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 5150390;Okhrana;T5150390;5;1866;2000;rt_user_2;training;individual_courage;small_unit_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000923;Vladimir A. Lebedev;T_RUS_Vladimir_Lebedev;5;1909;1941;aeronautics;fighter_design;bomber_design;technical_efficiency;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000924;Kronshtadtskiy Morskoy Zavod;100504;5;1858;2000;naval_engineering;naval_artillery;mechanics;chemistry;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000925;Vasily Degtyarev;T7213;6;1916;1944;artillery;general_equipment;munitions;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000926;Izhorskiye Zavody;T_RUS_Izhora_Plants;5;1722;2000;mechanics;chemistry;general_equipment;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000927;Tovarishchestvo V.K. Ferrein;T_RUS_VK_Ferrein;4;1902;2000;chemistry;medicine;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000928;Vladimir Kappel;T_RUS_Vladimir_Kappel;7;1930;1948;large_unit_tactics;centralized_execution;individual_courage;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000929;Sukhoi Aviastroitelnaya Kompaniya;T_RUS_Sukhoi_AK;6;1946;2000;aeronautics;fighter_design;rocketry;technical_efficiency;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000930;Sergey S. Shchetinin;T_RUS_Sergei_Shchetinin;5;1909;1941;aeronautics;fighter_design;mechanics;munitions;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+5150391;Havannes Adamian;T5150391;10;1908;1932;electronics;mechanics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+5150392;Anatoly Petrovich Alexandrov;T5150392;7;1930;1994;nuclear_physics;nuclear_engineering;naval_engineering;electronics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+5150393;Genrich Altshuller;T300132;10;1926;1998;mathematics;management;mechanics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+5150394;Kalinin Polytechnic Institute;T5150394;9;1899;2050;aeronautics;rocketry;chemistry;electronics;industrial_engineering;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+300134;Boris Shaposhnikov;T3705;5;1930;1945;large_unit_tactics;centralized_execution;training;combined_arms_focus;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+300137;Yevgeni Berens;100782;4;1925;1942;small_taskforce_tactics;naval_training;seamanship;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+300136;Uralsk Tank Designers;T14708;9;1936;2000;mechanics;technical_efficiency;electronics;vehicle_engineering;artillery;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+300135;Ivan Konev;R30;5;1925;1960;large_unit_tactics;centralized_execution;training;infantry_focus;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+4000;Sankt Petersburg Naval Academy;T10402;5;1870;1970;naval_artillery;seamanship;submarine_tactics;large_taskforce_tactics;naval_training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+4001;Vladivostok Naval Cadet School;T10402;4;1905;1970;decentralized_execution;small_taskforce_tactics;carrier_tactics;submarine_tactics;naval_training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+4002;Lavr G. Kornilov;T7234;4;1920;1939;large_unit_tactics;centralized_execution;infantry_focus;individual_courage;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+4003;Mikhail Berens;BerensMikhail;6;1925;1970;large_taskforce_tactics;carrier_tactics;naval_training;seamanship;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+4004;Ivan F. Bosrem;BostremIvan;6;1928;1970;small_taskforce_tactics;submarine_tactics;naval_training;seamanship;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+4005;Robert von Wiren;WirenRobert;5;1930;1970;large_taskforce_tactics;centralized_execution;naval_training;seamanship;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

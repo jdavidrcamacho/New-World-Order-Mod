@@ -87,3 +87,23 @@ INO;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 270122;Chief of Air Force;Soekardi;1980;2020;2020;SC;Air Superiority Doctrine;Very High;INO7;X
 270123;Head of State;Megawati Sukarnoputri;1985;1992;1992;SL;Benevolent Gentleman;Very High;INO8;X
 270124;Head of Government;Megawati Sukarnoputri;1985;1992;1992;SL;Naive Optimist;Very High;INO8;X
+9509211;Head of State;H.K.H. Wilhelmina;1936;1964;1999;SC;Popular Figurehead;Very High;M8001;x
+9509212;Minister of Armament;Muhammad III;1936;1964;1999;SC;Air Superiority Proponent;Medium;unknownminister;x
+9509213;Head of State;Sukarno;1936;1964;1999;PA;Weary Stiffneck;Very High;M577011;x
+9509214;Head of State;Munawar Muso;1936;1964;1999;LE;Powerhungry Demagogue;Very High;M577013;x
+9509215;Foreign Minister;Hamengkubowono IX;1943;1964;1999;PA;The Cloak N Dagger Schemer;Medium;unknownminister;x
+9509216;Minister of Armament;Haji Agus Salim;1945;1964;1999;PA;Administrative Genius;Low;unknownminister;x
+9509217;Minister of Armament;Hamengkubuwono VIII;1943;1964;1999;SC;Air Superiority Proponent;Medium;unknownminister;x
+9509218;Head of Military Intelligence;Sudirman;1936;1964;1999;PA;Logistics Specialist;High;unknownminister;x
+9509219;Head of Military Intelligence;Cipto Mangunkusomo;1938;1964;1999;PA;Technical Specialist;High;unknownminister;x
+9509220;Chief of Staff;Sudirman;1936;1964;1999;PA;School of Mass Combat;High;unknownminister;x
+9509221;Chief of Staff;Hamid II;1936;1964;1999;SD;School of Psychology;Low;unknownminister;x
+9509222;Chief of Navy;Hamengkubuwono IX;1936;1964;1999;PA;Open Seas Doctrine;High;unknownminister;x
+9509223;Head of State;H.K.H. Wilhelmina;1936;1964;1999;PA;Popular Figurehead;Very High;M8001;x
+9509224;Head of State;H.K.H. Wilhelmina;1936;1964;1999;ML;Popular Figurehead;Very High;M8001;x
+9509225;Head of State;S.K.H. Juliana;1946;1964;1999;SD;Popular Figurehead;High;M8186;x
+9509226;Head of State;S.K.H. Juliana;1946;1964;1999;SC;Popular Figurehead;High;M8186;x
+9509227;Head of State;S.K.H. Juliana;1946;1964;1999;PA;Popular Figurehead;High;M8186;x
+9509228;Head of State;Dewan Kerajaan;1936;1964;1999;PA;Popular Figurehead;High;KR_INO_DEWAN;X
+9509229;Head of Government;Hamengkubowono IX;1936;1964;1999;PA;Flamboyant Tough Guy;Very High;unknownminister;x
+9509230;Head of State;Dewan Kerajaan;1936;1964;1999;ML;Popular Figurehead;High;KR_INO_DEWAN;X

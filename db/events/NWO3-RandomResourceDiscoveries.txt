@@ -1,0 +1,44 @@
+event = {
+	id = 99999100
+	random = no
+	persistent = yes
+	one_action = yes
+
+	name = NWO3_STR_00920
+	desc = NWO3_STR_00921
+	picture = "nwo\economic_development"
+	style = 1
+
+	trigger = {
+		ic = 1
+		NOT = { country = REB }
+	}
+
+	date = { day = 0 month = january year = 1914 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_00922
+		ai_chance = 40
+		command = { type = add_prov_resource which = -1 value = 2 where = energy }
+	}
+
+	action = {
+		name = NWO3_STR_00923
+		ai_chance = 30
+		command = { type = add_prov_resource which = -1 value = 1 where = metal }
+	}
+
+	action = {
+		name = NWO3_STR_00924
+		ai_chance = 15
+		command = { type = add_prov_resource which = -1 value = 0.5 where = rare_materials }
+	}
+
+	action = {
+		name = NWO3_STR_00925
+		ai_chance = 15
+		command = { type = add_prov_resource which = -1 value = 0.5 where = oil }
+	}
+}

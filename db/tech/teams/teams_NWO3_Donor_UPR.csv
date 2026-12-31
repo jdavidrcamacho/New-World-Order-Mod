@@ -1,0 +1,38 @@
+UPR;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;Speciality4;Speciality5;Speciality6;Speciality7;Speciality8;Speciality9;Speciality10;Speciality11;Speciality12;Speciality13;Speciality14;Speciality15;Speciality16;Speciality17;Speciality18;Speciality19;Speciality20;Speciality21;Speciality22;Speciality23;Speciality24;Speciality25;Speciality26;Speciality27;Speciality28;Speciality29;Speciality30;Speciality31;Speciality32;x
+1660049;Gothaer Waggonfabrik;kaiserreich_T3;6;1918;1970;aeronautics;bomber_design;mechanics;technical_efficiency;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1660050;Junkers-Fokker Werke;kaiserreich_T2;7;1917;1970;aeronautics;fighter_design;bomber_design;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1660051;Ernst Heinkel Flugzeugwerke;T2;7;1922;1970;aeronautics;bomber_design;munitions;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1660052;Flettner Flugzeugbau;T_GER_Flettner;8;1935;1970;aeronautics;electronics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1660053;Focke-Wulf-Albatros;T_GER_FW190;8;1931;1970;aeronautics;fighter_design;general_equipment;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1660054;Hans Joachim Pabst von Ohain;T_GER_Hans_von_Ohain;6;1939;1970;rocketry;aeronautics;mechanics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1660055;AG Vulcan Stettin;Vulcan_stettin;6;1857;1970;naval_engineering;naval_artillery;general_equipment;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1660056;Schichau-Werke;T_GER_Schichau-Werke;6;1837;1970;naval_engineering;naval_artillery;submarine_design;mechanics;technical_efficiency;vehicle_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1660057;Orenstein & Koppel;T_GER_Orenstein-Koppel;7;1876;1970;naval_engineering;mechanics;technical_efficiency;vehicle_engineering;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1660058;Königlich Preussische Gewehrfabriken;T_GER_Preussische_Gewehrfabriken;7;1859;1970;artillery;general_equipment;munitions;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1660059;Simson & Co.;T_GER_Simson;7;1856;1970;artillery;mechanics;electronics;general_equipment;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1660060;Polte Armaturen- und Maschinenfabrik;T_GER_Polte-Werke;8;1885;1970;mechanics;general_equipment;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1660061;Sächsische Maschinenfabrik;T_UKR_Russische_MG_Hartmann;5;1837;1970;artillery;mechanics;munitions;technical_efficiency;vehicle_engineering;management;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1660062;Linke-Hofmann-Werke;T_GER_Famo;6;1839;1970;mechanics;general_equipment;training;vehicle_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1660063;Auto Union;T_UPE_Auto_Union;6;1932;1970;mechanics;general_equipment;technical_efficiency;vehicle_engineering;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1660064;Maschinenfabrik Buckau R. Wolf;T_GER_Maschinenfabrik_Buckau-Wolf;6;1928;1970;mechanics;technical_efficiency;vehicle_engineering;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1660065;AEG-Borsig;T_GER_AEG;6;1883;1970;mechanics;electronics;technical_efficiency;vehicle_engineering;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1660066;Krupp Grusonwerk;T_GER_Krupp_Grusonwerk;6;1855;1970;artillery;mechanics;munitions;technical_efficiency;vehicle_engineering;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1660067;Henschel & Sohn;kaiserreich_T8b;7;1810;1970;artillery;mechanics;technical_efficiency;vehicle_engineering;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1660068;Wintershall;T_GER_Wintershall;6;1894;1970;chemistry;industrial_engineering;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1660069;Chemische Fabrik Milch AG;T_GER_Chemische_Fabrik_Milch;6;1899;1970;chemistry;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1660070;Schering;T_GER_Schering;6;1871;1970;chemistry;industrial_engineering;medicine;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1660071;ChiMaAG;T_GER_ChiMaAG;6;1923;1970;mathematics;mechanics;electronics;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1660072;C. Lorenz;T_GER_C_Lorenz;6;1880;1970;mechanics;electronics;training;management;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1660073;Siemens & Halske;T14;7;1847;1970;electronics;management;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1660074;Vereinigte Königs- und Laurahütte;T_GER_Vereinigte_Konigs-und_Laurahutte;7;1871;1970;mechanics;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1660075;Friedrich-Wilhelms-Universität zu Berlin;University_of_Konigsberg_T;6;1810;1970;mathematics;chemistry;nuclear_physics;management;medicine;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1660076;Hans Rohrbach;T_GER_Hans_Rohrbach;7;1952;1970;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1660077;Max Born;T_GER_Max_Born;7;1920;1952;nuclear_physics;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1660078;Kurt Diebner;T_GER_Kurt_Diebner;5;1939;1970;nuclear_physics;nuclear_engineering;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1660079;Carl Rolf;Carls_RolfT;5;1930;1970;large_taskforce_tactics;seamanship;naval_training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1660080;Lothar von Arnauld;Kaiserreich LotharvonArnauldT;6;1930;1970;small_taskforce_tactics;submarine_tactics;naval_training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1660081;Karl Bodenschatz;Karl_bodenschatzT;5;1930;1970;fighter_tactics;aircraft_testing;piloting;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1660082;Kurt Student;Kurt_Student_T;6;1930;1970;bomber_tactics;fighter_tactics;centralized_execution;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1660083;Gerd von Rundstedt;GerdvonRundstedtT;6;1930;1970;large_unit_tactics;decentralized_execution;infantry_focus;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1660084;Fedor von Bock;FedorvonBockT;6;1930;1970;training;large_unit_tactics;large_unit_focus;centralized_execution;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+1660085;Erich von Manstein;Kaiserreich MansteinT;7;1940;1970;small_unit_tactics;decentralized_execution;individual_courage;combined_arms_focus;training;blitzkrieg_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;x

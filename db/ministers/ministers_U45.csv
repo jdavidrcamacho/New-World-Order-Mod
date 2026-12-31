@@ -10,3 +10,24 @@ U45;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 1040008;Chief of Army;Nikolaus von Falkenhorst;1933;1964;1999;NS;Static Defence Doctrine;Very High;L294;X
 1040009;Chief of Navy;Erich Raeder;1933;1964;1999;NS;Decisive Naval Battle Doctrine;High;2642;X
 1040010;Chief of Air Force;Hermann Göring;1933;1964;1999;NS;The Iron Knight;Very High;2643;X
+9521028;Head of State;Krishna Raja Wadiyar IV;1936;1940;1999;SC;Benevolent Gentleman;High;INDKri;X
+9521029;Head of Government;Mirza Muhammad Ismail;1936;1964;1999;SC;Silent Workhorse;High;INDMirz;X
+9521030;Foreign Minister;Albion Rajkumar Banerjee;1936;1964;1999;SC;Great Compromiser;High;INDAlb;X
+9521031;Minister of Armament;Mokshagundam Visveswaraiah;1936;1964;1999;SC;Resource Industrialist;High;INDMok;X
+9521032;Minister of Security;Albion Rajkumar Banerjee;1936;1964;1999;SC;Silent Lawyer;Very High;INDAlb;X
+9521033;Head of Military Intelligence;H. R. Janardhana Iyengar;1936;1964;1999;SC;Industrial Specialist;High;INDJan;X
+9521034;Chief of Staff;Kanteerava Narasimharaja Wadiyar;1936;1964;1999;SC;School of Fire Support;High;INDKant;X
+9521035;Chief of Army;Krishna Raja Wadiyar IV;1936;1940;1999;SC;Static Defence Doctrine;High;INDKri;X
+9521036;Chief of Navy;P.R. Ramaiya;1936;1964;1999;SL;Power Projection Doctrine;Medium;INDRamt;X
+9521037;Chief of Air Force;Aspy Merwan Engineer;1936;1964;1999;SC;Army Aviation Doctrine;High;INDAsp;X
+9521038;Head of State;H.R.H. Jayachamarajendra Wadiyar;1940;1964;1999;SC;Insignificant Layman;High;INDJay;X
+9521039;Head of Government;A.R. Krishnashastry;1936;1964;1999;SD;Silent Workhorse;High;INDArk;X
+9521040;Foreign Minister;Joachim Alva;1936;1964;1999;SD;Great Compromiser;High;INDAlv;X
+9521041;Minister of Security;P.R. Ramaiya;1936;1964;1999;SL;Silent Lawyer;Very High;INDRamt;X
+9521042;Minister of Security;Sannappa Parameshwar Gaonkar;1936;1964;1999;SD;Crime Fighter;Very High;INDSan;X
+9521043;Minister of Armament;Navaratna Rama Rao;1936;1964;1999;SD;Administrative Genius;High;INDRao;X
+9521044;Head of State;Kaka Kalelkar;1936;1964;1999;LE;Insignificant Layman;High;INDKak;X
+9521045;Head of State;Krishna Raja Wadiyar IV;1936;1940;1999;SL;Benevolent Gentleman;High;INDKri;X
+9521046;Head of Government;M. A. Sreenivasan;1936;1964;1999;SL;Silent Workhorse;High;INDSreeniv;X
+9521047;Chief of Staff;Mailara Mahadevappa;1936;1964;1999;LE;School of Mass Combat;High;PRKMai;X
+9521048;Chief of Army;Mailara Mahadevappa;1936;1964;1999;LE;Decisive Battle Doctrine;High;PRKMai;X

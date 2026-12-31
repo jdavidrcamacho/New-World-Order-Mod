@@ -1,0 +1,934 @@
+#########################################################################
+#  Alternative Soviet Union Second World War Path
+#########################################################################
+
+event = {
+	id = 2003951
+	random = no
+	country = SOV
+
+	name = NWO3_STR_00631
+	desc = NWO3_STR_00632
+	style = 2
+	picture = "news_paper"
+
+	action = {
+		name = NWO3_STR_00633
+		command = { type = local_setflag which = soviet_capitalist_war_readiness }
+		command = { type = relation which = DFR value = -25 }
+		command = { type = relation which = POL value = -20 }
+		command = { type = domestic which = defense_lobby value = 1 }
+		command = { type = event which = 2003952 where = SOV when = 90 }
+	}
+}
+
+event = {
+	id = 2003952
+	random = no
+	persistent = yes
+	country = SOV
+
+	trigger = {
+		local_flag = soviet_capitalist_war_readiness
+		NOT = { year = 1939 }
+	}
+
+	name = NWO3_STR_00631
+	desc = NWO3_STR_00634
+	style = 2
+	picture = "news_paper"
+
+	action = {
+		ai_chance = 34
+		name = NWO3_STR_00635
+		command = { type = construct which = land_fort where = 553 value = 1 } # Leningrad
+		command = { type = construct which = land_fort where = 599 value = 1 } # Minsk
+		command = { type = construct which = land_fort where = 617 value = 1 } # Kiev
+		command = { trigger = { NOT = { year = 1939 } } type = event which = 2003952 where = SOV when = 120 }
+	}
+
+	action = {
+		ai_chance = 33
+		name = NWO3_STR_00636
+		command = { type = construct which = air_base where = 553 value = 1 } # Leningrad
+		command = { type = construct which = air_base where = 599 value = 1 } # Minsk
+		command = { type = construct which = air_base where = 617 value = 1 } # Kiev
+		command = { trigger = { NOT = { year = 1939 } } type = event which = 2003952 where = SOV when = 120 }
+	}
+
+	action = {
+		ai_chance = 33
+		name = NWO3_STR_00637
+		command = { type = construct which = naval_base where = 553 value = 1 } # Leningrad
+		command = { type = construct which = naval_base where = 641 value = 1 } # Sevastopol
+		command = { type = construct which = naval_base where = 1191 value = 1 } # Vladivostok
+		command = { trigger = { NOT = { year = 1939 } } type = event which = 2003952 where = SOV when = 120 }
+	}
+}
+
+event = {
+	id = 2003953
+	random = no
+	country = SOV
+
+	trigger = {
+		local_flag = soviet_capitalist_war_readiness
+		event = 2003230
+		NOT = { local_flag = soviet_1939_claims_granted }
+	}
+
+	name = NWO3_STR_00638
+	desc = NWO3_STR_00639
+	style = 2
+	picture = "Mol_Rib"
+
+	date = { day = 0 month = january year = 1939 }
+	offset = 5
+	deathdate = { day = 29 month = december year = 1939 }
+
+	action = {
+		name = NWO3_STR_00640
+		command = { type = local_setflag which = soviet_1939_claims_granted }
+		command = { type = local_setflag which = soviet_baltic_demands_ready }
+		command = { type = local_setflag which = soviet_finland_demands_ready }
+		command = { type = local_setflag which = soviet_poland_demands_ready }
+		command = { type = addcore which = 272 } # Tartu
+		command = { type = addcore which = 275 } # Kuressaare
+		command = { type = addcore which = 270 } # Tallinn
+		command = { type = addcore which = 271 } # Parnu
+		command = { type = addcore which = 274 } # Narva
+		command = { type = addcore which = 273 } # Voru
+		command = { type = addcore which = 264 } # Riga
+		command = { type = addcore which = 265 } # Valmiera
+		command = { type = addcore which = 266 } # Daugavpils
+		command = { type = addcore which = 267 } # Jekabpils
+		command = { type = addcore which = 269 } # Jelgava
+		command = { type = addcore which = 268 } # Liepaja
+		command = { type = addcore which = 259 } # Siauliai
+		command = { type = addcore which = 260 } # Panevezys
+		command = { type = addcore which = 261 } # Klaipeda
+		command = { type = addcore which = 263 } # Alytus
+		command = { type = addcore which = 262 } # Kaunas
+		command = { type = addcore which = 532 } # Sortavala
+		command = { type = addcore which = 531 } # Viipuri
+		command = { type = addcore which = 517 } # Petsamo
+		command = { type = addcore which = 530 } # Terijoki
+		command = { type = addcore which = 519 } # Salla
+		command = { type = addcore which = 256 } # Molodeczno
+		command = { type = addcore which = 253 } # Slonim
+		command = { type = addcore which = 255 } # Grodno
+		command = { type = addcore which = 251 } # Nowogrodek
+		command = { type = addcore which = 257 } # Glebokie
+		command = { type = addcore which = 258 } # Wilno
+		command = { type = addcore which = 240 } # Tarnopol
+		command = { type = addcore which = 241 } # Stryj
+		command = { type = addcore which = 242 } # Lwow
+		command = { type = addcore which = 244 } # Rowne
+		command = { type = addcore which = 247 } # Brzesc Litewski
+		command = { type = addcore which = 254 } # Bialystok
+		command = { type = addcore which = 245 } # Luck
+		command = { type = addcore which = 238 } # Stanislawow
+		command = { type = addcore which = 248 } # Pinsk
+		command = { type = addcore which = 250 } # Lomza
+		command = { type = addcore which = 239 } # Przemysl
+		command = { type = addcore which = 249 } # Sarny
+	}
+}
+
+event = {
+	id = 2003954
+	random = no
+	country = SOV
+
+	decision = {
+		local_flag = soviet_baltic_demands_ready
+		NOT = { local_flag = soviet_baltic_demands_sent }
+		OR = {
+			exists = EST
+			exists = LAT
+			exists = LIT
+		}
+	}
+
+	decision_trigger = {
+		local_flag = soviet_baltic_demands_ready
+		NOT = { local_flag = soviet_baltic_demands_sent }
+	}
+
+	trigger = {
+		local_flag = soviet_baltic_demands_ready
+		NOT = { local_flag = soviet_baltic_demands_sent }
+		OR = {
+			exists = EST
+			exists = LAT
+			exists = LIT
+		}
+	}
+
+	name = NWO3_STR_00641
+	desc = NWO3_STR_00642
+	style = 2
+	picture = "Mol_Rib"
+
+	date = { day = 0 month = january year = 1939 }
+	offset = 7
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_00643
+		command = { type = local_setflag which = soviet_baltic_demands_sent }
+		command = { trigger = { exists = EST } type = event which = 2003955 where = EST when = 0 }
+		command = { trigger = { exists = LAT } type = event which = 2003956 where = LAT when = 0 }
+		command = { trigger = { exists = LIT } type = event which = 2003957 where = LIT when = 0 }
+	}
+}
+
+event = {
+	id = 2003955
+	random = no
+	country = EST
+
+	name = NWO3_STR_00644
+	desc = NWO3_STR_00645
+	style = 2
+	picture = "Mol_Rib"
+
+	action = {
+		ai_chance = 95
+		name = NWO3_STR_00646
+		command = { type = secederegion which = SOV value = "Baltic States" when = 1 }
+		command = { type = inherit which = EST value = 1 }
+	}
+
+	action = {
+		ai_chance = 5
+		name = NWO3_STR_00647
+		command = { type = war which = SOV }
+	}
+}
+
+event = {
+	id = 2003956
+	random = no
+	country = LAT
+
+	name = NWO3_STR_00644
+	desc = NWO3_STR_00648
+	style = 2
+	picture = "Mol_Rib"
+
+	action = {
+		ai_chance = 95
+		name = NWO3_STR_00646
+		command = { type = secederegion which = SOV value = "Baltic States" when = 1 }
+		command = { type = inherit which = LAT value = 1 }
+	}
+
+	action = {
+		ai_chance = 5
+		name = NWO3_STR_00647
+		command = { type = war which = SOV }
+	}
+}
+
+event = {
+	id = 2003957
+	random = no
+	country = LIT
+
+	name = NWO3_STR_00644
+	desc = NWO3_STR_00649
+	style = 2
+	picture = "Mol_Rib"
+
+	action = {
+		ai_chance = 95
+		name = NWO3_STR_00646
+		command = { type = secederegion which = SOV value = "Baltic States" when = 1 }
+		command = { type = inherit which = LIT value = 1 }
+	}
+
+	action = {
+		ai_chance = 5
+		name = NWO3_STR_00647
+		command = { type = war which = SOV }
+	}
+}
+
+event = {
+	id = 2003958
+	random = no
+	country = SOV
+
+	decision = {
+		local_flag = soviet_finland_demands_ready
+		NOT = { local_flag = soviet_finland_demands_sent }
+		exists = FIN
+		NOT = { war = { country = SOV country = FIN } }
+	}
+
+	decision_trigger = {
+		local_flag = soviet_finland_demands_ready
+		NOT = { local_flag = soviet_finland_demands_sent }
+		exists = FIN
+		NOT = { war = { country = SOV country = FIN } }
+	}
+
+	trigger = {
+		local_flag = soviet_finland_demands_ready
+		NOT = { local_flag = soviet_finland_demands_sent }
+		exists = FIN
+		NOT = { war = { country = SOV country = FIN } }
+	}
+
+	name = NWO3_STR_00650
+	desc = NWO3_STR_00651
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = january year = 1939 }
+	offset = 7
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_00652
+		command = { type = local_setflag which = soviet_finland_demands_sent }
+		command = { type = relation which = FIN value = -100 }
+		command = { type = war which = FIN }
+		command = { type = belligerence which = SOV value = 10 }
+	}
+}
+
+event = {
+	id = 2003959
+	random = no
+	country = SOV
+
+	decision = {
+		local_flag = soviet_poland_demands_ready
+		NOT = { local_flag = soviet_poland_demands_sent }
+		exists = POL
+		NOT = { war = { country = SOV country = POL } }
+	}
+
+	decision_trigger = {
+		local_flag = soviet_poland_demands_ready
+		NOT = { local_flag = soviet_poland_demands_sent }
+		exists = POL
+		NOT = { war = { country = SOV country = POL } }
+	}
+
+	trigger = {
+		local_flag = soviet_poland_demands_ready
+		NOT = { local_flag = soviet_poland_demands_sent }
+		exists = POL
+		NOT = { war = { country = SOV country = POL } }
+	}
+
+	name = NWO3_STR_00653
+	desc = NWO3_STR_00654
+	style = 2
+	picture = "Mol_Rib"
+
+	date = { day = 0 month = january year = 1939 }
+	offset = 7
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_00655
+		command = { type = local_setflag which = soviet_poland_demands_sent }
+		command = { type = relation which = POL value = -75 }
+		command = { type = event which = 2003960 where = POL when = 0 }
+	}
+}
+
+event = {
+	id = 2003960
+	random = no
+	country = POL
+
+	name = NWO3_STR_00656
+	desc = NWO3_STR_00657
+	style = 2
+	picture = "news_paper"
+
+	action = {
+		name = NWO3_STR_00658
+		command = { type = relation which = SOV value = -100 }
+		command = { type = event which = 2003961 where = SOV when = 0 }
+	}
+}
+
+event = {
+	id = 2003961
+	random = no
+	country = SOV
+
+	name = NWO3_STR_00659
+	desc = NWO3_STR_00660
+	style = 2
+	picture = "news_paper"
+
+	action = {
+		name = NWO3_STR_00661
+		command = { type = war which = POL }
+		command = { type = belligerence which = SOV value = 15 }
+		command = { trigger = { exists = ENG } type = event which = 2003962 where = ENG when = 0 }
+		command = { trigger = { exists = FRA } type = event which = 2003963 where = FRA when = 0 }
+		command = { trigger = { exists = DFR } type = event which = 2003964 where = DFR when = 0 }
+		command = { trigger = { exists = CHC NOT = { war = { country = JAP country = CHC } } NOT = { war = { country = JAP country = CHI } } } type = event which = 2004118 where = CHC when = 1 }
+		command = { trigger = { exists = CHI NOT = { war = { country = JAP country = CHI } } NOT = { war = { country = JAP country = CHC } } } type = event which = 2004119 where = CHI when = 1 }
+		command = { type = event which = 2003965 where = -1 when = 0 }
+	}
+}
+
+event = {
+	id = 2004100
+	random = no
+	country = SOV
+
+	trigger = {
+		local_flag = soviet_capitalist_war_readiness
+		NOT = { local_flag = soviet_central_asia_secured }
+		OR = {
+			exists = AFG
+			exists = PER
+		}
+	}
+
+	name = NWO3_STR_01220
+	desc = NWO3_STR_01221
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = january year = 1938 }
+	offset = 10
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01222
+		command = { type = local_setflag which = soviet_central_asia_secured }
+		command = { type = relation which = ENG value = -15 }
+		command = { type = relation which = USA value = -10 }
+		command = { trigger = { exists = AFG } type = event which = 2004101 where = AFG when = 0 }
+		command = { trigger = { exists = PER } type = event which = 2004106 where = PER when = 0 }
+	}
+}
+
+event = {
+	id = 2004101
+	random = no
+	country = AFG
+
+	name = NWO3_STR_01223
+	desc = NWO3_STR_01224
+	style = 2
+	picture = "news_paper"
+
+	action = {
+		ai_chance = 100
+		name = NWO3_STR_01225
+		command = { type = dissent value = 5 }
+		command = { type = relation which = SOV value = 50 }
+		command = { type = event which = 2004102 where = SOV when = 0 }
+	}
+
+	action = {
+		ai_chance = 0
+		name = NWO3_STR_01226
+		command = { type = relation which = SOV value = -100 }
+		command = { type = event which = 2004120 where = SOV when = 0 }
+	}
+}
+
+event = {
+	id = 2004102
+	random = no
+	country = SOV
+
+	name = NWO3_STR_01227
+	desc = NWO3_STR_01228
+	style = 2
+	picture = "news_paper"
+
+	action = {
+		name = NWO3_STR_01229
+		command = { type = make_puppet which = AFG }
+		command = { type = local_setflag which = soviet_afghanistan_puppet }
+		command = { type = event which = 2004103 where = SOV when = 90 }
+	}
+}
+
+event = {
+	id = 2004103
+	random = no
+	country = SOV
+
+	trigger = {
+		local_flag = soviet_afghanistan_puppet
+		exists = AFG
+	}
+
+	name = NWO3_STR_01230
+	desc = NWO3_STR_01231
+	style = 2
+	picture = "news_paper"
+
+	action = {
+		name = NWO3_STR_01232
+		command = { type = event which = 2004104 where = AFG when = 0 }
+	}
+}
+
+event = {
+	id = 2004104
+	random = no
+	country = AFG
+
+	name = NWO3_STR_01233
+	desc = NWO3_STR_01234
+	style = 2
+	picture = "news_paper"
+
+	action = {
+		ai_chance = 100
+		name = NWO3_STR_01235
+		command = { type = event which = 2004105 where = SOV when = 0 }
+	}
+
+	action = {
+		ai_chance = 0
+		name = NWO3_STR_01236
+		command = { type = event which = 2004120 where = SOV when = 0 }
+	}
+}
+
+event = {
+	id = 2004105
+	random = no
+	country = SOV
+
+	name = NWO3_STR_01237
+	desc = NWO3_STR_01238
+	style = 2
+	picture = "news_paper"
+
+	action = {
+		name = NWO3_STR_01239
+		command = { type = addcore which = 2168 }
+		command = { type = addcore which = 2169 }
+		command = { type = addcore which = 2170 }
+		command = { type = addcore which = 2171 }
+		command = { type = addcore which = 2172 }
+		command = { type = addcore which = 2173 }
+		command = { trigger = { exists = AFG } type = inherit which = AFG }
+		command = { type = local_setflag which = soviet_afghanistan_annexed }
+		command = { trigger = { exists = IRQ } type = event which = 2004113 where = IRQ when = 14 }
+		command = { trigger = { exists = TUR } type = event which = 2004113 where = TUR when = 14 }
+		command = { trigger = { exists = SAU } type = event which = 2004113 where = SAU when = 14 }
+	}
+}
+
+event = {
+	id = 2004106
+	random = no
+	country = PER
+
+	name = NWO3_STR_01240
+	desc = NWO3_STR_01241
+	style = 2
+	picture = "news_paper"
+
+	action = {
+		ai_chance = 100
+		name = NWO3_STR_01242
+		command = { type = access which = SOV }
+		command = { type = relation which = SOV value = 40 }
+		command = { type = dissent value = 3 }
+		command = { type = event which = 2004108 where = SOV when = 90 }
+	}
+
+	action = {
+		ai_chance = 0
+		name = NWO3_STR_01243
+		command = { type = relation which = SOV value = -100 }
+		command = { type = event which = 2004121 where = SOV when = 0 }
+	}
+}
+
+event = {
+	id = 2004108
+	random = no
+	country = SOV
+
+	trigger = {
+		exists = PER
+		NOT = { local_flag = soviet_persian_corridor_taken }
+	}
+
+	name = NWO3_STR_01244
+	desc = NWO3_STR_01245
+	style = 2
+	picture = "news_paper"
+
+	action = {
+		name = NWO3_STR_01246
+		command = { type = event which = 2004109 where = PER when = 0 }
+	}
+}
+
+event = {
+	id = 2004109
+	random = no
+	country = PER
+
+	name = NWO3_STR_01247
+	desc = NWO3_STR_01248
+	style = 2
+	picture = "news_paper"
+
+	action = {
+		ai_chance = 100
+		name = NWO3_STR_01249
+		command = { type = secedeprovince which = SOV value = 1080 }
+		command = { type = secedeprovince which = SOV value = 1081 }
+		command = { type = secedeprovince which = SOV value = 1082 }
+		command = { type = secedeprovince which = SOV value = 1083 }
+		command = { type = secedeprovince which = SOV value = 1084 }
+		command = { type = secedeprovince which = SOV value = 1085 }
+		command = { type = secedeprovince which = SOV value = 1086 }
+		command = { type = secedeprovince which = SOV value = 1087 }
+		command = { type = event which = 2004110 where = SOV when = 60 }
+	}
+
+	action = {
+		ai_chance = 0
+		name = NWO3_STR_01250
+		command = { type = event which = 2004121 where = SOV when = 0 }
+	}
+}
+
+event = {
+	id = 2004110
+	random = no
+	country = SOV
+
+	trigger = {
+		exists = PER
+		NOT = { local_flag = soviet_persia_annexed }
+	}
+
+	name = NWO3_STR_01251
+	desc = NWO3_STR_01252
+	style = 2
+	picture = "news_paper"
+
+	action = {
+		name = NWO3_STR_01253
+		command = { type = event which = 2004111 where = PER when = 0 }
+	}
+}
+
+event = {
+	id = 2004111
+	random = no
+	country = PER
+
+	name = NWO3_STR_01233
+	desc = NWO3_STR_01254
+	style = 2
+	picture = "news_paper"
+
+	action = {
+		ai_chance = 100
+		name = NWO3_STR_01255
+		command = { type = event which = 2004112 where = SOV when = 0 }
+	}
+
+	action = {
+		ai_chance = 0
+		name = NWO3_STR_01256
+		command = { type = event which = 2004121 where = SOV when = 0 }
+	}
+}
+
+event = {
+	id = 2004112
+	random = no
+	country = SOV
+
+	name = NWO3_STR_01257
+	desc = NWO3_STR_01258
+	style = 2
+	picture = "news_paper"
+
+	action = {
+		name = NWO3_STR_01259
+		command = { type = addcore which = 1080 }
+		command = { type = addcore which = 1081 }
+		command = { type = addcore which = 1082 }
+		command = { type = addcore which = 1083 }
+		command = { type = addcore which = 1084 }
+		command = { type = addcore which = 1085 }
+		command = { type = addcore which = 1086 }
+		command = { type = addcore which = 1087 }
+		command = { type = addcore which = 1088 }
+		command = { type = addcore which = 1089 }
+		command = { type = addcore which = 1090 }
+		command = { type = addcore which = 1091 }
+		command = { type = addcore which = 1092 }
+		command = { type = addcore which = 1093 }
+		command = { type = addcore which = 1094 }
+		command = { type = addcore which = 1095 }
+		command = { trigger = { exists = PER } type = inherit which = PER }
+		command = { type = local_setflag which = soviet_persia_annexed }
+		command = { trigger = { exists = IRQ } type = event which = 2004113 where = IRQ when = 14 }
+		command = { trigger = { exists = TUR } type = event which = 2004113 where = TUR when = 14 }
+		command = { trigger = { exists = SAU } type = event which = 2004113 where = SAU when = 14 }
+	}
+}
+
+event = {
+	id = 2004113
+	TAG = { IRQ TUR SAU }
+	random = no
+
+	trigger = {
+		NOT = { local_flag = soviet_expansion_alarm_raised }
+	}
+
+	name = NWO3_STR_01260
+	desc = NWO3_STR_01261
+	style = 2
+	picture = "news_paper"
+
+	action = {
+		name = NWO3_STR_01262
+		command = { type = local_setflag which = soviet_expansion_alarm_raised }
+		command = { type = relation which = ENG value = 50 }
+		command = { type = relation which = FRA value = 35 }
+		command = { type = relation which = USA value = 35 }
+		command = { type = relation which = SOV value = -50 }
+		command = { type = event which = 2004114 where = -1 when = 21 }
+	}
+}
+
+event = {
+	id = 2004114
+	TAG = { IRQ TUR SAU }
+	random = no
+
+	trigger = {
+		NOT = { local_flag = allied_protection_requested }
+	}
+
+	name = NWO3_STR_01263
+	desc = NWO3_STR_01264
+	style = 2
+	picture = "news_paper"
+
+	action = {
+		ai_chance = 100
+		name = NWO3_STR_01265
+		command = { type = local_setflag which = allied_protection_requested }
+		command = { trigger = { exists = ENG NOT = { alliance = { country = ENG } } } type = alliance which = ENG }
+		command = { trigger = { exists = FRA NOT = { alliance = { country = FRA } } } type = alliance which = FRA }
+		command = { trigger = { exists = USA NOT = { alliance = { country = USA } } } type = alliance which = USA }
+		command = { type = relation which = SOV value = -75 }
+		command = { type = domestic which = defense_lobby value = 1 }
+	}
+
+	action = {
+		ai_chance = 0
+		name = NWO3_STR_01266
+		command = { type = dissent value = 5 }
+	}
+}
+
+event = {
+	id = 2004115
+	random = no
+	country = SOV
+
+	trigger = {
+		local_flag = soviet_capitalist_war_readiness
+		exists = CHC
+		NOT = { local_flag = soviet_east_secured }
+		NOT = { war = { country = JAP country = CHI } }
+		NOT = { war = { country = JAP country = CHC } }
+	}
+
+	name = NWO3_STR_01267
+	desc = NWO3_STR_01268
+	style = 2
+	picture = "news_paper"
+
+	date = { day = 0 month = january year = 1938 }
+	offset = 15
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01269
+		command = { type = local_setflag which = soviet_east_secured }
+		command = { type = supplies value = -5000 }
+		command = { type = oilpool value = -1000 }
+		command = { type = money value = -100 }
+		command = { type = event which = 2004116 where = CHC when = 0 }
+		command = { trigger = { exists = CHI } type = event which = 2004117 where = CHI when = 14 }
+	}
+}
+
+event = {
+	id = 2004116
+	random = no
+	country = CHC
+
+	name = NWO3_STR_01270
+	desc = NWO3_STR_01271
+	style = 2
+	picture = "news_paper"
+
+	action = {
+		name = NWO3_STR_01272
+		command = { type = supplies value = 5000 }
+		command = { type = oilpool value = 1000 }
+		command = { type = manpowerpool value = 50 }
+		command = { type = add_division which = "Soviet-Equipped Infantry" value = infantry when = 0 }
+		command = { type = add_division which = "Soviet-Equipped Infantry" value = infantry when = 0 }
+		command = { type = add_division which = "Soviet-Equipped Infantry" value = infantry when = 0 }
+		command = { type = add_division which = "Soviet-Equipped Infantry" value = infantry when = 0 }
+		command = { type = add_division which = "Soviet-Equipped Infantry" value = infantry when = 0 }
+		command = { type = add_division which = "Soviet-Equipped Infantry" value = infantry when = 0 }
+		command = { type = add_division which = "Soviet-Equipped Infantry" value = infantry when = 0 }
+		command = { type = add_division which = "Soviet-Equipped Infantry" value = infantry when = 0 }
+		command = { type = add_division which = "Soviet-Equipped Infantry" value = infantry when = 0 }
+		command = { type = add_division which = "Soviet-Equipped Infantry" value = infantry when = 0 }
+		command = { type = add_division which = "Revolutionary Cavalry" value = cavalry when = 3 }
+		command = { type = add_division which = "Revolutionary Cavalry" value = cavalry when = 3 }
+		command = { type = add_division which = "Revolutionary Cavalry" value = cavalry when = 3 }
+		command = { type = add_division which = "Soviet Light Tank Group" value = light_armor when = 0 }
+		command = { type = add_division which = "Soviet Light Tank Group" value = light_armor when = 0 }
+		command = { type = add_division which = "Soviet Light Tank Group" value = light_armor when = 0 }
+	}
+}
+
+event = {
+	id = 2004117
+	random = no
+	country = CHI
+
+	trigger = {
+		NOT = { war = { country = JAP country = CHI } }
+		NOT = { war = { country = JAP country = CHC } }
+	}
+
+	name = NWO3_STR_01273
+	desc = NWO3_STR_01274
+	style = 2
+	picture = "news_paper"
+
+	action = {
+		name = NWO3_STR_01275
+		command = { type = domestic which = democratic value = 1 }
+		command = { type = domestic which = freedom value = 1 }
+		command = { type = relation which = ENG value = 40 }
+		command = { type = relation which = FRA value = 25 }
+		command = { type = relation which = USA value = 40 }
+		command = { type = relation which = SOV value = -25 }
+		command = { type = dissent value = -2 }
+	}
+}
+
+event = {
+	id = 2004118
+	random = no
+	country = CHC
+
+	trigger = {
+		exists = SOV
+		NOT = { war = { country = JAP country = CHC } }
+		NOT = { war = { country = JAP country = CHI } }
+	}
+
+	name = NWO3_STR_01276
+	desc = NWO3_STR_01277
+	style = 2
+	picture = "news_paper"
+
+	action = {
+		name = NWO3_STR_01278
+		command = { trigger = { NOT = { alliance = { country = CHC country = SOV } } } type = alliance which = SOV when = 1 }
+		command = { trigger = { war = { country = SOV country = ENG } } type = war which = ENG }
+		command = { trigger = { war = { country = SOV country = FRA } } type = war which = FRA }
+		command = { trigger = { war = { country = SOV country = DFR } } type = war which = DFR }
+		command = { trigger = { war = { country = SOV country = POL } } type = war which = POL }
+	}
+}
+
+event = {
+	id = 2004119
+	random = no
+	country = CHI
+
+	trigger = {
+		NOT = { war = { country = JAP country = CHI } }
+		NOT = { war = { country = JAP country = CHC } }
+	}
+
+	name = NWO3_STR_01279
+	desc = NWO3_STR_01280
+	style = 2
+	picture = "news_paper"
+
+	action = {
+		name = NWO3_STR_01281
+		command = { type = domestic which = democratic value = 2 }
+		command = { type = domestic which = freedom value = 1 }
+		command = { trigger = { exists = CYN NOT = { war = { country = CYN } } } type = inherit which = CYN value = 1 }
+		command = { trigger = { exists = CGX NOT = { war = { country = CGX } } } type = inherit which = CGX value = 1 }
+		command = { trigger = { exists = CSX NOT = { war = { country = CSX } } } type = inherit which = CSX value = 1 }
+		command = { trigger = { exists = CXB NOT = { war = { country = CXB } } } type = inherit which = CXB value = 1 }
+		command = { trigger = { exists = SIK NOT = { war = { country = SIK } } } type = inherit which = SIK value = 1 }
+		command = { trigger = { exists = ENG NOT = { alliance = { country = CHI country = ENG } } } type = alliance which = ENG when = 1 }
+		command = { trigger = { war = { country = SOV country = ENG } } type = war which = SOV }
+		command = { trigger = { war = { country = CHC country = ENG } } type = war which = CHC }
+		command = { type = relation which = ENG value = 75 }
+		command = { type = relation which = USA value = 75 }
+		command = { type = relation which = SOV value = -100 }
+	}
+}
+
+event = {
+	id = 2004120
+	random = no
+	country = SOV
+
+	name = NWO3_STR_01282
+	desc = NWO3_STR_01283
+	style = 2
+	picture = "news_paper"
+
+	action = {
+		name = NWO3_STR_01284
+		command = { trigger = { exists = AFG } type = war which = AFG }
+		command = { type = belligerence which = SOV value = 5 }
+	}
+}
+
+event = {
+	id = 2004121
+	random = no
+	country = SOV
+
+	name = NWO3_STR_01285
+	desc = NWO3_STR_01286
+	style = 2
+	picture = "news_paper"
+
+	action = {
+		name = NWO3_STR_01287
+		command = { trigger = { exists = PER } type = war which = PER }
+		command = { type = belligerence which = SOV value = 8 }
+	}
+}
+

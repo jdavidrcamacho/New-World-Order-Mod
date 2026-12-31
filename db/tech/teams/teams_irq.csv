@@ -7,3 +7,5 @@ IRQ;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 365006;John Bagot Glubb;T6005;4;1942;1956;combined_arms_focus;centralized_execution;large_unit_tactics;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 365007;Alan Rawlinson;T6006;4;1930;1960;training;fighter_tactics;piloting;combined_arms_focus;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 3650000;Directorate of General Security;T3650000;3;1921;2003;training;rt_user_2;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000661;Baghdad Munitions Factory;T9800;3;1939;2000;artillery;chemistry;general_equipment;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000662;Musayyib Rifle Factory;T_AST_Rifle;4;1940;2000;artillery;mechanics;general_equipment;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

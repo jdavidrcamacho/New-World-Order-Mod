@@ -1,0 +1,459 @@
+##### NWO3 space race decisions
+# Generic late-game space program chain for any technologically advanced country.
+
+event = {
+	id = 9310200
+	random = no
+	persistent = yes
+
+	decision = {
+		NOT = { local_flag = nwo3_space_agency }
+		money = 1500
+		supplies = 2000
+		rare_materials = 500
+		technology = 5550
+		technology = 7560
+		technology = 7140
+	}
+
+	decision_trigger = {
+		NOT = { local_flag = nwo3_space_agency }
+		money = 1500
+		supplies = 2000
+		rare_materials = 500
+		technology = 5550
+		technology = 7560
+		technology = 7140
+	}
+
+	trigger = {
+		NOT = { local_flag = nwo3_space_agency }
+		money = 1500
+		supplies = 2000
+		rare_materials = 500
+		technology = 5550
+		technology = 7560
+		technology = 7140
+	}
+
+	name = NWO3_STR_01500
+	desc = NWO3_STR_01501
+	style = 2
+	picture = "decision_invest_research"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01502
+		ai_chance = 100
+		command = { type = money value = -1500 }
+		command = { type = supplies value = -2000 }
+		command = { type = rarematerialspool value = -500 }
+		command = { type = research_mod value = 2 }
+		command = { type = intelligence which = us value = 2 }
+		command = { type = local_setflag which = nwo3_space_agency }
+	}
+}
+
+event = {
+	id = 9310202
+	random = no
+	persistent = yes
+
+	decision = {
+		local_flag = nwo3_space_agency
+		NOT = { local_flag = nwo3_first_satellite }
+		NOT = { local_flag = nwo3_satellite_investment }
+		money = 2500
+		supplies = 3500
+		energy = 6000
+		metal = 2000
+		rare_materials = 1500
+		technology = 7130
+		technology = 7140
+	}
+
+	decision_trigger = {
+		local_flag = nwo3_space_agency
+		NOT = { local_flag = nwo3_first_satellite }
+		NOT = { local_flag = nwo3_satellite_investment }
+		money = 2500
+		supplies = 3500
+		energy = 6000
+		metal = 2000
+		rare_materials = 1500
+		technology = 7130
+		technology = 7140
+	}
+
+	trigger = {
+		local_flag = nwo3_space_agency
+		NOT = { local_flag = nwo3_first_satellite }
+		NOT = { local_flag = nwo3_satellite_investment }
+		money = 2500
+		supplies = 3500
+		energy = 6000
+		metal = 2000
+		rare_materials = 1500
+		technology = 7130
+		technology = 7140
+	}
+
+	name = NWO3_STR_01503
+	desc = NWO3_STR_01504
+	style = 2
+	picture = "decision_wunderwaffen"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01505
+		ai_chance = 100
+		command = { type = money value = -2500 }
+		command = { type = supplies value = -3500 }
+		command = { type = energypool value = -6000 }
+		command = { type = metalpool value = -2000 }
+		command = { type = rarematerialspool value = -1500 }
+		command = { type = local_setflag which = nwo3_satellite_investment }
+		command = { trigger = { random = 12 } type = event which = 9310212 where = -1 when = 120 }
+		command = { type = event which = 9310203 where = -1 when = 300 }
+	}
+}
+
+event = {
+	id = 9310203
+	random = no
+	persistent = yes
+
+	trigger = { local_flag = nwo3_satellite_investment }
+
+	name = NWO3_STR_01506
+	desc = NWO3_STR_01507
+	style = 2
+	picture = "decision_wunderwaffen"
+
+	action = {
+		name = NWO3_STR_01508
+		command = { type = local_clrflag which = nwo3_satellite_investment }
+		command = { type = local_setflag which = nwo3_first_satellite }
+		command = { type = dissent value = -1 }
+		command = { type = research_mod value = 1 }
+		command = { type = intelligence which = us value = 3 }
+		command = { type = relation which = USA value = 5 }
+		command = { type = relation which = SOV value = 5 }
+		command = { type = relation which = ENG value = 5 }
+		command = { type = relation which = FRA value = 5 }
+		command = { type = belligerence value = -1 }
+	}
+}
+
+event = {
+	id = 9310204
+	random = no
+	persistent = yes
+
+	decision = {
+		local_flag = nwo3_first_satellite
+		NOT = { local_flag = nwo3_orbital_recon }
+		NOT = { local_flag = nwo3_orbital_recon_investment }
+		money = 3000
+		supplies = 4000
+		energy = 8000
+		metal = 2500
+		rare_materials = 2000
+		technology = 7770
+	}
+
+	decision_trigger = {
+		local_flag = nwo3_first_satellite
+		NOT = { local_flag = nwo3_orbital_recon }
+		NOT = { local_flag = nwo3_orbital_recon_investment }
+		money = 3000
+		supplies = 4000
+		energy = 8000
+		metal = 2500
+		rare_materials = 2000
+		technology = 7770
+	}
+
+	trigger = {
+		local_flag = nwo3_first_satellite
+		NOT = { local_flag = nwo3_orbital_recon }
+		NOT = { local_flag = nwo3_orbital_recon_investment }
+		money = 3000
+		supplies = 4000
+		energy = 8000
+		metal = 2500
+		rare_materials = 2000
+		technology = 7770
+	}
+
+	name = NWO3_STR_01509
+	desc = NWO3_STR_01510
+	style = 2
+	picture = "decision_wunderwaffen"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01511
+		ai_chance = 100
+		command = { type = money value = -3000 }
+		command = { type = supplies value = -4000 }
+		command = { type = energypool value = -8000 }
+		command = { type = metalpool value = -2500 }
+		command = { type = rarematerialspool value = -2000 }
+		command = { type = local_setflag which = nwo3_orbital_recon_investment }
+		command = { trigger = { random = 10 } type = event which = 9310212 where = -1 when = 150 }
+		command = { type = event which = 9310205 where = -1 when = 360 }
+	}
+}
+
+event = {
+	id = 9310205
+	random = no
+	persistent = yes
+
+	trigger = { local_flag = nwo3_orbital_recon_investment }
+
+	name = NWO3_STR_01512
+	desc = NWO3_STR_01513
+	style = 2
+	picture = "decision_wunderwaffen"
+
+	action = {
+		name = NWO3_STR_01514
+		command = { type = local_clrflag which = nwo3_orbital_recon_investment }
+		command = { type = local_setflag which = nwo3_orbital_recon }
+		command = { type = intelligence which = us value = 10 }
+		command = { type = research_mod value = 1 }
+		command = { type = dissent value = -1 }
+	}
+}
+
+event = {
+	id = 9310206
+	random = no
+	persistent = yes
+
+	decision = {
+		local_flag = nwo3_first_satellite
+		NOT = { local_flag = nwo3_manned_spaceflight }
+		NOT = { local_flag = nwo3_manned_spaceflight_investment }
+		money = 4000
+		supplies = 5000
+		energy = 10000
+		metal = 3000
+		rare_materials = 2500
+		technology = 7770
+		technology = 7140
+	}
+
+	decision_trigger = {
+		local_flag = nwo3_first_satellite
+		NOT = { local_flag = nwo3_manned_spaceflight }
+		NOT = { local_flag = nwo3_manned_spaceflight_investment }
+		money = 4000
+		supplies = 5000
+		energy = 10000
+		metal = 3000
+		rare_materials = 2500
+		technology = 7770
+		technology = 7140
+	}
+
+	trigger = {
+		local_flag = nwo3_first_satellite
+		NOT = { local_flag = nwo3_manned_spaceflight }
+		NOT = { local_flag = nwo3_manned_spaceflight_investment }
+		money = 4000
+		supplies = 5000
+		energy = 10000
+		metal = 3000
+		rare_materials = 2500
+		technology = 7770
+		technology = 7140
+	}
+
+	name = NWO3_STR_01515
+	desc = NWO3_STR_01516
+	style = 2
+	picture = "decision_wunderwaffen"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01517
+		ai_chance = 100
+		command = { type = money value = -4000 }
+		command = { type = supplies value = -5000 }
+		command = { type = energypool value = -10000 }
+		command = { type = metalpool value = -3000 }
+		command = { type = rarematerialspool value = -2500 }
+		command = { type = local_setflag which = nwo3_manned_spaceflight_investment }
+		command = { trigger = { random = 15 } type = event which = 9310212 where = -1 when = 180 }
+		command = { type = event which = 9310207 where = -1 when = 420 }
+	}
+}
+
+event = {
+	id = 9310207
+	random = no
+	persistent = yes
+
+	trigger = { local_flag = nwo3_manned_spaceflight_investment }
+
+	name = NWO3_STR_01518
+	desc = NWO3_STR_01519
+	style = 2
+	picture = "decision_wunderwaffen"
+
+	action = {
+		name = NWO3_STR_01520
+		command = { type = local_clrflag which = nwo3_manned_spaceflight_investment }
+		command = { type = local_setflag which = nwo3_manned_spaceflight }
+		command = { type = dissent value = -2 }
+		command = { type = research_mod value = 1 }
+		command = { type = intelligence which = us value = 2 }
+	}
+}
+
+event = {
+	id = 9310208
+	random = no
+	persistent = yes
+
+	decision = {
+		local_flag = nwo3_manned_spaceflight
+		NOT = { local_flag = nwo3_moon_program }
+		NOT = { local_flag = nwo3_moon_program_investment }
+		money = 8000
+		supplies = 10000
+		energy = 20000
+		metal = 6000
+		rare_materials = 5000
+		technology = 7780
+	}
+
+	decision_trigger = {
+		local_flag = nwo3_manned_spaceflight
+		NOT = { local_flag = nwo3_moon_program }
+		NOT = { local_flag = nwo3_moon_program_investment }
+		money = 8000
+		supplies = 10000
+		energy = 20000
+		metal = 6000
+		rare_materials = 5000
+		technology = 7780
+	}
+
+	trigger = {
+		local_flag = nwo3_manned_spaceflight
+		NOT = { local_flag = nwo3_moon_program }
+		NOT = { local_flag = nwo3_moon_program_investment }
+		money = 8000
+		supplies = 10000
+		energy = 20000
+		metal = 6000
+		rare_materials = 5000
+		technology = 7780
+	}
+
+	name = NWO3_STR_01521
+	desc = NWO3_STR_01522
+	style = 2
+	picture = "decision_wunderwaffen"
+
+	date = { day = 0 month = january year = 1933 }
+	offset = 30
+	deathdate = { day = 29 month = december year = 1999 }
+
+	action = {
+		name = NWO3_STR_01523
+		ai_chance = 100
+		command = { type = money value = -8000 }
+		command = { type = supplies value = -10000 }
+		command = { type = energypool value = -20000 }
+		command = { type = metalpool value = -6000 }
+		command = { type = rarematerialspool value = -5000 }
+		command = { type = local_setflag which = nwo3_moon_program_investment }
+		command = { trigger = { random = 18 } type = event which = 9310212 where = -1 when = 240 }
+		command = { type = event which = 9310209 where = -1 when = 720 }
+	}
+}
+
+event = {
+	id = 9310209
+	random = no
+	persistent = yes
+
+	trigger = { local_flag = nwo3_moon_program_investment }
+
+	name = NWO3_STR_01524
+	desc = NWO3_STR_01525
+	style = 2
+	picture = "decision_wunderwaffen"
+
+	action = {
+		name = NWO3_STR_01526
+		command = { type = local_clrflag which = nwo3_moon_program_investment }
+		command = { type = local_setflag which = nwo3_moon_program }
+		command = { type = dissent value = -5 }
+		command = { type = research_mod value = 2 }
+		command = { type = intelligence which = us value = 3 }
+		command = { type = relation which = USA value = 10 }
+		command = { type = relation which = SOV value = 10 }
+		command = { type = relation which = ENG value = 10 }
+		command = { type = relation which = FRA value = 10 }
+		command = { type = belligerence value = -2 }
+	}
+}
+
+event = {
+	id = 9310212
+	random = no
+	persistent = yes
+
+	trigger = {
+		OR = {
+			local_flag = nwo3_satellite_investment
+			local_flag = nwo3_orbital_recon_investment
+			local_flag = nwo3_manned_spaceflight_investment
+			local_flag = nwo3_moon_program_investment
+		}
+	}
+
+	name = NWO3_STR_01527
+	desc = NWO3_STR_01528
+	style = 2
+	picture = "decision_wunderwaffen"
+
+	action = {
+		name = NWO3_STR_01529
+		ai_chance = 85
+		command = { type = money value = -1000 }
+		command = { type = supplies value = -1500 }
+		command = { type = rarematerialspool value = -500 }
+		command = { type = dissent value = 2 }
+	}
+
+	action = {
+		name = NWO3_STR_01530
+		ai_chance = 15
+		command = { type = money value = -500 }
+		command = { type = supplies value = -500 }
+		command = { type = dissent value = 1 }
+		command = { type = local_clrflag which = nwo3_satellite_investment }
+		command = { type = local_clrflag which = nwo3_orbital_recon_investment }
+		command = { type = local_clrflag which = nwo3_manned_spaceflight_investment }
+		command = { type = local_clrflag which = nwo3_moon_program_investment }
+	}
+}

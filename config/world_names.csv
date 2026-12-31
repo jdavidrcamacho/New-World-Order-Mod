@@ -187,7 +187,7 @@ VIE55;Rep. of Vietnam;Republic of Vietnam;Republic of Vietnam;Republic of Vietna
 WLL;Wallonia;Wallonie;Vallonia;Valonia;Wallonien;Walonia;;Валлония;;;X
 YEM;Yemen;Yйmen;Yemen;Yemen;Jemen;Jemen;;Йемен;;;X
 YUG;Yugoslavia;Yougoslavie;Jugoslavia;Yugoslavia;Jugoslawien;Jugosіawia;;Югославия;;;X
-U00;User Defined;Paramйtrable;Definito dall'utente;Def. por usuario;Benutzerdefiniert;Zdefiniowane przez uїytkownika;;Определяется пользователем;;;X
+U00;Polish-Lithuanian Commonwealth;Polish-Lithuanian Commonwealth;Polish-Lithuanian Commonwealth;Polish-Lithuanian Commonwealth;Polish-Lithuanian Commonwealth;Polish-Lithuanian Commonwealth;;Polish-Lithuanian Commonwealth;;;X
 U01;Free France;France libre;Francia Libera;Francia Libre;Freies Frankreich;Wolna Francja;;Свободная Франция;;;X
 U02;British Raj;Raj britannique;British Raj;Raj Britanico;Britisches-Indien;Indie Brytyjskie;;Британская Индия;;;X
 U03;Indochinese Union;Union indochinoise;Unione Indocinese;Uniуn Indochina;Indochinesische Union;Unia Indochiсska;;Индокитайский Союз;;;X
@@ -211,7 +211,7 @@ U19;People's Rep. of Norway;Rйpublique Populaire de Norvиge;Repubblica Popolare 
 U20;Finnish Dem. Rep.;Rйpublique Dйmocratique de Finlande;Repubblica Democratica Finlandese;Repъblica Democrбtica de Finlandia;Finnische Demokratische Republik;Fiсska Republika Demokratyczna;;Финская Демократическая Республика;;;X
 U21;Swedish Socialist Union;Union Socialiste de Suиde;Unione Socialista Svedese;Uniуn Socialista Sueca;Schwedische Sozialistische Union;Szwedzki Zwi№zek Socjalistyczny;;Шведский Социалистический Союз;;;X
 U22;People's Rep. of Denmark;Rйpublique Populaire du Danemark;Repubblica Popolare di Danimarca;Repъblica Popular de Dinamarca;Volksrepublik Dдnemark;Duсska Republika Ludowa;;Народная Республика Дания;;;X
-U23;Saarprotektorat;Protectorat de la Sarre;Protettorato della Saar;Protectorado del Sar;Saarprotektorat;Protektorat Saary;;Саарский Протекторат;;;X
+U23;German Democratic Republic;German Democratic Republic;German Democratic Republic;German Democratic Republic;German Democratic Republic;German Democratic Republic;;German Democratic Republic;;;X
 U24;Allied Occupation Zone;Zone d'occupation alliйe;Zona d'occupazione alleata;Zona de Ocupaciуn Aliada;Allierte Besatzungszone;Aliancka strefa okupacyjna;;Зона оккупации Союзников;;;X
 U25;Soviet Occupation Zone;Zone d'occupation soviйtique;Zona d'occupazione sovietica;Zona de Ocupaciуn Soviйtica;Sowjetische Besatzungszone;Radziecka strefa okupacyjna;;Советская оккупационная зона;;;X
 U26;Swiss Socialist Republic;Rйpublique Socialiste de Suisse;Repubblica Socialista Svizzera;Repъblica Socialista de Suiza;Sozialistische Republik Schweiz;Szwajcarska Republika Socjalistyczna;;Социалистическая Республика Швейцария;;;X
@@ -228,6 +228,7 @@ U33;Democratic Rep. of Greece;Rйpublique Dйmocratique de Grиce;Repubblica Democr
 U34;Socialist Rep. of Turkey;Rйpublique Socialiste de Turquie;Repubblica Socialista di Turchia;Repъblica Socialista de Turquнa;Sozialistische Republik Tьrkei;Turecka Republika Socjalistyczna;;Социалистическая Республика Турция;;;X
 U35;Dem. Spanish Union;Union Dйmocratique d'Espagne;Unione Democratica Spagnola;Uniуn Democrбtica Espaсola;Demokratische Spanische Union;Demokratyczna Unia Hiszpanii;;Демократический союз Испании;;;X
 U36;Zhili Clique;Clan Zhili;Clicca Zhili;Camarilla de Zhili;Zhili Clique;Kliknij Zhili;;Чжилийская клика;;;X
+U37;United Baltic Duchy;United Baltic Duchy;United Baltic Duchy;United Baltic Duchy;United Baltic Duchy;United Baltic Duchy;;United Baltic Duchy;;;X
 U38;Free Territory of Trieste;Free Territory of Trieste;Free Territory of Trieste;Free Territory of Trieste;Free Territory of Trieste;Free Territory of Trieste;;Free Territory of Trieste;;;X
 U39;Hatay State;Etat de Hatay;Hatay State;Hatay State;Staat Hatay;Paсstwo Hatay;;Государство Хатай;;;X
 U40;Reichskommissariat Ostland;Reichskommissariat Ostland;Reichskommissariat Ostland;Reichskommissariat Ostland;Reichskommissariat Ostland;Komisariat Rzeszy Wschуd;;Рейхскомиссариат Остланд;;;X
@@ -254,7 +255,7 @@ U60;Newfoundland;Terre-Neuve;Terranova;Terranova;Neufundland;Nowa Fundlandia;;Нь
 U61;Don Republic;Rйpublique du Don;Repubblica del Don;Repъblica del Don;Don-Republik;Republika Doсska;;Донская республика;;;X
 U62;Far Eastern Host;Hфte d'Extrкme-Orient;Cosacchi dell'Estremo Oriente;Ejйrcito del Lejano Este;Fernцstlicher Host;Oddziaіy Dalekowschodnie;;Дальневосточные казаки;;;X
 U63;Czechoslovak Legion;Lйgion tchйque;Legione cecoslovacca;Legiуn checa;Tschechoslowakische Legion;Legion Czechosіowacki;;Чехословацкий легион;;;X
-U64;Chinese Eastern Railway Zone;Chemin de fer de l'Est chinois;Zona ferroviaria cinese orientale;Transmanchuriano;Chinesische Osteisenbahn-Zone;Strefa Kolei Wschodniochiсskiej;;КВЖД;;;X
+U64;National Socialist Germany;National Socialist Germany;National Socialist Germany;National Socialist Germany;National Socialist Germany;National Socialist Germany;;National Socialist Germany;;;X
 U65;Crimea;Crimйe;Crimea;Crimea;Krim;Krym;;Крым;;;X
 U66;Principality of the Pindus;Principautй de Pindus;Principato del Pindo;Principado de Pindo;Fьrstentum Pindus;Ksiкstwo Pindosu;;Пиндское княжество;;;X
 U67;Fengtian Clique;Clan Fengtian;Fengtian Clique;Camarilla de Fengtian;Fengtian Clique;Klika Fengtiaсska;;Фэнтяньская клика;;;X

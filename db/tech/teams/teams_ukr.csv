@@ -12,3 +12,13 @@ UKR;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 545011;Kiev Military Academy;T10401;4;1900;2000;large_unit_tactics;combined_arms_focus;infantry_focus;centralized_execution;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 545012;Odessa State Maritime Academy;T14011;4;1944;2000;naval_training;seamanship;submarine_tactics;centralized_execution;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 545013;Charkov Air Command Center;T10402;4;1920;2000;centralized_execution;bomber_tactics;fighter_tactics;combined_arms_focus;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001089;Anatra Aircraft Works;Anatra_KR_TT;4;1913;2000;aeronautics;fighter_design;technical_efficiency;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001090;Sevastopol Shipyard;AWM_Zaliv;4;1938;2000;naval_engineering;naval_artillery;mechanics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001091;Kiev Arsenal;T10401;5;1930;2000;artillery;general_equipment;munitions;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001092;Shostka Powder Plant;T_UKR_Shostka_Powder_Plant;4;1930;2000;mechanics;chemistry;general_equipment;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001093;Dniprobud;T_UKR_Dniprobud;5;1930;2000;electronics;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001094;Pavlo Shandruk;T_UKR_Pavlo_Shandruk;4;1930;1954;large_unit_tactics;centralized_execution;individual_courage;combined_arms_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001095;Serhiy Korolyov;T_UKR_Sergei_Korolev;5;1946;2000;rocketry;aeronautics;electronics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001096;Aviant Aviation Plant;T10401;4;1930;1946;aeronautics;bomber_design;general_equipment;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001097;Mykolayiv Shipyard;T10401;5;1930;2000;naval_engineering;naval_artillery;submarine_design;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9001098;Kiev Military Infantry & Artillery School;T_UKR_Kiev_Military_School;4;1930;2000;large_unit_tactics;centralized_execution;infantry_focus;large_unit_focus;artillery;training;;;;;;;;;;;;;;;;;;;;;;;;;;;x

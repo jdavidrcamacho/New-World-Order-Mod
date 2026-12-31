@@ -32,3 +32,11 @@ SCA;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 755031;Bengt Nordenskiöld;T3211;4;1936;2000;bomber_tactics;training;piloting;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 755032;Scania National Army;100481;3;1900;2000;large_unit_tactics;centralized_execution;infantry_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 755033;Scania Navy;100482;3;1900;2000;naval_training;seamanship;centralized_execution;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000950;Hägglund & Söner;100280;4;1930;2000;aeronautics;fighter_design;mechanics;general_equipment;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000951;Maersk;100280;6;1930;2000;naval_engineering;general_equipment;technical_efficiency;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000952;Schultz & Larsen;100280;5;1970;2000;artillery;electronics;general_equipment;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000953;Compagnie Madsen A/S;T_DEN_Madsen;6;1900;2000;artillery;mechanics;general_equipment;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000954;Astra AB;T_SWE_Astra;5;1930;2000;medicine;chemistry;management;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000955;Carl Gustav Fleischer;T2505;4;1930;2000;small_unit_tactics;decentralized_execution;individual_courage;infantry_focus;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000956;Kungliga Tekniska högskolan;100280;5;1930;2000;mechanics;electronics;chemistry;nuclear_physics;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000957;Skandinavisk Aero Industri;T_SCA_Aero_Industri;5;1937;2000;aeronautics;general_equipment;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x

@@ -69,3 +69,409 @@ GLD;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 660125;Chief of Army;Jerry Rawlings;1982;2020;2020;PA;Elastic Defence Doctrine;High;GLD1;X
 660126;Chief of Navy;Jerry Rawlings;1982;2020;2020;PA;Power Projection Doctrine;High;GLD1;X
 660127;Chief of Air Force;Jerry Rawlings;1982;2020;2020;PA;Army Aviation Doctrine;High;GLD1;X
+9507115;Head of State;Zygmunt Zulawski;1936;1948;1999;LWR;Die-hard Reformer;High;kaiserreich zzulawski;X
+9507116;Head of Government;Zygmunt Zulawski;1936;1948;1999;LWR;Silent Workhorse;High;kaiserreich zzulawski;X
+9507117;Head of State;Boleslaw Roja;1936;1951;1999;LWR;Resigned Generalissimo;High;LBoleslaw_Jerzy_Roja;X
+9507118;Chief of Army;Boleslaw Roja;1936;1941;1999;LWR;Static Defence Doctrine;High;LBoleslaw_Jerzy_Roja;X
+9507119;Head of State;Jedrzej Moraczewski;1936;1949;1999;SD;Die-hard Reformer;High;kaiserreich moraczewski;X
+9507120;Head of Government;Jedrzej Moraczewski;1936;1949;1999;SD;Ambitious Union Boss;High;kaiserreich moraczewski;X
+9507121;Head of State;Kazimierz Czapinski;1936;1950;1999;SD;Popular Figurehead;High;MKazimierz_Czapinski;X
+9507122;Foreign Minister;Kazimierz Czapinski;1936;1950;1999;SD;Biased Intellectual;High;MKazimierz_Czapinski;X
+9507123;Head of State;Kazimierz Puzak;1940;1950;1999;SD;Die-hard Reformer;High;MKazimierz_Puzak;X
+9507124;Head of Government;Kazimierz Puzak;1936;1950;1999;SD;Silent Workhorse;High;MKazimierz_Puzak;X
+9507125;Head of State;Adam Ciolkosz;1954;1970;1999;SD;Die-hard Reformer;High;kaiserreich aciolkosz;X
+9507126;Head of Government;Adam Ciolkosz;1950;1970;1999;SD;Silent Workhorse;High;kaiserreich aciolkosz;X
+9507127;Foreign Minister;Adam Ciolkosz;1946;1970;1999;SD;Biased Intellectual;High;kaiserreich aciolkosz;X
+9507128;Head of State;Wincenty Witos;1936;1944;1999;SL;Weary Stiffneck;High;Witos;X
+9507129;Head of Government;Wincenty Witos;1926;1944;1999;SL;Naive Optimist;High;Witos;X
+9507130;Head of State;Mikolaj Kwasniewski;1936;1950;1999;SL;Benevolent Gentleman;High;kaiserreich mkwasniewski;X
+9507131;Head of Government;Mikolaj Kwasniewski;1936;1950;1999;SL;Silent Workhorse;High;kaiserreich mkwasniewski;X
+9507132;Minister of Security;Mikolaj Kwasniewski;1936;1941;1999;SL;Health and Safety;High;kaiserreich mkwasniewski;X
+9507133;Head of State;Maciej Rataj;1936;1959;1999;SL;Popular Figurehead;High;unknownminister;X
+9507134;Head of Government;Maciej Rataj;1936;1959;1999;SL;Naive Optimist;High;unknownminister;X
+9507135;Head of State;Stanislaw Mierzwa;1956;1970;1999;SL;Benevolent Gentleman;High;MStanislaw_Mierzwa;X
+9507136;Minister of Security;Stanislaw Mierzwa;1946;1970;1999;SL;Man of the People;High;MStanislaw_Mierzwa;X
+9507137;Head of State;Stanislaw Ostrowski;1950;1970;1999;ML;Benevolent Gentleman;High;MStanislaw_Ostrowski;X
+9507138;Minister of Security;Stanislaw Ostrowski;1940;1962;1999;ML;Health and Safety;High;MStanislaw_Ostrowski;X
+9507139;Head of State;Witold Czartoryski;1936;1945;1999;SC;Benevolent Gentleman;High;MWitold_Leon_Czartoryski;X
+9507140;Head of Government;Witold Czartoryski;1936;1945;1999;SC;Silent Workhorse;High;MWitold_Leon_Czartoryski;X
+9507141;Head of State;Julian Ignacy Nowak;1936;1946;1999;SC;Popular Figurehead;High;unknownminister;X
+9507142;Head of Government;Julian Ignacy Nowak;1936;1946;1999;SC;Naive Optimist;High;unknownminister;X
+9507143;Head of State;Karol Olbracht Habsburg;1936;1964;1999;SC;Stern Imperialist;High;kaiserreich karlalbrechtvH;X
+9507144;Head of State;Kazimierz Jerzy Czartoryski;1945;1970;1999;SC;Insignificant Layman;High;MKazimierz_Jerzy_Czartoryski;X
+9507145;Head of State;Edward Dubanowicz;1936;1945;1999;PA;Weary Stiffneck;High;MEdward_Ignacy_Dubanowicz;X
+9507146;Head of Government;Edward Dubanowicz;1936;1945;1999;PA;Backroom Backstabber;High;MEdward_Ignacy_Dubanowicz;X
+9507147;Head of State;Stanislaw Szeptycki;1936;1950;1999;PA;Resigned Generalissimo;High;kaiserreich sszeptycki;X
+9507148;Head of State;S.K.u.K.M. Otto I von Habsburg;1936;1970;1999;PA;Young Kaiser;High;unknownminister;X
+9507149;Head of State;Adam Doboszynski;1950;1970;1999;NS;Powerhungry Demagogue;High;kaiserreich adoboszynski;X
+9507150;Foreign Minister;Adam Doboszynski;1939;1970;1999;NS;Iron Fisted Brute;High;kaiserreich adoboszynski;X
+9507151;Head of Government;Saul Amsterdam;1940;1964;1999;LE;Happy Amateur;High;MSaul_Amsterdam;X
+9507152;Head of Government;Franciszek Leczycki;1936;1964;1999;LWR;Ambitious Union Boss;High;MFranciszek_Leczycki;X
+9507153;Head of Military Intelligence;Franciszek Leczycki;1919;1945;1999;LWR;Industrial Specialist;High;MFranciszek_Leczycki;X
+9507154;Head of Government;Tadeusz Cwik;1950;1968;1999;LWR;Ambitious Union Boss;High;MTadeusz_Cwik;X
+9507155;Foreign Minister;Tadeusz Cwik;1942;1968;1999;LWR;The Cloak N Dagger Schemer;High;MTadeusz_Cwik;X
+9507156;Minister of Security;Tadeusz Cwik;1942;1968;1999;LWR;Back Stabber;High;MTadeusz_Cwik;X
+9507157;Chief of Navy;Tadeusz Cwik;1945;1968;1999;LWR;Merchant Navy Focus;High;MTadeusz_Cwik;X
+9507158;Head of Government;Adam Kurylowicz;1946;1965;1999;SD;Ambitious Union Boss;High;MAdam_Kurylowicz;X
+9507159;Minister of Security;Adam Kurylowicz;1940;1965;1999;SD;Back Stabber;High;MAdam_Kurylowicz;X
+9507160;Head of Government;Antoni Pajak;1950;1965;1999;SD;Naive Optimist;High;MAntoni_Pajak;X
+9507161;Minister of Security;Antoni Pajak;1942;1965;1999;SD;Compassionate Gentleman;High;MAntoni_Pajak;X
+9507162;Head of Government;Stanislaw Osiecki;1936;1950;1999;SL;Political Protege;High;M13055;X
+9507163;Minister of Security;Stanislaw Osiecki;1926;1950;1999;SL;Health and Safety;High;M13055;X
+9507164;Head of Government;Stanislaw Kot;1940;1964;1999;ML;Political Protege;High;MStanislaw_Kot;X
+9507165;Minister of Security;Stanislaw Kot;1936;1964;1999;ML;Back Stabber;High;MStanislaw_Kot;X
+9507166;Head of Government;Michal Zymierski;1945;1970;1999;ML;Reformist Soldierhog;High;L8113;X
+9507167;Chief of Army;Michal Zymierski;1926;1955;1999;ML;Guns and Butter Doctrine;High;L8113;X
+9507168;Minister of Armament;Michal Zymierski;1926;1955;1999;ML;Military Entrepreneur;High;L8113;X
+9507169;Head of Government;Wladyslaw Tempka;1936;1954;1999;SC;Naive Optimist;High;MWladyslaw_Tempka;X
+9507170;Foreign Minister;Wladyslaw Tempka;1936;1954;1999;SC;Ideological Crusader;High;MWladyslaw_Tempka;X
+9507171;Head of Government;Aleksander Skrzynski;1930;1957;1999;PA;Pragmatic Statesman;High;MAleksander_Skrzynski;X
+9507172;Foreign Minister;Aleksander Skrzynski;1936;1957;1999;PA;The Cloak N Dagger Schemer;High;MAleksander_Skrzynski;X
+9507173;Head of Government;Alfred Antoni Potocki;1936;1958;1999;PA;Political Protege;High;kaiserreich apotocki;X
+9507174;Foreign Minister;Ostap Dluski;1936;1964;1999;LWR;Ideological Crusader;High;MOstap_Dluski;X
+9507175;Foreign Minister;Stanislaw Skrzeszewski;1947;1970;1999;LWR;Biased Intellectual;High;MStanislaw_Skrzeszewski;X
+9507176;Minister of Security;Stanislaw Skrzeszewski;1947;1970;1999;LWR;Media Magnate;High;MStanislaw_Skrzeszewski;X
+9507177;Foreign Minister;Jozef Cyrankiewicz;1948;1970;1999;LWR;Iron Fisted Brute;High;MJozef_Cyrankiewicz;X
+9507178;Foreign Minister;Juliusz Katz-Suchy;1952;1970;1999;LWR;Great Compromiser;High;MJuliusz_Katz-Suchy;X
+9507179;Foreign Minister;Marian Naszkowski;1952;1970;1999;LWR;Apologetic Clerk;High;MMarian_Naszkowski;X
+9507180;Foreign Minister;Adam Prochnik;1936;1945;1999;SD;Great Compromiser;High;M13070;X
+9507181;Head of Military Intelligence;Adam Prochnik;1936;1945;1999;SD;Political Specialist;High;M13070;X
+9507182;Foreign Minister;Jan Szczyrek;1936;1947;1999;SD;Apologetic Clerk;High;MJan_Szczyrek;X
+9507183;Foreign Minister;Dorota Kluszynska;1926;1952;1999;SD;Ideological Crusader;High;MDorota_Kluszynska;X
+9507184;Minister of Security;Dorota Kluszynska;1926;1952;1999;SD;Health and Safety;High;MDorota_Kluszynska;X
+9507185;Foreign Minister;Ludwik Grosfeld;1942;1955;1999;SD;Great Compromiser;High;M13030;X
+9507186;Minister of Security;Ludwik Grosfeld;1939;1955;1999;SD;Man of the People;High;M13030;X
+9507187;Chief of Navy;Ludwik Grosfeld;1942;1955;1999;SD;Merchant Navy Focus;High;M13030;X
+9507188;Foreign Minister;Zygmunt Kazimierz Piotrowski;1942;1961;1999;SD;Apologetic Clerk;High;MZygmunt_Kazimierz_Piotrowski;X
+9507189;Foreign Minister;Wanda Krahelska;1942;1965;1999;SD;Ideological Crusader;High;MWanda_Krahelska;X
+9507190;Foreign Minister;Adam Ostrowski;1950;1970;1999;SD;The Cloak N Dagger Schemer;High;MAdam_Ostrowski;X
+9507191;Foreign Minister;Adam Vetulani;1950;1970;1999;SD;Great Compromiser;High;MAdam_Vetulani;X
+9507192;Minister of Security;Adam Vetulani;1950;1970;1999;SD;Man of the People;High;MAdam_Vetulani;X
+9507193;Foreign Minister;Olgierd Gorka;1939;1955;1999;SL;Biased Intellectual;High;MOlgierd_Gorka;X
+9507194;Foreign Minister;Jozef Retinger;1936;1960;1999;SL;Great Compromiser;High;MJozef_Retinger;X
+9507195;Head of Military Intelligence;Jozef Retinger;1920;1960;1999;SL;Political Specialist;High;MJozef_Retinger;X
+9507196;Foreign Minister;Aleksander Lados;1940;1960;1999;SL;The Cloak N Dagger Schemer;High;MAleksander_Lados;X
+9507197;Foreign Minister;Wladyslaw Kiernik;1940;1966;1999;SL;Ideological Crusader;High;kaiserreich kiernik;X
+9507198;Minister of Security;Wladyslaw Kiernik;1926;1966;1999;SL;Man of the People;High;kaiserreich kiernik;X
+9507199;Foreign Minister;Manfred Lachs;1955;1970;1999;SL;Great Compromiser;High;MManfred_Lachs;X
+9507200;Minister of Security;Manfred Lachs;1950;1970;1999;SL;Silent Lawyer;High;MManfred_Lachs;X
+9507201;Foreign Minister;Roman Knoll;1930;1946;1999;ML;Biased Intellectual;High;MRoman_Knoll;X
+9507202;Foreign Minister;Karol Polakiewicz;1940;1962;1999;ML;General Staffer;High;MKarol_Polakiewicz;X
+9507203;Foreign Minister;Marian Cieplak;1940;1963;1999;ML;Apologetic Clerk;High;MMarian_Cieplak;X
+9507204;Foreign Minister;Jan Starzewski;1950;1970;1999;ML;Ideological Crusader;High;MJan_Starzewski;X
+9507205;Foreign Minister;Zygmunt Zawadowski;1950;1970;1999;ML;The Cloak N Dagger Schemer;High;MZygmunt_Zawadowski;X
+9507206;Foreign Minister;Konstanty Dzieduszycki;1936;1949;1999;SC;Apologetic Clerk;High;MKonstanty_Dzieduszycki;X
+9507207;Foreign Minister;Bronislaw Kusnierz;1942;1966;1999;SC;Great Compromiser;High;MBronislaw_Kusnierz;X
+9507208;Minister of Security;Bronislaw Kusnierz;1936;1954;1999;SC;Compassionate Gentleman;High;MBronislaw_Kusnierz;X
+9507209;Foreign Minister;Zygmunt Vetulani;1942;1964;1999;SC;Great Compromiser;High;MZygmunt_Vetulani;X
+9507210;Foreign Minister;Boleslaw Biega;1938;1970;1999;SC;Biased Intellectual;High;MBoleslaw_Biega;X
+9507211;Minister of Security;Boleslaw Biega;1938;1970;1999;SC;Crime Fighter;High;MBoleslaw_Biega;X
+9507212;Foreign Minister;Edward Raczynski;1940;1970;1999;SC;Apologetic Clerk;High;M13059;X
+9507213;Foreign Minister;Stanislaw Sopicki;1945;1970;1999;SC;The Cloak N Dagger Schemer;High;MStanislaw_Sopicki;X
+9507214;Head of Military Intelligence;Stanislaw Sopicki;1940;1970;1999;SC;Political Specialist;High;MStanislaw_Sopicki;X
+9507215;Foreign Minister;Jan Fryling;1945;1970;1999;SC;Biased Intellectual;High;MJan_Fryling;X
+9507216;Foreign Minister;Karol Alexandrowicz;1952;1970;1999;SC;Biased Intellectual;High;MKarol_Alexandrowicz;X
+9507217;Minister of Armament;Karol Alexandrowicz;1948;1970;1999;SC;Bank President;High;MKarol_Alexandrowicz;X
+9507218;Foreign Minister;Ksawery Pruszynski;1954;1970;1999;SC;Apologetic Clerk;High;MKsawery_Pruszynski;X
+9507219;Foreign Minister;Karol Adam Romer;1938;1950;1999;PA;Great Compromiser;High;MKarol_Adam_Romer;X
+9507220;Foreign Minister;Kazimierz Switalski;1936;1956;1999;PA;The Cloak N Dagger Schemer;High;M13102;X
+9507221;Head of Military Intelligence;Kazimierz Switalski;1936;1956;1999;PA;Dismal Enigma;High;M13102;X
+9507222;Foreign Minister;Jerzy Potocki;1936;1962;1999;PA;Biased Intellectual;High;kaiserreich jpotocki;X
+9507223;Foreign Minister;Jozef Alfred Potocki;1945;1965;1999;PA;Apologetic Clerk;High;MJozef_Alfred_Potocki;X
+9507224;Foreign Minister;Agenor Maria Joachim Goluchowski;1936;1951;1999;FA;Apologetic Clerk;High;MAgenor_Maria_Joachim_Goluchowski;X
+9507225;Minister of Armament;Boleslaw Drobner;1936;1968;1999;LWR;Planned Economy Proponent;High;kaiserreich drobner;X
+9507226;Minister of Security;Boleslaw Drobner;1936;1968;1999;LWR;Health and Safety;High;kaiserreich drobner;X
+9507227;Minister of Armament;Jakub Prawin;1946;1970;1999;LWR;Administrative Genius;High;MJakub_Prawin;X
+9507228;Minister of Security;Jakub Prawin;1946;1970;1999;LWR;Compassionate Gentleman;High;MJakub_Prawin;X
+9507229;Minister of Armament;Stanislaw Mazur;1952;1970;1999;LWR;Theoretical Scientist;High;MStanislaw_Mazur;X
+9507230;Minister of Armament;Stanislaw Pilat;1930;1951;1999;SD;Oil Baron;High;MStanislaw_Pilat;X
+9507231;Minister of Armament;Wlodzimierz Lechowicz;1948;1970;1999;SD;Military Entrepreneur;High;MWlodzimierz_Lechowicz;X
+9507232;Head of Military Intelligence;Wlodzimierz Lechowicz;1946;1970;1999;SD;Counterintelligence Specialist;High;MWlodzimierz_Lechowicz;X
+9507233;Minister of Armament;Andrzej Szczudlik;1950;1970;1999;SD;Industrialiser;High;MAndrzej_Szczudlik;X
+9507234;Minister of Armament;Ignacy Moscicki;1930;1946;1999;SL;Industrial Chemist;High;MIgnacy_Moscicki;X
+9507235;Minister of Armament;Stanislaw Schaetzel;1940;1955;1999;SL;Oil Baron;High;MStanislaw_Schaetzel;X
+9507236;Minister of Armament;Stefan Schmidt;1942;1959;1999;SL;Mixed Economy;High;MStefan_Schmidt;X
+9507237;Head of Military Intelligence;Stefan Schmidt;1938;1959;1999;SL;Industrial Specialist;High;MStefan_Schmidt;X
+9507238;Minister of Armament;Stanislaw Herman;1940;1960;1999;SL;Resource Industrialist;High;MStanislaw_Herman;X
+9507239;Minister of Armament;Eugeniusz Czechowicz;1948;1964;1999;SL;Resource Industrialist;High;MStanislaw_Herman;X
+9507240;Minister of Armament;Wincenty Bryja;1945;1967;1999;SL;Bank President;High;MWincenty_Bryja;X
+9507241;Head of Military Intelligence;Wincenty Bryja;1940;1967;1999;SL;Industrial Specialist;High;MWincenty_Bryja;X
+9507242;Minister of Armament;Jan Dab-Kociol;1947;1970;1999;SL;Administrative Genius;High;MJan_Dab-Kociol;X
+9507243;Minister of Armament;Jan Witaszek;1950;1970;1999;SL;Mixed Economy;High;MJan_Witaszek;X
+9507244;Minister of Armament;Stanislaw Szerszen;1952;1970;1999;SL;Construction Magnate;High;MStanislaw_Szerszen;X
+9507245;Minister of Armament;Kazimierz Meijer;1930;1949;1999;ML;Motorisation Proponent;High;MKazimierz_Meyer;X
+9507246;Minister of Armament;Kazimierz Bartel;1930;1952;1999;ML;Theoretical Scientist;High;M13105;X
+9507247;Head of Military Intelligence;Kazimierz Bartel;1930;1952;1999;ML;Industrial Specialist;High;M13105;X
+9507248;Minister of Armament;Karol Hodala;1938;1959;1999;ML;Reformer;High;LKarol_Hodala;X
+9507249;Minister of Armament;Walery Goetel;1940;1960;1999;ML;Resource Industrialist;High;MWalery_Goetel;X
+9507250;Minister of Armament;Henryk Gruber;1942;1965;1999;ML;Bank President;High;MHenryk_Gruber;X
+9507251;Minister of Armament;Damian Stanislaw Wandycz;1943;1970;1999;ML;Oil Baron;High;MDamian_Stanislaw_Wandycz;X
+9507252;Minister of Armament;Ferdynand Zweig;1946;1970;1999;ML;Pioneer Of Econometrics;High;MFerdynand_Zweig;X
+9507253;Minister of Armament;Jan Brzozowski-Haluch;1930;1941;1999;SC;Oil Baron;High;MJan_Brzozowski-Haluch;X
+9507254;Minister of Armament;Wladyslaw Byrka;1919;1945;1999;SC;Bank President;High;MWladyslaw_Byrka;X
+9507255;Minister of Armament;Jan Lukasiewicz;1920;1945;1999;SC;Theoretical Scientist;High;MJan_Lukasiewicz;X
+9507256;Minister of Armament;Otton Czuruk;1936;1945;1999;SC;Military Entrepreneur;High;MOtton_Czuruk;X
+9507257;Minister of Armament;Wladyslaw Jaroszewicz;1936;1947;1999;SC;Resource Industrialist;High;MWladyslaw_Jaroszewicz;X
+9507258;Minister of Armament;Henryk Mianowski;1930;1950;1999;SC;Laissez-Faire Capitalist;High;MHenryk_Mianowski;X
+9507259;Minister of Armament;Stefan Wladyslaw Bryla;1938;1951;1999;SC;Construction Magnate;High;MStefan_Wladyslaw_Bryla;X
+9507260;Minister of Armament;Karol Junga;1936;1952;1999;SC;Mixed Economy;High;MKarol_Junga;X
+9507261;Minister of Armament;Adam Krzyzanowski;1930;1958;1999;SC;Laissez-Faire Capitalist;High;kaiserreich akrzyzankowski;X
+9507262;Minister of Armament;Zygmunt Biluchowski;1936;1962;1999;SC;Oil Baron;High;MZygmunt_Biluchowski;X
+9507263;Minister of Armament;Eugeniusz Kwiatkowski;1930;1963;1999;SC;Administrative Genius;High;M13052;X
+9507264;Minister of Armament;Roger Forst de Battaglia;1920;1943;1999;PA;Mixed Economy;High;MRoger_Forst_Battaglia;X
+9507265;Minister of Armament;Wladyslaw Kucharski;1930;1949;1999;PA;Balanced Budget Economy;High;MWladyslaw_Kucharski;X
+9507266;Minister of Armament;Roman Rybarski;1930;1952;1999;PA;Laissez-Faire Capitalist;High;kaiserreich rrybarski;X
+9507267;Minister of Armament;Kazimierz Studentowicz;1946;1970;1999;PA;Planned Economy Proponent;High;MKazimierz_Studentowicz;X
+9507268;Minister of Armament;Zbigniew Dembinski;1945;1970;1999;FA;Mixed Economy;High;MZbigniew_Adam_Dembinski;X
+9507269;Minister of Security;Juliusz Hibner;1951;1970;1999;ST;Secret Police Chief;High;MJuliusz_Hibner;X
+9507270;Head of Military Intelligence;Juliusz Hibner;1951;1970;1999;ST;Counterintelligence Specialist;High;MJuliusz_Hibner;X
+9507271;Minister of Security;Wladyslaw Gomulk;1947;1970;1999;LE;Man of the People;High;M13039;X
+9507272;Minister of Security;Antoni Alster;1952;1968;1999;LWR;Efficient Sociopath;High;MAntoni_Alster;X
+9507273;Minister of Security;Lucjan Motyka;1957;1970;1999;LWR;Media Magnate;High;MLucjan_Motyka;X
+9507274;Minister of Security;Boguslaw Lesnodorski;1958;1970;1999;LWR;Silent Lawyer;High;MBoguslaw_Lesnodorski;X
+9507275;Minister of Security;Herman Lieberman;1921;1941;1999;SD;Compassionate Gentleman;High;M13027;X
+9507276;Minister of Security;Jan Stanczyk;1939;1953;1999;SD;Back Stabber;High;MJan_Stanczyk;X
+9507277;Minister of Security;Karol Adwentowicz;1936;1958;1999;SD;Media Magnate;High;MKarol_Adwentowicz;X
+9507278;Minister of Security;Mieczyslaw Urban Jarosz;1936;1970;1999;SD;Silent Lawyer;High;MMieczyslaw_Urban_Jarosz;X
+9507279;Minister of Security;Antoni Pajdak;1945;1970;1999;SD;Man of the People;High;MAntoni_Pajdak;X
+9507280;Minister of Security;Feliks Kaczanowski;1954;1970;1999;SD;Health and Safety;High;MFeliks_Kaczanowski;X
+9507281;Minister of Security;Jozef Sanojca;1936;1953;1999;SL;Compassionate Gentleman;High;MJozef_Sanojca;X
+9507282;Minister of Security;Kamil Stefko;1936;1956;1999;SL;Silent Lawyer;High;MKamil_Stefko;X
+9507283;Minister of Security;Jozef Putek;1936;1962;1999;SL;Man of the People;High;MJozef_Putek;X
+9507284;Minister of Security;Stanislaw Kulczynski;1945;1969;1999;SL;Compassionate Gentleman;High;MStanislaw_Kulczynski;X
+9507285;Minister of Security;Wladyslaw Banaczyk;1944;1970;1999;SL;Silent Lawyer;High;MWladyslaw_Banaczyk;X
+9507286;Minister of Security;Feliks Przesmycki;1945;1970;1999;SL;Health and Safety;High;MFeliks_Przesmycki;X
+9507287;Minister of Security;Marek Ferdynand Arczynski;1948;1970;1999;SL;Compassionate Gentleman;High;MMarek_Ferdynand_Arczynski;X
+9507288;Minister of Security;Antoni Knot;1952;1970;1999;SL;Man of the People;High;MAntoni_Knot;X
+9507289;Minister of Security;Jozef Salwinski;1952;1970;1999;SL;Compassionate Gentleman;High;MJozef_Salwinski;X
+9507290;Minister of Security;Andrzej Burda;1957;1970;1999;SL;Silent Lawyer;High;MAndrzej_Burda;X
+9507291;Minister of Security;Mieczyslaw Piatkowski;1936;1945;1999;ML;Crime Fighter;High;MMieczyslaw_Seweryn_Piatkowski;X
+9507292;Minister of Security;Tadeusz Michejda;1936;1952;1999;ML;Health and Safety;High;MTadeusz_Michejda;X
+9507293;Minister of Security;Emil Sommerstein;1936;1953;1999;ML;Compassionate Gentleman;High;MEmil_Sommerstein;X
+9507294;Minister of Security;Jozef Torwinski;1940;1955;1999;ML;Crime Fighter;High;MJozef_Torwinski;X
+9507295;Minister of Security;Antoni Peretiatkowicz;1936;1956;1999;ML;Silent Lawyer;High;MAntoni_Peretiatkowicz;X
+9507296;Minister of Security;Ludwik Ehrlich;1940;1961;1999;ML;Silent Lawyer;High;MLudwik_Ehrlich;X
+9507297;Minister of Security;Juliusz Bruna;1936;1946;1999;SC;Compassionate Gentleman;High;MJuliusz_Bruna;X
+9507298;Minister of Security;Juliusz Makarewicz;1925;1947;1999;SC;Silent Lawyer;High;MJuliusz_Makarewicz;X
+9507299;Minister of Security;Marian Dabrowski;1926;1948;1999;SC;Media Magnate;High;MMarian_Dabrowski;X
+9507300;Minister of Security;Marian Borzecki;1930;1954;1999;SC;Crime Fighter;High;MMarian_Borzecki;X
+9507301;Minister of Security;Franciszek Sokol;1939;1956;1999;SC;Man of the People;High;MStefan_Franciszek_Sokol;X
+9507302;Minister of Security;Tadeusz Bigo;1939;1964;1999;SC;Silent Lawyer;High;MTadeusz_Bigo;X
+9507303;Minister of Security;Zbigniew Madeyski;1944;1968;1999;SC;Man of the People;High;MZbigniew_Madeyski;X
+9507304;Minister of Security;Antoni Deryng;1946;1970;1999;SC;Silent Lawyer;High;MAntoni_Deryng;X
+9507305;Minister of Security;Stanislaw Szurlej;1936;1948;1999;PA;Silent Lawyer;High;MStanislaw_Szurlej;X
+9507306;Minister of Security;Kordian Jozef Zamorski;1936;1955;1999;PA;Crime Fighter;High;LKordian_Jozef_Zamorski;X
+9507307;Minister of Security;Stanislaw Rymar;1930;1957;1999;PA;Man of the People;High;MStanislaw_Rymar;X
+9507308;Minister of Security;Henryk Jozewski;1930;1964;1999;PA;Efficient Sociopath;High;MHenryk_Jozewski;X
+9507309;Minister of Security;Roman Slaczka;1940;1965;1999;FA;Silent Lawyer;High;MRoman_Slaczka;X
+9507310;Minister of Security;Klaudiusz Hrabyk;1949;1970;1999;NS;Prince of Terror;High;MKlaudiusz_Hrabyk;X
+9507311;Head of Military Intelligence;Jan Huczko;1945;1970;1999;LWR;Industrial Specialist;High;MJan_Huczko;X
+9507312;Head of Military Intelligence;Leon Grosfeld;1950;1970;1999;LWR;Political Specialist;High;MLeon_Grosfeld;X
+9507313;Head of Military Intelligence;Stanislaw Grylowski;1939;1952;1999;SD;Industrial Specialist;High;MStanislaw_Grylowski;X
+9507314;Head of Military Intelligence;Stanislaw Janusz;1942;1960;1999;SL;Dismal Enigma;High;MStanislaw_Janusz;X
+9507315;Head of Military Intelligence;Marian Romeyko;1943;1970;1999;SL;Dismal Enigma;High;LMarian_Romeyko;X
+9507316;Head of Military Intelligence;Kazimierz Iranek-Osmecki;1944;1970;1999;ML;Logistics Specialist;High;LKazimierz_Iranek-Osmecki;X
+9507317;Head of Military Intelligence;Richard Yary;1936;1969;1999;SC;Dismal Enigma;High;LRichard_Franz_Marian_Yary;X
+9507318;Head of Military Intelligence;Jan Mazurkiewicz;1936;1970;1999;SC;Counterintelligence Specialist;High;LJan_Mazurkiewicz;X
+9507319;Head of Military Intelligence;Alfred Birkenmayer;1938;1970;1999;SC;Technical Specialist;High;MAlfred_Birkenmayer;X
+9507320;Head of Military Intelligence;Gabriel Sokolnicki;1930;1965;1999;PA;Industrial Specialist;High;MGabriel_Sokolnicki;X
+9507321;Head of Military Intelligence;Stanislaw Hempel;1938;1961;1999;FA;Political Specialist;High;MStanislaw_Hempel;X
+9507322;Chief of Staff;Marian Porwit;1938;1960;1999;SD;School of Psychology;High;L8102;X
+9507323;Minister of Armament;Marian Porwit;1930;1960;1999;SD;Infantry Proponent;High;L8102;X
+9507324;Head of Military Intelligence;Marian Porwit;1930;1960;1999;SD;Logistics Specialist;High;L8102;X
+9507325;Chief of Staff;Marian Boleslawicz;1940;1955;1999;SL;School of Fire Support;High;LMarian_Boleslawicz;X
+9507326;Chief of Staff;Tadeusz Klimecki;1941;1961;1999;SL;School of Psychology;High;L8058;X
+9507327;Chief of Staff;Tadeusz Kutrzeba;1927;1947;1999;ML;School of Manoeuvre;High;L8070;X
+9507328;Chief of Army;Tadeusz Kutrzeba;1939;1947;1999;ML;Elastic Defence Doctrine;High;L8070;X
+9507329;Minister of Armament;Tadeusz Kutrzeba;1927;1947;1999;ML;Reformer;High;L8070;X
+9507330;Chief of Staff;Jozef Rybak;1930;1947;1999;ML;School of Defence;High;LJozef_Rybak;X
+9507331;Head of Military Intelligence;Jozef Rybak;1922;1944;1999;ML;Logistics Specialist;High;LJozef_Rybak;X
+9507332;Chief of Staff;Bruno Olbrycht;1938;1960;1999;ML;School of Mass Combat;High;L8086;X
+9507333;Chief of Staff;Kazimierz Dworak;1942;1960;1999;ML;School of Manoeuvre;High;L8030;X
+9507334;Chief of Staff;Stanislaw Litynski;1942;1961;1999;ML;School of Psychology;High;LStanislaw_Litynski;X
+9507335;Chief of Staff;Eugeniusz Tinz;1925;1942;1999;SC;School of Fire Support;High;LEugeniusz_Tinz;X
+9507336;Chief of Staff;Roman Odzierzynski;1943;1957;1999;SC;School of Fire Support;High;L8084;X
+9507337;Chief of Air Force;Roman Odzierzynski;1938;1957;1999;SC;Air Defence Doctrine;High;L8084;X
+9507338;Chief of Staff;Jozef Jaklicz;1938;1959;1999;SC;School of Defence;High;L8049;X
+9507339;Chief of Staff;Wlodzimierz Zagorski;1924;1947;1999;PA;School of Defence;High;LWlodzimierz_Zagorski;X
+9507340;Head of Military Intelligence;Wlodzimierz Zagorski;1924;1947;1999;PA;Dismal Enigma;High;LWlodzimierz_Zagorski;X
+9507341;Chief of Staff;Ferdynand Zarzycki;1936;1953;1999;PA;School of Mass Combat;High;LFerdynand_Zarzycki;X
+9507342;Chief of Staff;Bronislaw Pieracki;1936;1960;1999;PA;School of Psychology;High;LBronislaw_Pieracki;X
+9507343;Chief of Army;Bronislaw Pieracki;1944;1960;1999;PA;Doctrine of Autonomy;High;LBronislaw_Pieracki;X
+9507344;Minister of Security;Bronislaw Pieracki;1936;1960;1999;PA;Efficient Sociopath;High;LBronislaw_Pieracki;X
+9507345;Chief of Staff;Tadeusz Komorowski;1939;1960;1999;PA;School of Manoeuvre;High;L8010;X
+9507346;Chief of Army;Tadeusz Komorowski;1944;1960;1999;PA;Old Cavalry General;High;L8010;X
+9507347;Chief of Army;Kazimierz Lados;1930;1942;1999;SL;Elastic Defence Doctrine;High;LKazimierz_Lados;X
+9507348;Chief of Army;Ottokar Brzoza-Brzezina;1936;1948;1999;SL;Innovative Artillery Officer;High;kaiserreich ottokar brzoza-brzezina;X
+9507349;Minister of Armament;Ottokar Brzoza-Brzezina;1922;1948;1999;SL;Artillery Proponent;High;kaiserreich ottokar brzoza-brzezina;X
+9507350;Head of Military Intelligence;Ottokar Brzoza-Brzezina;1922;1948;1999;SL;Industrial Specialist;High;kaiserreich ottokar brzoza-brzezina;X
+9507351;Chief of Army;Aleksander Batory;1940;1949;1999;ML;Decisive Battle Doctrine;High;LAleksander_Batory;X
+9507352;Chief of Army;Stanislaw Rola-Arciszewski;1940;1953;1999;ML;Armoured Spearhead Doctrine;High;L8112;X
+9507353;Chief of Army;Bronislaw Duch;1945;1961;1999;ML;Elastic Defence Doctrine;High;L8029;X
+9507354;Chief of Army;Tadeusz Adam Majewski;1950;1969;1999;ML;Armoured Spearhead Doctrine;High;LTadeusz_Adam_Majewski;X
+9507355;Chief of Army;Juliusz Tarnawa-Malczewski;1921;1938;1999;SC;Combat Engineering Doctrine;High;LJuliusz_Tarnawa-Malczewski;X
+9507356;Chief of Army;Andrzej Galica;1930;1939;1999;SC;Doctrine of Autonomy;High;LAndrzej_Galica;X
+9507357;Chief of Army;Stanislaw Haller de Hallenburg;1922;1940;1999;SC;Decisive Battle Doctrine;High;L8044;X
+9507358;Chief of Army;Jerzy Dobrowolski;1936;1944;1999;SC;Static Defence Doctrine;High;LJerzy_Dobrowolski;X
+9507359;Chief of Army;Leopold Cehak;1942;1954;1999;SC;Innovative Artillery Officer;High;L8014;X
+9507360;Chief of Army;Jozef Olszyna-Wilczynski;1938;1955;1999;SC;Combat Engineering Doctrine;High;L8087;X
+9507361;Chief of Army;Roman Abraham;1938;1961;1999;SC;Old Cavalry General;High;L8000;X
+9507362;Chief of Army;Aleksander Litwinowicz;1936;1948;1999;PA;Guns and Butter Doctrine;High;kaiserreich alitwinowicz;X
+9507363;Minister of Armament;Aleksander Litwinowicz;1936;1948;1999;PA;Military Entrepreneur;High;kaiserreich alitwinowicz;X
+9507364;Head of Military Intelligence;Aleksander Litwinowicz;1936;1948;1999;PA;Industrial Specialist;High;kaiserreich alitwinowicz;X
+9507365;Chief of Army;Karol Schroetter;1936;1949;1999;PA;Decisive Battle Doctrine;High;LKarol_Schroetter;X
+9507366;Chief of Navy;Antoni Halka-Ledochowski;1945;1965;1999;SD;Merchant Navy Focus;High;LAntoni_Halka-Ledochowski;X
+9507367;Chief of Navy;Bogumil Nowotny;1918;1960;1999;ML;Merchant Navy Focus;High;MBogumil_Franciszek_Nowotny;X
+9507368;Chief of Navy;Mieczyslaw Sierkuczewski;1943;1960;1999;ML;Riverine Warfare Doctrine;High;LMieczyslaw_Sierkuczewski;X
+9507369;Chief of Navy;Franciszek Pitulko;1958;1970;1999;ML;Decisive Naval Battle Doctrine;High;LFranciszek_Pitulko;X
+9507370;Chief of Navy;Czeslaw Petelenz;1921;1950;1999;SC;Coastal Defence Doctrine;High;LCzeslaw_Karol_Petelenz;X
+9507371;Chief of Navy;Karol Korytowski;1936;1957;1999;SC;Decisive Naval Battle Doctrine;High;L8170;X
+9507372;Chief of Navy;Tadeusz Morgenstern-Podjazd;1939;1960;1999;SC;Open Seas Doctrine;High;kaiserreich tmorgensternpodjazd;X
+9507373;Head of Military Intelligence;Tadeusz Morgenstern-Podjazd;1939;1960;1999;SC;Naval Intelligence Specialist;High;kaiserreich tmorgensternpodjazd;X
+9507374;Chief of Air Force;Karol Friser;1942;1955;1999;SL;Army Aviation Doctrine;High;LKarol_Friser;X
+9507375;Chief of Air Force;Stanislaw Jasinski;1932;1964;1999;ML;Aviation Organizer;High;LStanislaw_Jasinski;X
+9507376;Chief of Air Force;Mieczyslaw Mumler;1948;1970;1999;ML;Air Superiority Doctrine;High;LMieczyslaw_Mumler;X
+9507377;Chief of Air Force;Felicjan Sterba;1946;1961;1999;SC;Army Aviation Doctrine;High;LFelicjan_Sterba;X
+9507378;Minister of Armament;Wladyslaw Torun;1936;1964;1999;SC;Air to Ground Proponent;High;LWladyslaw_Torun;X
+9507379;Chief of Air Force;Wladyslaw Kalkus;1936;1946;1999;PA;Army Aviation Doctrine;High;L8182;X
+9507380;Chief of Air Force;Karol Trzasko-Durski;1936;1970;1999;PA;Naval Aviation Doctrine;High;kaiserreich ktrzaskodurski;X
+9507381;Minister of Armament;Karol Trzasko-Durski;1936;1970;1999;PA;Air to Sea Proponent;High;kaiserreich ktrzaskodurski;X
+9507382;Head of Military Intelligence;Karol Trzasko-Durski;1940;1970;1999;PA;Naval Intelligence Specialist;High;kaiserreich ktrzaskodurski;X
+9507383;Chief of Air Force;Aleksander Serednicki;1922;1956;1999;PA;Carpet Bombing Doctrine;High;LAleksander_Serednicki;X
+9507384;Chief of Air Force;Stefan Stec;1936;1964;1999;PA;Air Superiority Doctrine;High;LStefan_Stanislaw_Stec;X
+9507385;Minister of Armament;Stefan Stec;1936;1964;1999;PA;Air Superiority Proponent;High;LStefan_Stanislaw_Stec;X
+9507386;Head of State;Yosyp Krilyk;1946;1970;1999;LE;Die-hard Reformer;High;MOsyp_Vasylkiv_Krilyk;X
+9507387;Head of Military Intelligence;Yosyp Krilyk;1936;1970;1999;LE;Dismal Enigma;High;MOsyp_Vasylkiv_Krilyk;X
+9507388;Head of State;Hryhoriy Ivanenko;1936;1960;1999;LWR;Die-hard Reformer;High;MGrigory_Vasilievich_Ivanenko;X
+9507389;Head of Government;Hryhoriy Ivanenko;1936;1963;1999;LWR;Silent Workhorse;High;MGrigory_Vasilievich_Ivanenko;X
+9507390;Minister of Armament;Hryhoriy Ivanenko;1936;1963;1999;LWR;Planned Economy Proponent;High;MGrigory_Vasilievich_Ivanenko;X
+9507391;Head of State;Volodymyr Starosolskyi;1936;1952;1999;SD;Popular Figurehead;High;MVolodymyr_Starosolsky;X
+9507392;Head of Government;Volodymyr Starosolskyi;1936;1952;1999;SD;Naive Optimist;High;MVolodymyr_Starosolsky;X
+9507393;Foreign Minister;Volodymyr Starosolskyi;1920;1948;1999;SD;Great Compromiser;High;MVolodymyr_Starosolsky;X
+9507394;Minister of Security;Volodymyr Starosolskyi;1920;1948;1999;SD;Man of the People;High;MVolodymyr_Starosolsky;X
+9507395;Head of State;Symon Petlyura;1936;1954;1999;SD;Die-hard Reformer;High;KR_Petliura;X
+9507396;Head of State;Oleksandr Udovychenko;1954;1970;1999;SD;Resigned Generalissimo;High;MOleksandr_Udovychenko;X
+9507397;Chief of Army;Oleksandr Udovychenko;1936;1952;1999;SD;Elastic Defence Doctrine;High;L518020;X
+9507398;Head of Military Intelligence;Oleksandr Udovychenko;1936;1952;1999;SD;Logistics Specialist;High;L518020;X
+9507399;Head of State;Dmytro Levytskyi;1936;1944;1999;SL;Weary Stiffneck;High;MDmytro_Levytsky;X
+9507400;Head of State;Ivan Makukh;1936;1944;1999;SL;Benevolent Gentleman;High;MIvan_Makukh;X
+9507401;Head of Government;Ivan Makukh;1936;1944;1999;SL;Pragmatic Statesman;High;MIvan_Makukh;X
+9507402;Minister of Security;Ivan Makukh;1936;1944;1999;SL;Crime Fighter;High;MIvan_Makukh;X
+9507403;Head of State;Volodymyr Lysyi;1944;1966;1999;SL;Benevolent Gentleman;High;MVolodymyr_Lysy;X
+9507404;Minister of Security;Volodymyr Lysyi;1936;1966;1999;SL;Silent Lawyer;High;MVolodymyr_Lysy;X
+9507405;Head of State;Stepan Vytvytskyi;1944;1965;1999;ML;Benevolent Gentleman;High;MStepan_Vytvytskyi;X
+9507406;Foreign Minister;Stepan Vytvytskyi;1919;1965;1999;ML;Ideological Crusader;High;MStepan_Vytvytskyi;X
+9507407;Minister of Security;Stepan Vytvytskyi;1925;1965;1999;ML;Man of the People;High;MStepan_Vytvytskyi;X
+9507408;Head of State;Vasyl Mudryi;1936;1966;1999;ML;Die-hard Reformer;High;MVasyl_Mudry;X
+9507409;Head of Government;Vasyl Mudryi;1936;1966;1999;ML;Pragmatic Statesman;High;MVasyl_Mudry;X
+9507410;Minister of Security;Vasyl Mudryi;1936;1963;1999;ML;Man of the People;High;MVasyl_Mudry;X
+9507411;Head of State;Metropolitan Andrey Sheptytskyi;1936;1944;1999;SC;Benevolent Gentleman;High;kaiserreich asheptytsky;X
+9507412;Head of State;Kost Pankivskyi;1950;1970;1999;SC;Weary Stiffneck;High;MKost_Pankivsky;X
+9507413;Head of Government;Kost Pankivskyi;1950;1970;1999;SC;Political Protege;High;MKost_Pankivsky;X
+9507414;Minister of Security;Kost Pankivskyi;1941;1970;1999;SC;Silent Lawyer;High;MKost_Pankivsky;X
+9507415;Head of Government;Roman Kuzma;1936;1964;1999;LE;Naive Optimist;High;MRoman_Volodymyrovych_Kuzma;X
+9507416;Head of Government;Roman Rozdolskyi;1946;1967;1999;LWR;Silent Workhorse;High;MRoman_Rozdolsky;X
+9507417;Foreign Minister;Roman Rozdolskyi;1936;1967;1999;LWR;Ideological Crusader;High;MRoman_Rozdolsky;X
+9507418;Head of Government;Yosyp Bezpalko;1936;1954;1999;SD;Ambitious Union Boss;High;MYosyp_Bezpalko;X
+9507419;Minister of Security;Yosyp Bezpalko;1936;1954;1999;SD;Compassionate Gentleman;High;MYosyp_Bezpalko;X
+9507420;Head of Government;Volodymyr Kedrovskyi;1950;1970;1999;SD;Silent Workhorse;High;MVolodymyr_Kedrowsky;X
+9507421;Foreign Minister;Volodymyr Kedrovskyi;1936;1960;1999;SD;The Cloak N Dagger Schemer;High;MVolodymyr_Kedrowsky;X
+9507422;Head of Military Intelligence;Volodymyr Kedrovskyi;1936;1960;1999;SD;Logistics Specialist;High;MVolodymyr_Kedrowsky;X
+9507423;Head of Government;Stepan Baran;1936;1953;1999;SL;Pragmatic Statesman;High;MStepan_Baran;X
+9507424;Minister of Security;Stepan Baran;1920;1953;1999;SL;Media Magnate;High;MStepan_Baran;X
+9507425;Head of Government;Matviy Stakhiv;1944;1970;1999;SL;Happy Amateur;High;MMatvii_Stakhiv;X
+9507426;Foreign Minister;Matviy Stakhiv;1936;1970;1999;SL;Apologetic Clerk;High;MMatvii_Stakhiv;X
+9507427;Head of Government;Yulian Pavlykovskyi;1936;1950;1999;ML;Silent Workhorse;High;MYulian_Pavlykovsky;X
+9507428;Minister of Armament;Yulian Pavlykovskyi;1922;1950;1999;ML;Mixed Economy;High;MYulian_Pavlykovsky;X
+9507429;Head of Government;Volodymyr Tselevych;1940;1964;1999;ML;Ambitious Union Boss;High;MVolodymyr_Tselevych;X
+9507430;Head of Military Intelligence;Volodymyr Tselevych;1936;1961;1999;ML;Political Specialist;High;MVolodymyr_Tselevych;X
+9507431;Head of Government;Ivan 'Kedryn' Rudnytsky;1950;1970;1999;SC;Naive Optimist;High;MIvan_Kedryn_Rudnytsky;X
+9507432;Foreign Minister;Ivan 'Kedryn' Rudnytsky;1940;1970;1999;SC;The Cloak N Dagger Schemer;High;MIvan_Kedryn_Rudnytsky;X
+9507433;Foreign Minister;Mykhailo Lozynskyi;1936;1945;1999;LWR;Biased Intellectual;High;MMikhail_Mikhailovich_Lozinsky;X
+9507434;Foreign Minister;Yakiv Voytyuk;1936;1964;1999;LWR;Apologetic Clerk;High;MYakov_Semenovich_Voytyuk;X
+9507435;Minister of Security;Yakiv Voytyuk;1936;1964;1999;LWR;Compassionate Gentleman;High;MYakov_Semenovich_Voytyuk;X
+9507436;Foreign Minister;Mykola Porsh;1936;1949;1999;SD;Biased Intellectual;High;MMykola_Porsh;X
+9507437;Head of Military Intelligence;Mykola Porsh;1920;1949;1999;SD;Industrial Specialist;High;MMykola_Porsh;X
+9507438;Foreign Minister;Volodymyr Birchak;1936;1951;1999;SD;Ideological Crusader;High;MVolodymyr_Birchak;X
+9507439;Foreign Minister;Petro Didushok;1936;1959;1999;SD;Great Compromiser;High;MPetro_Didushok;X
+9507440;Minister of Security;Petro Didushok;1936;1959;1999;SD;Silent Lawyer;High;MPetro_Didushok;X
+9507441;Foreign Minister;Mykola Shlemkevych;1950;1966;1999;SL;Biased Intellectual;High;MMykola_Shlemkevych;X
+9507442;Minister of Security;Mykola Shlemkevych;1945;1966;1999;SL;Media Magnate;High;MMykola_Shlemkevych;X
+9507443;Foreign Minister;Kost Levytskyi;1918;1941;1999;ML;Ideological Crusader;High;MKost_Levytsky;X
+9507444;Minister of Armament;Kost Levytskyi;1918;1941;1999;ML;Bank President;High;MKost_Levytsky;X
+9507445;Foreign Minister;Volodymyr Zagaikevych;1930;1949;1999;ML;Biased Intellectual;High;MVolodymyr_Zagaykevich;X
+9507446;Foreign Minister;Vasyl Paneiko;1920;1953;1999;ML;Biased Intellectual;High;MVasyl_Paneiko;X
+9507447;Foreign Minister;Luka Myshuha;1936;1955;1999;ML;Ideological Crusader;High;MLuka_Myshuha;X
+9507448;Foreign Minister;Milena Rudnytska;1945;1970;1999;ML;Ideological Crusader;High;MMilena_Rudnytska;X
+9507449;Minister of Security;Milena Rudnytska;1945;1970;1999;ML;Compassionate Gentleman;High;MMilena_Rudnytska;X
+9507450;Foreign Minister;Volodymyr Kysilevskyi;1946;1970;1999;ML;Great Compromiser;High;MVolodymyr_Kysilevsky;X
+9507451;Foreign Minister;Osyp Nazaruk;1918;1943;1999;SC;Biased Intellectual;High;MOsyp_Nazaruk;X
+9507452;Minister of Security;Osyp Nazaruk;1918;1943;1999;SC;Media Magnate;High;MOsyp_Nazaruk;X
+9507453;Foreign Minister;Volodymyr Kuzmovych;1936;1951;1999;SC;Apologetic Clerk;High;MVolodymyr_Kuzmovych;X
+9507454;Foreign Minister;Ostap Lutskyi;1925;1953;1999;SC;Great Compromiser;High;MOstap_Lutsky;X
+9507455;Head of Military Intelligence;Ostap Lutskyi;1925;1953;1999;SC;Industrial Specialist;High;MOstap_Lutsky;X
+9507456;Foreign Minister;Roman Smal-Stotskyi;1936;1963;1999;SC;The Cloak N Dagger Schemer;High;MRoman_Smal-Stotsky;X
+9507457;Foreign Minister;Volodymyr Galan;1940;1968;1999;SC;General Staffer;High;MVolodymyr_Galan;X
+9507458;Minister of Armament;Volodymyr Galan;1940;1968;1999;SC;Military Entrepreneur;High;MVolodymyr_Galan;X
+9507459;Minister of Armament;Volodymyr Ogonovskyi;1940;1970;1999;LWR;Mixed Economy;High;MVolodymyr_Petrovych_Ogonovsky;X
+9507460;Head of Military Intelligence;Volodymyr Ogonovskyi;1936;1970;1999;LWR;Industrial Specialist;High;MVolodymyr_Petrovych_Ogonovsky;X
+9507461;Minister of Armament;Ostap Siyak;1930;1949;1999;SL;Bank President;High;MOstap_Siyak;X
+9507462;Minister of Armament;Teodor Vanyo;1930;1950;1999;SL;Mixed Economy;High;MTeodor_Vanyo;X
+9507463;Minister of Armament;Ivan Chmola;1936;1957;1999;SL;Infantry Proponent;High;LIvan_Chmola;X
+9507464;Minister of Armament;Mykola Tchaikovskyi;1936;1962;1999;SL;Theoretical Scientist;High;MMykola_Tchaikovsky;X
+9507465;Minister of Armament;Roman Tsehelskyi;1936;1952;1999;ML;Theoretical Scientist;High;MRoman_Tsegelsky;X
+9507466;Minister of Armament;Vasyl Ryzhevskyi;1936;1956;1999;ML;Construction Magnate;High;MVasyl_Ryzhevsky;X
+9507467;Minister of Armament;Mykhailo Halibei;1928;1958;1999;ML;Laissez-Faire Capitalist;High;MMykhailo_Halibey;X
+9507468;Minister of Armament;Stepan Kuzyk;1928;1953;1999;SC;Administrative Genius;High;MStepan_Kuzyk;X
+9507469;Minister of Armament;Osyp Seczynskyi;1944;1960;1999;SC;Steel Magnate;High;MOsyp_Seczynsky;X
+9507470;Minister of Armament;Andriy Paliy;1936;1961;1999;SC;Mixed Economy;High;MAndriy_Paliy;X
+9507471;Minister of Security;Fedir Zamora;1936;1952;1999;LWR;Man of the People;High;MFedir_Pavlovich_Zamora;X
+9507472;Minister of Security;Myron Zayachkivskyi;1936;1967;1999;LWR;Health and Safety;High;MMyron_Tytovych_Zayachkivsky;X
+9507473;Minister of Security;Myroslav Irchan;1937;1967;1999;LWR;Media Magnate;High;MMyroslav_Irchan;X
+9507474;Minister of Security;Semyon Vityk;1919;1941;1999;SD;Back Stabber;High;MSemen_Vityk;X
+9507475;Minister of Security;Lev Hankevych;1928;1962;1999;SD;Silent Lawyer;High;MLev_Hankevich;X
+9507476;Minister of Security;Maksym Muzyka;1939;1969;1999;SD;Health and Safety;High;MMaksym_Muzyka;X
+9507477;Minister of Security;Metropolitan Ilarion;1936;1970;1999;SD;Man of the People;High;MIvan_Ivanovych_Ohiyenko;X
+9507478;Minister of Security;Mykhailo Voloshyn;1925;1943;1999;SL;Silent Lawyer;High;MMykhailo_Voloshyn;X
+9507479;Minister of Security;Borys Kozubskyi;1922;1953;1999;SL;Compassionate Gentleman;High;MBorys_Kozubsky;X
+9507480;Minister of Security;Olena Kysilevska;1936;1956;1999;SL;Compassionate Gentleman;High;MOlena_Kysilevska;X
+9507481;Minister of Security;Oleksandr Maritchak;1939;1962;1999;SL;Silent Lawyer;High;MOleksandr_Maritchak;X
+9507482;Head of Military Intelligence;Oleksandr Maritchak;1936;1962;1999;SL;Political Specialist;High;MOleksandr_Maritchak;X
+9507483;Minister of Security;Tyt-Evgeny Burachynskyi;1936;1963;1999;SL;Health and Safety;High;MTyt-Evgeny_Burachynsky;X
+9507484;Minister of Security;Mykhailo Rudnytskyi;1939;1970;1999;SL;Media Magnate;High;MMykhailo_Rudnytsky;X
+9507485;Minister of Security;Roman Perfetskyi;1921;1945;1999;ML;Man of the People;High;MRoman_Perfetsky;X
+9507486;Minister of Security;Maryan Panchyshyn;1930;1946;1999;ML;Health and Safety;High;MMaryan_Panchyshyn;X
+9507487;Minister of Security;Pavlo Lysiak;1936;1948;1999;ML;Media Magnate;High;MPavlo_Lysiak;X
+9507488;Minister of Security;Vasyl Dmytriyuk;1939;1960;1999;ML;Health and Safety;High;MVasyl_Dmytriyuk;X
+9507489;Minister of Security;Yuriy Paneiko;1939;1963;1999;ML;Silent Lawyer;High;MYuriy_Paneiko;X
+9507490;Minister of Security;Ivan Babiy;1940;1963;1999;ML;Compassionate Gentleman;High;MIvan_Babiy;X
+9507491;Minister of Security;Antin Zaplitnyi;1941;1968;1999;ML;Crime Fighter;High;MAntin_Zaplitny;X
+9507492;Minister of Security;Osyp Burachynskyi;1936;1943;1999;SC;Silent Lawyer;High;MOsyp_Burachynsky;X
+9507493;Minister of Security;Mykola Chubatyi;1939;1970;1999;SC;Silent Lawyer;High;MMykola_Chubaty;X
+9507494;Minister of Security;Roman Osinchuk;1942;1970;1999;SC;Health and Safety;High;MRoman_Osinchuk;X
+9507495;Minister of Security;Mykhailo 'Demkovich' Dobryanskyi;1954;1970;1999;SC;Media Magnate;High;MMykhailo_Demkovich-Dobryansky;X
+9507496;Head of Military Intelligence;Mykhailo 'Demkovich' Dobryanskyi;1944;1970;1999;SC;Political Specialist;High;MMykhailo_Demkovich-Dobryansky;X
+9507497;Minister of Security;Lubomyr Ogonovskyi;1942;1955;1999;PA;Crime Fighter;High;MLubomyr_Ogonovsky;X
+9507498;Head of Military Intelligence;Mykola Stronskyi;1936;1951;1999;LWR;Political Specialist;High;MMykola_Stronsky;X
+9507499;Head of Military Intelligence;Bohdan Dudykevich;1951;1970;1999;LWR;Political Specialist;High;MBohdan_Kornylovych_Dudykevich;X
+9507500;Head of Military Intelligence;Osyp Dumin;1936;1963;1999;SD;Dismal Enigma;High;MOsyp_Oleksiyovych_Dumin;X
+9507501;Head of Military Intelligence;Borys Levytskyi;1952;1970;1999;SD;Political Specialist;High;MBorys_Levytsky;X
+9507502;Head of Military Intelligence;Ivan Vyslotskyi;1936;1963;1999;SL;Logistics Specialist;High;MIvan_Vyslotsky;X
+9507503;Head of Military Intelligence;Bohdan Barvinskyi;1936;1950;1999;SC;Political Specialist;High;MBohdan_Barvinsky;X
+9507504;Head of Military Intelligence;Osyp Navrotskyi;1936;1962;1999;SC;Logistics Specialist;High;MOsyp_Navrotsky;X
+9507505;Head of Military Intelligence;Mykhailo Matchak;1936;1965;1999;SC;Dismal Enigma;High;MMykhaylo_Matchak;X
+9507506;Head of Military Intelligence;Atanas Figol;1952;1970;1999;SC;Industrial Specialist;High;MAtanas_Figol;X
+9507507;Chief of Staff;Hryhoriy Kossak;1936;1947;1999;SL;School of Mass Combat;High;LHryhoriy_Kossak;X
+9507508;Chief of Army;Hryhoriy Kossak;1936;1947;1999;SL;Guns and Butter Doctrine;High;LHryhoriy_Kossak;X
+9507509;Chief of Staff;Alfred Shamanek;1936;1948;1999;ML;School of Psychology;High;LAlfred_Shamanek;X
+9507510;Chief of Staff;Viktor Kurmanovich;1936;1941;1999;SC;School of Psychology;High;LViktor_Kurmanovich;X
+9507511;Chief of Staff;Ferdinand Lohner;1936;1951;1999;SC;School of Defence;High;LFerdinand_Lohner;X
+9507512;Foreign Minister;Ferdinand Lohner;1936;1951;1999;SC;General Staffer;High;LFerdinand_Lohner;X
+9507513;Chief of Staff;Yulian Golovinskyi;1936;1959;1999;SC;School of Manoeuvre;High;LYulian_Mykolayovych_Golovinsky;X
+9507514;Chief of Army;Yulian Golovinskyi;1940;1959;1999;SC;Doctrine of Autonomy;High;LYulian_Mykolayovych_Golovinsky;X
+9507515;Head of Military Intelligence;Yulian Golovinskyi;1930;1959;1999;SC;Logistics Specialist;High;LYulian_Mykolayovych_Golovinsky;X
+9507516;Chief of Army;Oleksandr Hrekiv;1936;1941;1999;SL;Doctrine of Autonomy;High;LOleksandr_Petrovych_Hrekov;X
+9507517;Chief of Army;Dmytro Vitovskyi;1937;1953;1999;SL;Doctrine of Autonomy;High;LDmytro_Vitovsky;X
+9507518;Chief of Army;Mykhailo Omelyanovych-Pavlenko;1936;1944;1999;PA;Decisive Battle Doctrine;High;KR_Pavlenko;X
+9507519;Chief of Army;Ivan Omelyanovych-Pavlenko;1936;1947;1999;PA;Old Cavalry General;High;LIvan_Omelyanovych-Pavlenko;X
+9507520;Chief of Air Force;Petro Franko;1936;1955;1999;SD;Aviation Organizer;High;LPetro_Franko;X

@@ -101,3 +101,173 @@ GEO;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 475123;Chief of Navy;Koba Kobaladze;1985;2012;2012;SC;Base Control Doctrine;Very High;unknown;X
 475124;Chief of Air Force;Koba Kobaladze;1985;2012;2012;SC;Vertical Envelopment Doctrine;Very High;unknown;X
 475125;Head of State;H.M. Giorgi XIII;1977;2008;2008;SC;Popular Figurehead;High;GEO5;X
+9506571;Head of State;Grigol Ordzhonikidze;1936;1964;1999;ST;Barking Buffoon;Very High;GEO_Ordzhonikidze;X
+9506572;Head of Government;Filipp Makharadze;1936;1970;1999;ST;Happy Amateur;Very High;GEO_Makharadze;X
+9506573;Foreign Minister;Vissarion Lominadze;1936;1964;1999;ST;Ideological Crusader;Very High;GEO_Lominadze;X
+9506574;Minister of Armament;Isidore Ramishvili;1936;1964;1999;ST;Industrialiser;Very High;GEO_Ramishvili;X
+9506575;Minister of Security;Ioseb B. Dzughashvili;1936;1964;1999;ST;Efficient Sociopath;Medium;M4002;X
+9506576;Head of Military Intelligence;Mamia Orakhelashvili;1936;1964;1999;ST;Political Specialist;Very High;GEO_Orakhelashvili;X
+9506577;Chief of Staff;Vladimir Dekanozov;1936;1970;1999;ST;School of Mass Combat;Very High;GEO_Dekanozov;X
+9506578;Chief of Army;Alexi Sasha Gegechkori;1936;1964;1999;ST;Guns and Butter Doctrine;Very High;GEO_SashaGegechkori;X
+9506579;Minister of Security;Sergo Goglidze;1936;1964;1999;ST;Secret Police Chief;Very High;GEO_Goglidze;X
+9506580;Head of State;H.R.M. Giorgi XIII Bagration-Mukhraneli;1936;1957;1999;ML;Popular Figurehead;High;GEO_GiorgiXIII;X
+9506581;Head of State;H.R.M. Giorgi XIII Bagration-Mukhraneli;1936;1957;1999;PA;Popular Figurehead;High;GEO_GiorgiXIII;X
+9506582;Head of State;H.R.M. Irakli I Bagration-Mukhraneli;1957;1970;1999;ML;Stern Imperialist;High;GEO_IrakliI;X
+9506583;Head of State;H.R.M. Irakli I Bagration-Mukhraneli;1957;1970;1999;PA;Stern Imperialist;High;GEO_IrakliI;X
+9506584;Head of State;Leo Kereselidze;1936;1964;1999;SC;Resigned Generalissimo;Very High;GEO_Kereselidze;X
+9506585;Head of State;Zurab Avalishvili;1936;1970;1999;ML;Insignificant Layman;Very High;GEO_Avalishvili;X
+9506586;Head of State;Noe Zhordania;1936;1970;1999;SD;Benevolent Gentleman;High;GEO_Zhordania;X
+9506587;Head of State;Akaki Chkhenkeli;1936;1970;1999;LWR;Popular Figurehead;Very High;GEO_Chkhenkeli;X
+9506588;Head of Government;Ivane Javakhishvili;1936;1970;1999;PA;Flamboyant Tough Guy;High;GEO_IvaneJavakhishvili;X
+9506589;Head of Government;Leo Kereselidze;1936;1964;1999;SC;Old General;Very High;GEO_Kereselidze;X
+9506590;Head of Government;Giorgi Mazniashvili;1936;1945;1999;ML;Respected War Hero;Very High;GEO_Mazniashvili;X
+9506591;Head of Government;Evgeni Gegechkori;1936;1970;1999;LWR;Corporate Suit;Very High;GEO_Gegechkori;X
+9506592;Foreign Minister;Grigol Robakidze;1936;1970;1999;PA;Biased Intellectual;Very High;GEO_Robakidze;X
+9506593;Foreign Minister;Mikheil G. Tsereteli;1936;1970;1999;PA;Great Compromiser;Very High;GEO_Tsereteli;X
+9506594;Foreign Minister;Simon Sidamon-Eristoff;1936;1970;1999;SC;General Staffer;Very High;GEO_Eristoff;X
+9506595;Foreign Minister;Svimon Tsitsishvili;1936;1970;1999;SC;Apologetic Clerk;Very High;GEO_Tsitsishvili;X
+9506596;Foreign Minister;Revaz Gabashvili;1936;1970;1999;SC;Ideological Crusader;Very High;GEO_Gabashvili;X
+9506597;Foreign Minister;Konstantin A. Chkheidze;1936;1970;1999;ML;Great Compromiser;Very High;GEO_Chkheidze;X
+9506598;Foreign Minister;Kita Abashidze;1936;1970;1999;ML;The Cloak N Dagger Schemer;Very High;GEO_Abashidze;X
+9506599;Foreign Minister;Nikoloz Berdzenishvili;1936;1970;1999;SL;Biased Intellectual;Very High;GEO_Berdzenishvili;X
+9506600;Foreign Minister;Ioseb Grishashvili;1936;1970;1999;SL;Apologetic Clerk;Very High;GEO_Grishashvili;X
+9506601;Foreign Minister;Grigol Lordkipanidze;1936;1970;1999;SD;Great Compromiser;Very High;GEO_Lordkipanidze;X
+9506602;Foreign Minister;Nikoloz Chkheidze;1936;1943;1999;SD;Ideological Crusader;Very High;GEO_NikolozChkheidze;X
+9506603;Foreign Minister;Valiko Jugheli;1936;1960;1999;SD;General Staffer;Very High;GEO_Jugheli;X
+9506604;Foreign Minister;Seit Devdariani;1936;1970;1999;SD;Biased Intellectual;Very High;GEO_Devdariani;X
+9506605;Foreign Minister;Evgeni Gegechkori;1936;1970;1999;LWR;Iron Fisted Brute;Very High;GEO_Gegechkori;X
+9506606;Minister of Armament;Kote Andronikashvili;1936;1964;1999;PA;Resource Industrialist;Very High;GEO_Andronikashvili;X
+9506607;Minister of Armament;Simon Bagration-Mukhraneli;1936;1970;1999;PA;Military Entrepreneur;Very High;GEO_PrinceSimon;X
+9506608;Minister of Armament;Aleksandre N. Eristavi;1936;1955;1999;PA;Tank Proponent;Very High;GEO_ANEristoff;X
+9506609;Minister of Armament;Giorgi Juruli;1936;1970;1999;SC;Industrialiser;Very High;GEO_Juruli;X
+9506610;Minister of Armament;Georges V. Matchabelli;1936;1970;1999;SC;Administrative Genius;Very High;GEO_Matchabelli;X
+9506611;Minister of Armament;Akaki Khoshtaria;1936;1970;1999;SC;Laissez-Faire Capitalist;Very High;GEO_Khoshtaria;X
+9506612;Minister of Armament;Ekvtime Takaishvili;1936;1959;1999;SC;Resource Industrialist;Very High;GEO_Takaishvili;X
+9506613;Minister of Armament;Teymuraz C. Bagration;1936;1970;1999;ML;Laissez-Faire Capitalist;Very High;GEO_TeymurazBagration;X
+9506614;Minister of Armament;Pavle Ingorokva;1936;1970;1999;ML;Bank President;Very High;GEO_Ingorokva;X
+9506615;Minister of Armament;Akaki Chanturia;1936;1970;1999;ML;Theoretical Scientist;Very High;GEO_Chanturia;X
+9506616;Minister of Armament;Nikoloz Muskhelishvili;1936;1970;1999;SL;Industrialiser;Very High;GEO_Muskhelishvili;X
+9506617;Minister of Armament;Konstantine Kandelaki;1936;1970;1999;SD;Administrative Genius;Very High;GEO_Kandelaki;X
+9506618;Minister of Armament;Benia Chkhikvishvili;1936;1970;1999;SD;Laissez-Faire Capitalist;Very High;GEO_Chkhikvishvili;X
+9506619;Minister of Armament;Victor Tevzaia;1936;1970;1999;SD;Resource Industrialist;Very High;GEO_Tevzaia;X
+9506620;Minister of Armament;Noe Khomeriki;1936;1970;1999;SD;Industrialiser;Very High;GEO_Khomeriki;X
+9506621;Minister of Security;Patriarch Callistratus;1936;1970;1999;PA;Man of the People;Very High;GEO_Callistratus;X
+9506622;Minister of Security;Aslan-Beg Abashidze;1936;1970;1999;PA;Silent Lawyer;Very High;GEO_AslanAbashidze;X
+9506623;Minister of Security;Archbishop Melchizedek;1936;1970;1999;PA;Efficient Sociopath;Very High;GEO_Melchizedek;X
+9506624;Minister of Security;Aleksandre Andronikashvili;1936;1950;1999;PA;Crime Fighter;Very High;GEO_AlekAndronikashvili;X
+9506625;Minister of Security;Ivane Kazbegi;1936;1970;1999;SC;Back Stabber;Very High;GEO_Kazbegi;X
+9506626;Minister of Security;Leo Kereselidze;1936;1964;1999;SC;Man of the People;Very High;GEO_Kereselidze;X
+9506627;Minister of Security;Giorgi N. Khimshiashvili;1936;1964;1999;SD;Crime Fighter;Very High;LGiorgi_Khimshiashvili;X
+9506628;Minister of Security;Konstantine Gamsakhurdia;1936;1970;1999;ML;Crime Fighter;Very High;GEO_Gamsakhurdia;X
+9506629;Minister of Security;Simon Janashia;1936;1970;1999;ML;Silent Lawyer;Very High;GEO_Janashia;X
+9506630;Minister of Security;Iosif Baratov;1936;1970;1999;SL;Prince of Terror;Very High;GEO_Baratov;X
+9506631;Minister of Security;Grigol Peradze;1936;1970;1999;SL;Compassionate Gentleman;Very High;GEO_Peradze;X
+9506632;Minister of Security;Razhden Arsenidze;1936;1970;1999;SD;Man of the People;Very High;GEO_Arsenidze;X
+9506633;Minister of Security;Grigol Uratadze;1936;1970;1999;SD;Silent Lawyer;Very High;GEO_Uratadze;X
+9506634;Minister of Security;Noe Zhordania;1936;1970;1999;SD;Compassionate Gentleman;Very High;GEO_Zhordania;X
+9506635;Minister of Security;Vladimir Goguadze;1936;1955;1999;SD;Crime Fighter;Very High;GEO_Goguadze;X
+9506636;Head of Military Intelligence;Giorgi Kvinitadze;1936;1970;1999;PA;Logistics Specialist;Very High;GEO_Kvinitadze;X
+9506637;Head of Military Intelligence;Ivane Javakhishvili;1936;1970;1999;PA;Dismal Enigma;Very High;GEO_IvaneJavakhishvili;X
+9506638;Head of Military Intelligence;Kakutsa Cholokashvili;1936;1964;1999;SC;Logistics Specialist;Very High;GEO_Cholokashvili;X
+9506639;Head of Military Intelligence;Leo Kereselidze;1936;1964;1999;SC;Political Specialist;Very High;GEO_Kereselidze;X
+9506640;Head of Military Intelligence;Ekvtime Takaishvili;1936;1970;1999;SC;Industrial Specialist;Very High;GEO_Takaishvili;X
+9506641;Head of Military Intelligence;Kita Abashidze;1936;1970;1999;ML;Technical Specialist;Very High;GEO_Abashidze;X
+9506642;Head of Military Intelligence;Seit Devdariani;1936;1970;1999;SD;Dismal Enigma;Very High;GEO_Devdariani;X
+9506643;Head of Military Intelligence;Valiko Jugheli;1936;1960;1999;SD;Logistics Specialist;Very High;GEO_Jugheli;X
+9506644;Chief of Staff;Giorgi Kvinitadze;1936;1970;1999;PA;School of Mass Combat;Very High;GEO_Kvinitadze;X
+9506645;Chief of Staff;Aleksandre Andronikashvili;1936;1950;1999;PA;School of Fire Support;Very High;GEO_AlekAndronikashvili;X
+9506646;Chief of Staff;Simon Bagration-Mukhraneli;1936;1970;1999;PA;School of Defence;Very High;GEO_PrinceSimon;X
+9506647;Chief of Staff;Aleksandre N. Eristavi;1936;1955;1999;PA;School of Fire Support;Very High;GEO_ANEristoff;X
+9506648;Chief of Staff;Kakutsa Cholokashvili;1936;1964;1999;SC;School of Manoeuvre;Very High;GEO_Cholokashvili;X
+9506649;Chief of Staff;Giorgi N. Khimshiashvili;1936;1964;1999;SD;School of Manoeuvre;Very High;LGiorgi_Khimshiashvili;X
+9506650;Chief of Staff;Leo Kereselidze;1936;1964;1999;SC;School of Manoeuvre;Very High;GEO_Kereselidze;X
+9506651;Chief of Staff;Giorgi Mazniashvili;1936;1945;1999;ML;School of Psychology;Very High;GEO_Mazniashvili;X
+9506652;Chief of Staff;Ivane Karangozishvili;1936;1970;1999;ML;School of Defence;Very High;GEO_Karangozishvili;X
+9506653;Chief of Staff;Elizbar Gulisashvili;1936;1970;1999;SL;School of Fire Support;Very High;GEO_Gulisashvili;X
+9506654;Chief of Staff;Valiko Jugheli;1936;1960;1999;SD;School of Mass Combat;Very High;GEO_Jugheli;X
+9506655;Chief of Staff;Vladimir Goguadze;1936;1955;1999;SD;School of Manoeuvre;Very High;GEO_Goguadze;X
+9506656;Chief of Army;Shalva Maglakelidze;1936;1970;1999;FA;Elastic Defence Doctrine;Very High;GEO_Maglakelidze;X
+9506657;Chief of Army;Aleksandre Andronikashvili;1936;1950;1999;PA;Static Defence Doctrine;Very High;GEO_AlekAndronikashvili;X
+9506658;Chief of Army;Giorgi Kvinitadze;1936;1970;1999;PA;Guns and Butter Doctrine;Very High;GEO_Kvinitadze;X
+9506659;Chief of Army;Aleksandre N. Eristavi;1936;1955;1999;PA;Decisive Battle Doctrine;Very High;GEO_ANEristoff;X
+9506660;Chief of Army;Giorgi N. Khimshiashvili;1936;1964;1999;SD;Old Cavalry General;Very High;LGiorgi_Khimshiashvili;X
+9506661;Chief of Army;Kakutsa Cholokashvili;1936;1964;1999;SC;Old Cavalry General;Very High;GEO_Cholokashvili;X
+9506662;Chief of Army;Leo Kereselidze;1936;1964;1999;SC;Doctrine of Autonomy;Very High;GEO_Kereselidze;X
+9506663;Chief of Army;Giorgi Mamaladze;1936;1970;1999;ML;Decisive Battle Doctrine;Very High;GEO_Mamaladze;X
+9506664;Chief of Army;Giorgi Mazniashvili;1936;1945;1999;ML;Elastic Defence Doctrine;Very High;GEO_Mazniashvili;X
+9506665;Chief of Army;Dimitri Shalikashvili;1936;1970;1999;ML;Elastic Defence Doctrine;Very High;GEO_Shalikashvili;X
+9506666;Head of Military Intelligence;Alexandre Chkheidze;1936;1946;1999;ML;Logistics Specialist;Very High;GEO_ALChkheidze;X
+9506667;Chief of Army;Vladimir Goguadze;1936;1955;1999;SD;Decisive Battle Doctrine;Very High;GEO_Goguadze;X
+9506668;Chief of Army;Irakli Amirejibi;1936;1970;1999;SD;Guns and Butter Doctrine;Very High;GEO_Amirejibi;X
+9506669;Chief of Army;Valiko Jugheli;1936;1960;1999;SD;Elastic Defence Doctrine;Very High;GEO_Jugheli;X
+9506670;Chief of Navy;Levan Klimiashvili;1936;1970;1999;PA;Coastal Defence Doctrine;Very High;GEO_Klimiashvili;X
+9506671;Chief of Army;Varden Tsulukidze;1936;1940;1999;SC;Doctrine of Autonomy;Very High;GEO_Tsulukidze;X
+9506672;Chief of Army;Stepane Akhmeteli;1936;1942;1999;ML;Static Defence Doctrine;Very High;GEO_Akhmeteli;X
+9506673;Chief of Navy;Giorgi Anjaparidze;1936;1960;1999;SD;Merchant Navy Focus;Very High;GEO_Anjaparidze;X
+9506674;Chief of Navy;Polikarp Mdivani;1936;1950;1999;ST;Merchant Navy Focus;Very High;GEO_Mdivani;X
+9506675;Chief of Air Force;Aleksandre N. Eristavi;1936;1955;1999;PA;Army Aviation Doctrine;Very High;GEO_ANEristoff;X
+9506676;Minister of Armament;Svimon Tsitsishvili;1936;1970;1999;SC;Oil Baron;Very High;GEO_Tsitsishvili;X
+9506677;Head of Military Intelligence;Rostom Muskhelishvili;1936;1964;1999;ML;Logistics Specialist;Very High;GEO_ROMuskhelishvili;X
+9506678;Chief of Air Force;Grigol Giorgadze;1936;1950;1999;SD;Air Superiority Doctrine;Very High;GEO_Giorgadze;X
+9506679;Head of Government;Shalva Maglakelidze;1936;1970;1999;FA;Old General;Very High;GEO_Maglakelidze;X
+9506680;Head of Government;Alexander Nikuradze;1936;1970;1999;FA;Silent Workhorse;Very High;GEO_Nikuradze;X
+9506681;Minister of Security;Avel Enukidze;1936;1970;1999;ST;Prince of Terror;Very High;GEO_Enukidze;X
+9506682;Minister of Security;Vsevolod Merkulov;1936;1970;1999;ST;Back Stabber;Very High;GEO_Merkulov;X
+9506683;Head of Military Intelligence;Vsevolod Merkulov;1936;1970;1999;ST;Political Specialist;Very High;GEO_Merkulov;X
+9506684;Foreign Minister;Aleksandre S. Svanidze;1936;1964;1999;ST;Biased Intellectual;Very High;GEO_Svanidze;X
+9506685;Foreign Minister;Sergey I. Kavtaradze;1936;1970;1999;ST;Iron Fisted Brute;Very High;GEO_Kavtaradze;X
+9506686;Head of Government;Mikheil G. Tsereteli;1936;1970;1999;PA;Flamboyant Tough Guy;Very High;GEO_Tsereteli;X
+9506687;Head of State;Shalva Maglakelidze;1936;1970;1999;FA;Stern Imperialist;Very High;GEO_Maglakelidze;X
+9506688;Chief of Air Force;Aleksandre Sagharadze;1936;1970;1999;ST;Aviation Organizer;High;MAleksandre_Sagharadze;X
+9506689;Chief of Air Force;Shalva Nebieridze;1936;1970;1999;SC;Vertical Envelopment Doctrine;High;MShalva_Nebieridze;X
+9506690;Chief of Air Force;Aleksandre Mdivani;1936;1964;1999;ML;Air Superiority Doctrine;High;MAleksandre_Mdivani;X
+9506691;Chief of Air Force;Mikheil Machavariani;1936;1970;1999;SD;Air Superiority Doctrine;High;LMikheil_Machavariani;X
+9506692;Chief of Air Force;Aleksi Shiukashvili;1936;1970;1999;LWR;Army Aviation Doctrine;High;LAleksi_Shiukashvili;X
+9506693;Minister of Armament;Aleksandre S. Svanidze;1936;1964;1999;ST;Planned Economy Proponent;High;GEO_Svanidze;X
+9506694;Chief of Navy;Simon Ramishvili;1944;1970;1999;LE;Open Seas Doctrine;High;LSimon_Ramishvili;X
+9506695;Chief of Navy;Seit Kapanadze;1938;1956;1999;LWR;Base Control Doctrine;High;LSeit_Kapanadze;X
+9506696;Chief of Navy;Vladimir Lezhava;1941;1968;1999;SD;Riverine Warfare Doctrine;High;LVladimir_Lezhava;X
+9506697;Chief of Navy;Giorgi Abashvili;1946;1970;1999;SD;Decisive Naval Battle Doctrine;High;LGiorgi_Abashvili;X
+9506698;Chief of Staff;Giorgi Jincharadze;1946;1970;1999;LWR;School of Defence;High;LGiorgi_Jincharadze;X
+9506699;Chief of Staff;Konstantine N. Leselidze;1946;1970;1999;SD;School of Fire Support;High;LKonstantine_Leselidze;X
+9506700;Chief of Army;Konstantine N. Leselidze;1946;1970;1999;SD;Innovative Artillery Officer;High;LKonstantine_Leselidze;X
+9506701;Chief of Staff;Porphil G. Chachibadze;1946;1970;1999;SD;School of Manoeuvre;High;LPorphil_Chachibadze;X
+9506702;Chief of Army;Porphil G. Chachibadze;1946;1970;1999;SD;Armoured Spearhead Doctrine;High;LPorphil_Chachibadze;X
+9506703;Chief of Navy;Archil V. Gelovani;1946;1970;1999;ML;Base Control Doctrine;High;LArchil_Viktorovich_Gelovani;X
+9506704;Minister of Armament;Archil V. Gelovani;1950;1970;1999;ML;Theoretical Scientist;High;LArchil_Viktorovich_Gelovani;X
+9506705;Chief of Army;Vladimir N. Janjgava;1948;1970;1999;ML;Doctrine of Autonomy;High;LVladimir_Nikolaevich_Janjgava;X
+9506706;Minister of Armament;Vladimir N. Janjgava;1950;1970;1999;ML;Infantry Proponent;High;LVladimir_Nikolaevich_Janjgava;X
+9506707;Minister of Security;Vladimir N. Janjgava;1950;1970;1999;ML;Crime Fighter;High;LVladimir_Nikolaevich_Janjgava;X
+9506708;Chief of Staff;Hovhannes Baghramyan;1936;1968;1999;SL;School of Fire Support;High;L515002;X
+9506709;Chief of Army;Hovhannes Baghramyan;1936;1968;1999;SL;Elastic Defence Doctrine;High;L515002;X
+9506710;Chief of Staff;Hmayak Babayan;1942;1964;1999;SD;School of Psychology;High;LHmayak_Babayan;X
+9506711;Chief of Army;Hmayak Babayan;1942;1964;1999;SD;Doctrine of Autonomy;High;LHmayak_Babayan;X
+9506712;Chief of Air Force;Armenak Khanperiants;1936;1967;1999;LWR;Air Superiority Doctrine;High;unknownminister;X
+9506713;Chief of Air Force;Nelson Stepanyan;1946;1970;1999;LWR;Army Aviation Doctrine;High;LNelson_Stepanyan;X
+9506714;Chief of Army;Hamazasp Babadzhanian;1936;1964;1999;FA;Armoured Spearhead Doctrine;Medium;unknownminister;X
+9506715;Chief of Staff;Hamazasp Babadzhanian;1950;1970;1999;FA;School of Manoeuvre;Medium;unknownminister;X
+9506716;Chief of Air Force;Kambiz Krasnoshapka;1936;1964;1999;SD;Naval Aviation Doctrine;High;unknownminister;X
+9506717;Chief of Navy;Viktor Sergeevich Cherokov;1945;1970;1999;SD;Open Seas Doctrine;High;LViktor_Sergeevich_Cherokov;X
+9506718;Chief of Staff;Abdulhamid bey Qaytabashi;1936;1964;1999;SC;School of Defence;High;LAbdulhamid_Qaytabashi;X
+9506719;Chief of Army;Abdulhamid bey Qaytabashi;1936;1964;1999;SC;Guns and Butter Doctrine;High;LAbdulhamid_Qaytabashi;X
+9506720;Chief of Staff;Hazi Aslanov;1948;1970;1999;LWR;School of Manoeuvre;High;LHazi_Aslanov;X
+9506721;Chief of Army;Hazi Aslanov;1948;1970;1999;LWR;Armoured Spearhead Doctrine;High;LHazi_Aslanov;X
+9506722;Chief of Army;Habib bey Salimov;1936;1964;1999;SC;Decisive Battle Doctrine;High;LHabib_bey_Salimov;X
+9506723;Chief of Air Force;Murad Ozdoev;1943;1970;1999;PA;Army Aviation Doctrine;High;kai_u43mrdozd;X
+9506724;Chief of Air Force;Ibragim Dzusov;1936;1970;1999;SD;Air Superiority Doctrine;High;kai_u43ibrdzs;X
+9506725;Chief of Air Force;Alexei Ostayev;1936;1964;1999;SC;Vertical Envelopment Doctrine;High;AWM_Ostayev;X
+9506726;Chief of Navy;Tsallagov Panteley;1941;1970;1999;PA;Base Control Doctrine;High;kai_u43tsgpnt;X
+9506727;Chief of Navy;Astan Kesayev;1936;1964;1999;SC;Indirect Approach Doctrine;Medium;AWM_Astan;X
+9506728;Head of Military Intelligence;Khadzi-Umar Mamsurov;1936;1970;1999;LWR;Logistics Specialist;High;kai_u43mamsrkhz;X
+9506729;Chief of Army;Khadzi-Umar Mamsurov;1936;1970;1999;LWR;Commando Doctrine Army;High;AWM_Hajjumar;X
+9506730;Chief of Staff;Khadzi-Umar Mamsurov;1936;1970;1999;LWR;Commando Doctrine Staff;High;AWM_Hajjumar;X
+9506731;Chief of Staff;Georgiy Khetagurov;1944;1970;1999;SD;School of Fire Support;High;LGeorgiy_Khetagurov;X
+9506732;Chief of Army;Georgiy Khetagurov;1944;1970;1999;SD;Decisive Battle Doctrine;High;LGeorgiy_Khetagurov;X
+9506733;Chief of Staff;Issa Aleksandrovich Pliev;1944;1970;1999;SD;School of Manoeuvre;High;LIssa_Aleksandrovich_Pliev;X
+9506734;Chief of Army;Issa Aleksandrovich Pliev;1944;1970;1999;SD;Armoured Spearhead Doctrine;High;LIssa_Aleksandrovich_Pliev;X
+9506735;Chief of Navy;Grigory I. Shchedrin;1950;1970;1999;ML;Indirect Approach Doctrine;High;LGrigory_Ivanovich_Shchedrin;X
+9506736;Chief of Air Force;Sydor Slyusarev;1946;1970;1999;SL;Tactical Aviation Doctrine;High;LSydor_Slyusarev;X
+9506737;Chief of Air Force;Vladimir Naneishvili;1944;1970;1999;PA;Tactical Aviation Doctrine;High;LVladimir_Naneishvili;X
+9506738;Minister of Armament;Nikolay Baybakov;1944;1970;1999;LWR;Oil Baron;High;MNikolay_Konstantinovich_Baibakov;X
+9506739;Chief of Navy;Giorgi S. Zhvania;1936;1956;1999;SD;Hydrographic Service Proponent;High;LGeorgy_Silvestrovich_Zhvania;X
+9506740;Head of Military Intelligence;Giorgi S. Zhvania;1936;1956;1999;SD;Naval Intelligence Specialist;High;LGeorgy_Silvestrovich_Zhvania;X

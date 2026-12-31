@@ -4,11 +4,35 @@ DDR;Name;Pic Name;Skill;Start Year;End Year;Speciality1;Speciality2;Speciality3;
 625003;Junkers;100078;7;1900;1999;bomber_design;aeronautics;munitions;general_equipment;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 625004;Leuna Werke;T7103;7;1900;1999;chemistry;industrial_engineering;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 625005;Neptun Werft Rostock;T7104;5;1900;1999;naval_engineering;electronics;naval_artillery;technical_efficiency;submarine_design;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
-625007;VEB Ernst Thälmann Suhl;T7106;6;1900;1999;general_equipment;mechanics;training;munitions;rt_user_3;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+625007;VEB Ernst Thï¿½lmann Suhl;T7106;6;1900;1999;general_equipment;mechanics;training;munitions;rt_user_3;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 625008;Gustav Ludwig Hertz;T7107;7;1945;1999;nuclear_physics;nuclear_engineering;electronics;chemistry;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 625009;Ground Forces;T7108;5;1900;1999;large_unit_tactics;infantry_focus;centralized_execution;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 625010;People's Navy;T7109;4;1900;1999;naval_training;seamanship;small_taskforce_tactics;submarine_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 625011;Air Forces & Air Defence;T7110;4;1900;1999;training;centralized_execution;fighter_tactics;bomber_tactics;piloting;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
-625012;Helmut Gröttrup;T7111;6;1945;1999;rocketry;aeronautics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+625012;Helmut Grï¿½ttrup;T7111;6;1945;1999;rocketry;aeronautics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 625100;Nationale Volksarmee;T625100;5;1900;1999;training;small_unit_tactics;infantry_focus;large_unit_tactics;combined_arms_focus;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
-6251000;Ministerium für Staatssicherheit;T6251000;9;1945;2013;rt_user_2;training;individual_courage;centralized_execution;small_unit_tactics;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+6251000;Ministerium fï¿½r Staatssicherheit;T6251000;9;1945;2013;rt_user_2;training;individual_courage;centralized_execution;small_unit_tactics;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000433;Willi Bredel;100078;4;1930;2000;aircraft_testing;fighter_tactics;bomber_tactics;piloting;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000434;Otto Groos;100078;4;1930;2000;naval_training;seamanship;small_taskforce_tactics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000435;Rainer Stahel;100078;4;1930;2000;small_unit_tactics;combined_arms_focus;training;decentralized_execution;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000436;Gustav Hertz;100078;7;1930;2000;nuclear_physics;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000437;Warnow Werft Rostock;100078;6;1930;2000;naval_engineering;technical_efficiency;naval_artillery;electronics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9000438;Hans Kahle;100078;5;1930;2000;large_unit_tactics;infantry_focus;centralized_execution;training;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+625026;Luftschiffbau Zeppelin;100132;7;1930;2000;aeronautics;aircraft_testing;mechanics;chemistry;rocketry;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+13000003;VEB Ernst Thï¿½lmann Suhl;T7106;6;1900;1999;general_equipment;mechanics;training;munitions;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+13000004;Helmut Grï¿½ttrup;T7111;6;1945;1999;rocketry;aeronautics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+13000005;Ministerium fï¿½r Staatssicherheit;T6251000;9;1945;2013;rt_user_2;training;individual_courage;centralized_execution;small_unit_tactics;mathematics;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+625013;Konrad Zuse;T5;7;2000;2000;mathematics;electronics;mechanics;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+625014;AEG;100139;6;2000;1996;aeronautics;electronics;industrial_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+625015;Krupp-Kombinat;100126;9;2000;2000;industrial_engineering;mechanics;technical_efficiency;artillery;vehicle_engineering;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+625032;Oberschlesien Eisenwerk;100133;3;1914;1950;industrial_engineering;mechanics;artillery;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+625033;I.G. Farben;T3;9;1925;2000;chemistry;industrial_engineering;general_equipment;management;technical_efficiency;medicine;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+625039;Siemens & Halske;100128;8;1847;1966;electronics;industrial_engineering;technical_efficiency;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+625040;Siemens;100128;8;1966;2000;electronics;industrial_engineering;technical_efficiency;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+625037;Fritz Haber;100138;7;1894;1934;chemistry;rocketry;general_equipment;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+625016;Werner Heisenberg;T16;7;1927;1964;nuclear_physics;nuclear_engineering;mathematics;rocketry;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+625017;Wernher von Braun;T17;9;1934;2000;rocketry;aeronautics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900201;Gï¿½ttingen University;NWO3_TT_UNIVERSITY;7;1800;2000;nuclear_physics;management;mathematics;technical_efficiency;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900202;Max Planck Society;NWO3_TT_LAB;8;1948;2000;nuclear_physics;technical_efficiency;chemistry;mathematics;electronics;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900203;Telefunken;NWO3_TT_COMPANY;7;1903;2000;electronics;technical_efficiency;industrial_engineering;avionics;management;;;;;;;;;;;;;;;;;;;;;;;;;;;;x
+9900204;Airbus Industrie;NWO3_TT_COMPANY;8;1970;2000;technical_efficiency;industrial_engineering;mechanics;aeronautics;avionics;aircraft_testing;;;;;;;;;;;;;;;;;;;;;;;;;;;x

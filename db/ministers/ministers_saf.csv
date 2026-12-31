@@ -144,3 +144,129 @@ SAF;Ruling Cabinet - Start;Name;Start Year;End Year;Retirement Year;Ideology;Per
 425219;Head of State;Colin Eglin;1987;2014;2014;SC;Benevolent Gentleman;Very High;M425214;X
 425220;Head of State;Zach de Beer;1989;2000;2000;ML;Weary Stiffneck;Very High;M425220;X
 425221;Head of Government;Zach de Beer;1989;2000;2000;ML;Happy Amateur;Very High;M425220;X
+9514587;Head of Government;James Hertzog;1936;1964;1999;PA;Old General;High;M70002;X
+9514588;Foreign Minister;James Hertzog;1936;1964;1999;PA;General Staffer;Very High;M70002;X
+9514589;Minister of Armament;Jan Hendrik Hofmeyr;1936;1964;1999;ML;Administrative Genius;High;kaiserreich_SAF_Hofmeyr;X
+9514590;Minister of Security;Jan C. Smuts;1936;1964;1999;SC;Man of the People;High;M70005;X
+9514591;Head of Military Intelligence;Jan C. Smuts;1936;1964;1999;SC;Logistics Specialist;Medium;M70005;X
+9514592;Chief of Staff;Pierre van Ryneveld;1936;1970;1999;SC;School of Manoeuvre;Very High;unknownminister;X
+9514593;Chief of Army;Jan C. Smuts;1936;1964;1999;SC;Old Cavalry General;Very High;M70005;X
+9514594;Chief of Navy;Guy Waterhouse Hallifax;1936;1960;1999;SC;Coastal Defence Doctrine;Very High;LGuy_Waterhouse_Hallifax;X
+9514595;Chief of Air Force;Pierre van Ryneveld;1936;1970;1999;SC;Aviation Organizer;Very High;unknownminister;X
+9514596;Head of Government;D. F. Malan;1936;1964;1999;FA;Flamboyant Tough Guy;High;M70029;X
+9514597;Head of Government;Jan C. Smuts;1936;1964;1999;SC;Backroom Backstabber;High;M70005;X
+9514598;Foreign Minister;Eric H. Louw;1936;1964;1999;PA;Biased Intellectual;Very High;unknownminister;X
+9514599;Foreign Minister;Jan C. Smuts;1936;1964;1999;SC;Ideological Crusader;Very High;M70005;X
+9514600;Foreign Minister;E.G. Jansen;1936;1964;1999;PA;Great Compromiser;High;unknownminister;X
+9514601;Foreign Minister;L. J. du Plessis;1936;1964;1999;ML;Ideological Crusader;High;unknownminister;X
+9514602;Foreign Minister;D. F. Malan;1936;1964;1999;FA;The Cloak N Dagger Schemer;Medium;M70029;X
+9514603;Minister of Armament;C.L. de Wet du Toit;1936;1970;1999;PA;Artillery Proponent;Medium;unknownminister;X
+9514604;Minister of Armament;J. G. Strijdom;1936;1964;1999;FA;Resource Industrialist;Very High;unknownminister;X
+9514605;Minister of Armament;James Hertzog;1936;1964;1999;PA;Infantry Proponent;Very High;M70002;X
+9514606;Minister of Armament;S.P. Le Roux;1936;1964;1999;FA;Administrative Genius;Low;unknownminister;X
+9514607;Minister of Armament;Adolph Malan;1941;1970;1999;SL;Air Superiority Proponent;High;unknownminister;X
+9514608;Minister of Armament;Charles T. te Water;1936;1964;1999;SC;Resource Industrialist;High;unknownminister;X
+9514609;Minister of Armament;Oswald Pirow;1936;1964;1999;FA;Military Entrepreneur;Medium;unknownminister;X
+9514610;Minister of Armament;Guy Waterhouse Hallifax;1936;1960;1999;SC;Battle Fleet Proponent;Very High;LGuy_Waterhouse_Hallifax;X
+9514611;Minister of Armament;P.O. Sauer;1936;1964;1999;PA;Laissez-Faire Capitalist;Very High;unknownminister;X
+9514612;Minister of Armament;Marinus van Osterkemp;1936;1964;1999;SC;Air to Sea Proponent;Low;unknownminister;X
+9514613;Minister of Security;Hendrijk F. Verwoerd;1936;1964;1999;FA;Prince of Terror;High;unknownminister;X
+9514614;Minister of Security;N. J. van der Merwe;1936;1964;1999;PA;Compassionate Gentleman;High;unknownminister;X
+9514615;Minister of Security;C. R. Swart;1936;1964;1999;PA;Silent Lawyer;Very High;unknownminister;X
+9514616;Minister of Security;T.E. Dönges;1936;1964;1999;PA;Man of the People;High;unknownminister;X
+9514617;Minister of Security;D. F. Malan;1936;1964;1999;FA;Crime Fighter;Low;M70029;X
+9514618;Minister of Security;E.G. Jansen;1936;1964;1999;PA;Silent Lawyer;High;unknownminister;X
+9514619;Minister of Security;J. G. Strijdom;1936;1964;1999;FA;Back Stabber;Very High;unknownminister;X
+9514620;Minister of Security;F.C. Erasmus;1936;1964;1999;FA;Efficient Sociopath;Very High;unknownminister;X
+9514621;Minister of Security;C.L. de Wet du Toit;1936;1970;1999;PA;Crime Fighter;Medium;unknownminister;X
+9514622;Head of Military Intelligence;B.J. Schoeman;1936;1964;1999;PA;Logistics Specialist;Medium;unknownminister;X
+9514623;Head of Military Intelligence;Guy Waterhouse Hallifax;1936;1960;1999;SC;Naval Intelligence Specialist;Very High;LGuy_Waterhouse_Hallifax;X
+9514624;Head of Military Intelligence;Seymour Jacklin;1936;1964;1999;SC;Political Specialist;Medium;unknownminister;X
+9514625;Head of Military Intelligence;Eric Louw;1936;1964;1999;SC;Technical Specialist;Very High;unknownminister;X
+9514626;Head of Military Intelligence;C. R. Swart;1936;1964;1999;PA;Dismal Enigma;Very High;unknownminister;X
+9514627;Head of Military Intelligence;Nicolaas Havenga;1936;1964;1999;PA;Industrial Specialist;Very High;unknownminister;X
+9514628;Chief of Staff;C.L. de Wet du Toit;1936;1970;1999;PA;School of Fire Support;Medium;unknownminister;X
+9514629;Chief of Staff;Jan C. Smuts;1936;1964;1999;SC;School of Mass Combat;High;M70005;X
+9514630;Chief of Army;J.F. Naude;1936;1964;1999;PA;Guns and Butter Doctrine;Very High;unknownminister;X
+9514631;Chief of Army;James Mitchell-Baker;1936;1956;1999;SC;Decisive Battle Doctrine;Medium;unknownminister;X
+9514632;Chief of Army;C.L. de Wet du Toit;1936;1970;1999;PA;Decisive Battle Doctrine;Medium;unknownminister;X
+9514633;Chief of Army;Leonard Beyers;1936;1960;1999;ML;Static Defence Doctrine;Medium;LLeonard_Beyers;X
+9514634;Chief of Army;Pierre van Ryneveld;1936;1970;1999;SC;Elastic Defence Doctrine;Very High;unknownminister;X
+9514635;Chief of Air Force;Adolph Malan;1941;1970;1999;SL;Air Superiority Doctrine;Low;unknownminister;X
+9514636;Chief of Air Force;Marinus van Osterkemp;1936;1964;1999;SC;Naval Aviation Doctrine;Low;unknownminister;X
+9514637;Chief of Air Force;S.P. Le Roux;1936;1964;1999;FA;Vertical Envelopment Doctrine;Low;unknownminister;X
+9514638;Minister of Armament;Jan C. Smuts;1936;1964;1999;SC;Military Entrepreneur;Very High;M70005;X
+9514639;Minister of Armament;F.C. Erasmus;1936;1964;1999;FA;Submarine Proponent;Very High;unknownminister;X
+9514640;Minister of Security;H.G. Lawrence;1936;1964;1999;SC;Prince of Terror;High;unknownminister;X
+9514641;Minister of Security;Nicolaas J. de Wet;1936;1964;1999;ML;Man of the People;High;unknownminister;X
+9514642;Head of Government;Jan Hendrik Hofmeyr;1936;1964;1999;ML;Silent Workhorse;High;kaiserreich_SAF_Hofmeyr;X
+9514643;Minister of Security;Oswald Pirow;1936;1964;1999;FA;Crime Fighter;High;kaiserreich_SAF_Pirow;X
+9514644;Head of State;Hendrijk F. Verwoerd;1936;1964;1999;FA;Pig-headed Isolationist;High;unknownminister;X
+9514645;Head of State;Jan C. Smuts;1936;1964;1999;SC;Resigned Generalissimo;High;M70005;X
+9514646;Head of State;James Hertzog;1936;1964;1999;PA;Stern Imperialist;High;M70002;X
+9514647;Head of State;D. F. Malan;1936;1964;1999;FA;Stern Imperialist;High;M70029;X
+9514648;Head of Government;T.E. Dönges;1936;1964;1999;PA;Silent Workhorse;High;unknownminister;X
+9514649;Foreign Minister;J. G. Strijdom;1936;1964;1999;FA;Iron Fisted Brute;Very High;unknownminister;X
+9514650;Minister of Armament;Nicolaas Havenga;1936;1964;1999;PA;Resource Industrialist;Very High;unknownminister;X
+9514651;Head of Military Intelligence;Hendrijk F. Verwoerd;1936;1964;1999;FA;Technical Specialist;High;unknownminister;X
+9514652;Head of Military Intelligence;Frans Erasmus;1936;1964;1999;SC;Logistics Specialist;Medium;unknownminister;X
+9514653;Chief of Navy;Pieter de Waal;1936;1970;1999;SC;Base Control Doctrine;Very High;LPieter_deWaal;X
+9514654;Chief of Air Force;Stephen Alexander Melville;1948;1970;1999;SC;Army Aviation Doctrine;Very High;kaiserreich_SAF_Melville;X
+9514655;Head of State;William H. Andrews;1936;1964;1999;LWR;Insignificant Layman;High;kaiserreich_SAF_Andrews;X
+9514656;Head of Government;Yusuf Dadoo;1936;1964;1999;LWR;Ambitious Union Boss;High;kaiserreich_SAF_Dadoo;X
+9514657;Foreign Minister;Bram Fisher;1936;1964;1999;LWR;Biased Intellectual;Very High;kaiserreich_SAF_Fischer;X
+9514658;Minister of Armament;Yusuf Dadoo;1936;1964;1999;LWR;Military Entrepreneur;Very High;kaiserreich_SAF_Dadoo;X
+9514659;Minister of Security;Bram Fisher;1936;1964;1999;LWR;Silent Lawyer;High;kaiserreich_SAF_Fischer;X
+9514660;Head of Military Intelligence;William H. Andrews;1936;1964;1999;LWR;Industrial Specialist;High;kaiserreich_SAF_Andrews;X
+9514661;Head of State;Yusuf Dadoo;1936;1964;1999;LWR;Autocratic Charmer;High;kaiserreich_SAF_Dadoo;X
+9514662;Foreign Minister;Alfred Xuma;1964;1964;1999;SL;The Cloak N Dagger Schemer;Very High;kaiserreich_SAF_Xuma;X
+9514663;Minister of Armament;Albert John Lutuli;1964;1964;1999;SL;Infantry Proponent;High;kaiserreich_SAF_Lutuli;X
+9514664;Minister of Security;Oliver Tambo;1964;1964;1999;SL;Man of the People;Very High;kaiserreich_SAF_Tambo;X
+9514665;Head of Military Intelligence;Josiah Zion Gumede;1964;1964;1999;SL;Industrial Specialist;High;kaiserreich_SAF_Gumede;X
+9514666;Chief of Staff;Oliver Tambo;1964;1964;1999;SL;School of Psychology;Very High;kaiserreich_SAF_Tambo;X
+9514667;Head of State;C. F. Stallard;1936;1964;1999;ML;Insignificant Layman;High;unknownminister;X
+9514668;Head of Government;C. F. Stallard;1936;1964;1999;ML;Silent Workhorse;High;unknownminister;X
+9514669;Head of State;Jan Hendrik Hofmeyr;1936;1964;1999;ML;Benevolent Gentleman;High;kaiserreich_SAF_Hofmeyr;X
+9514670;Head of State;Edward VIII;1936;1964;1999;PA;Revanchist Monarch;High;M1011;X
+9514671;Head of State;Edward VIII;1936;1964;1999;SC;Revanchist Monarch;High;M1011;X
+9514672;Head of State;Edward VIII;1936;1964;1999;SL;Revanchist Monarch;High;M1011;X
+9514673;Head of State;Edward VIII;1936;1964;1999;ML;Revanchist Monarch;High;M1011;X
+9514674;Head of State;Edward VIII;1936;1964;1999;SD;Revanchist Monarch;High;M1011;X
+9514675;Head of State;Herbert J. Stanley;1936;1964;1999;ML;Insignificant Layman;High;unknownminister;X
+9514676;Head of Government;Godfrey Martin Huggins;1936;1964;1999;ML;Corporate Suit;High;unknownminister;X
+9514677;Minister of Armament;Robert J. Hudson;1936;1964;1999;ML;Administrative Genius;Medium;unknownminister;X
+9514678;Minister of Security;Anthony Sillery;1936;1964;1999;ML;Crime Fighter;Medium;unknownminister;X
+9514679;Head of State;F. H. P. Creswell;1936;1964;1999;SD;Insignificant Layman;High;unknownminister;X
+9514680;Head of Government;F. H. P. Creswell;1936;1964;1999;SD;Happy Amateur;High;unknownminister;X
+9514681;Chief of Staff;F. H. P. Creswell;1936;1964;1999;SD;School of Psychology;Very High;unknownminister;X
+9514682;Head of State;Walter Madeley;1936;1964;1999;SD;Autocratic Charmer;High;unknownminister;X
+9514683;Head of Government;Walter Madeley;1936;1964;1999;SD;Ambitious Union Boss;High;unknownminister;X
+9514684;Minister of Armament;Walter Madeley;1936;1964;1999;SD;Resource Industrialist;High;unknownminister;X
+9514685;Minister of Security;Thomas Boydell;1936;1964;1999;SD;Man of the People;High;unknownminister;X
+9514686;Head of Military Intelligence;Jimmy Green;1936;1964;1999;SD;Industrial Specialist;High;KR Jimmy Green;X
+9514687;Minister of Security;Jimmy Green;1936;1964;1999;SD;Crime Fighter;High;KR Jimmy Green;X
+9514688;Chief of Army;Jimmy Green;1936;1964;1999;SD;Guns and Butter Doctrine;Very High;KR Jimmy Green;X
+9514689;Foreign Minister;Alex Hepple;1936;1964;1999;SD;Ideological Crusader;Very High;unknownminister;X
+9514690;Head of Government;Alex Hepple;1936;1964;1999;SD;Silent Workhorse;High;unknownminister;X
+9514691;Head of State;Alex Hepple;1936;1964;1999;SD;Benevolent Gentleman;High;unknownminister;X
+9514692;Chief of Air Force;Harold George Wilmott;1942;1970;1999;ML;Naval Aviation Doctrine;High;LHarold_George_Wilmott;X
+9514693;Chief of Air Force;James Thom Durrant;1946;1970;1999;SL;Carpet Bombing Doctrine;High;LJames_Thom_Durrant;X
+9514694;Chief of Navy;Frederick John Dean;1942;1964;1999;ML;Open Seas Doctrine;Very High;LFrederick_Dean;X
+9514695;Chief of Navy;Hugo Hendrik Biermann;1950;1964;1999;ML;Indirect Approach Doctrine;Very High;LHugo_Biermann;X
+9514696;Chief of Staff;Pieter Hendrik Grobbelaar;1950;1970;1999;SC;School of Manoeuvre;High;LPieter_Hendrik_Grobbelaar;X
+9514697;Chief of Army;Pieter Hendrik Grobbelaar;1950;1970;1999;SC;Armoured Spearhead Doctrine;High;LPieter_Hendrik_Grobbelaar;X
+9514698;Chief of Army;Hendrik Balzazar Klopper;1945;1970;1999;PA;Elastic Defence Doctrine;High;LHendrik_Klopper;X
+9514699;Chief of Staff;Hendrik Balzazar Klopper;1945;1970;1999;PA;School of Mass Combat;High;LHendrik_Klopper;X
+9514700;Chief of Army;William H.E. Poole;1938;1969;1999;SL;Armoured Spearhead Doctrine;High;L450023;X
+9514701;Chief of Staff;Andries Jacob Brink;1920;1947;1999;SC;School of Defence;High;L450005;X
+9514702;Chief of Army;Andries Jacob Brink;1920;1947;1999;SC;Doctrine of Autonomy;High;L450005;X
+9514703;Minister of Armament;Andries Jacob Brink;1920;1947;1999;SC;Infantry Proponent;High;L450005;X
+9514704;Chief of Staff;George Edwin Brink;1937;1970;1999;ML;School of Manoeuvre;High;L450006;X
+9514705;Chief of Army;George Edwin Brink;1937;1970;1999;ML;Guns and Butter Doctrine;High;L450006;X
+9514706;Minister of Armament;George Edwin Brink;1937;1970;1999;ML;Motorisation Proponent;High;L450006;X
+9514707;Chief of Air Force;Quintin Brand;1935;1968;1999;ML;Air Superiority Doctrine;High;L1421;X
+9514708;Minister of Armament;Quintin Brand;1935;1968;1999;ML;Air Superiority Proponent;High;L1421;X
+9514709;Chief of Air Force;Andrew Beauchamp-Proctor;1936;1964;1999;SC;Air Superiority Doctrine;High;LAndrew_Beauchamp-Proctor;X
+9514710;Minister of Security;Alexander J. Orenstein;1918;1970;1999;ML;Health and Safety;High;MAlexander_Jeremiah_Orenstein;X
+9514711;Minister of Armament;Stephen Alexander Melville;1948;1970;1999;SC;Air to Ground Proponent;Very High;kaiserreich_SAF_Melville;X
+9599013;Minister of Armament;Francois H. Theron;1939;1964;1999;ML;rearmament industrialist;High;M70093;X
